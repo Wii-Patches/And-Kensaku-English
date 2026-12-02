@@ -60,7 +60,7 @@
   },
   {
    "ja": "割烹着",
-   "en": "",
+   "en": "Kappogi",
    "at": "entry:12"
   },
   {
@@ -85,7 +85,7 @@
   },
   {
    "ja": "タイ米",
-   "en": "",
+   "en": "Thai Rice",
    "at": "entry:17"
   },
   {
@@ -245,7 +245,7 @@
   },
   {
    "ja": "塩辛",
-   "en": "",
+   "en": "Shiokara",
    "at": "entry:49"
   },
   {
@@ -395,7 +395,7 @@
   },
   {
    "ja": "履歴書",
-   "en": "",
+   "en": "Resume",
    "at": "entry:79"
   },
   {
@@ -490,7 +490,7 @@
   },
   {
    "ja": "漫画家",
-   "en": "",
+   "en": "Manga Artist",
    "at": "entry:98"
   },
   {
@@ -625,7 +625,7 @@
   },
   {
    "ja": "ブログ",
-   "en": "",
+   "en": "Blog",
    "at": "entry:125"
   },
   {
@@ -640,7 +640,7 @@
   },
   {
    "ja": "いっけー",
-   "en": "",
+   "en": "Go!",
    "at": "entry:128"
   },
   {
@@ -655,7 +655,7 @@
   },
   {
    "ja": "黒酢",
-   "en": "",
+   "en": "Black Vinegar",
    "at": "entry:131"
   },
   {
@@ -665,7 +665,7 @@
   },
   {
    "ja": "豆板醤",
-   "en": "",
+   "en": "Chili Bean Paste",
    "at": "entry:133"
   },
   {
@@ -735,7 +735,7 @@
   },
   {
    "ja": "着ぐるみ",
-   "en": "",
+   "en": "Mascot Costume",
    "at": "entry:147"
   },
   {
@@ -775,7 +775,7 @@
   },
   {
    "ja": "米",
-   "en": "",
+   "en": "Rice",
    "at": "entry:155"
   },
   {
@@ -795,7 +795,7 @@
   },
   {
    "ja": "水菜",
-   "en": "",
+   "en": "Mizuna",
    "at": "entry:159"
   },
   {
@@ -830,12 +830,12 @@
   },
   {
    "ja": "虹色",
-   "en": "",
+   "en": "Rainbow",
    "at": "entry:166"
   },
   {
    "ja": "辞書",
-   "en": "",
+   "en": "Dictionary",
    "at": "entry:167"
   },
   {
@@ -855,7 +855,7 @@
   },
   {
    "ja": "怪しさてんこ盛りだ",
-   "en": "",
+   "en": "Piled high with suspicion.",
    "at": "entry:171"
   },
   {
@@ -875,7 +875,7 @@
   },
   {
    "ja": "蘭",
-   "en": "",
+   "en": "Orchid",
    "at": "entry:175"
   },
   {
@@ -890,12 +890,12 @@
   },
   {
    "ja": "取り皿",
-   "en": "",
+   "en": "Serving Plate",
    "at": "entry:178"
   },
   {
    "ja": "大皿",
-   "en": "",
+   "en": "Platter",
    "at": "entry:179"
   },
   {
@@ -925,7 +925,7 @@
   },
   {
    "ja": "赤ちゃん",
-   "en": "",
+   "en": "Baby",
    "at": "entry:185"
   },
   {
@@ -1020,7 +1020,7 @@
   },
   {
    "ja": "ヒット数",
-   "en": "",
+   "en": "Hits",
    "at": "entry:206"
   },
   {
@@ -1095,12 +1095,12 @@
   },
   {
    "ja": "杏仁豆腐",
-   "en": "",
+   "en": "Almond Tofu",
    "at": "entry:221"
   },
   {
    "ja": "親子丼",
-   "en": "",
+   "en": "Oyakodon",
    "at": "entry:222"
   },
   {
@@ -1165,7 +1165,7 @@
   },
   {
    "ja": "土目院データ",
-   "en": "",
+   "en": "Data Domayne",
    "at": "entry:235"
   },
   {
@@ -1235,7 +1235,7 @@
   },
   {
    "ja": "腕時計",
-   "en": "",
+   "en": "Wristwatch",
    "at": "entry:249"
   },
   {
@@ -1255,7 +1255,7 @@
   },
   {
    "ja": "故郷",
-   "en": "",
+   "en": "Hometown",
    "at": "entry:253"
   },
   {
@@ -1285,7 +1285,7 @@
   },
   {
    "ja": "長さ",
-   "en": "",
+   "en": "Length",
    "at": "entry:259"
   },
   {
@@ -1480,7 +1480,7 @@
   },
   {
    "ja": "プログラム",
-   "en": "",
+   "en": "Program",
    "at": "dev_list_developers_name:35"
   },
   {
@@ -1885,7 +1885,7 @@
   },
   {
    "ja": "プロデューサー",
-   "en": "",
+   "en": "Producer",
    "at": "dev_list_developers_name:124"
   },
   {
@@ -1920,17 +1920,17 @@
   },
   {
    "ja": "車",
-   "en": "",
+   "en": "Car",
    "at": "PHRASENAME:1"
   },
   {
    "ja": "ゴルフ",
-   "en": "",
+   "en": "Golf",
    "at": "PHRASENAME:2"
   },
   {
    "ja": "音楽",
-   "en": "",
+   "en": "Music",
    "at": "PHRASENAME:3"
   },
   {
@@ -1940,12 +1940,12 @@
   },
   {
    "ja": "ソフト",
-   "en": "",
+   "en": "Software",
    "at": "PHRASENAME:5"
   },
   {
    "ja": "実験",
-   "en": "",
+   "en": "Experiment",
    "at": "PHRASENAME:6"
   },
   {
@@ -1955,7 +1955,7 @@
   },
   {
    "ja": "問題",
-   "en": "",
+   "en": "Q.",
    "at": "PHRASENAME:8"
   },
   {
@@ -1965,22 +1965,22 @@
   },
   {
    "ja": "無料",
-   "en": "",
+   "en": "Free",
    "at": "PHRASENAME:10"
   },
   {
    "ja": "ランキング",
-   "en": "",
+   "en": "Ranking",
    "at": "PHRASENAME:11"
   },
   {
    "ja": "視聴",
-   "en": "",
+   "en": "Viewing",
    "at": "PHRASENAME:12"
   },
   {
    "ja": "里芋",
-   "en": "",
+   "en": "Taro",
    "at": "PHRASENAME:13"
   },
   {
@@ -1995,7 +1995,7 @@
   },
   {
    "ja": "醤油",
-   "en": "",
+   "en": "Soy Sauce",
    "at": "PHRASENAME:16"
   },
   {
@@ -2010,12 +2010,12 @@
   },
   {
    "ja": "サラダ",
-   "en": "",
+   "en": "Salad",
    "at": "PHRASENAME:19"
   },
   {
    "ja": "卵",
-   "en": "",
+   "en": "Eggs",
    "at": "PHRASENAME:20"
   },
   {
@@ -2025,12 +2025,12 @@
   },
   {
    "ja": "レシピ",
-   "en": "",
+   "en": "Recipe",
    "at": "PHRASENAME:22"
   },
   {
    "ja": "ドレス",
-   "en": "",
+   "en": "Dress",
    "at": "PHRASENAME:23"
   },
   {
@@ -2040,12 +2040,12 @@
   },
   {
    "ja": "着物",
-   "en": "",
+   "en": "Kimono",
    "at": "PHRASENAME:25"
   },
   {
    "ja": "結婚式",
-   "en": "",
+   "en": "Wedding",
    "at": "PHRASENAME:26"
   },
   {
@@ -2060,17 +2060,17 @@
   },
   {
    "ja": "サイズ",
-   "en": "",
+   "en": "Size",
    "at": "PHRASENAME:29"
   },
   {
    "ja": "歴史",
-   "en": "",
+   "en": "History",
    "at": "PHRASENAME:30"
   },
   {
    "ja": "髪型",
-   "en": "",
+   "en": "Hairstyle",
    "at": "PHRASENAME:31"
   },
   {
@@ -2080,57 +2080,57 @@
   },
   {
    "ja": "ヨーグルト",
-   "en": "",
+   "en": "Yogurt",
    "at": "PHRASENAME:33"
   },
   {
    "ja": "ラーメン",
-   "en": "",
+   "en": "Ramen",
    "at": "PHRASENAME:34"
   },
   {
    "ja": "トマト",
-   "en": "",
+   "en": "Tomato",
    "at": "PHRASENAME:35"
   },
   {
    "ja": "ダイエット",
-   "en": "",
+   "en": "Diet",
    "at": "PHRASENAME:36"
   },
   {
    "ja": "ケーキ",
-   "en": "",
+   "en": "Cake",
    "at": "PHRASENAME:37"
   },
   {
    "ja": "博物館",
-   "en": "",
+   "en": "Museum",
    "at": "PHRASENAME:38"
   },
   {
    "ja": "計算",
-   "en": "",
+   "en": "Calculation",
    "at": "PHRASENAME:39"
   },
   {
    "ja": "スープ",
-   "en": "",
+   "en": "Soup",
    "at": "PHRASENAME:40"
   },
   {
    "ja": "ジュース",
-   "en": "",
+   "en": "Juice",
    "at": "PHRASENAME:41"
   },
   {
    "ja": "ソース",
-   "en": "",
+   "en": "Source",
    "at": "PHRASENAME:42"
   },
   {
    "ja": "リゾット",
-   "en": "",
+   "en": "Risotto",
    "at": "PHRASENAME:43"
   },
   {
@@ -2150,7 +2150,7 @@
   },
   {
    "ja": "文字",
-   "en": "",
+   "en": "Characters",
    "at": "PHRASENAME:47"
   },
   {
@@ -2165,7 +2165,7 @@
   },
   {
    "ja": "ファッション",
-   "en": "",
+   "en": "Fashion",
    "at": "PHRASENAME:50"
   },
   {
@@ -2185,22 +2185,22 @@
   },
   {
    "ja": "薬",
-   "en": "",
+   "en": "Medicine",
    "at": "PHRASENAME:54"
   },
   {
    "ja": "刺身",
-   "en": "",
+   "en": "Sashimi",
    "at": "PHRASENAME:55"
   },
   {
    "ja": "船",
-   "en": "",
+   "en": "Ship",
    "at": "PHRASENAME:56"
   },
   {
    "ja": "味噌",
-   "en": "",
+   "en": "Miso",
    "at": "PHRASENAME:57"
   },
   {
@@ -2210,7 +2210,7 @@
   },
   {
    "ja": "旅行",
-   "en": "",
+   "en": "Travel",
    "at": "PHRASENAME:59"
   },
   {
@@ -2220,57 +2220,57 @@
   },
   {
    "ja": "料理",
-   "en": "",
+   "en": "Cooking",
    "at": "PHRASENAME:61"
   },
   {
    "ja": "パンツ",
-   "en": "",
+   "en": "Pants",
    "at": "PHRASENAME:62"
   },
   {
    "ja": "スポーツ",
-   "en": "",
+   "en": "Sports",
    "at": "PHRASENAME:63"
   },
   {
    "ja": "ハート",
-   "en": "",
+   "en": "Heart",
    "at": "PHRASENAME:64"
   },
   {
    "ja": "挨拶",
-   "en": "",
+   "en": "Greeting",
    "at": "PHRASENAME:65"
   },
   {
    "ja": "トラック",
-   "en": "",
+   "en": "Truck",
    "at": "PHRASENAME:66"
   },
   {
    "ja": "飲み会",
-   "en": "",
+   "en": "Drinking Party",
    "at": "PHRASENAME:67"
   },
   {
    "ja": "映画",
-   "en": "",
+   "en": "Movies",
    "at": "PHRASENAME:68"
   },
   {
    "ja": "画像",
-   "en": "",
+   "en": "Image",
    "at": "PHRASENAME:69"
   },
   {
    "ja": "効果",
-   "en": "",
+   "en": "Effect",
    "at": "PHRASENAME:70"
   },
   {
    "ja": "鍋",
-   "en": "",
+   "en": "Pot",
    "at": "PHRASENAME:71"
   },
   {
@@ -2280,7 +2280,7 @@
   },
   {
    "ja": "研究",
-   "en": "",
+   "en": "Research",
    "at": "PHRASENAME:73"
   },
   {
@@ -2290,7 +2290,7 @@
   },
   {
    "ja": "意見",
-   "en": "",
+   "en": "Opinion",
    "at": "PHRASENAME:75"
   },
   {
@@ -2305,22 +2305,22 @@
   },
   {
    "ja": "ゲーム",
-   "en": "",
+   "en": "Game",
    "at": "PHRASENAME:78"
   },
   {
    "ja": "観光",
-   "en": "",
+   "en": "Sightseeing",
    "at": "PHRASENAME:79"
   },
   {
    "ja": "温泉",
-   "en": "",
+   "en": "Hot Spring",
    "at": "PHRASENAME:80"
   },
   {
    "ja": "ホテル",
-   "en": "",
+   "en": "Hotel",
    "at": "PHRASENAME:81"
   },
   {
@@ -2330,7 +2330,7 @@
   },
   {
    "ja": "アザラシ",
-   "en": "",
+   "en": "Seal",
    "at": "PHRASENAME:83"
   },
   {
@@ -2340,12 +2340,12 @@
   },
   {
    "ja": "写真",
-   "en": "",
+   "en": "Photo",
    "at": "PHRASENAME:85"
   },
   {
    "ja": "教室",
-   "en": "",
+   "en": "Classroom",
    "at": "PHRASENAME:86"
   },
   {
@@ -2355,12 +2355,12 @@
   },
   {
    "ja": "工場",
-   "en": "",
+   "en": "Factory",
    "at": "PHRASENAME:88"
   },
   {
    "ja": "希望",
-   "en": "",
+   "en": "Hope",
    "at": "PHRASENAME:89"
   },
   {
@@ -2375,7 +2375,7 @@
   },
   {
    "ja": "習慣",
-   "en": "",
+   "en": "Habit",
    "at": "PHRASENAME:92"
   },
   {
@@ -2390,27 +2390,27 @@
   },
   {
    "ja": "舞台",
-   "en": "",
+   "en": "Stage",
    "at": "PHRASENAME:95"
   },
   {
    "ja": "リゾート",
-   "en": "",
+   "en": "Resort",
    "at": "PHRASENAME:96"
   },
   {
    "ja": "雑貨",
-   "en": "",
+   "en": "Knickknacks",
    "at": "PHRASENAME:97"
   },
   {
    "ja": "家具",
-   "en": "",
+   "en": "Furniture",
    "at": "PHRASENAME:98"
   },
   {
    "ja": "照明",
-   "en": "",
+   "en": "Lighting",
    "at": "PHRASENAME:99"
   },
   {
@@ -2425,17 +2425,17 @@
   },
   {
    "ja": "服",
-   "en": "",
+   "en": "Clothes",
    "at": "PHRASENAME:102"
   },
   {
    "ja": "絵",
-   "en": "",
+   "en": "Picture",
    "at": "PHRASENAME:103"
   },
   {
    "ja": "手紙",
-   "en": "",
+   "en": "Letter",
    "at": "PHRASENAME:104"
   },
   {
@@ -2445,22 +2445,22 @@
   },
   {
    "ja": "銀行",
-   "en": "",
+   "en": "Bank",
    "at": "PHRASENAME:106"
   },
   {
    "ja": "茶",
-   "en": "",
+   "en": "Tea",
    "at": "PHRASENAME:107"
   },
   {
    "ja": "胡椒",
-   "en": "",
+   "en": "Pepper",
    "at": "PHRASENAME:108"
   },
   {
    "ja": "ジャム",
-   "en": "",
+   "en": "Jam",
    "at": "PHRASENAME:109"
   },
   {
@@ -2470,17 +2470,17 @@
   },
   {
    "ja": "炊飯器",
-   "en": "",
+   "en": "Rice Cooker",
    "at": "PHRASENAME:111"
   },
   {
    "ja": "フライパン",
-   "en": "",
+   "en": "Frying Pan",
    "at": "PHRASENAME:112"
   },
   {
    "ja": "パン",
-   "en": "",
+   "en": "Bread",
    "at": "PHRASENAME:113"
   },
   {
@@ -2490,12 +2490,12 @@
   },
   {
    "ja": "パスタ",
-   "en": "",
+   "en": "Pasta",
    "at": "PHRASENAME:115"
   },
   {
    "ja": "木",
-   "en": "",
+   "en": "Thu",
    "at": "PHRASENAME:116"
   },
   {
@@ -2505,12 +2505,12 @@
   },
   {
    "ja": "焼肉",
-   "en": "",
+   "en": "Yakiniku",
    "at": "PHRASENAME:118"
   },
   {
    "ja": "バーベキュー",
-   "en": "",
+   "en": "Barbecue",
    "at": "PHRASENAME:119"
   },
   {
@@ -2520,12 +2520,12 @@
   },
   {
    "ja": "ボタン",
-   "en": "",
+   "en": "Button",
    "at": "PHRASENAME:121"
   },
   {
    "ja": "コート",
-   "en": "",
+   "en": "Coat",
    "at": "PHRASENAME:122"
   },
   {
@@ -2545,7 +2545,7 @@
   },
   {
    "ja": "クレープ",
-   "en": "",
+   "en": "Crepe",
    "at": "PHRASENAME:126"
   },
   {
@@ -2565,7 +2565,7 @@
   },
   {
    "ja": "寿司",
-   "en": "",
+   "en": "Sushi",
    "at": "PHRASENAME:130"
   },
   {
@@ -2580,7 +2580,7 @@
   },
   {
    "ja": "販売",
-   "en": "",
+   "en": "Sales",
    "at": "PHRASENAME:133"
   },
   {
@@ -2590,7 +2590,7 @@
   },
   {
    "ja": "帽子",
-   "en": "",
+   "en": "Hat",
    "at": "PHRASENAME:135"
   },
   {
@@ -2615,12 +2615,12 @@
   },
   {
    "ja": "チーズ",
-   "en": "",
+   "en": "Cheese",
    "at": "PHRASENAME:140"
   },
   {
    "ja": "羊",
-   "en": "",
+   "en": "Sheep",
    "at": "PHRASENAME:141"
   },
   {
@@ -2630,7 +2630,7 @@
   },
   {
    "ja": "ストーブ",
-   "en": "",
+   "en": "Heater",
    "at": "PHRASENAME:143"
   },
   {
@@ -2645,12 +2645,12 @@
   },
   {
    "ja": "ワニ",
-   "en": "",
+   "en": "Crocodile",
    "at": "PHRASENAME:146"
   },
   {
    "ja": "うどん",
-   "en": "",
+   "en": "Udon",
    "at": "PHRASENAME:147"
   },
   {
@@ -2665,72 +2665,72 @@
   },
   {
    "ja": "マニア",
-   "en": "",
+   "en": "Fanatic",
    "at": "PHRASENAME:150"
   },
   {
    "ja": "砂漠",
-   "en": "",
+   "en": "Desert",
    "at": "PHRASENAME:151"
   },
   {
    "ja": "給食",
-   "en": "",
+   "en": "School Lunch",
    "at": "PHRASENAME:152"
   },
   {
    "ja": "ニュース",
-   "en": "",
+   "en": "News",
    "at": "PHRASENAME:153"
   },
   {
    "ja": "地図",
-   "en": "",
+   "en": "Map",
    "at": "PHRASENAME:154"
   },
   {
    "ja": "レストラン",
-   "en": "",
+   "en": "Restaurant",
    "at": "PHRASENAME:155"
   },
   {
    "ja": "動画",
-   "en": "",
+   "en": "Video Clip",
    "at": "PHRASENAME:156"
   },
   {
    "ja": "ダチョウ",
-   "en": "",
+   "en": "Ostrich",
    "at": "PHRASENAME:157"
   },
   {
    "ja": "水族館",
-   "en": "",
+   "en": "Aquarium",
    "at": "PHRASENAME:158"
   },
   {
    "ja": "ダンス",
-   "en": "",
+   "en": "Dance",
    "at": "PHRASENAME:159"
   },
   {
    "ja": "天ぷら",
-   "en": "",
+   "en": "Tempura",
    "at": "PHRASENAME:160"
   },
   {
    "ja": "ボールペン",
-   "en": "",
+   "en": "Ballpoint Pen",
    "at": "PHRASENAME:161"
   },
   {
    "ja": "方法",
-   "en": "",
+   "en": "Method",
    "at": "PHRASENAME:162"
   },
   {
    "ja": "デザイナー",
-   "en": "",
+   "en": "Designer",
    "at": "PHRASENAME:163"
   },
   {
@@ -2740,12 +2740,12 @@
   },
   {
    "ja": "弁護士",
-   "en": "",
+   "en": "Lawyer",
    "at": "PHRASENAME:165"
   },
   {
    "ja": "靴下",
-   "en": "",
+   "en": "Socks",
    "at": "PHRASENAME:166"
   },
   {
@@ -2755,7 +2755,7 @@
   },
   {
    "ja": "水",
-   "en": "",
+   "en": "Wed",
    "at": "PHRASENAME:168"
   },
   {
@@ -2765,7 +2765,7 @@
   },
   {
    "ja": "弱い",
-   "en": "",
+   "en": "Weak",
    "at": "PHRASENAME:170"
   },
   {
@@ -2775,27 +2775,27 @@
   },
   {
    "ja": "生地",
-   "en": "",
+   "en": "Fabric",
    "at": "PHRASENAME:172"
   },
   {
    "ja": "ワンピース",
-   "en": "",
+   "en": "One-Piece Dress",
    "at": "PHRASENAME:173"
   },
   {
    "ja": "ドレッシング",
-   "en": "",
+   "en": "Dressing",
    "at": "PHRASENAME:174"
   },
   {
    "ja": "ボーナス",
-   "en": "",
+   "en": "Bonus",
    "at": "PHRASENAME:175"
   },
   {
    "ja": "テレビ",
-   "en": "",
+   "en": "TV",
    "at": "PHRASENAME:176"
   },
   {
@@ -2805,12 +2805,12 @@
   },
   {
    "ja": "病院",
-   "en": "",
+   "en": "Hospital",
    "at": "PHRASENAME:178"
   },
   {
    "ja": "占い",
-   "en": "",
+   "en": "Fortune-Telling",
    "at": "PHRASENAME:179"
   },
   {
@@ -2820,22 +2820,22 @@
   },
   {
    "ja": "冷蔵庫",
-   "en": "",
+   "en": "Refrigerator",
    "at": "PHRASENAME:181"
   },
   {
    "ja": "コーヒー",
-   "en": "",
+   "en": "Coffee",
    "at": "PHRASENAME:182"
   },
   {
    "ja": "餃子",
-   "en": "",
+   "en": "Gyoza",
    "at": "PHRASENAME:183"
   },
   {
    "ja": "恋愛",
-   "en": "",
+   "en": "Romance",
    "at": "PHRASENAME:184"
   },
   {
@@ -2850,32 +2850,32 @@
   },
   {
    "ja": "カーブ",
-   "en": "",
+   "en": "Curve",
    "at": "PHRASENAME:187"
   },
   {
    "ja": "スーパー",
-   "en": "",
+   "en": "Supermarket",
    "at": "PHRASENAME:188"
   },
   {
    "ja": "カレー",
-   "en": "",
+   "en": "Curry",
    "at": "PHRASENAME:189"
   },
   {
    "ja": "丼",
-   "en": "",
+   "en": "Donburi",
    "at": "PHRASENAME:190"
   },
   {
    "ja": "おにぎり",
-   "en": "",
+   "en": "Rice Ball",
    "at": "PHRASENAME:191"
   },
   {
    "ja": "スケジュール",
-   "en": "",
+   "en": "Schedule",
    "at": "PHRASENAME:192"
   },
   {
@@ -2885,12 +2885,12 @@
   },
   {
    "ja": "バンド",
-   "en": "",
+   "en": "Band",
    "at": "PHRASENAME:194"
   },
   {
    "ja": "カレンダー",
-   "en": "",
+   "en": "Calendar",
    "at": "PHRASENAME:195"
   },
   {
@@ -2900,27 +2900,27 @@
   },
   {
    "ja": "夏",
-   "en": "",
+   "en": "Summer",
    "at": "PHRASENAME:197"
   },
   {
    "ja": "冬",
-   "en": "",
+   "en": "Winter",
    "at": "PHRASENAME:198"
   },
   {
    "ja": "髪",
-   "en": "",
+   "en": "Hair",
    "at": "PHRASENAME:199"
   },
   {
    "ja": "海",
-   "en": "",
+   "en": "Sea",
    "at": "PHRASENAME:200"
   },
   {
    "ja": "広告",
-   "en": "",
+   "en": "Ad",
    "at": "PHRASENAME:201"
   },
   {
@@ -2930,17 +2930,17 @@
   },
   {
    "ja": "サッカー",
-   "en": "",
+   "en": "Soccer",
    "at": "PHRASENAME:203"
   },
   {
    "ja": "サービス",
-   "en": "",
+   "en": "Service",
    "at": "PHRASENAME:204"
   },
   {
    "ja": "ヒゲ",
-   "en": "",
+   "en": "Beard",
    "at": "PHRASENAME:205"
   },
   {
@@ -2965,17 +2965,17 @@
   },
   {
    "ja": "放送",
-   "en": "",
+   "en": "Broadcast",
    "at": "PHRASENAME:210"
   },
   {
    "ja": "ステーキ",
-   "en": "",
+   "en": "Steak",
    "at": "PHRASENAME:211"
   },
   {
    "ja": "金",
-   "en": "",
+   "en": "Fri",
    "at": "PHRASENAME:212"
   },
   {
@@ -2985,12 +2985,12 @@
   },
   {
    "ja": "肉",
-   "en": "",
+   "en": "Meat",
    "at": "PHRASENAME:214"
   },
   {
    "ja": "仕事",
-   "en": "",
+   "en": "Work",
    "at": "PHRASENAME:215"
   },
   {
@@ -3000,7 +3000,7 @@
   },
   {
    "ja": "ネックレス",
-   "en": "",
+   "en": "Necklace",
    "at": "PHRASENAME:217"
   },
   {
@@ -3010,7 +3010,7 @@
   },
   {
    "ja": "誕生日",
-   "en": "",
+   "en": "Birthday",
    "at": "PHRASENAME:220"
   },
   {
@@ -3020,7 +3020,7 @@
   },
   {
    "ja": "トレーニング",
-   "en": "",
+   "en": "Training",
    "at": "PHRASENAME:222"
   },
   {
@@ -3030,7 +3030,7 @@
   },
   {
    "ja": "魚",
-   "en": "",
+   "en": "Fish",
    "at": "PHRASENAME:224"
   },
   {
@@ -3040,12 +3040,12 @@
   },
   {
    "ja": "記事",
-   "en": "",
+   "en": "Article",
    "at": "PHRASENAME:226"
   },
   {
    "ja": "熊",
-   "en": "",
+   "en": "Bear",
    "at": "PHRASENAME:227"
   },
   {
@@ -3055,12 +3055,12 @@
   },
   {
    "ja": "事件",
-   "en": "",
+   "en": "Incident",
    "at": "PHRASENAME:229"
   },
   {
    "ja": "交差点",
-   "en": "",
+   "en": "Intersection",
    "at": "PHRASENAME:230"
   },
   {
@@ -3075,7 +3075,7 @@
   },
   {
    "ja": "スキー",
-   "en": "",
+   "en": "Skiing",
    "at": "PHRASENAME:233"
   },
   {
@@ -3090,17 +3090,17 @@
   },
   {
    "ja": "マスク",
-   "en": "",
+   "en": "Mask",
    "at": "PHRASENAME:236"
   },
   {
    "ja": "ツアー",
-   "en": "",
+   "en": "Tour",
    "at": "PHRASENAME:237"
   },
   {
    "ja": "撮影",
-   "en": "",
+   "en": "Filming",
    "at": "PHRASENAME:238"
   },
   {
@@ -3110,12 +3110,12 @@
   },
   {
    "ja": "男性",
-   "en": "",
+   "en": "Men",
    "at": "PHRASENAME:240"
   },
   {
    "ja": "ボウリング",
-   "en": "",
+   "en": "Bowling",
    "at": "PHRASENAME:241"
   },
   {
@@ -3135,7 +3135,7 @@
   },
   {
    "ja": "社員",
-   "en": "",
+   "en": "Employee",
    "at": "PHRASENAME:245"
   },
   {
@@ -3150,7 +3150,7 @@
   },
   {
    "ja": "学校",
-   "en": "",
+   "en": "School",
    "at": "PHRASENAME:248"
   },
   {
@@ -3160,22 +3160,22 @@
   },
   {
    "ja": "大工",
-   "en": "",
+   "en": "Carpenter",
    "at": "PHRASENAME:250"
   },
   {
    "ja": "味噌汁",
-   "en": "",
+   "en": "Miso Soup",
    "at": "PHRASENAME:251"
   },
   {
    "ja": "レース",
-   "en": "",
+   "en": "Race",
    "at": "PHRASENAME:252"
   },
   {
    "ja": "カップル",
-   "en": "",
+   "en": "Couple",
    "at": "PHRASENAME:253"
   },
   {
@@ -3185,17 +3185,17 @@
   },
   {
    "ja": "大根",
-   "en": "",
+   "en": "Daikon",
    "at": "PHRASENAME:255"
   },
   {
    "ja": "高級",
-   "en": "",
+   "en": "Luxury",
    "at": "PHRASENAME:256"
   },
   {
    "ja": "弁当",
-   "en": "",
+   "en": "Boxed Lunch",
    "at": "PHRASENAME:257"
   },
   {
@@ -3205,12 +3205,12 @@
   },
   {
    "ja": "緑茶",
-   "en": "",
+   "en": "Green Tea",
    "at": "PHRASENAME:259"
   },
   {
    "ja": "歯",
-   "en": "",
+   "en": "Tooth",
    "at": "PHRASENAME:260"
   },
   {
@@ -3220,17 +3220,17 @@
   },
   {
    "ja": "時計",
-   "en": "",
+   "en": "Clock",
    "at": "PHRASENAME:262"
   },
   {
    "ja": "マンション",
-   "en": "",
+   "en": "Condo",
    "at": "PHRASENAME:263"
   },
   {
    "ja": "チョコレート",
-   "en": "",
+   "en": "Chocolate",
    "at": "PHRASENAME:264"
   },
   {
@@ -3240,12 +3240,12 @@
   },
   {
    "ja": "キャベツ",
-   "en": "",
+   "en": "Cabbage",
    "at": "PHRASENAME:266"
   },
   {
    "ja": "歌",
-   "en": "",
+   "en": "Song",
    "at": "PHRASENAME:267"
   },
   {
@@ -3255,7 +3255,7 @@
   },
   {
    "ja": "庭",
-   "en": "",
+   "en": "Garden",
    "at": "PHRASENAME:269"
   },
   {
@@ -3275,42 +3275,42 @@
   },
   {
    "ja": "雑誌",
-   "en": "",
+   "en": "Magazine",
    "at": "PHRASENAME:273"
   },
   {
    "ja": "塩",
-   "en": "",
+   "en": "Salt",
    "at": "PHRASENAME:275"
   },
   {
    "ja": "角",
-   "en": "",
+   "en": "Corner",
    "at": "PHRASENAME:276"
   },
   {
    "ja": "高い",
-   "en": "",
+   "en": "High",
    "at": "PHRASENAME:277"
   },
   {
    "ja": "大きい",
-   "en": "",
+   "en": "Big",
    "at": "PHRASENAME:278"
   },
   {
    "ja": "小さい",
-   "en": "",
+   "en": "Small",
    "at": "PHRASENAME:279"
   },
   {
    "ja": "カイロ",
-   "en": "",
+   "en": "Cairo",
    "at": "PHRASENAME:280"
   },
   {
    "ja": "ギター",
-   "en": "",
+   "en": "Guitar",
    "at": "PHRASENAME:281"
   },
   {
@@ -3320,7 +3320,7 @@
   },
   {
    "ja": "プレゼント",
-   "en": "",
+   "en": "Present",
    "at": "PHRASENAME:283"
   },
   {
@@ -3330,12 +3330,12 @@
   },
   {
    "ja": "パーティ",
-   "en": "",
+   "en": "Party",
    "at": "PHRASENAME:285"
   },
   {
    "ja": "ケース",
-   "en": "",
+   "en": "Case",
    "at": "PHRASENAME:286"
   },
   {
@@ -3345,12 +3345,12 @@
   },
   {
    "ja": "夫",
-   "en": "",
+   "en": "Husband",
    "at": "PHRASENAME:288"
   },
   {
    "ja": "ゼリー",
-   "en": "",
+   "en": "Jelly",
    "at": "PHRASENAME:289"
   },
   {
@@ -3360,7 +3360,7 @@
   },
   {
    "ja": "アイスホッケー",
-   "en": "",
+   "en": "Ice Hockey",
    "at": "PHRASENAME:291"
   },
   {
@@ -3370,37 +3370,37 @@
   },
   {
    "ja": "時給",
-   "en": "",
+   "en": "Hourly Wage",
    "at": "PHRASENAME:293"
   },
   {
    "ja": "コラム",
-   "en": "",
+   "en": "Column",
    "at": "PHRASENAME:294"
   },
   {
    "ja": "言葉",
-   "en": "",
+   "en": "Words",
    "at": "PHRASENAME:295"
   },
   {
    "ja": "靴",
-   "en": "",
+   "en": "Shoes",
    "at": "PHRASENAME:296"
   },
   {
    "ja": "ミルク",
-   "en": "",
+   "en": "Milk",
    "at": "PHRASENAME:297"
   },
   {
    "ja": "ユニフォーム",
-   "en": "",
+   "en": "Uniform",
    "at": "PHRASENAME:298"
   },
   {
    "ja": "バス",
-   "en": "",
+   "en": "Bus",
    "at": "PHRASENAME:299"
   },
   {
@@ -3410,17 +3410,17 @@
   },
   {
    "ja": "バイト",
-   "en": "",
+   "en": "Byte",
    "at": "PHRASENAME:301"
   },
   {
    "ja": "野球",
-   "en": "",
+   "en": "Baseball",
    "at": "PHRASENAME:302"
   },
   {
    "ja": "建築",
-   "en": "",
+   "en": "Architecture",
    "at": "PHRASENAME:303"
   },
   {
@@ -3430,12 +3430,12 @@
   },
   {
    "ja": "ランチ",
-   "en": "",
+   "en": "Lunch",
    "at": "PHRASENAME:305"
   },
   {
    "ja": "ご飯",
-   "en": "",
+   "en": "Cooked Rice",
    "at": "PHRASENAME:306"
   },
   {
@@ -3445,7 +3445,7 @@
   },
   {
    "ja": "注文",
-   "en": "",
+   "en": "Order",
    "at": "PHRASENAME:308"
   },
   {
@@ -3495,7 +3495,7 @@
   },
   {
    "ja": "登山",
-   "en": "",
+   "en": "Mountain Climbing",
    "at": "PHRASENAME:318"
   },
   {
@@ -3505,12 +3505,12 @@
   },
   {
    "ja": "マヨネーズ",
-   "en": "",
+   "en": "Mayonnaise",
    "at": "PHRASENAME:320"
   },
   {
    "ja": "納豆",
-   "en": "",
+   "en": "Natto",
    "at": "PHRASENAME:321"
   },
   {
@@ -3520,7 +3520,7 @@
   },
   {
    "ja": "影響",
-   "en": "",
+   "en": "Influence",
    "at": "PHRASENAME:323"
   },
   {
@@ -3530,7 +3530,7 @@
   },
   {
    "ja": "目",
-   "en": "",
+   "en": "Eye",
    "at": "PHRASENAME:325"
   },
   {
@@ -3540,7 +3540,7 @@
   },
   {
    "ja": "犬",
-   "en": "",
+   "en": "Dog",
    "at": "PHRASENAME:327"
   },
   {
@@ -3555,12 +3555,12 @@
   },
   {
    "ja": "バター",
-   "en": "",
+   "en": "Butter",
    "at": "PHRASENAME:330"
   },
   {
    "ja": "厚い",
-   "en": "",
+   "en": "Thick",
    "at": "PHRASENAME:331"
   },
   {
@@ -3570,12 +3570,12 @@
   },
   {
    "ja": "進化",
-   "en": "",
+   "en": "Evolution",
    "at": "PHRASENAME:333"
   },
   {
    "ja": "ロボット",
-   "en": "",
+   "en": "Robot",
    "at": "PHRASENAME:334"
   },
   {
@@ -3585,12 +3585,12 @@
   },
   {
    "ja": "メール",
-   "en": "",
+   "en": "Email",
    "at": "PHRASENAME:336"
   },
   {
    "ja": "アルバム",
-   "en": "",
+   "en": "Album",
    "at": "PHRASENAME:337"
   },
   {
@@ -3600,7 +3600,7 @@
   },
   {
    "ja": "心理",
-   "en": "",
+   "en": "Psychology",
    "at": "PHRASENAME:339"
   },
   {
@@ -3620,7 +3620,7 @@
   },
   {
    "ja": "強い",
-   "en": "",
+   "en": "Strong",
    "at": "PHRASENAME:343"
   },
   {
@@ -3630,12 +3630,12 @@
   },
   {
    "ja": "修学旅行",
-   "en": "",
+   "en": "School Trip",
    "at": "PHRASENAME:345"
   },
   {
    "ja": "プール",
-   "en": "",
+   "en": "Pool",
    "at": "PHRASENAME:346"
   },
   {
@@ -3645,7 +3645,7 @@
   },
   {
    "ja": "運動会",
-   "en": "",
+   "en": "Sports Day",
    "at": "PHRASENAME:348"
   },
   {
@@ -3655,7 +3655,7 @@
   },
   {
    "ja": "冬休み",
-   "en": "",
+   "en": "Winter Break",
    "at": "PHRASENAME:350"
   },
   {
@@ -3665,22 +3665,22 @@
   },
   {
    "ja": "夏休み",
-   "en": "",
+   "en": "Summer Break",
    "at": "PHRASENAME:352"
   },
   {
    "ja": "先輩",
-   "en": "",
+   "en": "Senior",
    "at": "PHRASENAME:353"
   },
   {
    "ja": "授業",
-   "en": "",
+   "en": "Lesson",
    "at": "PHRASENAME:354"
   },
   {
    "ja": "宿題",
-   "en": "",
+   "en": "Homework",
    "at": "PHRASENAME:355"
   },
   {
@@ -3690,7 +3690,7 @@
   },
   {
    "ja": "睡眠",
-   "en": "",
+   "en": "Sleep",
    "at": "PHRASENAME:357"
   },
   {
@@ -3700,7 +3700,7 @@
   },
   {
    "ja": "企画",
-   "en": "",
+   "en": "Project",
    "at": "PHRASENAME:359"
   },
   {
@@ -3715,17 +3715,17 @@
   },
   {
    "ja": "図書館",
-   "en": "",
+   "en": "Library",
    "at": "PHRASENAME:362"
   },
   {
    "ja": "カフェ",
-   "en": "",
+   "en": "Cafe",
    "at": "PHRASENAME:363"
   },
   {
    "ja": "喫茶店",
-   "en": "",
+   "en": "Coffee Shop",
    "at": "PHRASENAME:364"
   },
   {
@@ -3735,12 +3735,12 @@
   },
   {
    "ja": "発表",
-   "en": "",
+   "en": "Announcement",
    "at": "PHRASENAME:366"
   },
   {
    "ja": "天気",
-   "en": "",
+   "en": "Weather",
    "at": "PHRASENAME:367"
   },
   {
@@ -3750,17 +3750,17 @@
   },
   {
    "ja": "イベント",
-   "en": "",
+   "en": "Event",
    "at": "PHRASENAME:369"
   },
   {
    "ja": "ピアノ",
-   "en": "",
+   "en": "Piano",
    "at": "PHRASENAME:370"
   },
   {
    "ja": "話題",
-   "en": "",
+   "en": "Topic",
    "at": "PHRASENAME:371"
   },
   {
@@ -3770,22 +3770,22 @@
   },
   {
    "ja": "後輩",
-   "en": "",
+   "en": "Junior",
    "at": "PHRASENAME:373"
   },
   {
    "ja": "評価",
-   "en": "",
+   "en": "Rating",
    "at": "PHRASENAME:374"
   },
   {
    "ja": "ノート",
-   "en": "",
+   "en": "Notebook",
    "at": "PHRASENAME:375"
   },
   {
    "ja": "計画",
-   "en": "",
+   "en": "Plan",
    "at": "PHRASENAME:376"
   },
   {
@@ -3800,7 +3800,7 @@
   },
   {
    "ja": "小説",
-   "en": "",
+   "en": "Novel",
    "at": "PHRASENAME:379"
   },
   {
@@ -3820,7 +3820,7 @@
   },
   {
    "ja": "キノコ",
-   "en": "",
+   "en": "Mushroom",
    "at": "PHRASENAME:383"
   },
   {
@@ -3830,17 +3830,17 @@
   },
   {
    "ja": "テスト",
-   "en": "",
+   "en": "Test",
    "at": "PHRASENAME:385"
   },
   {
    "ja": "ジーンズ",
-   "en": "",
+   "en": "Denim",
    "at": "PHRASENAME:386"
   },
   {
    "ja": "シチュー",
-   "en": "",
+   "en": "Stew",
    "at": "PHRASENAME:387"
   },
   {
@@ -3855,7 +3855,7 @@
   },
   {
    "ja": "ボクシング",
-   "en": "",
+   "en": "Boxing",
    "at": "PHRASENAME:390"
   },
   {
@@ -3865,17 +3865,17 @@
   },
   {
    "ja": "ベルト",
-   "en": "",
+   "en": "Belt",
    "at": "PHRASENAME:392"
   },
   {
    "ja": "相撲",
-   "en": "",
+   "en": "Sumo",
    "at": "PHRASENAME:393"
   },
   {
    "ja": "ペット",
-   "en": "",
+   "en": "Pets",
    "at": "PHRASENAME:394"
   },
   {
@@ -3885,27 +3885,27 @@
   },
   {
    "ja": "美術館",
-   "en": "",
+   "en": "Art Museum",
    "at": "PHRASENAME:396"
   },
   {
    "ja": "月",
-   "en": "",
+   "en": "/",
    "at": "PHRASENAME:397"
   },
   {
    "ja": "土地",
-   "en": "",
+   "en": "Land",
    "at": "PHRASENAME:398"
   },
   {
    "ja": "風鈴",
-   "en": "",
+   "en": "Wind Chime",
    "at": "PHRASENAME:399"
   },
   {
    "ja": "ソーセージ",
-   "en": "",
+   "en": "Sausage",
    "at": "PHRASENAME:400"
   },
   {
@@ -3915,7 +3915,7 @@
   },
   {
    "ja": "家",
-   "en": "",
+   "en": "Home",
    "at": "PHRASENAME:402"
   },
   {
@@ -3935,7 +3935,7 @@
   },
   {
    "ja": "野菜",
-   "en": "",
+   "en": "Vegetables",
    "at": "PHRASENAME:406"
   },
   {
@@ -3950,7 +3950,7 @@
   },
   {
    "ja": "クッキー",
-   "en": "",
+   "en": "Cookie",
    "at": "PHRASENAME:409"
   },
   {
@@ -3960,22 +3960,22 @@
   },
   {
    "ja": "ジャケット",
-   "en": "",
+   "en": "Jacket",
    "at": "PHRASENAME:411"
   },
   {
    "ja": "タルト",
-   "en": "",
+   "en": "Tart",
    "at": "PHRASENAME:412"
   },
   {
    "ja": "塔",
-   "en": "",
+   "en": "Tower",
    "at": "PHRASENAME:413"
   },
   {
    "ja": "電車",
-   "en": "",
+   "en": "Train",
    "at": "PHRASENAME:414"
   },
   {
@@ -3990,17 +3990,17 @@
   },
   {
    "ja": "ファイル",
-   "en": "",
+   "en": "File",
    "at": "PHRASENAME:417"
   },
   {
    "ja": "名前",
-   "en": "",
+   "en": "Name",
    "at": "PHRASENAME:418"
   },
   {
    "ja": "人",
-   "en": "",
+   "en": "Person",
    "at": "PHRASENAME:420"
   },
   {
@@ -4010,7 +4010,7 @@
   },
   {
    "ja": "星",
-   "en": "",
+   "en": "Star",
    "at": "PHRASENAME:422"
   },
   {
@@ -4030,12 +4030,12 @@
   },
   {
    "ja": "汗",
-   "en": "",
+   "en": "Sweat",
    "at": "PHRASENAME:426"
   },
   {
    "ja": "雷",
-   "en": "",
+   "en": "Thunder",
    "at": "PHRASENAME:427"
   },
   {
@@ -4045,7 +4045,7 @@
   },
   {
    "ja": "作品",
-   "en": "",
+   "en": "Work",
    "at": "PHRASENAME:429"
   },
   {
@@ -4055,7 +4055,7 @@
   },
   {
    "ja": "グルメ",
-   "en": "",
+   "en": "Gourmet",
    "at": "PHRASENAME:431"
   },
   {
@@ -4065,12 +4065,12 @@
   },
   {
    "ja": "お風呂",
-   "en": "",
+   "en": "Bath",
    "at": "PHRASENAME:433"
   },
   {
    "ja": "地球",
-   "en": "",
+   "en": "Earth",
    "at": "PHRASENAME:434"
   },
   {
@@ -4080,7 +4080,7 @@
   },
   {
    "ja": "試合",
-   "en": "",
+   "en": "Match",
    "at": "PHRASENAME:436"
   },
   {
@@ -4090,22 +4090,22 @@
   },
   {
    "ja": "ハンバーグ",
-   "en": "",
+   "en": "Hamburg Steak",
    "at": "PHRASENAME:438"
   },
   {
    "ja": "ボックス",
-   "en": "",
+   "en": "Box",
    "at": "PHRASENAME:439"
   },
   {
    "ja": "釣り",
-   "en": "",
+   "en": "Fishing",
    "at": "PHRASENAME:440"
   },
   {
    "ja": "タクシー",
-   "en": "",
+   "en": "Taxi",
    "at": "PHRASENAME:441"
   },
   {
@@ -4115,17 +4115,17 @@
   },
   {
    "ja": "キャンディ",
-   "en": "",
+   "en": "Candy",
    "at": "PHRASENAME:443"
   },
   {
    "ja": "コーディネート",
-   "en": "",
+   "en": "Coordinate",
    "at": "PHRASENAME:444"
   },
   {
    "ja": "おもちゃ",
-   "en": "",
+   "en": "Toys",
    "at": "PHRASENAME:445"
   },
   {
@@ -4135,7 +4135,7 @@
   },
   {
    "ja": "タッチ",
-   "en": "",
+   "en": "Touch",
    "at": "PHRASENAME:447"
   },
   {
@@ -4150,7 +4150,7 @@
   },
   {
    "ja": "牛",
-   "en": "",
+   "en": "Cow",
    "at": "PHRASENAME:450"
   },
   {
@@ -4175,12 +4175,12 @@
   },
   {
    "ja": "母",
-   "en": "",
+   "en": "Mother",
    "at": "PHRASENAME:455"
   },
   {
    "ja": "人間",
-   "en": "",
+   "en": "Human",
    "at": "PHRASENAME:456"
   },
   {
@@ -4195,17 +4195,17 @@
   },
   {
    "ja": "練習",
-   "en": "",
+   "en": "Practice",
    "at": "PHRASENAME:459"
   },
   {
    "ja": "兄弟",
-   "en": "",
+   "en": "Siblings",
    "at": "PHRASENAME:460"
   },
   {
    "ja": "仮面",
-   "en": "",
+   "en": "Mask",
    "at": "PHRASENAME:461"
   },
   {
@@ -4220,7 +4220,7 @@
   },
   {
    "ja": "漫才",
-   "en": "",
+   "en": "Manzai",
    "at": "PHRASENAME:464"
   },
   {
@@ -4230,22 +4230,22 @@
   },
   {
    "ja": "ハード",
-   "en": "",
+   "en": "Hard",
    "at": "PHRASENAME:466"
   },
   {
    "ja": "春",
-   "en": "",
+   "en": "Spring",
    "at": "PHRASENAME:467"
   },
   {
    "ja": "初心者",
-   "en": "",
+   "en": "Beginner",
    "at": "PHRASENAME:468"
   },
   {
    "ja": "国",
-   "en": "",
+   "en": "Countries",
    "at": "PHRASENAME:469"
   },
   {
@@ -4260,22 +4260,22 @@
   },
   {
    "ja": "掃除機",
-   "en": "",
+   "en": "Vacuum Cleaner",
    "at": "PHRASENAME:472"
   },
   {
    "ja": "性格",
-   "en": "",
+   "en": "Personality",
    "at": "PHRASENAME:473"
   },
   {
    "ja": "財布",
-   "en": "",
+   "en": "Wallet",
    "at": "PHRASENAME:474"
   },
   {
    "ja": "アイドル",
-   "en": "",
+   "en": "Idol",
    "at": "PHRASENAME:475"
   },
   {
@@ -4285,17 +4285,17 @@
   },
   {
    "ja": "グループ",
-   "en": "",
+   "en": "Group",
    "at": "PHRASENAME:477"
   },
   {
    "ja": "テニス",
-   "en": "",
+   "en": "Tennis",
    "at": "PHRASENAME:478"
   },
   {
    "ja": "亀",
-   "en": "",
+   "en": "Turtle",
    "at": "PHRASENAME:479"
   },
   {
@@ -4305,7 +4305,7 @@
   },
   {
    "ja": "部屋",
-   "en": "",
+   "en": "Room",
    "at": "PHRASENAME:481"
   },
   {
@@ -4315,12 +4315,12 @@
   },
   {
    "ja": "季節",
-   "en": "",
+   "en": "Season",
    "at": "PHRASENAME:483"
   },
   {
    "ja": "そば",
-   "en": "",
+   "en": "Soba",
    "at": "PHRASENAME:484"
   },
   {
@@ -4330,7 +4330,7 @@
   },
   {
    "ja": "アニメ",
-   "en": "",
+   "en": "Anime",
    "at": "PHRASENAME:486"
   },
   {
@@ -4350,27 +4350,27 @@
   },
   {
    "ja": "空",
-   "en": "",
+   "en": "Sky",
    "at": "PHRASENAME:490"
   },
   {
    "ja": "社長",
-   "en": "",
+   "en": "President",
    "at": "PHRASENAME:491"
   },
   {
    "ja": "肌",
-   "en": "",
+   "en": "Skin",
    "at": "PHRASENAME:492"
   },
   {
    "ja": "青い",
-   "en": "",
+   "en": "Blue",
    "at": "PHRASENAME:493"
   },
   {
    "ja": "生活",
-   "en": "",
+   "en": "Daily Life",
    "at": "PHRASENAME:494"
   },
   {
@@ -4380,22 +4380,22 @@
   },
   {
    "ja": "仕掛け",
-   "en": "",
+   "en": "Trap",
    "at": "PHRASENAME:496"
   },
   {
    "ja": "世界",
-   "en": "",
+   "en": "World",
    "at": "PHRASENAME:497"
   },
   {
    "ja": "手",
-   "en": "",
+   "en": "Hand",
    "at": "PHRASENAME:498"
   },
   {
    "ja": "遊び",
-   "en": "",
+   "en": "Play",
    "at": "PHRASENAME:499"
   },
   {
@@ -4405,7 +4405,7 @@
   },
   {
    "ja": "スポット",
-   "en": "",
+   "en": "Spot",
    "at": "PHRASENAME:501"
   },
   {
@@ -4420,42 +4420,42 @@
   },
   {
    "ja": "食事",
-   "en": "",
+   "en": "Meal",
    "at": "PHRASENAME:504"
   },
   {
    "ja": "虹",
-   "en": "",
+   "en": "Rainbow",
    "at": "PHRASENAME:505"
   },
   {
    "ja": "サーフィン",
-   "en": "",
+   "en": "Surfing",
    "at": "PHRASENAME:506"
   },
   {
    "ja": "カンガルー",
-   "en": "",
+   "en": "Kangaroo",
    "at": "PHRASENAME:507"
   },
   {
    "ja": "果物",
-   "en": "",
+   "en": "Fruit",
    "at": "PHRASENAME:508"
   },
   {
    "ja": "カラオケ",
-   "en": "",
+   "en": "Karaoke",
    "at": "PHRASENAME:509"
   },
   {
    "ja": "ハウス",
-   "en": "",
+   "en": "House",
    "at": "PHRASENAME:510"
   },
   {
    "ja": "壁紙",
-   "en": "",
+   "en": "Wallpaper",
    "at": "PHRASENAME:511"
   },
   {
@@ -4465,7 +4465,7 @@
   },
   {
    "ja": "橋",
-   "en": "",
+   "en": "Bridge",
    "at": "PHRASENAME:513"
   },
   {
@@ -4485,12 +4485,12 @@
   },
   {
    "ja": "味",
-   "en": "",
+   "en": "Taste",
    "at": "PHRASENAME:517"
   },
   {
    "ja": "美容院",
-   "en": "",
+   "en": "Hair Salon",
    "at": "PHRASENAME:518"
   },
   {
@@ -4510,7 +4510,7 @@
   },
   {
    "ja": "お菓子",
-   "en": "",
+   "en": "Sweets",
    "at": "PHRASENAME:522"
   },
   {
@@ -4520,12 +4520,12 @@
   },
   {
    "ja": "映像",
-   "en": "",
+   "en": "Footage",
    "at": "PHRASENAME:524"
   },
   {
    "ja": "花束",
-   "en": "",
+   "en": "Bouquet",
    "at": "PHRASENAME:525"
   },
   {
@@ -4535,12 +4535,12 @@
   },
   {
    "ja": "みかん",
-   "en": "",
+   "en": "Mandarin",
    "at": "PHRASENAME:527"
   },
   {
    "ja": "紅葉",
-   "en": "",
+   "en": "Autumn Leaves",
    "at": "PHRASENAME:528"
   },
   {
@@ -4550,22 +4550,22 @@
   },
   {
    "ja": "読書",
-   "en": "",
+   "en": "Reading",
    "at": "PHRASENAME:530"
   },
   {
    "ja": "チューリップ",
-   "en": "",
+   "en": "Tulip",
    "at": "PHRASENAME:531"
   },
   {
    "ja": "セール",
-   "en": "",
+   "en": "Sale",
    "at": "PHRASENAME:532"
   },
   {
    "ja": "浴衣",
-   "en": "",
+   "en": "Yukata",
    "at": "PHRASENAME:533"
   },
   {
@@ -4590,7 +4590,7 @@
   },
   {
    "ja": "枝豆",
-   "en": "",
+   "en": "Edamame",
    "at": "PHRASENAME:538"
   },
   {
@@ -4615,12 +4615,12 @@
   },
   {
    "ja": "情報",
-   "en": "",
+   "en": "Information",
    "at": "PHRASENAME:543"
   },
   {
    "ja": "パスワード",
-   "en": "",
+   "en": "Password",
    "at": "PHRASENAME:544"
   },
   {
@@ -4635,27 +4635,27 @@
   },
   {
    "ja": "鳥",
-   "en": "",
+   "en": "Bird",
    "at": "PHRASENAME:547"
   },
   {
    "ja": "動物",
-   "en": "",
+   "en": "Animals",
    "at": "PHRASENAME:548"
   },
   {
    "ja": "豚",
-   "en": "",
+   "en": "Pig",
    "at": "PHRASENAME:549"
   },
   {
    "ja": "パソコン",
-   "en": "",
+   "en": "PC",
    "at": "PHRASENAME:550"
   },
   {
    "ja": "キムチ",
-   "en": "",
+   "en": "Kimchi",
    "at": "PHRASENAME:551"
   },
   {
@@ -4665,12 +4665,12 @@
   },
   {
    "ja": "客",
-   "en": "",
+   "en": "Customer",
    "at": "PHRASENAME:553"
   },
   {
    "ja": "シュークリーム",
-   "en": "",
+   "en": "Cream Puff",
    "at": "PHRASENAME:554"
   },
   {
@@ -4680,7 +4680,7 @@
   },
   {
    "ja": "店員",
-   "en": "",
+   "en": "Clerk",
    "at": "PHRASENAME:556"
   },
   {
@@ -4690,7 +4690,7 @@
   },
   {
    "ja": "駅",
-   "en": "",
+   "en": "Station",
    "at": "PHRASENAME:558"
   },
   {
@@ -4700,7 +4700,7 @@
   },
   {
    "ja": "忍者",
-   "en": "",
+   "en": "Ninja",
    "at": "PHRASENAME:560"
   },
   {
@@ -4715,12 +4715,12 @@
   },
   {
    "ja": "カメラ",
-   "en": "",
+   "en": "Camera",
    "at": "PHRASENAME:563"
   },
   {
    "ja": "先生",
-   "en": "",
+   "en": "Teacher",
    "at": "PHRASENAME:564"
   },
   {
@@ -4730,7 +4730,7 @@
   },
   {
    "ja": "紙",
-   "en": "",
+   "en": "Paper",
    "at": "PHRASENAME:566"
   },
   {
@@ -4750,7 +4750,7 @@
   },
   {
    "ja": "壁",
-   "en": "",
+   "en": "Walls",
    "at": "PHRASENAME:570"
   },
   {
@@ -4765,7 +4765,7 @@
   },
   {
    "ja": "リーダー",
-   "en": "",
+   "en": "Leader",
    "at": "PHRASENAME:573"
   },
   {
@@ -4775,7 +4775,7 @@
   },
   {
    "ja": "タコ",
-   "en": "",
+   "en": "Octopus",
    "at": "PHRASENAME:575"
   },
   {
@@ -4800,17 +4800,17 @@
   },
   {
    "ja": "春休み",
-   "en": "",
+   "en": "Spring Break",
    "at": "PHRASENAME:580"
   },
   {
    "ja": "アクセサリー",
-   "en": "",
+   "en": "Accessory",
    "at": "PHRASENAME:581"
   },
   {
    "ja": "洗濯機",
-   "en": "",
+   "en": "Washing Machine",
    "at": "PHRASENAME:582"
   },
   {
@@ -4820,12 +4820,12 @@
   },
   {
    "ja": "医者",
-   "en": "",
+   "en": "Doctor",
    "at": "PHRASENAME:584"
   },
   {
    "ja": "夢",
-   "en": "",
+   "en": "Dream",
    "at": "PHRASENAME:585"
   },
   {
@@ -4835,7 +4835,7 @@
   },
   {
    "ja": "職人",
-   "en": "",
+   "en": "Craftsman",
    "at": "PHRASENAME:587"
   },
   {
@@ -4845,22 +4845,22 @@
   },
   {
    "ja": "湯",
-   "en": "",
+   "en": "Hot Water",
    "at": "PHRASENAME:589"
   },
   {
    "ja": "陸上",
-   "en": "",
+   "en": "Track and Field",
    "at": "PHRASENAME:590"
   },
   {
    "ja": "水泳",
-   "en": "",
+   "en": "Swimming",
    "at": "PHRASENAME:591"
   },
   {
    "ja": "流行",
-   "en": "",
+   "en": "Trend",
    "at": "PHRASENAME:592"
   },
   {
@@ -4880,27 +4880,27 @@
   },
   {
    "ja": "ココア",
-   "en": "",
+   "en": "Cocoa",
    "at": "PHRASENAME:596"
   },
   {
    "ja": "道",
-   "en": "",
+   "en": "Road",
    "at": "PHRASENAME:597"
   },
   {
    "ja": "スタイル",
-   "en": "",
+   "en": "Style",
    "at": "PHRASENAME:598"
   },
   {
    "ja": "象",
-   "en": "",
+   "en": "Elephant",
    "at": "PHRASENAME:599"
   },
   {
    "ja": "プリン",
-   "en": "",
+   "en": "Pudding",
    "at": "PHRASENAME:600"
   },
   {
@@ -4910,7 +4910,7 @@
   },
   {
    "ja": "レコード",
-   "en": "",
+   "en": "Record",
    "at": "PHRASENAME:602"
   },
   {
@@ -4920,17 +4920,17 @@
   },
   {
    "ja": "携帯",
-   "en": "",
+   "en": "Mobile Phone",
    "at": "PHRASENAME:604"
   },
   {
    "ja": "マスタード",
-   "en": "",
+   "en": "Mustard",
    "at": "PHRASENAME:605"
   },
   {
    "ja": "カタログ",
-   "en": "",
+   "en": "Catalog",
    "at": "PHRASENAME:606"
   },
   {
@@ -4945,7 +4945,7 @@
   },
   {
    "ja": "会社",
-   "en": "",
+   "en": "Company",
    "at": "PHRASENAME:609"
   },
   {
@@ -4965,7 +4965,7 @@
   },
   {
    "ja": "ショッピング",
-   "en": "",
+   "en": "Shopping",
    "at": "PHRASENAME:613"
   },
   {
@@ -4980,12 +4980,12 @@
   },
   {
    "ja": "牛乳",
-   "en": "",
+   "en": "Milk",
    "at": "PHRASENAME:616"
   },
   {
    "ja": "ビリヤード",
-   "en": "",
+   "en": "Billiards",
    "at": "PHRASENAME:617"
   },
   {
@@ -5000,17 +5000,17 @@
   },
   {
    "ja": "散歩",
-   "en": "",
+   "en": "Walk",
    "at": "PHRASENAME:620"
   },
   {
    "ja": "モデル",
-   "en": "",
+   "en": "Model",
    "at": "PHRASENAME:621"
   },
   {
    "ja": "警察",
-   "en": "",
+   "en": "Police",
    "at": "PHRASENAME:622"
   },
   {
@@ -5035,27 +5035,27 @@
   },
   {
    "ja": "ゾウ",
-   "en": "",
+   "en": "Elephant",
    "at": "PHRASENAME:627"
   },
   {
    "ja": "関係",
-   "en": "",
+   "en": "Relationship",
    "at": "PHRASENAME:628"
   },
   {
    "ja": "キャンプ",
-   "en": "",
+   "en": "Camping",
    "at": "PHRASENAME:629"
   },
   {
    "ja": "水着",
-   "en": "",
+   "en": "Swimsuit",
    "at": "PHRASENAME:630"
   },
   {
    "ja": "デート",
-   "en": "",
+   "en": "Date",
    "at": "PHRASENAME:631"
   },
   {
@@ -5080,12 +5080,12 @@
   },
   {
    "ja": "手袋",
-   "en": "",
+   "en": "Gloves",
    "at": "PHRASENAME:636"
   },
   {
    "ja": "お年玉",
-   "en": "",
+   "en": "New Year Money",
    "at": "PHRASENAME:637"
   },
   {
@@ -5095,42 +5095,42 @@
   },
   {
    "ja": "カステラ",
-   "en": "",
+   "en": "Castella",
    "at": "PHRASENAME:639"
   },
   {
    "ja": "梅干",
-   "en": "",
+   "en": "Umeboshi",
    "at": "PHRASENAME:640"
   },
   {
    "ja": "手帳",
-   "en": "",
+   "en": "Planner",
    "at": "PHRASENAME:641"
   },
   {
    "ja": "彼女",
-   "en": "",
+   "en": "Girlfriend",
    "at": "PHRASENAME:642"
   },
   {
    "ja": "ランドセル",
-   "en": "",
+   "en": "School Backpack",
    "at": "PHRASENAME:643"
   },
   {
    "ja": "ハーブ",
-   "en": "",
+   "en": "Herb",
    "at": "PHRASENAME:644"
   },
   {
    "ja": "冷たい",
-   "en": "",
+   "en": "Cold",
    "at": "PHRASENAME:645"
   },
   {
    "ja": "ピザ",
-   "en": "",
+   "en": "Pizza",
    "at": "PHRASENAME:646"
   },
   {
@@ -5140,7 +5140,7 @@
   },
   {
    "ja": "蚊",
-   "en": "",
+   "en": "Mosquito",
    "at": "PHRASENAME:648"
   },
   {
@@ -5155,7 +5155,7 @@
   },
   {
    "ja": "日記",
-   "en": "",
+   "en": "Diary",
    "at": "PHRASENAME:651"
   },
   {
@@ -5175,12 +5175,12 @@
   },
   {
    "ja": "愛",
-   "en": "",
+   "en": "Love",
    "at": "PHRASENAME:655"
   },
   {
    "ja": "山",
-   "en": "",
+   "en": "Mountain",
    "at": "PHRASENAME:656"
   },
   {
@@ -5195,12 +5195,12 @@
   },
   {
    "ja": "液体",
-   "en": "",
+   "en": "Liquid",
    "at": "PHRASENAME:659"
   },
   {
    "ja": "ビジネス",
-   "en": "",
+   "en": "Business",
    "at": "PHRASENAME:660"
   },
   {
@@ -5215,7 +5215,7 @@
   },
   {
    "ja": "夜",
-   "en": "",
+   "en": "Night",
    "at": "PHRASENAME:663"
   },
   {
@@ -5235,12 +5235,12 @@
   },
   {
    "ja": "ステージ",
-   "en": "",
+   "en": "Stage",
    "at": "PHRASENAME:667"
   },
   {
    "ja": "必殺技",
-   "en": "",
+   "en": "Special Move",
    "at": "PHRASENAME:668"
   },
   {
@@ -5255,7 +5255,7 @@
   },
   {
    "ja": "かわいい",
-   "en": "",
+   "en": "Cute",
    "at": "PHRASENAME:671"
   },
   {
@@ -5290,7 +5290,7 @@
   },
   {
    "ja": "俺の",
-   "en": "",
+   "en": "My Own",
    "at": "PHRASENAME:679"
   },
   {
@@ -5335,7 +5335,7 @@
   },
   {
    "ja": "幽霊",
-   "en": "",
+   "en": "Ghost",
    "at": "PHRASENAME:688"
   },
   {
@@ -5375,7 +5375,7 @@
   },
   {
    "ja": "優しい",
-   "en": "",
+   "en": "Kind",
    "at": "PHRASENAME:696"
   },
   {
@@ -5395,12 +5395,12 @@
   },
   {
    "ja": "声",
-   "en": "",
+   "en": "Voice",
    "at": "PHRASENAME:700"
   },
   {
    "ja": "熱い",
-   "en": "",
+   "en": "Hot",
    "at": "PHRASENAME:701"
   },
   {
@@ -5420,7 +5420,7 @@
   },
   {
    "ja": "祭",
-   "en": "",
+   "en": "Festival",
    "at": "PHRASENAME:705"
   },
   {
@@ -5430,37 +5430,37 @@
   },
   {
    "ja": "キャラメル",
-   "en": "",
+   "en": "Caramel",
    "at": "PHRASENAME:707"
   },
   {
    "ja": "プラン",
-   "en": "",
+   "en": "Plan",
    "at": "PHRASENAME:708"
   },
   {
    "ja": "かぼちゃ",
-   "en": "",
+   "en": "Pumpkin",
    "at": "PHRASENAME:709"
   },
   {
    "ja": "ヒーロー",
-   "en": "",
+   "en": "Hero",
    "at": "PHRASENAME:710"
   },
   {
    "ja": "ショー",
-   "en": "",
+   "en": "Show",
    "at": "PHRASENAME:711"
   },
   {
    "ja": "スケート",
-   "en": "",
+   "en": "Skating",
    "at": "PHRASENAME:712"
   },
   {
    "ja": "フライ",
-   "en": "",
+   "en": "Fried Food",
    "at": "PHRASENAME:713"
   },
   {
@@ -5470,17 +5470,17 @@
   },
   {
    "ja": "安全",
-   "en": "",
+   "en": "Safety",
    "at": "PHRASENAME:715"
   },
   {
    "ja": "オリーブ",
-   "en": "",
+   "en": "Olive",
    "at": "PHRASENAME:716"
   },
   {
    "ja": "マッサージ",
-   "en": "",
+   "en": "Massage",
    "at": "PHRASENAME:717"
   },
   {
@@ -5490,12 +5490,12 @@
   },
   {
    "ja": "技術",
-   "en": "",
+   "en": "Technology",
    "at": "PHRASENAME:719"
   },
   {
    "ja": "開発",
-   "en": "",
+   "en": "Development",
    "at": "PHRASENAME:720"
   },
   {
@@ -5510,17 +5510,17 @@
   },
   {
    "ja": "サイト",
-   "en": "",
+   "en": "Website",
    "at": "PHRASENAME:723"
   },
   {
    "ja": "ボクサー",
-   "en": "",
+   "en": "Boxers",
    "at": "PHRASENAME:724"
   },
   {
    "ja": "青春",
-   "en": "",
+   "en": "Youth",
    "at": "PHRASENAME:725"
   },
   {
@@ -5545,7 +5545,7 @@
   },
   {
    "ja": "りんご",
-   "en": "",
+   "en": "Apple",
    "at": "PHRASENAME:730"
   },
   {
@@ -5565,7 +5565,7 @@
   },
   {
    "ja": "環境",
-   "en": "",
+   "en": "Environment",
    "at": "PHRASENAME:734"
   },
   {
@@ -5585,27 +5585,27 @@
   },
   {
    "ja": "ページ",
-   "en": "",
+   "en": "Page",
    "at": "PHRASENAME:738"
   },
   {
    "ja": "番組",
-   "en": "",
+   "en": "TV Show",
    "at": "PHRASENAME:739"
   },
   {
    "ja": "デビュー",
-   "en": "",
+   "en": "Debut",
    "at": "PHRASENAME:740"
   },
   {
    "ja": "コース",
-   "en": "",
+   "en": "Course",
    "at": "PHRASENAME:741"
   },
   {
    "ja": "サイクリング",
-   "en": "",
+   "en": "Cycling",
    "at": "PHRASENAME:742"
   },
   {
@@ -5615,12 +5615,12 @@
   },
   {
    "ja": "人生",
-   "en": "",
+   "en": "Life",
    "at": "PHRASENAME:744"
   },
   {
    "ja": "レスリング",
-   "en": "",
+   "en": "Wrestling",
    "at": "PHRASENAME:745"
   },
   {
@@ -5635,27 +5635,27 @@
   },
   {
    "ja": "タレント",
-   "en": "",
+   "en": "Celebrity",
    "at": "PHRASENAME:748"
   },
   {
    "ja": "ミュージシャン",
-   "en": "",
+   "en": "Musician",
    "at": "PHRASENAME:749"
   },
   {
    "ja": "ドラマ",
-   "en": "",
+   "en": "Drama",
    "at": "PHRASENAME:750"
   },
   {
    "ja": "化粧",
-   "en": "",
+   "en": "Makeup",
    "at": "PHRASENAME:751"
   },
   {
    "ja": "クラブ",
-   "en": "",
+   "en": "Club",
    "at": "PHRASENAME:752"
   },
   {
@@ -5670,17 +5670,17 @@
   },
   {
    "ja": "ドライブ",
-   "en": "",
+   "en": "Drive",
    "at": "PHRASENAME:755"
   },
   {
    "ja": "メロン",
-   "en": "",
+   "en": "Melon",
    "at": "PHRASENAME:756"
   },
   {
    "ja": "生",
-   "en": "",
+   "en": "Live",
    "at": "PHRASENAME:757"
   },
   {
@@ -5690,12 +5690,12 @@
   },
   {
    "ja": "バック",
-   "en": "",
+   "en": "Back",
    "at": "PHRASENAME:759"
   },
   {
    "ja": "公園",
-   "en": "",
+   "en": "Park",
    "at": "PHRASENAME:760"
   },
   {
@@ -5705,12 +5705,12 @@
   },
   {
    "ja": "選手",
-   "en": "",
+   "en": "Athlete",
    "at": "PHRASENAME:762"
   },
   {
    "ja": "海水浴",
-   "en": "",
+   "en": "Sea Bathing",
    "at": "PHRASENAME:763"
   },
   {
@@ -5720,12 +5720,12 @@
   },
   {
    "ja": "パンチ",
-   "en": "",
+   "en": "Punch",
    "at": "PHRASENAME:765"
   },
   {
    "ja": "ファン",
-   "en": "",
+   "en": "Fan",
    "at": "PHRASENAME:766"
   },
   {
@@ -5735,17 +5735,17 @@
   },
   {
    "ja": "明るい",
-   "en": "",
+   "en": "Bright",
    "at": "PHRASENAME:768"
   },
   {
    "ja": "忙しい",
-   "en": "",
+   "en": "Busy",
    "at": "PHRASENAME:769"
   },
   {
    "ja": "美しい",
-   "en": "",
+   "en": "Beautiful",
    "at": "PHRASENAME:770"
   },
   {
@@ -5755,7 +5755,7 @@
   },
   {
    "ja": "面白い",
-   "en": "",
+   "en": "Interesting",
    "at": "PHRASENAME:772"
   },
   {
@@ -5785,7 +5785,7 @@
   },
   {
    "ja": "素晴らしい",
-   "en": "",
+   "en": "Wonderful",
    "at": "PHRASENAME:778"
   },
   {
@@ -5795,17 +5795,17 @@
   },
   {
    "ja": "正しい",
-   "en": "",
+   "en": "Correct",
    "at": "PHRASENAME:780"
   },
   {
    "ja": "楽しい",
-   "en": "",
+   "en": "Fun",
    "at": "PHRASENAME:781"
   },
   {
    "ja": "頼もしい",
-   "en": "",
+   "en": "Reliable",
    "at": "PHRASENAME:782"
   },
   {
@@ -5830,7 +5830,7 @@
   },
   {
    "ja": "短い",
-   "en": "",
+   "en": "Short",
    "at": "PHRASENAME:787"
   },
   {
@@ -5900,32 +5900,32 @@
   },
   {
    "ja": "家族",
-   "en": "",
+   "en": "Family",
    "at": "PHRASENAME:801"
   },
   {
    "ja": "親",
-   "en": "",
+   "en": "Parent",
    "at": "PHRASENAME:802"
   },
   {
    "ja": "父",
-   "en": "",
+   "en": "Father",
    "at": "PHRASENAME:803"
   },
   {
    "ja": "兄",
-   "en": "",
+   "en": "Big Brother",
    "at": "PHRASENAME:804"
   },
   {
    "ja": "妹",
-   "en": "",
+   "en": "Little Sister",
    "at": "PHRASENAME:805"
   },
   {
    "ja": "夫婦",
-   "en": "",
+   "en": "Married Couple",
    "at": "PHRASENAME:806"
   },
   {
@@ -5935,7 +5935,7 @@
   },
   {
    "ja": "教師",
-   "en": "",
+   "en": "Teacher",
    "at": "PHRASENAME:808"
   },
   {
@@ -5970,7 +5970,7 @@
   },
   {
    "ja": "竜",
-   "en": "",
+   "en": "Dragon",
    "at": "PHRASENAME:815"
   },
   {
@@ -5990,7 +5990,7 @@
   },
   {
    "ja": "狼",
-   "en": "",
+   "en": "Wolf",
    "at": "PHRASENAME:819"
   },
   {
@@ -6020,7 +6020,7 @@
   },
   {
    "ja": "俳優",
-   "en": "",
+   "en": "Actor",
    "at": "PHRASENAME:825"
   },
   {
@@ -6035,12 +6035,12 @@
   },
   {
    "ja": "虫",
-   "en": "",
+   "en": "Bug",
    "at": "PHRASENAME:829"
   },
   {
    "ja": "ハムスター",
-   "en": "",
+   "en": "Hamster",
    "at": "PHRASENAME:830"
   },
   {
@@ -6065,7 +6065,7 @@
   },
   {
    "ja": "勇者",
-   "en": "",
+   "en": "Hero",
    "at": "PHRASENAME:835"
   },
   {
@@ -6080,12 +6080,12 @@
   },
   {
    "ja": "ムース",
-   "en": "",
+   "en": "Mousse",
    "at": "PHRASENAME:838"
   },
   {
    "ja": "城",
-   "en": "",
+   "en": "Castle",
    "at": "PHRASENAME:839"
   },
   {
@@ -6100,17 +6100,17 @@
   },
   {
    "ja": "鬼",
-   "en": "",
+   "en": "Oni",
    "at": "PHRASENAME:842"
   },
   {
    "ja": "妖精",
-   "en": "",
+   "en": "Sprite",
    "at": "PHRASENAME:843"
   },
   {
    "ja": "ドラゴン",
-   "en": "",
+   "en": "Dragon",
    "at": "PHRASENAME:844"
   },
   {
@@ -6120,7 +6120,7 @@
   },
   {
    "ja": "神殿",
-   "en": "",
+   "en": "Temple",
    "at": "PHRASENAME:846"
   },
   {
@@ -6130,12 +6130,12 @@
   },
   {
    "ja": "勉強",
-   "en": "",
+   "en": "Study",
    "at": "PHRASENAME:848"
   },
   {
    "ja": "趣味",
-   "en": "",
+   "en": "Hobby",
    "at": "PHRASENAME:849"
   },
   {
@@ -6190,17 +6190,17 @@
   },
   {
    "ja": "広い",
-   "en": "",
+   "en": "Wide",
    "at": "PHRASENAME:860"
   },
   {
    "ja": "細い",
-   "en": "",
+   "en": "Thin",
    "at": "PHRASENAME:861"
   },
   {
    "ja": "太い",
-   "en": "",
+   "en": "Thick",
    "at": "PHRASENAME:862"
   },
   {
@@ -6210,7 +6210,7 @@
   },
   {
    "ja": "暑い",
-   "en": "",
+   "en": "Hot",
    "at": "PHRASENAME:864"
   },
   {
@@ -6230,12 +6230,12 @@
   },
   {
    "ja": "ワクワクする",
-   "en": "",
+   "en": "How exciting.",
    "at": "PHRASENAME:868"
   },
   {
    "ja": "トイレ",
-   "en": "",
+   "en": "Toilet",
    "at": "PHRASENAME:869"
   },
   {
@@ -6245,7 +6245,7 @@
   },
   {
    "ja": "道路",
-   "en": "",
+   "en": "Road",
    "at": "PHRASENAME:871"
   },
   {
@@ -6260,7 +6260,7 @@
   },
   {
    "ja": "気持ち",
-   "en": "",
+   "en": "Feeling",
    "at": "PHRASENAME:874"
   },
   {
@@ -6270,22 +6270,22 @@
   },
   {
    "ja": "パズル",
-   "en": "",
+   "en": "Puzzle",
    "at": "PHRASENAME:876"
   },
   {
    "ja": "バトル",
-   "en": "",
+   "en": "Battle",
    "at": "PHRASENAME:877"
   },
   {
    "ja": "メダル",
-   "en": "",
+   "en": "Medal",
    "at": "PHRASENAME:878"
   },
   {
    "ja": "未来",
-   "en": "",
+   "en": "Future",
    "at": "PHRASENAME:879"
   },
   {
@@ -6300,7 +6300,7 @@
   },
   {
    "ja": "マンガ",
-   "en": "",
+   "en": "Manga",
    "at": "PHRASENAME:882"
   },
   {
@@ -6340,12 +6340,12 @@
   },
   {
    "ja": "ゲームセンター",
-   "en": "",
+   "en": "Arcade",
    "at": "PHRASENAME:890"
   },
   {
    "ja": "買い物",
-   "en": "",
+   "en": "Shopping",
    "at": "PHRASENAME:891"
   },
   {
@@ -6360,17 +6360,17 @@
   },
   {
    "ja": "ミュージカル",
-   "en": "",
+   "en": "Musical",
    "at": "PHRASENAME:894"
   },
   {
    "ja": "将棋",
-   "en": "",
+   "en": "Shogi",
    "at": "PHRASENAME:895"
   },
   {
    "ja": "囲碁",
-   "en": "",
+   "en": "Go",
    "at": "PHRASENAME:896"
   },
   {
@@ -6380,7 +6380,7 @@
   },
   {
    "ja": "サウナ",
-   "en": "",
+   "en": "Sauna",
    "at": "PHRASENAME:898"
   },
   {
@@ -6390,7 +6390,7 @@
   },
   {
    "ja": "会話",
-   "en": "",
+   "en": "Conversation",
    "at": "PHRASENAME:900"
   },
   {
@@ -6405,7 +6405,7 @@
   },
   {
    "ja": "冒険",
-   "en": "",
+   "en": "Adventure",
    "at": "PHRASENAME:903"
   },
   {
@@ -6415,12 +6415,12 @@
   },
   {
    "ja": "ギャグ",
-   "en": "",
+   "en": "Gag",
    "at": "PHRASENAME:905"
   },
   {
    "ja": "足",
-   "en": "",
+   "en": "Foot",
    "at": "PHRASENAME:906"
   },
   {
@@ -6435,7 +6435,7 @@
   },
   {
    "ja": "コスプレ",
-   "en": "",
+   "en": "Cosplay",
    "at": "PHRASENAME:909"
   },
   {
@@ -6445,7 +6445,7 @@
   },
   {
    "ja": "すっきり",
-   "en": "",
+   "en": "Neat",
    "at": "PHRASENAME:911"
   },
   {
@@ -6480,12 +6480,12 @@
   },
   {
    "ja": "タオル",
-   "en": "",
+   "en": "Towel",
    "at": "PHRASENAME:918"
   },
   {
    "ja": "メガネ",
-   "en": "",
+   "en": "Glasses",
    "at": "PHRASENAME:919"
   },
   {
@@ -6505,7 +6505,7 @@
   },
   {
    "ja": "ビル",
-   "en": "",
+   "en": "Building",
    "at": "PHRASENAME:923"
   },
   {
@@ -6520,12 +6520,12 @@
   },
   {
    "ja": "雑巾",
-   "en": "",
+   "en": "Rag",
    "at": "PHRASENAME:926"
   },
   {
    "ja": "リコーダー",
-   "en": "",
+   "en": "Recorder",
    "at": "PHRASENAME:927"
   },
   {
@@ -6540,7 +6540,7 @@
   },
   {
    "ja": "噂",
-   "en": "",
+   "en": "Rumor",
    "at": "PHRASENAME:931"
   },
   {
@@ -6590,7 +6590,7 @@
   },
   {
    "ja": "都",
-   "en": "",
+   "en": "City",
    "at": "PHRASENAME:941"
   },
   {
@@ -6625,7 +6625,7 @@
   },
   {
    "ja": "最高",
-   "en": "",
+   "en": "The Best",
    "at": "PHRASENAME:948"
   },
   {
@@ -6635,7 +6635,7 @@
   },
   {
    "ja": "大丈夫",
-   "en": "",
+   "en": "OK",
    "at": "PHRASENAME:950"
   },
   {
@@ -6650,7 +6650,7 @@
   },
   {
    "ja": "なんとなく",
-   "en": "",
+   "en": "Somehow",
    "at": "PHRASENAME:953"
   },
   {
@@ -6690,7 +6690,7 @@
   },
   {
    "ja": "トランプ",
-   "en": "",
+   "en": "Playing Cards",
    "at": "PHRASENAME:961"
   },
   {
@@ -6725,7 +6725,7 @@
   },
   {
    "ja": "寒い",
-   "en": "",
+   "en": "Cold",
    "at": "PHRASENAME:968"
   },
   {
@@ -6745,7 +6745,7 @@
   },
   {
    "ja": "涼しい",
-   "en": "",
+   "en": "Cool",
    "at": "PHRASENAME:972"
   },
   {
@@ -6755,17 +6755,17 @@
   },
   {
    "ja": "遠い",
-   "en": "",
+   "en": "Far",
    "at": "PHRASENAME:974"
   },
   {
    "ja": "近い",
-   "en": "",
+   "en": "Near",
    "at": "PHRASENAME:975"
   },
   {
    "ja": "甘い",
-   "en": "",
+   "en": "Sweet",
    "at": "PHRASENAME:976"
   },
   {
@@ -6775,12 +6775,12 @@
   },
   {
    "ja": "秋",
-   "en": "",
+   "en": "Fall",
    "at": "PHRASENAME:978"
   },
   {
    "ja": "風",
-   "en": "",
+   "en": "Wind",
    "at": "PHRASENAME:979"
   },
   {
@@ -6790,12 +6790,12 @@
   },
   {
    "ja": "軽い",
-   "en": "",
+   "en": "Light",
    "at": "PHRASENAME:981"
   },
   {
    "ja": "顔",
-   "en": "",
+   "en": "Face",
    "at": "PHRASENAME:982"
   },
   {
@@ -6810,12 +6810,12 @@
   },
   {
    "ja": "心",
-   "en": "",
+   "en": "Heart",
    "at": "PHRASENAME:985"
   },
   {
    "ja": "笑顔",
-   "en": "",
+   "en": "Smile",
    "at": "PHRASENAME:986"
   },
   {
@@ -6830,12 +6830,12 @@
   },
   {
    "ja": "短パン",
-   "en": "",
+   "en": "Short Pants",
    "at": "PHRASENAME:989"
   },
   {
    "ja": "唐辛子",
-   "en": "",
+   "en": "Chili Pepper",
    "at": "PHRASENAME:990"
   },
   {
@@ -6850,7 +6850,7 @@
   },
   {
    "ja": "エコ",
-   "en": "",
+   "en": "Eco",
    "at": "PHRASENAME:993"
   },
   {
@@ -6900,7 +6900,7 @@
   },
   {
    "ja": "休日",
-   "en": "",
+   "en": "Day Off",
    "at": "PHRASENAME:1003"
   },
   {
@@ -6910,12 +6910,12 @@
   },
   {
    "ja": "水筒",
-   "en": "",
+   "en": "Water Bottle",
    "at": "PHRASENAME:1005"
   },
   {
    "ja": "ケチャップ",
-   "en": "",
+   "en": "Ketchup",
    "at": "PHRASENAME:1006"
   },
   {
@@ -6940,7 +6940,7 @@
   },
   {
    "ja": "でかい",
-   "en": "",
+   "en": "Huge",
    "at": "PHRASENAME:1011"
   },
   {
@@ -6965,7 +6965,7 @@
   },
   {
    "ja": "部長",
-   "en": "",
+   "en": "Department Head",
    "at": "PHRASENAME:1016"
   },
   {
@@ -6975,7 +6975,7 @@
   },
   {
    "ja": "酢",
-   "en": "",
+   "en": "Vinegar",
    "at": "PHRASENAME:1018"
   },
   {
@@ -6995,7 +6995,7 @@
   },
   {
    "ja": "腕",
-   "en": "",
+   "en": "Arm",
    "at": "PHRASENAME:1022"
   },
   {
@@ -7030,12 +7030,12 @@
   },
   {
    "ja": "姉",
-   "en": "",
+   "en": "Big Sister",
    "at": "PHRASENAME:1029"
   },
   {
    "ja": "弟",
-   "en": "",
+   "en": "Little Brother",
    "at": "PHRASENAME:1030"
   },
   {
@@ -7225,7 +7225,7 @@
   },
   {
    "ja": "ヒューヒュー",
-   "en": "",
+   "en": "Woo-hoo!",
    "at": "PHRASENAME:1068"
   },
   {
@@ -7285,12 +7285,12 @@
   },
   {
    "ja": "梨",
-   "en": "",
+   "en": "Pear",
    "at": "PHRASENAME:1081"
   },
   {
    "ja": "パフェ",
-   "en": "",
+   "en": "Parfait",
    "at": "PHRASENAME:1082"
   },
   {
@@ -7305,7 +7305,7 @@
   },
   {
    "ja": "焼き鳥",
-   "en": "",
+   "en": "Yakitori",
    "at": "PHRASENAME:1085"
   },
   {
@@ -7345,7 +7345,7 @@
   },
   {
    "ja": "きゅうり",
-   "en": "",
+   "en": "Cucumber",
    "at": "PHRASENAME:1093"
   },
   {
@@ -7375,7 +7375,7 @@
   },
   {
    "ja": "秋葉原",
-   "en": "",
+   "en": "Akihabara",
    "at": "PHRASENAME:1099"
   },
   {
@@ -7440,7 +7440,7 @@
   },
   {
    "ja": "波",
-   "en": "",
+   "en": "Wave",
    "at": "PHRASENAME:1112"
   },
   {
@@ -7485,12 +7485,12 @@
   },
   {
    "ja": "太陽",
-   "en": "",
+   "en": "Sun",
    "at": "PHRASENAME:1121"
   },
   {
    "ja": "スイカ",
-   "en": "",
+   "en": "Watermelon",
    "at": "PHRASENAME:1122"
   },
   {
@@ -7500,7 +7500,7 @@
   },
   {
    "ja": "花火",
-   "en": "",
+   "en": "Fireworks",
    "at": "PHRASENAME:1124"
   },
   {
@@ -7515,12 +7515,12 @@
   },
   {
    "ja": "サングラス",
-   "en": "",
+   "en": "Sunglasses",
    "at": "PHRASENAME:1127"
   },
   {
    "ja": "団扇",
-   "en": "",
+   "en": "Uchiwa Fan",
    "at": "PHRASENAME:1128"
   },
   {
@@ -7540,7 +7540,7 @@
   },
   {
    "ja": "扇子",
-   "en": "",
+   "en": "Folding Fan",
    "at": "PHRASENAME:1132"
   },
   {
@@ -7635,7 +7635,7 @@
   },
   {
    "ja": "プレイヤー",
-   "en": "",
+   "en": "Player",
    "at": "PHRASENAME:1152"
   },
   {
@@ -7650,7 +7650,7 @@
   },
   {
    "ja": "イメージ",
-   "en": "",
+   "en": "Image",
    "at": "PHRASENAME:1155"
   },
   {
@@ -7690,7 +7690,7 @@
   },
   {
    "ja": "クラス",
-   "en": "",
+   "en": "Class",
    "at": "PHRASENAME:1163"
   },
   {
@@ -7705,12 +7705,12 @@
   },
   {
    "ja": "将来",
-   "en": "",
+   "en": "Future",
    "at": "PHRASENAME:1166"
   },
   {
    "ja": "朝",
-   "en": "",
+   "en": "Morning",
    "at": "PHRASENAME:1167"
   },
   {
@@ -7720,7 +7720,7 @@
   },
   {
    "ja": "祖父",
-   "en": "",
+   "en": "Grandfather",
    "at": "PHRASENAME:1169"
   },
   {
@@ -7730,17 +7730,17 @@
   },
   {
    "ja": "監督",
-   "en": "",
+   "en": "Director",
    "at": "PHRASENAME:1171"
   },
   {
    "ja": "スタッフ",
-   "en": "",
+   "en": "Staff",
    "at": "PHRASENAME:1172"
   },
   {
    "ja": "学生",
-   "en": "",
+   "en": "Student",
    "at": "PHRASENAME:1173"
   },
   {
@@ -7760,7 +7760,7 @@
   },
   {
    "ja": "約束",
-   "en": "",
+   "en": "Promise",
    "at": "PHRASENAME:1177"
   },
   {
@@ -7805,12 +7805,12 @@
   },
   {
    "ja": "市場",
-   "en": "",
+   "en": "Market",
    "at": "PHRASENAME:1186"
   },
   {
    "ja": "答え",
-   "en": "",
+   "en": "Answer",
    "at": "PHRASENAME:1187"
   },
   {
@@ -7825,7 +7825,7 @@
   },
   {
    "ja": "日差し",
-   "en": "",
+   "en": "Sunlight",
    "at": "PHRASENAME:1190"
   },
   {
@@ -7840,7 +7840,7 @@
   },
   {
    "ja": "匂い",
-   "en": "",
+   "en": "Smell",
    "at": "PHRASENAME:1193"
   },
   {
@@ -7885,7 +7885,7 @@
   },
   {
    "ja": "きれい",
-   "en": "",
+   "en": "Clean",
    "at": "PHRASENAME:1202"
   },
   {
@@ -7920,7 +7920,7 @@
   },
   {
    "ja": "重い",
-   "en": "",
+   "en": "Heavy",
    "at": "PHRASENAME:1209"
   },
   {
@@ -7940,7 +7940,7 @@
   },
   {
    "ja": "結末",
-   "en": "",
+   "en": "Ending",
    "at": "PHRASENAME:1213"
   },
   {
@@ -7960,7 +7960,7 @@
   },
   {
    "ja": "ピーマン",
-   "en": "",
+   "en": "Green Pepper",
    "at": "PHRASENAME:1217"
   },
   {
@@ -8000,7 +8000,7 @@
   },
   {
    "ja": "コミュニケーション",
-   "en": "",
+   "en": "Communication",
    "at": "PHRASENAME:1225"
   },
   {
@@ -8050,12 +8050,12 @@
   },
   {
    "ja": "小学生",
-   "en": "",
+   "en": "Grade Schooler",
    "at": "PHRASENAME:1235"
   },
   {
    "ja": "大学生",
-   "en": "",
+   "en": "College Student",
    "at": "PHRASENAME:1236"
   },
   {
@@ -8085,12 +8085,12 @@
   },
   {
    "ja": "フリーター",
-   "en": "",
+   "en": "Freeter",
    "at": "PHRASENAME:1243"
   },
   {
    "ja": "店長",
-   "en": "",
+   "en": "Store Manager",
    "at": "PHRASENAME:1244"
   },
   {
@@ -8115,7 +8115,7 @@
   },
   {
    "ja": "店",
-   "en": "",
+   "en": "Shop",
    "at": "PHRASENAME:1249"
   },
   {
@@ -8130,7 +8130,7 @@
   },
   {
    "ja": "夕日",
-   "en": "",
+   "en": "Sunset",
    "at": "PHRASENAME:1252"
   },
   {
@@ -8150,7 +8150,7 @@
   },
   {
    "ja": "スカーフ",
-   "en": "",
+   "en": "Scarf",
    "at": "PHRASENAME:1256"
   },
   {
@@ -8160,7 +8160,7 @@
   },
   {
    "ja": "お化け",
-   "en": "",
+   "en": "Ghost",
    "at": "PHRASENAME:1258"
   },
   {
@@ -8190,12 +8190,12 @@
   },
   {
    "ja": "バスケットボール",
-   "en": "",
+   "en": "Basketball",
    "at": "PHRASENAME:1264"
   },
   {
    "ja": "ラグビー",
-   "en": "",
+   "en": "Rugby",
    "at": "PHRASENAME:1265"
   },
   {
@@ -8205,42 +8205,42 @@
   },
   {
    "ja": "柔道",
-   "en": "",
+   "en": "Judo",
    "at": "PHRASENAME:1267"
   },
   {
    "ja": "卓球",
-   "en": "",
+   "en": "Table Tennis",
    "at": "PHRASENAME:1268"
   },
   {
    "ja": "ダーツ",
-   "en": "",
+   "en": "Darts",
    "at": "PHRASENAME:1269"
   },
   {
    "ja": "体操",
-   "en": "",
+   "en": "Gymnastics",
    "at": "PHRASENAME:1270"
   },
   {
    "ja": "アーチェリー",
-   "en": "",
+   "en": "Archery",
    "at": "PHRASENAME:1271"
   },
   {
    "ja": "ソフトボール",
-   "en": "",
+   "en": "Softball",
    "at": "PHRASENAME:1272"
   },
   {
    "ja": "競泳",
-   "en": "",
+   "en": "Competitive Swimming",
    "at": "PHRASENAME:1273"
   },
   {
    "ja": "ラクロス",
-   "en": "",
+   "en": "Lacrosse",
    "at": "PHRASENAME:1274"
   },
   {
@@ -8250,12 +8250,12 @@
   },
   {
    "ja": "バドミントン",
-   "en": "",
+   "en": "Badminton",
    "at": "PHRASENAME:1276"
   },
   {
    "ja": "気になる",
-   "en": "",
+   "en": "Curious",
    "at": "PHRASENAME:1277"
   },
   {
@@ -8265,7 +8265,7 @@
   },
   {
    "ja": "手に汗握る",
-   "en": "",
+   "en": "A nail-biter.",
    "at": "PHRASENAME:1279"
   },
   {
@@ -8300,17 +8300,17 @@
   },
   {
    "ja": "給料日",
-   "en": "",
+   "en": "Payday",
    "at": "PHRASENAME:1286"
   },
   {
    "ja": "香り",
-   "en": "",
+   "en": "Scent",
    "at": "PHRASENAME:1287"
   },
   {
    "ja": "業界",
-   "en": "",
+   "en": "Industry",
    "at": "PHRASENAME:1288"
   },
   {
@@ -8325,7 +8325,7 @@
   },
   {
    "ja": "パレード",
-   "en": "",
+   "en": "Parade",
    "at": "PHRASENAME:1291"
   },
   {
@@ -8335,7 +8335,7 @@
   },
   {
    "ja": "セリフ",
-   "en": "",
+   "en": "Lines",
    "at": "PHRASENAME:1293"
   },
   {
@@ -8380,7 +8380,7 @@
   },
   {
    "ja": "自然",
-   "en": "",
+   "en": "Nature",
    "at": "PHRASENAME:1302"
   },
   {
@@ -8395,7 +8395,7 @@
   },
   {
    "ja": "友情",
-   "en": "",
+   "en": "Friendship",
    "at": "PHRASENAME:1305"
   },
   {
@@ -8410,7 +8410,7 @@
   },
   {
    "ja": "演奏",
-   "en": "",
+   "en": "Performance",
    "at": "PHRASENAME:1308"
   },
   {
@@ -8475,7 +8475,7 @@
   },
   {
    "ja": "ライン",
-   "en": "",
+   "en": "Line",
    "at": "PHRASENAME:1321"
   },
   {
@@ -8545,17 +8545,17 @@
   },
   {
    "ja": "センス",
-   "en": "",
+   "en": "Sense",
    "at": "PHRASENAME:1335"
   },
   {
    "ja": "攻撃",
-   "en": "",
+   "en": "Attack",
    "at": "PHRASENAME:1336"
   },
   {
    "ja": "光",
-   "en": "",
+   "en": "Light",
    "at": "PHRASENAME:1338"
   },
   {
@@ -8570,7 +8570,7 @@
   },
   {
    "ja": "気分",
-   "en": "",
+   "en": "Mood",
    "at": "PHRASENAME:1341"
   },
   {
@@ -8585,12 +8585,12 @@
   },
   {
    "ja": "雰囲気",
-   "en": "",
+   "en": "Atmosphere",
    "at": "PHRASENAME:1344"
   },
   {
    "ja": "高原",
-   "en": "",
+   "en": "Plateau",
    "at": "PHRASENAME:1345"
   },
   {
@@ -8600,7 +8600,7 @@
   },
   {
    "ja": "空気",
-   "en": "",
+   "en": "Air",
    "at": "PHRASENAME:1347"
   },
   {
@@ -8610,7 +8610,7 @@
   },
   {
    "ja": "議論",
-   "en": "",
+   "en": "Debate",
    "at": "PHRASENAME:1349"
   },
   {
@@ -8620,7 +8620,7 @@
   },
   {
    "ja": "鉄板",
-   "en": "",
+   "en": "Iron Plate",
    "at": "PHRASENAME:1351"
   },
   {
@@ -8690,12 +8690,12 @@
   },
   {
    "ja": "パワー",
-   "en": "",
+   "en": "Power",
    "at": "PHRASENAME:1365"
   },
   {
    "ja": "ネットワーク",
-   "en": "",
+   "en": "Network",
    "at": "PHRASENAME:1366"
   },
   {
@@ -8705,7 +8705,7 @@
   },
   {
    "ja": "トンネル",
-   "en": "",
+   "en": "Tunnel",
    "at": "PHRASENAME:1368"
   },
   {
@@ -8750,7 +8750,7 @@
   },
   {
    "ja": "回線",
-   "en": "",
+   "en": "Line",
    "at": "PHRASENAME:1377"
   },
   {
@@ -8775,7 +8775,7 @@
   },
   {
    "ja": "指",
-   "en": "",
+   "en": "Finger",
    "at": "PHRASENAME:1382"
   },
   {
@@ -8790,7 +8790,7 @@
   },
   {
    "ja": "おもてなし",
-   "en": "",
+   "en": "Hospitality",
    "at": "PHRASENAME:1385"
   },
   {
@@ -8815,12 +8815,12 @@
   },
   {
    "ja": "信号",
-   "en": "",
+   "en": "Traffic Light",
    "at": "PHRASENAME:1390"
   },
   {
    "ja": "炎",
-   "en": "",
+   "en": "Fire",
    "at": "PHRASENAME:1391"
   },
   {
@@ -8845,7 +8845,7 @@
   },
   {
    "ja": "樹木",
-   "en": "",
+   "en": "Trees",
    "at": "PHRASENAME:1396"
   },
   {
@@ -8915,7 +8915,7 @@
   },
   {
    "ja": "日常",
-   "en": "",
+   "en": "Everyday Life",
    "at": "PHRASENAME:1410"
   },
   {
@@ -8925,7 +8925,7 @@
   },
   {
    "ja": "景気",
-   "en": "",
+   "en": "Economy",
    "at": "PHRASENAME:1412"
   },
   {
@@ -8965,12 +8965,12 @@
   },
   {
    "ja": "演出",
-   "en": "",
+   "en": "Staging",
    "at": "PHRASENAME:1420"
   },
   {
    "ja": "動き",
-   "en": "",
+   "en": "Movement",
    "at": "PHRASENAME:1421"
   },
   {
@@ -8980,17 +8980,17 @@
   },
   {
    "ja": "ポーズ",
-   "en": "",
+   "en": "Pause",
    "at": "PHRASENAME:1423"
   },
   {
    "ja": "発言",
-   "en": "",
+   "en": "Remark",
    "at": "PHRASENAME:1424"
   },
   {
    "ja": "タイトル",
-   "en": "",
+   "en": "Title",
    "at": "PHRASENAME:1425"
   },
   {
@@ -9005,17 +9005,17 @@
   },
   {
    "ja": "変身",
-   "en": "",
+   "en": "Transformation",
    "at": "PHRASENAME:1428"
   },
   {
    "ja": "ゲスト",
-   "en": "",
+   "en": "Guest",
    "at": "PHRASENAME:1429"
   },
   {
    "ja": "トリック",
-   "en": "",
+   "en": "Trick",
    "at": "PHRASENAME:1430"
   },
   {
@@ -9030,7 +9030,7 @@
   },
   {
    "ja": "森",
-   "en": "",
+   "en": "Forest",
    "at": "PHRASENAME:1433"
   },
   {
@@ -9040,12 +9040,12 @@
   },
   {
    "ja": "畳",
-   "en": "",
+   "en": "Tatami",
    "at": "PHRASENAME:1435"
   },
   {
    "ja": "のり",
-   "en": "",
+   "en": "Glue",
    "at": "PHRASENAME:1436"
   },
   {
@@ -9055,7 +9055,7 @@
   },
   {
    "ja": "画面",
-   "en": "",
+   "en": "Screen",
    "at": "PHRASENAME:1438"
   },
   {
@@ -9080,7 +9080,7 @@
   },
   {
    "ja": "近所",
-   "en": "",
+   "en": "Neighborhood",
    "at": "PHRASENAME:1443"
   },
   {
@@ -9155,7 +9155,7 @@
   },
   {
    "ja": "愛情",
-   "en": "",
+   "en": "Affection",
    "at": "PHRASENAME:1458"
   },
   {
@@ -9180,7 +9180,7 @@
   },
   {
    "ja": "谷",
-   "en": "",
+   "en": "Valley",
    "at": "PHRASENAME:1463"
   },
   {
@@ -9255,12 +9255,12 @@
   },
   {
    "ja": "扉",
-   "en": "",
+   "en": "Door",
    "at": "PHRASENAME:1478"
   },
   {
    "ja": "軍手",
-   "en": "",
+   "en": "Work Gloves",
    "at": "PHRASENAME:1479"
   },
   {
@@ -9290,12 +9290,12 @@
   },
   {
    "ja": "胸板",
-   "en": "",
+   "en": "Broad Chest",
    "at": "PHRASENAME:1485"
   },
   {
    "ja": "毛皮",
-   "en": "",
+   "en": "Fur",
    "at": "PHRASENAME:1486"
   },
   {
@@ -9340,12 +9340,12 @@
   },
   {
    "ja": "気候",
-   "en": "",
+   "en": "Climate",
    "at": "PHRASENAME:1495"
   },
   {
    "ja": "声援",
-   "en": "",
+   "en": "Cheering",
    "at": "PHRASENAME:1496"
   },
   {
@@ -9390,7 +9390,7 @@
   },
   {
    "ja": "親戚",
-   "en": "",
+   "en": "Relatives",
    "at": "PHRASENAME:1505"
   },
   {
@@ -9410,7 +9410,7 @@
   },
   {
    "ja": "サイン",
-   "en": "",
+   "en": "Autograph",
    "at": "PHRASENAME:1509"
   },
   {
@@ -9445,7 +9445,7 @@
   },
   {
    "ja": "万年筆",
-   "en": "",
+   "en": "Fountain Pen",
    "at": "PHRASENAME:1516"
   },
   {
@@ -9465,12 +9465,12 @@
   },
   {
    "ja": "ストロー",
-   "en": "",
+   "en": "Straw",
    "at": "PHRASENAME:1520"
   },
   {
    "ja": "牛丼",
-   "en": "",
+   "en": "Beef Bowl",
    "at": "PHRASENAME:1521"
   },
   {
@@ -9495,7 +9495,7 @@
   },
   {
    "ja": "タックル",
-   "en": "",
+   "en": "Tackle",
    "at": "PHRASENAME:1526"
   },
   {
@@ -9520,22 +9520,22 @@
   },
   {
    "ja": "走り",
-   "en": "",
+   "en": "Running",
    "at": "PHRASENAME:1531"
   },
   {
    "ja": "サイ",
-   "en": "",
+   "en": "Rhino",
    "at": "PHRASENAME:1532"
   },
   {
    "ja": "ゴリラ",
-   "en": "",
+   "en": "Gorilla",
    "at": "PHRASENAME:1533"
   },
   {
    "ja": "カバ",
-   "en": "",
+   "en": "Hippo",
    "at": "PHRASENAME:1534"
   },
   {
@@ -9660,7 +9660,7 @@
   },
   {
    "ja": "動物園",
-   "en": "",
+   "en": "Zoo",
    "at": "PHRASENAME:1559"
   },
   {
@@ -9690,7 +9690,7 @@
   },
   {
    "ja": "やさしい",
-   "en": "",
+   "en": "Gentle",
    "at": "PHRASENAME:1565"
   },
   {
@@ -9715,7 +9715,7 @@
   },
   {
    "ja": "不思議",
-   "en": "",
+   "en": "Mysterious",
    "at": "PHRASENAME:1570"
   },
   {
@@ -9730,7 +9730,7 @@
   },
   {
    "ja": "バブル",
-   "en": "",
+   "en": "Bubble",
    "at": "PHRASENAME:1573"
   },
   {
@@ -9785,7 +9785,7 @@
   },
   {
    "ja": "ウスターソース",
-   "en": "",
+   "en": "Worcestershire Sauce",
    "at": "PHRASENAME:1584"
   },
   {
@@ -9800,7 +9800,7 @@
   },
   {
    "ja": "タルタルソース",
-   "en": "",
+   "en": "Tartar Sauce",
    "at": "PHRASENAME:1587"
   },
   {
@@ -9865,7 +9865,7 @@
   },
   {
    "ja": "鏡餅",
-   "en": "",
+   "en": "Kagami Mochi",
    "at": "PHRASENAME:1600"
   },
   {
@@ -9905,7 +9905,7 @@
   },
   {
    "ja": "新聞",
-   "en": "",
+   "en": "Newspaper",
    "at": "PHRASENAME:1608"
   },
   {
@@ -9960,7 +9960,7 @@
   },
   {
    "ja": "固い",
-   "en": "",
+   "en": "Hard",
    "at": "PHRASENAME:1619"
   },
   {
@@ -9970,7 +9970,7 @@
   },
   {
    "ja": "パティシエ",
-   "en": "",
+   "en": "Pastry Chef",
    "at": "PHRASENAME:1621"
   },
   {
@@ -9985,12 +9985,12 @@
   },
   {
    "ja": "レーサー",
-   "en": "",
+   "en": "Racer",
    "at": "PHRASENAME:1624"
   },
   {
    "ja": "板前",
-   "en": "",
+   "en": "Sushi Chef",
    "at": "PHRASENAME:1625"
   },
   {
@@ -10000,12 +10000,12 @@
   },
   {
    "ja": "ストーリー",
-   "en": "",
+   "en": "Story",
    "at": "PHRASENAME:1627"
   },
   {
    "ja": "毛布",
-   "en": "",
+   "en": "Blanket",
    "at": "PHRASENAME:1628"
   },
   {
@@ -10050,12 +10050,12 @@
   },
   {
    "ja": "湖",
-   "en": "",
+   "en": "Lake",
    "at": "PHRASENAME:1637"
   },
   {
    "ja": "台所",
-   "en": "",
+   "en": "Kitchen",
    "at": "PHRASENAME:1638"
   },
   {
@@ -10090,12 +10090,12 @@
   },
   {
    "ja": "球",
-   "en": "",
+   "en": "Sphere",
    "at": "PHRASENAME:1645"
   },
   {
    "ja": "コマンド",
-   "en": "",
+   "en": "Command",
    "at": "PHRASENAME:1646"
   },
   {
@@ -10300,7 +10300,7 @@
   },
   {
    "ja": "ライオン",
-   "en": "",
+   "en": "Lion",
    "at": "PHRASENAME:1687"
   },
   {
@@ -10400,7 +10400,7 @@
   },
   {
    "ja": "一輪車",
-   "en": "",
+   "en": "Unicycle",
    "at": "PHRASENAME:1707"
   },
   {
@@ -10415,7 +10415,7 @@
   },
   {
    "ja": "彫刻刀",
-   "en": "",
+   "en": "Carving Knife",
    "at": "PHRASENAME:1710"
   },
   {
@@ -10435,7 +10435,7 @@
   },
   {
    "ja": "下駄箱",
-   "en": "",
+   "en": "Shoe Cupboard",
    "at": "PHRASENAME:1714"
   },
   {
@@ -10515,7 +10515,7 @@
   },
   {
    "ja": "チャット",
-   "en": "",
+   "en": "Chat",
    "at": "PHRASENAME:1730"
   },
   {
@@ -10525,7 +10525,7 @@
   },
   {
    "ja": "ラリー",
-   "en": "",
+   "en": "Rally",
    "at": "PHRASENAME:1732"
   },
   {
@@ -10600,7 +10600,7 @@
   },
   {
    "ja": "郵便局",
-   "en": "",
+   "en": "Post Office",
    "at": "PHRASENAME:1747"
   },
   {
@@ -10730,12 +10730,12 @@
   },
   {
    "ja": "凄い",
-   "en": "",
+   "en": "Amazing",
    "at": "PHRASENAME:1773"
   },
   {
    "ja": "素敵",
-   "en": "",
+   "en": "Lovely",
    "at": "PHRASENAME:1774"
   },
   {
@@ -10810,7 +10810,7 @@
   },
   {
    "ja": "能力",
-   "en": "",
+   "en": "Ability",
    "at": "PHRASENAME:1789"
   },
   {
@@ -10830,7 +10830,7 @@
   },
   {
    "ja": "主人公",
-   "en": "",
+   "en": "Main Character",
    "at": "PHRASENAME:1793"
   },
   {
@@ -10935,12 +10935,12 @@
   },
   {
    "ja": "大臣",
-   "en": "",
+   "en": "Minister",
    "at": "PHRASENAME:1814"
   },
   {
    "ja": "英雄",
-   "en": "",
+   "en": "Hero",
    "at": "PHRASENAME:1815"
   },
   {
@@ -10985,12 +10985,12 @@
   },
   {
    "ja": "勝負",
-   "en": "",
+   "en": "Showdown",
    "at": "PHRASENAME:1824"
   },
   {
    "ja": "屋敷",
-   "en": "",
+   "en": "Mansion",
    "at": "PHRASENAME:1825"
   },
   {
@@ -11000,12 +11000,12 @@
   },
   {
    "ja": "テープ",
-   "en": "",
+   "en": "Tape",
    "at": "PHRASENAME:1827"
   },
   {
    "ja": "鉛筆",
-   "en": "",
+   "en": "Pencil",
    "at": "PHRASENAME:1828"
   },
   {
@@ -11030,7 +11030,7 @@
   },
   {
    "ja": "キリン",
-   "en": "",
+   "en": "Giraffe",
    "at": "PHRASENAME:1833"
   },
   {
@@ -11040,7 +11040,7 @@
   },
   {
    "ja": "ペンギン",
-   "en": "",
+   "en": "Penguin",
    "at": "PHRASENAME:1835"
   },
   {
@@ -11055,7 +11055,7 @@
   },
   {
    "ja": "ヒロイン",
-   "en": "",
+   "en": "Heroine",
    "at": "PHRASENAME:1838"
   },
   {
@@ -11115,7 +11115,7 @@
   },
   {
    "ja": "ハンバーガー",
-   "en": "",
+   "en": "Hamburger",
    "at": "PHRASENAME:1850"
   },
   {
@@ -11200,7 +11200,7 @@
   },
   {
    "ja": "こだわり",
-   "en": "",
+   "en": "Particular",
    "at": "PHRASENAME:1867"
   },
   {
@@ -11240,7 +11240,7 @@
   },
   {
    "ja": "頭脳",
-   "en": "",
+   "en": "Brains",
    "at": "PHRASENAME:1875"
   },
   {
@@ -11270,7 +11270,7 @@
   },
   {
    "ja": "町",
-   "en": "",
+   "en": "Town",
    "at": "PHRASENAME:1881"
   },
   {
@@ -11295,7 +11295,7 @@
   },
   {
    "ja": "宮殿",
-   "en": "",
+   "en": "Palace",
    "at": "PHRASENAME:1886"
   },
   {
@@ -11365,7 +11365,7 @@
   },
   {
    "ja": "卒業",
-   "en": "",
+   "en": "Graduation",
    "at": "PHRASENAME:1900"
   },
   {
@@ -11540,7 +11540,7 @@
   },
   {
    "ja": "気合",
-   "en": "",
+   "en": "Spirit",
    "at": "PHRASENAME:1936"
   },
   {
@@ -11780,7 +11780,7 @@
   },
   {
    "ja": "日",
-   "en": "",
+   "en": "<empty>",
    "at": "PHRASENAME:1984"
   },
   {
@@ -11790,7 +11790,7 @@
   },
   {
    "ja": "幸せ",
-   "en": "",
+   "en": "Joy",
    "at": "PHRASENAME:1986"
   },
   {
@@ -11805,7 +11805,7 @@
   },
   {
    "ja": "平和",
-   "en": "",
+   "en": "Peace",
    "at": "PHRASENAME:1989"
   },
   {
@@ -11865,7 +11865,7 @@
   },
   {
    "ja": "日帰り",
-   "en": "",
+   "en": "Day Trip",
    "at": "PHRASENAME:2001"
   },
   {
@@ -11885,7 +11885,7 @@
   },
   {
    "ja": "航海",
-   "en": "",
+   "en": "Voyage",
    "at": "PHRASENAME:2005"
   },
   {
@@ -11905,17 +11905,17 @@
   },
   {
    "ja": "灰皿",
-   "en": "",
+   "en": "Ashtray",
    "at": "PHRASENAME:2009"
   },
   {
    "ja": "データ",
-   "en": "",
+   "en": "Data",
    "at": "PHRASENAME:2010"
   },
   {
    "ja": "アプリ",
-   "en": "",
+   "en": "App",
    "at": "PHRASENAME:2012"
   },
   {
@@ -12375,12 +12375,12 @@
   },
   {
    "ja": "旦那",
-   "en": "",
+   "en": "Husband",
    "at": "PHRASENAME:2104"
   },
   {
    "ja": "旅館",
-   "en": "",
+   "en": "Inn",
    "at": "PHRASENAME:2105"
   },
   {
@@ -12475,7 +12475,7 @@
   },
   {
    "ja": "昔",
-   "en": "",
+   "en": "Long Ago",
    "at": "PHRASENAME:2124"
   },
   {
@@ -12500,7 +12500,7 @@
   },
   {
    "ja": "普通",
-   "en": "",
+   "en": "Normal",
    "at": "PHRASENAME:2129"
   },
   {
@@ -12535,7 +12535,7 @@
   },
   {
    "ja": "いい感じ",
-   "en": "",
+   "en": "Looking good.",
    "at": "PHRASENAME:2136"
   },
   {
@@ -12595,17 +12595,17 @@
   },
   {
    "ja": "よくある",
-   "en": "",
+   "en": "Common",
    "at": "PHRASENAME:2148"
   },
   {
    "ja": "地名",
-   "en": "",
+   "en": "Places",
    "at": "PHRASENAME:2149"
   },
   {
    "ja": "ジャンル",
-   "en": "",
+   "en": "Genre",
    "at": "PHRASENAME:2150"
   },
   {
@@ -12755,7 +12755,7 @@
   },
   {
    "ja": "自由",
-   "en": "",
+   "en": "Freedom",
    "at": "PHRASENAME:2182"
   },
   {
@@ -12790,7 +12790,7 @@
   },
   {
    "ja": "プログラマー",
-   "en": "",
+   "en": "Programmer",
    "at": "PHRASENAME:2189"
   },
   {
@@ -12820,7 +12820,7 @@
   },
   {
    "ja": "お気に入り",
-   "en": "",
+   "en": "Favorites",
    "at": "PHRASENAME:2195"
   },
   {
@@ -12835,7 +12835,7 @@
   },
   {
    "ja": "実力",
-   "en": "",
+   "en": "True Skill",
    "at": "PHRASENAME:2198"
   },
   {
@@ -12895,12 +12895,12 @@
   },
   {
    "ja": "友人",
-   "en": "",
+   "en": "Friend",
    "at": "PHRASENAME:2210"
   },
   {
    "ja": "奇跡",
-   "en": "",
+   "en": "Miracle",
    "at": "PHRASENAME:2211"
   },
   {
@@ -12935,7 +12935,7 @@
   },
   {
    "ja": "スター",
-   "en": "",
+   "en": "Star",
    "at": "PHRASENAME:2218"
   },
   {
@@ -12955,12 +12955,12 @@
   },
   {
    "ja": "ワッフル",
-   "en": "",
+   "en": "Waffle",
    "at": "PHRASENAME:2222"
   },
   {
    "ja": "ババロア",
-   "en": "",
+   "en": "Bavarois",
    "at": "PHRASENAME:2223"
   },
   {
@@ -13075,17 +13075,17 @@
   },
   {
    "ja": "マシン",
-   "en": "",
+   "en": "Machine",
    "at": "PHRASENAME:2246"
   },
   {
    "ja": "女の子",
-   "en": "",
+   "en": "Girl",
    "at": "PHRASENAME:2247"
   },
   {
    "ja": "男の子",
-   "en": "",
+   "en": "Boy",
    "at": "PHRASENAME:2248"
   },
   {
@@ -13105,12 +13105,12 @@
   },
   {
    "ja": "ドア",
-   "en": "",
+   "en": "Door",
    "at": "PHRASENAME:2252"
   },
   {
    "ja": "ボス",
-   "en": "",
+   "en": "Boss",
    "at": "PHRASENAME:2253"
   },
   {
@@ -13145,12 +13145,12 @@
   },
   {
    "ja": "相手",
-   "en": "",
+   "en": "Opponent",
    "at": "PHRASENAME:2260"
   },
   {
    "ja": "真実",
-   "en": "",
+   "en": "Truth",
    "at": "PHRASENAME:2261"
   },
   {
@@ -13165,7 +13165,7 @@
   },
   {
    "ja": "哲学",
-   "en": "",
+   "en": "Philosophy",
    "at": "PHRASENAME:2264"
   },
   {
@@ -13185,7 +13185,7 @@
   },
   {
    "ja": "パセリ",
-   "en": "",
+   "en": "Parsley",
    "at": "PHRASENAME:2268"
   },
   {
@@ -13195,12 +13195,12 @@
   },
   {
    "ja": "こども",
-   "en": "",
+   "en": "Kids",
    "at": "PHRASENAME:2270"
   },
   {
    "ja": "豆",
-   "en": "",
+   "en": "Beans",
    "at": "PHRASENAME:2271"
   },
   {
@@ -13335,7 +13335,7 @@
   },
   {
    "ja": "アイテム",
-   "en": "",
+   "en": "Items",
    "at": "PHRASENAME:2298"
   },
   {
@@ -13360,7 +13360,7 @@
   },
   {
    "ja": "しょうが",
-   "en": "",
+   "en": "Ginger",
    "at": "PHRASENAME:2303"
   },
   {
@@ -13395,7 +13395,7 @@
   },
   {
    "ja": "成功",
-   "en": "",
+   "en": "Success",
    "at": "PHRASENAME:2310"
   },
   {
@@ -13420,7 +13420,7 @@
   },
   {
    "ja": "挑戦",
-   "en": "",
+   "en": "Challenge",
    "at": "PHRASENAME:2315"
   },
   {
@@ -13495,7 +13495,7 @@
   },
   {
    "ja": "レタス",
-   "en": "",
+   "en": "Lettuce",
    "at": "PHRASENAME:2330"
   },
   {
@@ -13700,7 +13700,7 @@
   },
   {
    "ja": "メンバー",
-   "en": "",
+   "en": "Member",
    "at": "PHRASENAME:2371"
   },
   {
@@ -13715,7 +13715,7 @@
   },
   {
    "ja": "最後",
-   "en": "",
+   "en": "The Last One",
    "at": "PHRASENAME:2374"
   },
   {
@@ -13760,7 +13760,7 @@
   },
   {
    "ja": "最初",
-   "en": "",
+   "en": "First",
    "at": "PHRASENAME:2383"
   },
   {
@@ -13815,7 +13815,7 @@
   },
   {
    "ja": "花見",
-   "en": "",
+   "en": "Flower Viewing",
    "at": "PHRASENAME:2394"
   },
   {
@@ -13985,7 +13985,7 @@
   },
   {
    "ja": "課長",
-   "en": "",
+   "en": "Section Chief",
    "at": "PHRASENAME:2428"
   },
   {
@@ -14085,12 +14085,12 @@
   },
   {
    "ja": "保険",
-   "en": "",
+   "en": "Insurance",
    "at": "PHRASENAME:2451"
   },
   {
    "ja": "ダウンロード",
-   "en": "",
+   "en": "Download",
    "at": "PHRASENAME:2454"
   },
   {
@@ -14100,7 +14100,7 @@
   },
   {
    "ja": "青森",
-   "en": "",
+   "en": "Aomori",
    "at": "PHRASENAME:2457"
   },
   {
@@ -14140,7 +14140,7 @@
   },
   {
    "ja": "漢字",
-   "en": "",
+   "en": "Kanji",
    "at": "PHRASENAME:2470"
   },
   {
@@ -14175,7 +14175,7 @@
   },
   {
    "ja": "京都",
-   "en": "",
+   "en": "Kyoto",
    "at": "PHRASENAME:2482"
   },
   {
@@ -14215,7 +14215,7 @@
   },
   {
    "ja": "鹿児島",
-   "en": "",
+   "en": "Kagoshima",
    "at": "PHRASENAME:2491"
   },
   {
@@ -14235,7 +14235,7 @@
   },
   {
    "ja": "印刷",
-   "en": "",
+   "en": "Printing",
    "at": "PHRASENAME:2496"
   },
   {
@@ -14250,7 +14250,7 @@
   },
   {
    "ja": "筋肉",
-   "en": "",
+   "en": "Muscles",
    "at": "PHRASENAME:2502"
   },
   {
@@ -14275,7 +14275,7 @@
   },
   {
    "ja": "新潟",
-   "en": "",
+   "en": "Niigata",
    "at": "PHRASENAME:2510"
   },
   {
@@ -14285,12 +14285,12 @@
   },
   {
    "ja": "アウトドア",
-   "en": "",
+   "en": "Outdoors",
    "at": "PHRASENAME:2514"
   },
   {
    "ja": "イラスト",
-   "en": "",
+   "en": "Illustration",
    "at": "PHRASENAME:2515"
   },
   {
@@ -14305,22 +14305,22 @@
   },
   {
    "ja": "予約",
-   "en": "",
+   "en": "Reservation",
    "at": "PHRASENAME:2521"
   },
   {
    "ja": "大学",
-   "en": "",
+   "en": "University",
    "at": "PHRASENAME:2522"
   },
   {
    "ja": "カード",
-   "en": "",
+   "en": "Card",
    "at": "PHRASENAME:2524"
   },
   {
    "ja": "秋田",
-   "en": "",
+   "en": "Akita",
    "at": "PHRASENAME:2525"
   },
   {
@@ -14330,7 +14330,7 @@
   },
   {
    "ja": "アジア",
-   "en": "",
+   "en": "Asia",
    "at": "PHRASENAME:2532"
   },
   {
@@ -14340,17 +14340,17 @@
   },
   {
    "ja": "オーディション",
-   "en": "",
+   "en": "Audition",
    "at": "PHRASENAME:2535"
   },
   {
    "ja": "ふんどし",
-   "en": "",
+   "en": "Loincloth",
    "at": "PHRASENAME:2540"
   },
   {
    "ja": "プリント",
-   "en": "",
+   "en": "Handout",
    "at": "PHRASENAME:2542"
   },
   {
@@ -14360,7 +14360,7 @@
   },
   {
    "ja": "山羊",
-   "en": "",
+   "en": "Goat",
    "at": "PHRASENAME:2547"
   },
   {
@@ -14370,7 +14370,7 @@
   },
   {
    "ja": "クイズ",
-   "en": "",
+   "en": "Quiz",
    "at": "PHRASENAME:2554"
   },
   {
@@ -14380,7 +14380,7 @@
   },
   {
    "ja": "沖縄",
-   "en": "",
+   "en": "Okinawa",
    "at": "PHRASENAME:2556"
   },
   {
@@ -14395,22 +14395,22 @@
   },
   {
    "ja": "掃除",
-   "en": "",
+   "en": "Cleaning",
    "at": "PHRASENAME:2564"
   },
   {
    "ja": "消しゴム",
-   "en": "",
+   "en": "Eraser",
    "at": "PHRASENAME:2567"
   },
   {
    "ja": "オイル",
-   "en": "",
+   "en": "Oil",
    "at": "PHRASENAME:2571"
   },
   {
    "ja": "コアラ",
-   "en": "",
+   "en": "Koala",
    "at": "PHRASENAME:2572"
   },
   {
@@ -14420,17 +14420,17 @@
   },
   {
    "ja": "試験",
-   "en": "",
+   "en": "Exam",
    "at": "PHRASENAME:2576"
   },
   {
    "ja": "インターネット",
-   "en": "",
+   "en": "Internet",
    "at": "PHRASENAME:2579"
   },
   {
    "ja": "ラジオ",
-   "en": "",
+   "en": "Radio",
    "at": "PHRASENAME:2581"
   },
   {
@@ -14440,17 +14440,17 @@
   },
   {
    "ja": "裁判",
-   "en": "",
+   "en": "Trial",
    "at": "PHRASENAME:2584"
   },
   {
    "ja": "鶏",
-   "en": "",
+   "en": "Chicken",
    "at": "PHRASENAME:2587"
   },
   {
    "ja": "投資",
-   "en": "",
+   "en": "Investment",
    "at": "PHRASENAME:2590"
   },
   {
@@ -14460,12 +14460,12 @@
   },
   {
    "ja": "大会",
-   "en": "",
+   "en": "Tournament",
    "at": "PHRASENAME:2593"
   },
   {
    "ja": "人気",
-   "en": "",
+   "en": "Popularity",
    "at": "PHRASENAME:2598"
   },
   {
@@ -14480,17 +14480,17 @@
   },
   {
    "ja": "フリー",
-   "en": "",
+   "en": "Free",
    "at": "PHRASENAME:2603"
   },
   {
    "ja": "机",
-   "en": "",
+   "en": "Desk",
    "at": "PHRASENAME:2605"
   },
   {
    "ja": "人形",
-   "en": "",
+   "en": "Doll",
    "at": "PHRASENAME:2606"
   },
   {
@@ -14510,12 +14510,12 @@
   },
   {
    "ja": "通販",
-   "en": "",
+   "en": "Mail Order",
    "at": "PHRASENAME:2632"
   },
   {
    "ja": "鹿",
-   "en": "",
+   "en": "Deer",
    "at": "PHRASENAME:2633"
   },
   {
@@ -14530,7 +14530,7 @@
   },
   {
    "ja": "富士山",
-   "en": "",
+   "en": "Mt. Fuji",
    "at": "PHRASENAME:2642"
   },
   {
@@ -14540,17 +14540,17 @@
   },
   {
    "ja": "土",
-   "en": "",
+   "en": "Sat",
    "at": "PHRASENAME:2647"
   },
   {
    "ja": "スリッパ",
-   "en": "",
+   "en": "Slippers",
    "at": "PHRASENAME:2649"
   },
   {
    "ja": "転職",
-   "en": "",
+   "en": "Job Change",
    "at": "PHRASENAME:2653"
   },
   {
@@ -14565,7 +14565,7 @@
   },
   {
    "ja": "娘",
-   "en": "",
+   "en": "Daughter",
    "at": "PHRASENAME:2658"
   },
   {
@@ -14575,7 +14575,7 @@
   },
   {
    "ja": "検索",
-   "en": "",
+   "en": "Search",
    "at": "PHRASENAME:2665"
   },
   {
@@ -14595,17 +14595,17 @@
   },
   {
    "ja": "コンパス",
-   "en": "",
+   "en": "Compass",
    "at": "PHRASENAME:2680"
   },
   {
    "ja": "黒板",
-   "en": "",
+   "en": "Blackboard",
    "at": "PHRASENAME:2683"
   },
   {
    "ja": "遠足",
-   "en": "",
+   "en": "Field Trip",
    "at": "PHRASENAME:2684"
   },
   {
@@ -14620,12 +14620,12 @@
   },
   {
    "ja": "体育館",
-   "en": "",
+   "en": "Gym",
    "at": "PHRASENAME:2688"
   },
   {
    "ja": "教科書",
-   "en": "",
+   "en": "Textbook",
    "at": "PHRASENAME:2691"
   },
   {
@@ -14640,37 +14640,37 @@
   },
   {
    "ja": "好き",
-   "en": "",
+   "en": "Like",
    "at": "PHRASENAME:2699"
   },
   {
    "ja": "看護師",
-   "en": "",
+   "en": "Nurse",
    "at": "PHRASENAME:2702"
   },
   {
    "ja": "ミステリー",
-   "en": "",
+   "en": "Mystery",
    "at": "PHRASENAME:2703"
   },
   {
    "ja": "天才",
-   "en": "",
+   "en": "Genius",
    "at": "PHRASENAME:2708"
   },
   {
    "ja": "健康",
-   "en": "",
+   "en": "Health",
    "at": "PHRASENAME:2711"
   },
   {
    "ja": "作家",
-   "en": "",
+   "en": "Author",
    "at": "PHRASENAME:2712"
   },
   {
    "ja": "最強",
-   "en": "",
+   "en": "Strongest",
    "at": "PHRASENAME:2713"
   },
   {
@@ -14685,7 +14685,7 @@
   },
   {
    "ja": "仙台",
-   "en": "",
+   "en": "Sendai",
    "at": "PHRASENAME:2718"
   },
   {
@@ -14695,12 +14695,12 @@
   },
   {
    "ja": "音",
-   "en": "",
+   "en": "Sound",
    "at": "PHRASENAME:2720"
   },
   {
    "ja": "低い",
-   "en": "",
+   "en": "Low",
    "at": "PHRASENAME:2722"
   },
   {
@@ -14710,7 +14710,7 @@
   },
   {
    "ja": "記者",
-   "en": "",
+   "en": "Reporter",
    "at": "PHRASENAME:2725"
   },
   {
@@ -14725,12 +14725,12 @@
   },
   {
    "ja": "日本",
-   "en": "",
+   "en": "Japan",
    "at": "PHRASENAME:2729"
   },
   {
    "ja": "宇宙",
-   "en": "",
+   "en": "Space",
    "at": "PHRASENAME:2734"
   },
   {
@@ -14740,17 +14740,17 @@
   },
   {
    "ja": "金沢",
-   "en": "",
+   "en": "Kanazawa",
    "at": "PHRASENAME:2736"
   },
   {
    "ja": "札幌",
-   "en": "",
+   "en": "Sapporo",
    "at": "PHRASENAME:2738"
   },
   {
    "ja": "門",
-   "en": "",
+   "en": "Gate",
    "at": "PHRASENAME:2741"
   },
   {
@@ -14760,7 +14760,7 @@
   },
   {
    "ja": "お笑い",
-   "en": "",
+   "en": "Comedy",
    "at": "PHRASENAME:2744"
   },
   {
@@ -14800,7 +14800,7 @@
   },
   {
    "ja": "株",
-   "en": "",
+   "en": "Stocks",
    "at": "PHRASENAME:2765"
   },
   {
@@ -14815,17 +14815,17 @@
   },
   {
    "ja": "ハンカチ",
-   "en": "",
+   "en": "Handkerchief",
    "at": "PHRASENAME:2784"
   },
   {
    "ja": "パリ",
-   "en": "",
+   "en": "Paris",
    "at": "PHRASENAME:2785"
   },
   {
    "ja": "ローマ",
-   "en": "",
+   "en": "Rome",
    "at": "PHRASENAME:2786"
   },
   {
@@ -14835,7 +14835,7 @@
   },
   {
    "ja": "本",
-   "en": "",
+   "en": "Book",
    "at": "PHRASENAME:2789"
   },
   {
@@ -14855,17 +14855,17 @@
   },
   {
    "ja": "トカゲ",
-   "en": "",
+   "en": "Lizard",
    "at": "PHRASENAME:2793"
   },
   {
    "ja": "トナカイ",
-   "en": "",
+   "en": "Reindeer",
    "at": "PHRASENAME:2794"
   },
   {
    "ja": "大西洋",
-   "en": "",
+   "en": "Atlantic",
    "at": "PHRASENAME:2795"
   },
   {
@@ -14875,17 +14875,17 @@
   },
   {
    "ja": "チャレンジ",
-   "en": "",
+   "en": "Challenge",
    "at": "PHRASENAME:2799"
   },
   {
    "ja": "看板",
-   "en": "",
+   "en": "Signboard",
    "at": "PHRASENAME:2800"
   },
   {
    "ja": "うさぎ",
-   "en": "",
+   "en": "Rabbit",
    "at": "PHRASENAME:2802"
   },
   {
@@ -14895,7 +14895,7 @@
   },
   {
    "ja": "福岡",
-   "en": "",
+   "en": "Fukuoka",
    "at": "PHRASENAME:2807"
   },
   {
@@ -14940,12 +14940,12 @@
   },
   {
    "ja": "高知",
-   "en": "",
+   "en": "Kochi",
    "at": "PHRASENAME:2817"
   },
   {
    "ja": "広島",
-   "en": "",
+   "en": "Hiroshima",
    "at": "PHRASENAME:2818"
   },
   {
@@ -14965,22 +14965,22 @@
   },
   {
    "ja": "海外",
-   "en": "",
+   "en": "Overseas",
    "at": "PHRASENAME:2827"
   },
   {
    "ja": "コンビニ",
-   "en": "",
+   "en": "Convenience Store",
    "at": "PHRASENAME:2829"
   },
   {
    "ja": "貝",
-   "en": "",
+   "en": "Shellfish",
    "at": "PHRASENAME:2830"
   },
   {
    "ja": "農業",
-   "en": "",
+   "en": "Agriculture",
    "at": "PHRASENAME:2835"
   },
   {
@@ -14990,17 +14990,17 @@
   },
   {
    "ja": "ネット",
-   "en": "",
+   "en": "Net",
    "at": "PHRASENAME:2837"
   },
   {
    "ja": "シミュレーション",
-   "en": "",
+   "en": "Simulation",
    "at": "PHRASENAME:2839"
   },
   {
    "ja": "妖怪",
-   "en": "",
+   "en": "Yokai",
    "at": "PHRASENAME:2841"
   },
   {
@@ -15015,22 +15015,22 @@
   },
   {
    "ja": "会議",
-   "en": "",
+   "en": "Meeting",
    "at": "PHRASENAME:2848"
   },
   {
    "ja": "猪",
-   "en": "",
+   "en": "Boar",
    "at": "PHRASENAME:2849"
   },
   {
    "ja": "鏡",
-   "en": "",
+   "en": "Mirror",
    "at": "PHRASENAME:2850"
   },
   {
    "ja": "格闘技",
-   "en": "",
+   "en": "Martial Arts",
    "at": "PHRASENAME:2853"
   },
   {
@@ -15040,12 +15040,12 @@
   },
   {
    "ja": "風呂",
-   "en": "",
+   "en": "Bath",
    "at": "PHRASENAME:2860"
   },
   {
    "ja": "アナウンサー",
-   "en": "",
+   "en": "Announcer",
    "at": "PHRASENAME:2862"
   },
   {
@@ -15060,7 +15060,7 @@
   },
   {
    "ja": "プロ",
-   "en": "",
+   "en": "Pro",
    "at": "PHRASENAME:2867"
   },
   {
@@ -15125,7 +15125,7 @@
   },
   {
    "ja": "新しい",
-   "en": "",
+   "en": "New",
    "at": "PHRASENAME:2902"
   },
   {
@@ -15135,7 +15135,7 @@
   },
   {
    "ja": "元気",
-   "en": "",
+   "en": "Energetic",
    "at": "PHRASENAME:2905"
   },
   {
@@ -15145,7 +15145,7 @@
   },
   {
    "ja": "私",
-   "en": "",
+   "en": "Me",
    "at": "PHRASENAME:2908"
   },
   {
@@ -15175,12 +15175,12 @@
   },
   {
    "ja": "ロック",
-   "en": "",
+   "en": "Rock",
    "at": "PHRASENAME:2920"
   },
   {
    "ja": "学園",
-   "en": "",
+   "en": "School Life",
    "at": "PHRASENAME:2922"
   },
   {
@@ -15190,12 +15190,12 @@
   },
   {
    "ja": "運転手",
-   "en": "",
+   "en": "Driver",
    "at": "PHRASENAME:2930"
   },
   {
    "ja": "クリップ",
-   "en": "",
+   "en": "Clip",
    "at": "PHRASENAME:2932"
   },
   {
@@ -15205,7 +15205,7 @@
   },
   {
    "ja": "ゾンビ",
-   "en": "",
+   "en": "Zombie",
    "at": "PHRASENAME:2936"
   },
   {
@@ -15225,7 +15225,7 @@
   },
   {
    "ja": "シャツ",
-   "en": "",
+   "en": "Shirt",
    "at": "PHRASENAME:2943"
   },
   {
@@ -15250,7 +15250,7 @@
   },
   {
    "ja": "美人",
-   "en": "",
+   "en": "Beauty",
    "at": "PHRASENAME:2952"
   },
   {
@@ -15275,12 +15275,12 @@
   },
   {
    "ja": "ファンタジー",
-   "en": "",
+   "en": "Fantasy",
    "at": "PHRASENAME:2964"
   },
   {
    "ja": "ロンドン",
-   "en": "",
+   "en": "London",
    "at": "PHRASENAME:2968"
   },
   {
@@ -15310,7 +15310,7 @@
   },
   {
    "ja": "うまい",
-   "en": "",
+   "en": "Tasty",
    "at": "PHRASENAME:2978"
   },
   {
@@ -15325,7 +15325,7 @@
   },
   {
    "ja": "おとなしい",
-   "en": "",
+   "en": "Quiet",
    "at": "PHRASENAME:2982"
   },
   {
@@ -15355,7 +15355,7 @@
   },
   {
    "ja": "ひどい",
-   "en": "",
+   "en": "That's terrible.",
    "at": "PHRASENAME:3002"
   },
   {
@@ -15580,7 +15580,7 @@
   },
   {
    "ja": "息子",
-   "en": "",
+   "en": "Son",
    "at": "PHRASENAME:3067"
   },
   {
@@ -15595,7 +15595,7 @@
   },
   {
    "ja": "狐",
-   "en": "",
+   "en": "Fox",
    "at": "PHRASENAME:3081"
   },
   {
@@ -15605,7 +15605,7 @@
   },
   {
    "ja": "リス",
-   "en": "",
+   "en": "Squirrel",
    "at": "PHRASENAME:3083"
   },
   {
@@ -15615,7 +15615,7 @@
   },
   {
    "ja": "カワセミ",
-   "en": "",
+   "en": "Kingfisher",
    "at": "PHRASENAME:3086"
   },
   {
@@ -15630,12 +15630,12 @@
   },
   {
    "ja": "烏",
-   "en": "",
+   "en": "Crow",
    "at": "PHRASENAME:3089"
   },
   {
    "ja": "雀",
-   "en": "",
+   "en": "Sparrow",
    "at": "PHRASENAME:3090"
   },
   {
@@ -15670,12 +15670,12 @@
   },
   {
    "ja": "海老",
-   "en": "",
+   "en": "Shrimp",
    "at": "PHRASENAME:3098"
   },
   {
    "ja": "鯖",
-   "en": "",
+   "en": "Mackerel",
    "at": "PHRASENAME:3099"
   },
   {
@@ -15745,7 +15745,7 @@
   },
   {
    "ja": "博士",
-   "en": "",
+   "en": "Professor",
    "at": "PHRASENAME:3116"
   },
   {
@@ -15775,12 +15775,12 @@
   },
   {
    "ja": "声優",
-   "en": "",
+   "en": "Voice Actor",
    "at": "PHRASENAME:3124"
   },
   {
    "ja": "パイロット",
-   "en": "",
+   "en": "Pilot",
    "at": "PHRASENAME:3125"
   },
   {
@@ -15790,12 +15790,12 @@
   },
   {
    "ja": "サラリーマン",
-   "en": "",
+   "en": "Office Worker",
    "at": "PHRASENAME:3127"
   },
   {
    "ja": "怪獣",
-   "en": "",
+   "en": "Monster",
    "at": "PHRASENAME:3129"
   },
   {
@@ -15810,7 +15810,7 @@
   },
   {
    "ja": "王子",
-   "en": "",
+   "en": "Prince",
    "at": "PHRASENAME:3137"
   },
   {
@@ -16260,7 +16260,7 @@
   },
   {
    "ja": "横浜",
-   "en": "",
+   "en": "Yokohama",
    "at": "PHRASENAME:3231"
   },
   {
@@ -16285,7 +16285,7 @@
   },
   {
    "ja": "名古屋",
-   "en": "",
+   "en": "Nagoya",
    "at": "PHRASENAME:3236"
   },
   {
@@ -16295,7 +16295,7 @@
   },
   {
    "ja": "神戸",
-   "en": "",
+   "en": "Kobe",
    "at": "PHRASENAME:3238"
   },
   {
@@ -16330,17 +16330,17 @@
   },
   {
    "ja": "ベルリン",
-   "en": "",
+   "en": "Berlin",
    "at": "PHRASENAME:3245"
   },
   {
    "ja": "ヘルシンキ",
-   "en": "",
+   "en": "Helsinki",
    "at": "PHRASENAME:3246"
   },
   {
    "ja": "シカゴ",
-   "en": "",
+   "en": "Chicago",
    "at": "PHRASENAME:3247"
   },
   {
@@ -16350,7 +16350,7 @@
   },
   {
    "ja": "ウィーン",
-   "en": "",
+   "en": "Vienna",
    "at": "PHRASENAME:3249"
   },
   {
@@ -16360,7 +16360,7 @@
   },
   {
    "ja": "イスタンブール",
-   "en": "",
+   "en": "Istanbul",
    "at": "PHRASENAME:3251"
   },
   {
@@ -16370,32 +16370,32 @@
   },
   {
    "ja": "モスクワ",
-   "en": "",
+   "en": "Moscow",
    "at": "PHRASENAME:3253"
   },
   {
    "ja": "シドニー",
-   "en": "",
+   "en": "Sydney",
    "at": "PHRASENAME:3254"
   },
   {
    "ja": "バンコク",
-   "en": "",
+   "en": "Bangkok",
    "at": "PHRASENAME:3255"
   },
   {
    "ja": "北京",
-   "en": "",
+   "en": "Beijing",
    "at": "PHRASENAME:3256"
   },
   {
    "ja": "天津",
-   "en": "",
+   "en": "Tianjin",
    "at": "PHRASENAME:3257"
   },
   {
    "ja": "ミラノ",
-   "en": "",
+   "en": "Milan",
    "at": "PHRASENAME:3258"
   },
   {
@@ -16415,7 +16415,7 @@
   },
   {
    "ja": "アテネ",
-   "en": "",
+   "en": "Athens",
    "at": "PHRASENAME:3262"
   },
   {
@@ -16425,7 +16425,7 @@
   },
   {
    "ja": "ミュンヘン",
-   "en": "",
+   "en": "Munich",
    "at": "PHRASENAME:3264"
   },
   {
@@ -16455,7 +16455,7 @@
   },
   {
    "ja": "太平洋",
-   "en": "",
+   "en": "Pacific Ocean",
    "at": "PHRASENAME:3270"
   },
   {
@@ -16480,7 +16480,7 @@
   },
   {
    "ja": "線",
-   "en": "",
+   "en": "Line",
    "at": "PHRASENAME:3276"
   },
   {
@@ -16545,7 +16545,7 @@
   },
   {
    "ja": "ドキドキする",
-   "en": "",
+   "en": "My heart's pounding.",
    "at": "PHRASENAME:3303"
   },
   {
@@ -16555,7 +16555,7 @@
   },
   {
    "ja": "椅子",
-   "en": "",
+   "en": "Chair",
    "at": "PHRASENAME:3308"
   },
   {
@@ -16565,12 +16565,12 @@
   },
   {
    "ja": "アクション",
-   "en": "",
+   "en": "Action",
    "at": "PHRASENAME:3310"
   },
   {
    "ja": "アドベンチャー",
-   "en": "",
+   "en": "Adventure",
    "at": "PHRASENAME:3311"
   },
   {
@@ -16580,12 +16580,12 @@
   },
   {
    "ja": "対戦",
-   "en": "",
+   "en": "Versus",
    "at": "PHRASENAME:3315"
   },
   {
    "ja": "格闘",
-   "en": "",
+   "en": "Fighting",
    "at": "PHRASENAME:3316"
   },
   {
@@ -16655,17 +16655,17 @@
   },
   {
    "ja": "フィクション",
-   "en": "",
+   "en": "Fiction",
    "at": "PHRASENAME:3336"
   },
   {
    "ja": "ノンフィクション",
-   "en": "",
+   "en": "Nonfiction",
    "at": "PHRASENAME:3337"
   },
   {
    "ja": "ドキュメンタリー",
-   "en": "",
+   "en": "Documentary",
    "at": "PHRASENAME:3338"
   },
   {
@@ -16680,12 +16680,12 @@
   },
   {
    "ja": "サスペンス",
-   "en": "",
+   "en": "Suspense",
    "at": "PHRASENAME:3341"
   },
   {
    "ja": "探偵",
-   "en": "",
+   "en": "Detective",
    "at": "PHRASENAME:3342"
   },
   {
@@ -16695,7 +16695,7 @@
   },
   {
    "ja": "リアル",
-   "en": "",
+   "en": "Real",
    "at": "PHRASENAME:3344"
   },
   {
@@ -16710,7 +16710,7 @@
   },
   {
    "ja": "さいたま",
-   "en": "",
+   "en": "Saitama",
    "at": "PHRASENAME:3348"
   },
   {
@@ -17030,17 +17030,17 @@
   },
   {
    "ja": "ペン",
-   "en": "",
+   "en": "Pen",
    "at": "PHRASENAME:3420"
   },
   {
    "ja": "筆",
-   "en": "",
+   "en": "Brush",
    "at": "PHRASENAME:3421"
   },
   {
    "ja": "口",
-   "en": "",
+   "en": "Mouth",
    "at": "PHRASENAME:3422"
   },
   {
@@ -17065,7 +17065,7 @@
   },
   {
    "ja": "ありえない",
-   "en": "",
+   "en": "Impossible",
    "at": "PHRASENAME:3428"
   },
   {
@@ -17120,7 +17120,7 @@
   },
   {
    "ja": "クール",
-   "en": "",
+   "en": "Cool",
    "at": "PHRASENAME:3440"
   },
   {
@@ -17150,12 +17150,12 @@
   },
   {
    "ja": "超",
-   "en": "",
+   "en": "Super",
    "at": "PHRASENAME:3447"
   },
   {
    "ja": "ツンデレ",
-   "en": "",
+   "en": "Tsundere",
    "at": "PHRASENAME:3448"
   },
   {
@@ -17170,7 +17170,7 @@
   },
   {
    "ja": "ナイス",
-   "en": "",
+   "en": "Nice",
    "at": "PHRASENAME:3451"
   },
   {
@@ -17185,7 +17185,7 @@
   },
   {
    "ja": "プチ",
-   "en": "",
+   "en": "Petit",
    "at": "PHRASENAME:3455"
   },
   {
@@ -17210,12 +17210,12 @@
   },
   {
    "ja": "マスター",
-   "en": "",
+   "en": "Master",
    "at": "PHRASENAME:3464"
   },
   {
    "ja": "劇場",
-   "en": "",
+   "en": "Theater",
    "at": "PHRASENAME:3467"
   },
   {
@@ -17225,7 +17225,7 @@
   },
   {
    "ja": "廊下",
-   "en": "",
+   "en": "Hallway",
    "at": "PHRASENAME:3471"
   },
   {
@@ -17265,7 +17265,7 @@
   },
   {
    "ja": "チョーク",
-   "en": "",
+   "en": "Chalk",
    "at": "PHRASENAME:3480"
   },
   {
@@ -17405,7 +17405,7 @@
   },
   {
    "ja": "黒い",
-   "en": "",
+   "en": "Black",
    "at": "PHRASENAME:3514"
   },
   {
@@ -17550,7 +17550,7 @@
   },
   {
    "ja": "あら",
-   "en": "",
+   "en": "Oh my.",
    "at": "PHRASENAME:3548"
   },
   {
@@ -17560,7 +17560,7 @@
   },
   {
    "ja": "うん",
-   "en": "",
+   "en": "Uh-huh.",
    "at": "PHRASENAME:3550"
   },
   {
@@ -17655,7 +17655,7 @@
   },
   {
    "ja": "みんな",
-   "en": "",
+   "en": "Everyone",
    "at": "PHRASENAME:3573"
   },
   {
@@ -17665,7 +17665,7 @@
   },
   {
    "ja": "やっぱり",
-   "en": "",
+   "en": "I knew it.",
    "at": "PHRASENAME:3575"
   },
   {
@@ -17815,7 +17815,7 @@
   },
   {
    "ja": "待ち合わせ",
-   "en": "",
+   "en": "Meeting Up",
    "at": "PHRASENAME:3610"
   },
   {
@@ -18090,7 +18090,7 @@
   },
   {
    "ja": "彼",
-   "en": "",
+   "en": "Boyfriend",
    "at": "PHRASENAME:3667"
   },
   {
@@ -18335,7 +18335,7 @@
   },
   {
    "ja": "まぶしい",
-   "en": "",
+   "en": "Dazzling",
    "at": "PHRASENAME:3721"
   },
   {
@@ -18540,7 +18540,7 @@
   },
   {
    "ja": "渋い",
-   "en": "",
+   "en": "Subdued",
    "at": "PHRASENAME:3772"
   },
   {
@@ -18585,7 +18585,7 @@
   },
   {
    "ja": "雪",
-   "en": "",
+   "en": "Snow",
    "at": "PHRASENAME:3782"
   },
   {
@@ -18595,7 +18595,7 @@
   },
   {
    "ja": "幼い",
-   "en": "",
+   "en": "Young",
    "at": "PHRASENAME:3786"
   },
   {
@@ -18605,7 +18605,7 @@
   },
   {
    "ja": "大人っぽい",
-   "en": "",
+   "en": "Grown-Up",
    "at": "PHRASENAME:3788"
   },
   {
@@ -18910,7 +18910,7 @@
   },
   {
    "ja": "しっぽ",
-   "en": "",
+   "en": "Tail",
    "at": "PHRASENAME:3857"
   },
   {
@@ -18925,7 +18925,7 @@
   },
   {
    "ja": "パンダ",
-   "en": "",
+   "en": "Panda",
    "at": "PHRASENAME:3860"
   },
   {
@@ -19190,7 +19190,7 @@
   },
   {
    "ja": "スカート",
-   "en": "",
+   "en": "Skirt",
    "at": "PHRASENAME:3923"
   },
   {
@@ -19235,12 +19235,12 @@
   },
   {
    "ja": "理想",
-   "en": "",
+   "en": "Ideal",
    "at": "PHRASENAME:3932"
   },
   {
    "ja": "現実",
-   "en": "",
+   "en": "Reality",
    "at": "PHRASENAME:3933"
   },
   {
@@ -19375,7 +19375,7 @@
   },
   {
    "ja": "なんとか",
-   "en": "",
+   "en": "something",
    "at": "PHRASENAME:3969"
   },
   {
@@ -19480,7 +19480,7 @@
   },
   {
    "ja": "育児",
-   "en": "",
+   "en": "Parenting",
    "at": "PHRASENAME:3993"
   },
   {
@@ -19550,7 +19550,7 @@
   },
   {
    "ja": "オルガン",
-   "en": "",
+   "en": "Organ",
    "at": "PHRASENAME:4008"
   },
   {
@@ -19565,7 +19565,7 @@
   },
   {
    "ja": "絵日記",
-   "en": "",
+   "en": "Picture Diary",
    "at": "PHRASENAME:4012"
   },
   {
@@ -19695,7 +19695,7 @@
   },
   {
    "ja": "少年",
-   "en": "",
+   "en": "Boy",
    "at": "PHRASENAME:4074"
   },
   {
@@ -19730,27 +19730,27 @@
   },
   {
    "ja": "ニューヨーク",
-   "en": "",
+   "en": "New York",
    "at": "PHRASENAME:4083"
   },
   {
    "ja": "ソウル",
-   "en": "",
+   "en": "Seoul",
    "at": "PHRASENAME:4084"
   },
   {
    "ja": "マドリード",
-   "en": "",
+   "en": "Madrid",
    "at": "PHRASENAME:4085"
   },
   {
    "ja": "シンガポール",
-   "en": "",
+   "en": "Singapore",
    "at": "PHRASENAME:4086"
   },
   {
    "ja": "少女",
-   "en": "",
+   "en": "Girl",
    "at": "PHRASENAME:4087"
   },
   {
@@ -19765,7 +19765,7 @@
   },
   {
    "ja": "ファミリー",
-   "en": "",
+   "en": "Family",
    "at": "PHRASENAME:4090"
   },
   {
@@ -19775,7 +19775,7 @@
   },
   {
    "ja": "ライダー",
-   "en": "",
+   "en": "Rider",
    "at": "PHRASENAME:4093"
   },
   {
@@ -19790,7 +19790,7 @@
   },
   {
    "ja": "嬉しい",
-   "en": "",
+   "en": "Happy",
    "at": "PHRASENAME:4097"
   },
   {
@@ -20220,7 +20220,7 @@
   },
   {
    "ja": "雲",
-   "en": "",
+   "en": "Cloud",
    "at": "PHRASENAME:4188"
   },
   {
@@ -20450,7 +20450,7 @@
   },
   {
    "ja": "文化祭",
-   "en": "",
+   "en": "School Festival",
    "at": "PHRASENAME:4235"
   },
   {
@@ -20470,12 +20470,12 @@
   },
   {
    "ja": "ハーモニカ",
-   "en": "",
+   "en": "Harmonica",
    "at": "PHRASENAME:4239"
   },
   {
    "ja": "屋上",
-   "en": "",
+   "en": "Rooftop",
    "at": "PHRASENAME:4240"
   },
   {
@@ -20515,12 +20515,12 @@
   },
   {
    "ja": "習字",
-   "en": "",
+   "en": "Calligraphy",
    "at": "PHRASENAME:4248"
   },
   {
    "ja": "作文",
-   "en": "",
+   "en": "Essay",
    "at": "PHRASENAME:4249"
   },
   {
@@ -20975,17 +20975,17 @@
   },
   {
    "ja": "定規",
-   "en": "",
+   "en": "Ruler",
    "at": "PHRASENAME:4341"
   },
   {
    "ja": "メモ帳",
-   "en": "",
+   "en": "Notepad",
    "at": "PHRASENAME:4342"
   },
   {
    "ja": "筆箱",
-   "en": "",
+   "en": "Pencil Case",
    "at": "PHRASENAME:4343"
   },
   {
@@ -20995,7 +20995,7 @@
   },
   {
    "ja": "磁石",
-   "en": "",
+   "en": "Magnet",
    "at": "PHRASENAME:4345"
   },
   {
@@ -21060,7 +21060,7 @@
   },
   {
    "ja": "インコ",
-   "en": "",
+   "en": "Parakeet",
    "at": "PHRASENAME:4359"
   },
   {
@@ -21160,7 +21160,7 @@
   },
   {
    "ja": "こんにちは",
-   "en": "",
+   "en": "Hello.",
    "at": "PHRASENAME:4380"
   },
   {
@@ -21195,7 +21195,7 @@
   },
   {
    "ja": "芸術",
-   "en": "",
+   "en": "Art",
    "at": "PHRASENAME:4387"
   },
   {
@@ -21245,27 +21245,27 @@
   },
   {
    "ja": "ハリウッド",
-   "en": "",
+   "en": "Hollywood",
    "at": "PHRASENAME:4398"
   },
   {
    "ja": "バルセロナ",
-   "en": "",
+   "en": "Barcelona",
    "at": "PHRASENAME:4399"
   },
   {
    "ja": "ロサンゼルス",
-   "en": "",
+   "en": "Los Angeles",
    "at": "PHRASENAME:4400"
   },
   {
    "ja": "ジャカルタ",
-   "en": "",
+   "en": "Jakarta",
    "at": "PHRASENAME:4401"
   },
   {
    "ja": "マニラ",
-   "en": "",
+   "en": "Manila",
    "at": "PHRASENAME:4402"
   },
   {
@@ -21305,7 +21305,7 @@
   },
   {
    "ja": "努力",
-   "en": "",
+   "en": "Effort",
    "at": "PHRASENAME:4411"
   },
   {
@@ -21315,12 +21315,12 @@
   },
   {
    "ja": "さん",
-   "en": "",
+   "en": "<empty>",
    "at": "PHRASENAME:4413"
   },
   {
    "ja": "宣伝",
-   "en": "",
+   "en": "Promotion",
    "at": "PHRASENAME:4414"
   },
   {
@@ -21430,7 +21430,7 @@
   },
   {
    "ja": "文房具",
-   "en": "",
+   "en": "Stationery",
    "at": "PHRASEDECK_PROPSTR:261"
   },
   {
@@ -21495,7 +21495,7 @@
   },
   {
    "ja": "ハッピー",
-   "en": "",
+   "en": "Happy",
    "at": "CALENDAR_WORD_A_ROM:10"
   },
   {
@@ -21505,7 +21505,7 @@
   },
   {
    "ja": "アラスカ",
-   "en": "",
+   "en": "Alaska",
    "at": "CALENDAR_WORD_A_ROM:103"
   },
   {
@@ -21525,7 +21525,7 @@
   },
   {
    "ja": "世界遺産",
-   "en": "",
+   "en": "World Heritage Sites",
    "at": "CALENDAR_WORD_A_ROM:107"
   },
   {
@@ -21545,7 +21545,7 @@
   },
   {
    "ja": "東京",
-   "en": "",
+   "en": "Tokyo",
    "at": "CALENDAR_WORD_A_ROM:113"
   },
   {
@@ -21560,7 +21560,7 @@
   },
   {
    "ja": "アメリカ",
-   "en": "",
+   "en": "America",
    "at": "CALENDAR_WORD_A_ROM:120"
   },
   {
@@ -21575,12 +21575,12 @@
   },
   {
    "ja": "イギリス",
-   "en": "",
+   "en": "Britain",
    "at": "CALENDAR_WORD_A_ROM:123"
   },
   {
    "ja": "フルート",
-   "en": "",
+   "en": "Flute",
    "at": "CALENDAR_WORD_A_ROM:124"
   },
   {
@@ -21590,7 +21590,7 @@
   },
   {
    "ja": "オーストラリア",
-   "en": "",
+   "en": "Australia",
    "at": "CALENDAR_WORD_A_ROM:126"
   },
   {
@@ -21600,7 +21600,7 @@
   },
   {
    "ja": "フランス",
-   "en": "",
+   "en": "France",
    "at": "CALENDAR_WORD_A_ROM:128"
   },
   {
@@ -21610,12 +21610,12 @@
   },
   {
    "ja": "薔薇",
-   "en": "",
+   "en": "Rose",
    "at": "CALENDAR_WORD_A_ROM:201"
   },
   {
    "ja": "イングランド",
-   "en": "",
+   "en": "England",
    "at": "CALENDAR_WORD_A_ROM:202"
   },
   {
@@ -21630,12 +21630,12 @@
   },
   {
    "ja": "バレーボール",
-   "en": "",
+   "en": "Volleyball",
    "at": "CALENDAR_WORD_A_ROM:209"
   },
   {
    "ja": "コンピューター",
-   "en": "",
+   "en": "Computer",
    "at": "CALENDAR_WORD_A_ROM:210"
   },
   {
@@ -21650,7 +21650,7 @@
   },
   {
    "ja": "地球温暖化",
-   "en": "",
+   "en": "Global Warming",
    "at": "CALENDAR_WORD_A_ROM:216"
   },
   {
@@ -21680,7 +21680,7 @@
   },
   {
    "ja": "頭",
-   "en": "",
+   "en": "Head",
    "at": "CALENDAR_WORD_A_ROM:227"
   },
   {
@@ -21690,7 +21690,7 @@
   },
   {
    "ja": "国立",
-   "en": "",
+   "en": "National",
    "at": "CALENDAR_WORD_A_ROM:301"
   },
   {
@@ -21700,7 +21700,7 @@
   },
   {
    "ja": "バイオリン",
-   "en": "",
+   "en": "Violin",
    "at": "CALENDAR_WORD_A_ROM:304"
   },
   {
@@ -21715,12 +21715,12 @@
   },
   {
    "ja": "女性",
-   "en": "",
+   "en": "Woman",
    "at": "CALENDAR_WORD_A_ROM:308"
   },
   {
    "ja": "チェコ",
-   "en": "",
+   "en": "Czech Republic",
    "at": "CALENDAR_WORD_A_ROM:314"
   },
   {
@@ -21735,7 +21735,7 @@
   },
   {
    "ja": "緑",
-   "en": "",
+   "en": "Green",
    "at": "CALENDAR_WORD_A_ROM:317"
   },
   {
@@ -21770,7 +21770,7 @@
   },
   {
    "ja": "オランダ",
-   "en": "",
+   "en": "Netherlands",
    "at": "CALENDAR_WORD_A_ROM:328"
   },
   {
@@ -21780,7 +21780,7 @@
   },
   {
    "ja": "昆虫",
-   "en": "",
+   "en": "Insect",
    "at": "CALENDAR_WORD_A_ROM:331"
   },
   {
@@ -21805,7 +21805,7 @@
   },
   {
    "ja": "ギリシャ",
-   "en": "",
+   "en": "Greece",
    "at": "CALENDAR_WORD_A_ROM:408"
   },
   {
@@ -21825,7 +21825,7 @@
   },
   {
    "ja": "ライト",
-   "en": "",
+   "en": "Right Field",
    "at": "CALENDAR_WORD_A_ROM:416"
   },
   {
@@ -21860,7 +21860,7 @@
   },
   {
    "ja": "身長",
-   "en": "",
+   "en": "Height",
    "at": "CALENDAR_WORD_A_ROM:428"
   },
   {
@@ -21880,12 +21880,12 @@
   },
   {
    "ja": "オーストリア",
-   "en": "",
+   "en": "Austria",
    "at": "CALENDAR_WORD_A_ROM:506"
   },
   {
    "ja": "アイスクリーム",
-   "en": "",
+   "en": "Ice Cream",
    "at": "CALENDAR_WORD_A_ROM:509"
   },
   {
@@ -21895,12 +21895,12 @@
   },
   {
    "ja": "ドイツ",
-   "en": "",
+   "en": "Germany",
    "at": "CALENDAR_WORD_A_ROM:511"
   },
   {
    "ja": "白衣",
-   "en": "",
+   "en": "Lab Coat",
    "at": "CALENDAR_WORD_A_ROM:512"
   },
   {
@@ -21910,7 +21910,7 @@
   },
   {
    "ja": "ジム",
-   "en": "",
+   "en": "Gym",
    "at": "CALENDAR_WORD_A_ROM:517"
   },
   {
@@ -21940,7 +21940,7 @@
   },
   {
    "ja": "自動車",
-   "en": "",
+   "en": "Automobile",
    "at": "CALENDAR_WORD_A_ROM:526"
   },
   {
@@ -21955,7 +21955,7 @@
   },
   {
    "ja": "独立",
-   "en": "",
+   "en": "Independence",
    "at": "CALENDAR_WORD_A_ROM:529"
   },
   {
@@ -21980,12 +21980,12 @@
   },
   {
    "ja": "アンテナ",
-   "en": "",
+   "en": "Antenna",
    "at": "CALENDAR_WORD_A_ROM:606"
   },
   {
    "ja": "ポスト",
-   "en": "",
+   "en": "Mailbox",
    "at": "CALENDAR_WORD_A_ROM:607"
   },
   {
@@ -22025,7 +22025,7 @@
   },
   {
    "ja": "保護",
-   "en": "",
+   "en": "Protection",
    "at": "CALENDAR_WORD_A_ROM:620"
   },
   {
@@ -22055,7 +22055,7 @@
   },
   {
    "ja": "鉄",
-   "en": "",
+   "en": "Iron",
    "at": "CALENDAR_WORD_A_ROM:702"
   },
   {
@@ -22080,7 +22080,7 @@
   },
   {
    "ja": "近代",
-   "en": "",
+   "en": "Modern",
    "at": "CALENDAR_WORD_A_ROM:713"
   },
   {
@@ -22115,12 +22115,12 @@
   },
   {
    "ja": "飛行機",
-   "en": "",
+   "en": "Airplane",
    "at": "CALENDAR_WORD_A_ROM:725"
   },
   {
    "ja": "熱血",
-   "en": "",
+   "en": "Hot-Blooded",
    "at": "CALENDAR_WORD_A_ROM:726"
   },
   {
@@ -22145,7 +22145,7 @@
   },
   {
    "ja": "酸素",
-   "en": "",
+   "en": "Oxygen",
    "at": "CALENDAR_WORD_A_ROM:801"
   },
   {
@@ -22155,7 +22155,7 @@
   },
   {
    "ja": "発見",
-   "en": "",
+   "en": "Discovery",
    "at": "CALENDAR_WORD_A_ROM:804"
   },
   {
@@ -22185,7 +22185,7 @@
   },
   {
    "ja": "イタリア",
-   "en": "",
+   "en": "Italy",
    "at": "CALENDAR_WORD_A_ROM:818"
   },
   {
@@ -22215,7 +22215,7 @@
   },
   {
    "ja": "ジャズ",
-   "en": "",
+   "en": "Jazz",
    "at": "CALENDAR_WORD_A_ROM:829"
   },
   {
@@ -22240,7 +22240,7 @@
   },
   {
    "ja": "豪華客船",
-   "en": "",
+   "en": "Luxury Liner",
    "at": "CALENDAR_WORD_A_ROM:904"
   },
   {
@@ -22255,12 +22255,12 @@
   },
   {
    "ja": "デジタル",
-   "en": "",
+   "en": "Digital",
    "at": "CALENDAR_WORD_A_ROM:907"
   },
   {
    "ja": "ロシア",
-   "en": "",
+   "en": "Russia",
    "at": "CALENDAR_WORD_A_ROM:909"
   },
   {
@@ -22275,12 +22275,12 @@
   },
   {
    "ja": "コスモス",
-   "en": "",
+   "en": "Cosmos",
    "at": "CALENDAR_WORD_A_ROM:914"
   },
   {
    "ja": "オゾン層",
-   "en": "",
+   "en": "Ozone Layer",
    "at": "CALENDAR_WORD_A_ROM:916"
   },
   {
@@ -22300,7 +22300,7 @@
   },
   {
    "ja": "出発",
-   "en": "",
+   "en": "Departure",
    "at": "CALENDAR_WORD_A_ROM:920"
   },
   {
@@ -22310,7 +22310,7 @@
   },
   {
    "ja": "しっとり",
-   "en": "",
+   "en": "Moist",
    "at": "CALENDAR_WORD_A_ROM:922"
   },
   {
@@ -22400,7 +22400,7 @@
   },
   {
    "ja": "おしぼり",
-   "en": "",
+   "en": "Hand Towel",
    "at": "CALENDAR_WORD_A_ROM:1029"
   },
   {
@@ -22425,7 +22425,7 @@
   },
   {
    "ja": "劇",
-   "en": "",
+   "en": "Play",
    "at": "CALENDAR_WORD_A_ROM:1110"
   },
   {
@@ -22490,7 +22490,7 @@
   },
   {
    "ja": "無線",
-   "en": "",
+   "en": "Radio",
    "at": "CALENDAR_WORD_A_ROM:1212"
   },
   {
@@ -22510,7 +22510,7 @@
   },
   {
    "ja": "オペラ",
-   "en": "",
+   "en": "Opera",
    "at": "CALENDAR_WORD_A_ROM:1222"
   },
   {
@@ -22525,12 +22525,12 @@
   },
   {
    "ja": "天体",
-   "en": "",
+   "en": "Celestial Body",
    "at": "CALENDAR_WORD_A_ROM:1227"
   },
   {
    "ja": "オススメ",
-   "en": "",
+   "en": "Recommended",
    "at": "CALENDAR_WORD_A_ROM:1228"
   },
   {
@@ -22545,7 +22545,7 @@
   },
   {
    "ja": "ロケット",
-   "en": "",
+   "en": "Rocket",
    "at": "CALENDAR_WORD_B_ROM:102"
   },
   {
@@ -22575,7 +22575,7 @@
   },
   {
    "ja": "電気",
-   "en": "",
+   "en": "Electricity",
    "at": "CALENDAR_WORD_B_ROM:117"
   },
   {
@@ -22605,7 +22605,7 @@
   },
   {
    "ja": "記念",
-   "en": "",
+   "en": "Memorial",
    "at": "CALENDAR_WORD_B_ROM:126"
   },
   {
@@ -22635,7 +22635,7 @@
   },
   {
    "ja": "チェス",
-   "en": "",
+   "en": "Chess",
    "at": "CALENDAR_WORD_B_ROM:210"
   },
   {
@@ -22660,12 +22660,12 @@
   },
   {
    "ja": "紹介",
-   "en": "",
+   "en": "Introduction",
    "at": "CALENDAR_WORD_B_ROM:217"
   },
   {
    "ja": "トライアスロン",
-   "en": "",
+   "en": "Triathlon",
    "at": "CALENDAR_WORD_B_ROM:218"
   },
   {
@@ -22725,7 +22725,7 @@
   },
   {
    "ja": "四季",
-   "en": "",
+   "en": "Four Seasons",
    "at": "CALENDAR_WORD_B_ROM:304"
   },
   {
@@ -22835,7 +22835,7 @@
   },
   {
    "ja": "図書",
-   "en": "",
+   "en": "Books",
    "at": "CALENDAR_WORD_B_ROM:423"
   },
   {
@@ -22880,7 +22880,7 @@
   },
   {
    "ja": "ゴーヤー",
-   "en": "",
+   "en": "Bitter Melon",
    "at": "CALENDAR_WORD_B_ROM:508"
   },
   {
@@ -22890,7 +22890,7 @@
   },
   {
    "ja": "電波",
-   "en": "",
+   "en": "Radio Waves",
    "at": "CALENDAR_WORD_B_ROM:513"
   },
   {
@@ -22905,7 +22905,7 @@
   },
   {
    "ja": "税関",
-   "en": "",
+   "en": "Customs",
    "at": "CALENDAR_WORD_B_ROM:521"
   },
   {
@@ -22920,7 +22920,7 @@
   },
   {
    "ja": "そっくり",
-   "en": "",
+   "en": "Look-Alike",
    "at": "CALENDAR_WORD_B_ROM:525"
   },
   {
@@ -22940,7 +22940,7 @@
   },
   {
    "ja": "変形",
-   "en": "",
+   "en": "Transforming",
    "at": "CALENDAR_WORD_B_ROM:606"
   },
   {
@@ -22950,7 +22950,7 @@
   },
   {
    "ja": "アトリエ",
-   "en": "",
+   "en": "Atelier",
    "at": "CALENDAR_WORD_B_ROM:610"
   },
   {
@@ -23040,7 +23040,7 @@
   },
   {
    "ja": "ストーン",
-   "en": "",
+   "en": "Stone",
    "at": "CALENDAR_WORD_B_ROM:715"
   },
   {
@@ -23055,7 +23055,7 @@
   },
   {
    "ja": "距離",
-   "en": "",
+   "en": "Distance",
    "at": "CALENDAR_WORD_B_ROM:722"
   },
   {
@@ -23155,7 +23155,7 @@
   },
   {
    "ja": "ポルトガル",
-   "en": "",
+   "en": "Portugal",
    "at": "CALENDAR_WORD_B_ROM:825"
   },
   {
@@ -23165,7 +23165,7 @@
   },
   {
    "ja": "料理店",
-   "en": "",
+   "en": "Eatery",
    "at": "CALENDAR_WORD_B_ROM:827"
   },
   {
@@ -23210,7 +23210,7 @@
   },
   {
    "ja": "確立",
-   "en": "",
+   "en": "Establishment",
    "at": "CALENDAR_WORD_B_ROM:913"
   },
   {
@@ -23225,7 +23225,7 @@
   },
   {
    "ja": "ミイラ",
-   "en": "",
+   "en": "Mummy",
    "at": "CALENDAR_WORD_B_ROM:919"
   },
   {
@@ -23240,7 +23240,7 @@
   },
   {
    "ja": "鉄道",
-   "en": "",
+   "en": "Railroad",
    "at": "CALENDAR_WORD_B_ROM:927"
   },
   {
@@ -23260,7 +23260,7 @@
   },
   {
    "ja": "郵便",
-   "en": "",
+   "en": "Mail",
    "at": "CALENDAR_WORD_B_ROM:1009"
   },
   {
@@ -23270,7 +23270,7 @@
   },
   {
    "ja": "標準",
-   "en": "",
+   "en": "Standard",
    "at": "CALENDAR_WORD_B_ROM:1014"
   },
   {
@@ -23310,7 +23310,7 @@
   },
   {
    "ja": "ジャーナリスト",
-   "en": "",
+   "en": "Journalist",
    "at": "CALENDAR_WORD_B_ROM:1105"
   },
   {
@@ -23325,7 +23325,7 @@
   },
   {
    "ja": "医師",
-   "en": "",
+   "en": "Doctor",
    "at": "CALENDAR_WORD_B_ROM:1112"
   },
   {
@@ -23340,7 +23340,7 @@
   },
   {
    "ja": "原子",
-   "en": "",
+   "en": "Atom",
    "at": "CALENDAR_WORD_B_ROM:1119"
   },
   {
@@ -23355,7 +23355,7 @@
   },
   {
    "ja": "温度",
-   "en": "",
+   "en": "Temperature",
    "at": "CALENDAR_WORD_B_ROM:1127"
   },
   {
@@ -23370,7 +23370,7 @@
   },
   {
    "ja": "移植",
-   "en": "",
+   "en": "Transplant",
    "at": "CALENDAR_WORD_B_ROM:1203"
   },
   {
@@ -23380,12 +23380,12 @@
   },
   {
    "ja": "ドーム",
-   "en": "",
+   "en": "Dome",
    "at": "CALENDAR_WORD_B_ROM:1205"
   },
   {
    "ja": "大好き",
-   "en": "",
+   "en": "Love",
    "at": "CALENDAR_WORD_B_ROM:1206"
   },
   {
@@ -23410,7 +23410,7 @@
   },
   {
    "ja": "速度",
-   "en": "",
+   "en": "Speed",
    "at": "CALENDAR_WORD_B_ROM:1219"
   },
   {
@@ -23420,7 +23420,7 @@
   },
   {
    "ja": "タワー",
-   "en": "",
+   "en": "Tower",
    "at": "CALENDAR_WORD_B_ROM:1223"
   },
   {
@@ -23440,7 +23440,7 @@
   },
   {
    "ja": "地下鉄",
-   "en": "",
+   "en": "Subway",
    "at": "CALENDAR_WORD_B_ROM:1230"
   },
   {
