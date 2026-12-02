@@ -6,52 +6,52 @@
  "strings": [
   {
    "ja": "いよいよか!",
-   "en": "",
+   "en": "Finally!",
    "at": "ID309_TELOP_TEXT_TEXT:1"
   },
   {
    "ja": "待ってました",
-   "en": "",
+   "en": "I've been waiting for this.",
    "at": "ID309_TELOP_TEXT_TEXT:2"
   },
   {
    "ja": "はやくはやくぅ",
-   "en": "",
+   "en": "Hurry, hurry!",
    "at": "ID309_TELOP_TEXT_TEXT:3"
   },
   {
    "ja": "私も撃ってみたいな",
-   "en": "",
+   "en": "I want to shoot too.",
    "at": "ID309_TELOP_TEXT_TEXT:4"
   },
   {
    "ja": "お題に合わせて撃つんだ",
-   "en": "",
+   "en": "Shoot to match the Topic.",
    "at": "ID309_TELOP_TEXT_TEXT:5"
   },
   {
    "ja": "ポインターで狙うんだ",
-   "en": "",
+   "en": "Aim with the pointer.",
    "at": "ID309_TELOP_TEXT_TEXT:6"
   },
   {
    "ja": "マトを狙うんだ",
-   "en": "",
+   "en": "Aim for the target.",
    "at": "ID309_TELOP_TEXT_TEXT:7"
   },
   {
    "ja": "血が騒ぐな",
-   "en": "",
+   "en": "My blood's pumping.",
    "at": "ID309_TELOP_TEXT_TEXT:8"
   },
   {
    "ja": "早く幕が上がらないかな",
-   "en": "",
+   "en": "I can't wait for the curtain to rise.",
    "at": "ID309_TELOP_TEXT_TEXT:9"
   },
   {
    "ja": "ｺさん、頑張ってください",
-   "en": "",
+   "en": "ｺ, do your best.",
    "at": "ID309_TELOP_TEXT_TEXT:10"
   },
   {
@@ -61,257 +61,257 @@
   },
   {
    "ja": "ｺさんなら、勝てますよ",
-   "en": "",
+   "en": "ｺ can win.",
    "at": "ID309_TELOP_TEXT_TEXT:12"
   },
   {
    "ja": "ｵ様、応援してますわ!",
-   "en": "",
+   "en": "ｵ, I'm rooting for you!",
    "at": "ID309_TELOP_TEXT_TEXT:13"
   },
   {
    "ja": "ドキドキが止まらないよ",
-   "en": "",
+   "en": "My heart won't stop pounding.",
    "at": "ID309_TELOP_TEXT_TEXT:14"
   },
   {
    "ja": "一体、誰が勝つのか楽しみ",
-   "en": "",
+   "en": "Can't wait to see who wins.",
    "at": "ID309_TELOP_TEXT_TEXT:15"
   },
   {
    "ja": "心臓がバクバクしてるよ",
-   "en": "",
+   "en": "My heart's racing.",
    "at": "ID309_TELOP_TEXT_TEXT:16"
   },
   {
    "ja": "見てるだけでも楽しいな",
-   "en": "",
+   "en": "It's fun just watching.",
    "at": "ID309_TELOP_TEXT_TEXT:17"
   },
   {
    "ja": "組み合わせは悩むよね",
-   "en": "",
+   "en": "Combinations are tricky.",
    "at": "ID309_TELOP_TEXT_TEXT:18"
   },
   {
    "ja": "ｿさんに注目よ",
-   "en": "",
+   "en": "Keep an eye on ｿ.",
    "at": "ID309_TELOP_TEXT_TEXT:19"
   },
   {
    "ja": "面白い言葉ができるかも",
-   "en": "",
+   "en": "Might make an interesting phrase.",
    "at": "ID309_TELOP_TEXT_TEXT:20"
   },
   {
    "ja": "1回で仕留めてよ",
-   "en": "",
+   "en": "Get it in one shot.",
    "at": "ID309_TELOP_TEXT_TEXT:21"
   },
   {
    "ja": "1回しか撃てないわよ!",
-   "en": "",
+   "en": "You can only shoot once!",
    "at": "ID309_TELOP_TEXT_TEXT:22"
   },
   {
    "ja": "落ち着いて狙ってね",
-   "en": "",
+   "en": "Aim calmly.",
    "at": "ID309_TELOP_TEXT_TEXT:23"
   },
   {
    "ja": "撃つのは1回だけね",
-   "en": "",
+   "en": "Only one shot.",
    "at": "ID309_TELOP_TEXT_TEXT:24"
   },
   {
    "ja": "しっかり狙ってね!",
-   "en": "",
+   "en": "Aim carefully!",
    "at": "ID309_TELOP_TEXT_TEXT:25"
   },
   {
    "ja": "一発で仕留めるんだ",
-   "en": "",
+   "en": "Take it down in one shot.",
    "at": "ID309_TELOP_TEXT_TEXT:26"
   },
   {
    "ja": "1回だけしか撃てないよ",
-   "en": "",
+   "en": "You can only shoot once.",
    "at": "ID309_TELOP_TEXT_TEXT:27"
   },
   {
    "ja": "一発チャンスだよ",
-   "en": "",
+   "en": "One-shot chance.",
    "at": "ID309_TELOP_TEXT_TEXT:28"
   },
   {
    "ja": "ドキドキするなー",
-   "en": "",
+   "en": "I'm so nervous.",
    "at": "ID309_TELOP_TEXT_TEXT:29"
   },
   {
    "ja": "失敗しないかな？",
-   "en": "",
+   "en": "Will they mess up?",
    "at": "ID309_TELOP_TEXT_TEXT:30"
   },
   {
    "ja": "間違えないかな？",
-   "en": "",
+   "en": "Will they get it wrong?",
    "at": "ID309_TELOP_TEXT_TEXT:31"
   },
   {
    "ja": "時間は気にするな! 狙っていこう",
-   "en": "",
+   "en": "Don't worry about time! Take aim!",
    "at": "ID309_TELOP_TEXT_TEXT:32"
   },
   {
    "ja": "自分との戦いだね",
-   "en": "",
+   "en": "A battle with yourself.",
    "at": "ID309_TELOP_TEXT_TEXT:33"
   },
   {
    "ja": "何秒で撃てるかな？",
-   "en": "",
+   "en": "How many seconds to shoot?",
    "at": "ID309_TELOP_TEXT_TEXT:34"
   },
   {
    "ja": "暗くなるみたいだよ",
-   "en": "",
+   "en": "Looks like it'll get dark.",
    "at": "ID309_TELOP_TEXT_TEXT:35"
   },
   {
    "ja": "ポインターで照らそう",
-   "en": "",
+   "en": "Light it up with the pointer.",
    "at": "ID309_TELOP_TEXT_TEXT:36"
   },
   {
    "ja": "暗くても焦らないでね",
-   "en": "",
+   "en": "Don't panic in the dark.",
    "at": "ID309_TELOP_TEXT_TEXT:37"
   },
   {
    "ja": "上手に照らそう",
-   "en": "",
+   "en": "Light it up well.",
    "at": "ID309_TELOP_TEXT_TEXT:38"
   },
   {
    "ja": "暗闇のステージだ",
-   "en": "",
+   "en": "A stage in darkness.",
    "at": "ID309_TELOP_TEXT_TEXT:39"
   },
   {
    "ja": "暗くなるステージだね",
-   "en": "",
+   "en": "A stage that goes dark.",
    "at": "ID309_TELOP_TEXT_TEXT:40"
   },
   {
    "ja": "リモコンで照らしながらマトを探そう",
-   "en": "",
+   "en": "Light it up with the Wii Remote to find targets.",
    "at": "ID309_TELOP_TEXT_TEXT:41"
   },
   {
    "ja": "マトはどこに隠れているかな？",
-   "en": "",
+   "en": "Where are the targets hiding?",
    "at": "ID309_TELOP_TEXT_TEXT:42"
   },
   {
    "ja": "リモコンで照らして、マトを探しましょう",
-   "en": "",
+   "en": "Light it up with the Wii Remote to find targets.",
    "at": "ID309_TELOP_TEXT_TEXT:43"
   },
   {
    "ja": "手探りで撃つのもいいかも",
-   "en": "",
+   "en": "Shooting blind might work too.",
    "at": "ID309_TELOP_TEXT_TEXT:44"
   },
   {
    "ja": "しっかり照らしてね",
-   "en": "",
+   "en": "Light it up well.",
    "at": "ID309_TELOP_TEXT_TEXT:45"
   },
   {
    "ja": "全体が明るくなる場合もあるよ",
-   "en": "",
+   "en": "Sometimes the whole screen lights up.",
    "at": "ID309_TELOP_TEXT_TEXT:46"
   },
   {
    "ja": "よく見て狙おう",
-   "en": "",
+   "en": "Look closely and aim.",
    "at": "ID309_TELOP_TEXT_TEXT:47"
   },
   {
    "ja": "暗いけど大丈夫？",
-   "en": "",
+   "en": "It's dark, are you OK?",
    "at": "ID309_TELOP_TEXT_TEXT:48"
   },
   {
    "ja": "落ち着いて狙えばOK",
-   "en": "",
+   "en": "Aim calmly and you're fine.",
    "at": "ID309_TELOP_TEXT_TEXT:49"
   },
   {
    "ja": "動きに気をつけろよ",
-   "en": "",
+   "en": "Watch the movement.",
    "at": "ID309_TELOP_TEXT_TEXT:50"
   },
   {
    "ja": "狙う場所が暗くなるぞ",
-   "en": "",
+   "en": "Where you aim goes dark.",
    "at": "ID309_TELOP_TEXT_TEXT:51"
   },
   {
    "ja": "狙う場所が暗くなりますよ",
-   "en": "",
+   "en": "Where you aim goes dark.",
    "at": "ID309_TELOP_TEXT_TEXT:52"
   },
   {
    "ja": "動きを見極めるのも、大事ですよ",
-   "en": "",
+   "en": "Reading the movement is important too.",
    "at": "ID309_TELOP_TEXT_TEXT:53"
   },
   {
    "ja": "マトの動きをよく見よう",
-   "en": "",
+   "en": "Watch the targets' movement.",
    "at": "ID309_TELOP_TEXT_TEXT:54"
   },
   {
    "ja": "狙った先が暗くなるわ",
-   "en": "",
+   "en": "Where you aim goes dark.",
    "at": "ID309_TELOP_TEXT_TEXT:55"
   },
   {
    "ja": "狙った先は、真っ暗",
-   "en": "",
+   "en": "Where you aim is pitch black.",
    "at": "ID309_TELOP_TEXT_TEXT:56"
   },
   {
    "ja": "いや見失うかもよ？",
-   "en": "",
+   "en": "No, you might lose sight of it.",
    "at": "ID309_TELOP_TEXT_TEXT:57"
   },
   {
    "ja": "ｺさんなら見失わないはず",
-   "en": "",
+   "en": "ｺ won't lose sight of it.",
    "at": "ID309_TELOP_TEXT_TEXT:58"
   },
   {
    "ja": "俺はダメかも",
-   "en": "",
+   "en": "I might not make it.",
    "at": "ID309_TELOP_TEXT_TEXT:59"
   },
   {
    "ja": "失敗したって次があるよ",
-   "en": "",
+   "en": "Even if you fail, there's next time.",
    "at": "ID309_TELOP_TEXT_TEXT:60"
   },
   {
    "ja": "勘でいけば大丈夫",
-   "en": "",
+   "en": "Going by instinct is fine.",
    "at": "ID309_TELOP_TEXT_TEXT:61"
   },
   {
    "ja": "案外適当でもいけそうな気もするな",
-   "en": "",
+   "en": "Feels like even random might work.",
    "at": "ID309_TELOP_TEXT_TEXT:62"
   },
   {
@@ -321,572 +321,572 @@
   },
   {
    "ja": "時間が短いのよ!",
-   "en": "",
+   "en": "Time is short!",
    "at": "ID309_TELOP_TEXT_TEXT:64"
   },
   {
    "ja": "急いで選ぶのよ",
-   "en": "",
+   "en": "Choose quickly!",
    "at": "ID309_TELOP_TEXT_TEXT:65"
   },
   {
    "ja": "いつもより時間が短いわ",
-   "en": "",
+   "en": "Less time than usual.",
    "at": "ID309_TELOP_TEXT_TEXT:66"
   },
   {
    "ja": "時間が短いので注意よ",
-   "en": "",
+   "en": "Time is short, be careful.",
    "at": "ID309_TELOP_TEXT_TEXT:67"
   },
   {
    "ja": "時間切れに注意して",
-   "en": "",
+   "en": "Watch out for time running out.",
    "at": "ID309_TELOP_TEXT_TEXT:68"
   },
   {
    "ja": "時間が短いのよ",
-   "en": "",
+   "en": "Time is short.",
    "at": "ID309_TELOP_TEXT_TEXT:69"
   },
   {
    "ja": "時間が短いらしいわ",
-   "en": "",
+   "en": "Apparently time is short.",
    "at": "ID309_TELOP_TEXT_TEXT:70"
   },
   {
    "ja": "今回は短時間勝負よ",
-   "en": "",
+   "en": "This time it's a quick match.",
    "at": "ID309_TELOP_TEXT_TEXT:71"
   },
   {
    "ja": "焦らず、でもすばやく",
-   "en": "",
+   "en": "Don't panic, but be quick.",
    "at": "ID309_TELOP_TEXT_TEXT:72"
   },
   {
    "ja": "焦っても良いことがないよ",
-   "en": "",
+   "en": "Panicking does no good.",
    "at": "ID309_TELOP_TEXT_TEXT:73"
   },
   {
    "ja": "勘が働けばいいね",
-   "en": "",
+   "en": "Hope your instincts kick in.",
    "at": "ID309_TELOP_TEXT_TEXT:74"
   },
   {
    "ja": "勘だけじゃ怖いよね",
-   "en": "",
+   "en": "Instinct alone is scary.",
    "at": "ID309_TELOP_TEXT_TEXT:75"
   },
   {
    "ja": "これぞ早撃ちだね",
-   "en": "",
+   "en": "This is real quick-draw.",
    "at": "ID309_TELOP_TEXT_TEXT:76"
   },
   {
    "ja": "速さに慣れたらいいよ",
-   "en": "",
+   "en": "Get used to the speed.",
    "at": "ID309_TELOP_TEXT_TEXT:77"
   },
   {
    "ja": "迷わず撃て",
-   "en": "",
+   "en": "Shoot without hesitation.",
    "at": "ID309_TELOP_TEXT_TEXT:78"
   },
   {
    "ja": "マトが多いみたいですね",
-   "en": "",
+   "en": "Looks like lots of targets.",
    "at": "ID309_TELOP_TEXT_TEXT:79"
   },
   {
    "ja": "マトが多くでるみたいだぞ",
-   "en": "",
+   "en": "Lots of targets will appear.",
    "at": "ID309_TELOP_TEXT_TEXT:80"
   },
   {
    "ja": "しっかり見て選ぼう",
-   "en": "",
+   "en": "Look carefully and choose.",
    "at": "ID309_TELOP_TEXT_TEXT:81"
   },
   {
    "ja": "マトが多くても撃てるのは1つ",
-   "en": "",
+   "en": "Lots of targets, but you can shoot only one.",
    "at": "ID309_TELOP_TEXT_TEXT:82"
   },
   {
    "ja": "マトがたくさん出るらしい",
-   "en": "",
+   "en": "Apparently lots of targets appear.",
    "at": "ID309_TELOP_TEXT_TEXT:83"
   },
   {
    "ja": "マトが多いけど、よく見て",
-   "en": "",
+   "en": "Lots of targets, but look carefully.",
    "at": "ID309_TELOP_TEXT_TEXT:84"
   },
   {
    "ja": "たくさんのマトが出るようです",
-   "en": "",
+   "en": "Lots of targets seem to be appearing.",
    "at": "ID309_TELOP_TEXT_TEXT:85"
   },
   {
    "ja": "長期戦の予感",
-   "en": "",
+   "en": "I sense a long battle.",
    "at": "ID309_TELOP_TEXT_TEXT:86"
   },
   {
    "ja": "多いと間違えて撃っちゃいそう",
-   "en": "",
+   "en": "With so many, I might shoot the wrong one.",
    "at": "ID309_TELOP_TEXT_TEXT:87"
   },
   {
    "ja": "狙ったマトを上手くうてるかな？",
-   "en": "",
+   "en": "Can you hit the one you aim for?",
    "at": "ID309_TELOP_TEXT_TEXT:88"
   },
   {
    "ja": "マトが多いと惑わされるね",
-   "en": "",
+   "en": "Lots of targets is confusing.",
    "at": "ID309_TELOP_TEXT_TEXT:89"
   },
   {
    "ja": "ｺさんなら見つけられるよ",
-   "en": "",
+   "en": "ｺ can find it.",
    "at": "ID309_TELOP_TEXT_TEXT:90"
   },
   {
    "ja": "ベストを探せばいいだけだよ",
-   "en": "",
+   "en": "Just look for the best one.",
    "at": "ID309_TELOP_TEXT_TEXT:91"
   },
   {
    "ja": "マトの内容が分かったら撃て!",
-   "en": "",
+   "en": "Shoot once you know what the target says!",
    "at": "ID309_TELOP_TEXT_TEXT:92"
   },
   {
    "ja": "これだと思ったら迷わず撃って!",
-   "en": "",
+   "en": "If you think it's the one, shoot!",
    "at": "ID309_TELOP_TEXT_TEXT:93"
   },
   {
    "ja": "マトが小さいわよ",
-   "en": "",
+   "en": "The targets are small.",
    "at": "ID309_TELOP_TEXT_TEXT:94"
   },
   {
    "ja": "マトは徐々に見えてくるわ",
-   "en": "",
+   "en": "The targets gradually appear.",
    "at": "ID309_TELOP_TEXT_TEXT:95"
   },
   {
    "ja": "徐々にマトが見えてくるわ",
-   "en": "",
+   "en": "The targets gradually appear.",
    "at": "ID309_TELOP_TEXT_TEXT:96"
   },
   {
    "ja": "マトが見づらいから注意よ",
-   "en": "",
+   "en": "The targets are hard to see, careful.",
    "at": "ID309_TELOP_TEXT_TEXT:97"
   },
   {
    "ja": "待つのは、イライラするわね・・・",
-   "en": "",
+   "en": "Waiting is so frustrating...",
    "at": "ID309_TELOP_TEXT_TEXT:98"
   },
   {
    "ja": "待ってたら、見えてくるみたいだぞ",
-   "en": "",
+   "en": "Wait and it seems to appear.",
    "at": "ID309_TELOP_TEXT_TEXT:99"
   },
   {
    "ja": "待つのは辛いですね",
-   "en": "",
+   "en": "Waiting is hard.",
    "at": "ID309_TELOP_TEXT_TEXT:100"
   },
   {
    "ja": "焦っちゃダメだ",
-   "en": "",
+   "en": "Don't rush.",
    "at": "ID309_TELOP_TEXT_TEXT:101"
   },
   {
    "ja": "いいのが来たら撃てばOK",
-   "en": "",
+   "en": "Shoot when a good one comes.",
    "at": "ID309_TELOP_TEXT_TEXT:102"
   },
   {
    "ja": "適当でもよかったりして",
-   "en": "",
+   "en": "Random might even work.",
    "at": "ID309_TELOP_TEXT_TEXT:103"
   },
   {
    "ja": "我慢の時かも",
-   "en": "",
+   "en": "Time to be patient, maybe.",
    "at": "ID309_TELOP_TEXT_TEXT:104"
   },
   {
    "ja": "狙いを定めておくのもいいかもな",
-   "en": "",
+   "en": "Might be good to aim ahead of time.",
    "at": "ID309_TELOP_TEXT_TEXT:105"
   },
   {
    "ja": "イライラしてはいけませんよ",
-   "en": "",
+   "en": "Don't get frustrated.",
    "at": "ID309_TELOP_TEXT_TEXT:106"
   },
   {
    "ja": "カルシウムが足りて無いんじゃないのか？",
-   "en": "",
+   "en": "Aren't you getting enough calcium?",
    "at": "ID309_TELOP_TEXT_TEXT:107"
   },
   {
    "ja": "マトがどんどん小さくなるわよ",
-   "en": "",
+   "en": "The targets keep shrinking.",
    "at": "ID309_TELOP_TEXT_TEXT:108"
   },
   {
    "ja": "マトが小さくても焦らずに",
-   "en": "",
+   "en": "Don't panic even if they're small.",
    "at": "ID309_TELOP_TEXT_TEXT:109"
   },
   {
    "ja": "マトの大きさが変わっていくわ",
-   "en": "",
+   "en": "The targets change size.",
    "at": "ID309_TELOP_TEXT_TEXT:110"
   },
   {
    "ja": "マトが小さくなる前にうってね",
-   "en": "",
+   "en": "Shoot before they shrink.",
    "at": "ID309_TELOP_TEXT_TEXT:111"
   },
   {
    "ja": "マトが小さくなっていくわ",
-   "en": "",
+   "en": "The targets are shrinking.",
    "at": "ID309_TELOP_TEXT_TEXT:112"
   },
   {
    "ja": "だんだんマトが小さくなるわ",
-   "en": "",
+   "en": "The targets gradually shrink.",
    "at": "ID309_TELOP_TEXT_TEXT:113"
   },
   {
    "ja": "小さくなっていくマトをうつのよ",
-   "en": "",
+   "en": "Shoot the shrinking targets.",
    "at": "ID309_TELOP_TEXT_TEXT:114"
   },
   {
    "ja": "マトが小さくなっていくラウンドね",
-   "en": "",
+   "en": "A round where targets shrink.",
    "at": "ID309_TELOP_TEXT_TEXT:115"
   },
   {
    "ja": "小さいのは難しいですね",
-   "en": "",
+   "en": "Small ones are hard.",
    "at": "ID309_TELOP_TEXT_TEXT:116"
   },
   {
    "ja": "うまく狙えるか心配",
-   "en": "",
+   "en": "I'm worried I can't aim well.",
    "at": "ID309_TELOP_TEXT_TEXT:117"
   },
   {
    "ja": "逆に燃えてそうだね",
-   "en": "",
+   "en": "Seems like it's firing you up instead.",
    "at": "ID309_TELOP_TEXT_TEXT:118"
   },
   {
    "ja": "焦らずしっかり狙おう!",
-   "en": "",
+   "en": "Don't rush, aim carefully!",
    "at": "ID309_TELOP_TEXT_TEXT:120"
   },
   {
    "ja": "早くうたないと取られるよ",
-   "en": "",
+   "en": "Shoot fast or they'll get taken.",
    "at": "ID309_TELOP_TEXT_TEXT:121"
   },
   {
    "ja": "先に取っちゃえ",
-   "en": "",
+   "en": "Grab it first.",
    "at": "ID309_TELOP_TEXT_TEXT:122"
   },
   {
    "ja": "早い者勝ち",
-   "en": "",
+   "en": "First come, first served.",
    "at": "ID309_TELOP_TEXT_TEXT:123"
   },
   {
    "ja": "迷ってる暇は無いわ",
-   "en": "",
+   "en": "No time to hesitate.",
    "at": "ID309_TELOP_TEXT_TEXT:124"
   },
   {
    "ja": "マトはどこから出てくるかな？",
-   "en": "",
+   "en": "Where will the targets come from?",
    "at": "ID309_TELOP_TEXT_TEXT:125"
   },
   {
    "ja": "タルを壊さないといけないんだ",
-   "en": "",
+   "en": "You have to break the barrels.",
    "at": "ID309_TELOP_TEXT_TEXT:126"
   },
   {
    "ja": "タルを壊してマトを探すんだ",
-   "en": "",
+   "en": "Break the barrels to find targets.",
    "at": "ID309_TELOP_TEXT_TEXT:127"
   },
   {
    "ja": "全て壊したらマトが見つかるかな",
-   "en": "",
+   "en": "Break them all to find the targets?",
    "at": "ID309_TELOP_TEXT_TEXT:128"
   },
   {
    "ja": "マトがタルの中に隠れているらしい",
-   "en": "",
+   "en": "Targets are hiding in the barrels.",
    "at": "ID309_TELOP_TEXT_TEXT:129"
   },
   {
    "ja": "タルを壊してマトを見つけよう",
-   "en": "",
+   "en": "Break the barrels and find the targets.",
    "at": "ID309_TELOP_TEXT_TEXT:130"
   },
   {
    "ja": "タルが邪魔しているんだ",
-   "en": "",
+   "en": "The barrels are in the way.",
    "at": "ID309_TELOP_TEXT_TEXT:131"
   },
   {
    "ja": "タルも木から落ちる",
-   "en": "",
+   "en": "Even barrels fall from trees.",
    "at": "ID309_TELOP_TEXT_TEXT:132"
   },
   {
    "ja": "運も必要になるな",
-   "en": "",
+   "en": "You'll need luck too.",
    "at": "ID309_TELOP_TEXT_TEXT:133"
   },
   {
    "ja": "壊すテクニックと早撃ちかー",
-   "en": "",
+   "en": "Breaking skills and quick-draw, huh?",
    "at": "ID309_TELOP_TEXT_TEXT:134"
   },
   {
    "ja": "勘が頼りだね",
-   "en": "",
+   "en": "Relying on instinct.",
    "at": "ID309_TELOP_TEXT_TEXT:135"
   },
   {
    "ja": "一発で見つけてみせてよ",
-   "en": "",
+   "en": "Find it in one shot.",
    "at": "ID309_TELOP_TEXT_TEXT:136"
   },
   {
    "ja": "アイテムも隠れているらしい",
-   "en": "",
+   "en": "Items are hidden too, apparently.",
    "at": "ID309_TELOP_TEXT_TEXT:137"
   },
   {
    "ja": "タルは、一発で壊せるらしいね",
-   "en": "",
+   "en": "Barrels break in one shot, apparently.",
    "at": "ID309_TELOP_TEXT_TEXT:138"
   },
   {
    "ja": "連射すればいいのかな",
-   "en": "",
+   "en": "Should I rapid-fire?",
    "at": "ID309_TELOP_TEXT_TEXT:139"
   },
   {
    "ja": "連射で壊そうかな",
-   "en": "",
+   "en": "Maybe I'll break them with rapid fire.",
    "at": "ID309_TELOP_TEXT_TEXT:140"
   },
   {
    "ja": "オヤジギャグかよ",
-   "en": "",
+   "en": "A dad joke? Really?",
    "at": "ID309_TELOP_TEXT_TEXT:141"
   },
   {
    "ja": "面白いこと言うね",
-   "en": "",
+   "en": "That's funny.",
    "at": "ID309_TELOP_TEXT_TEXT:142"
   },
   {
    "ja": "マジかよ",
-   "en": "",
+   "en": "Seriously?",
    "at": "ID309_TELOP_TEXT_TEXT:143"
   },
   {
    "ja": "このタイミングできたか",
-   "en": "",
+   "en": "At this timing?",
    "at": "ID309_TELOP_TEXT_TEXT:144"
   },
   {
    "ja": "これは盛り上がるな",
-   "en": "",
+   "en": "This'll get exciting.",
    "at": "ID309_TELOP_TEXT_TEXT:145"
   },
   {
    "ja": "逆転も考えられるのか",
-   "en": "",
+   "en": "A comeback is possible?",
    "at": "ID309_TELOP_TEXT_TEXT:146"
   },
   {
    "ja": "次は外せないな",
-   "en": "",
+   "en": "Can't miss the next one.",
    "at": "ID309_TELOP_TEXT_TEXT:147"
   },
   {
    "ja": "勝負の分かれ目だね",
-   "en": "",
+   "en": "This decides the match.",
    "at": "ID309_TELOP_TEXT_TEXT:148"
   },
   {
    "ja": "嵐の予感",
-   "en": "",
+   "en": "A storm is brewing.",
    "at": "ID309_TELOP_TEXT_TEXT:149"
   },
   {
    "ja": "逃げ切れよー",
-   "en": "",
+   "en": "Hold on to the lead!",
    "at": "ID309_TELOP_TEXT_TEXT:150"
   },
   {
    "ja": "まってました!",
-   "en": "",
+   "en": "I've been waiting for this!",
    "at": "ID309_TELOP_TEXT_TEXT:151"
   },
   {
    "ja": "えーーー",
-   "en": "",
+   "en": "Whaaat?",
    "at": "ID309_TELOP_TEXT_TEXT:152"
   },
   {
    "ja": "そんなのありー",
-   "en": "",
+   "en": "Is that allowed?",
    "at": "ID309_TELOP_TEXT_TEXT:153"
   },
   {
    "ja": "先が読めないな",
-   "en": "",
+   "en": "Can't predict what's next.",
    "at": "ID309_TELOP_TEXT_TEXT:154"
   },
   {
    "ja": "展開が面白くなってきたね",
-   "en": "",
+   "en": "Things are getting interesting.",
    "at": "ID309_TELOP_TEXT_TEXT:155"
   },
   {
    "ja": "これは燃える場面",
-   "en": "",
+   "en": "A fiery moment.",
    "at": "ID309_TELOP_TEXT_TEXT:156"
   },
   {
    "ja": "一発逆転もあるの？",
-   "en": "",
+   "en": "A one-shot comeback is possible?",
    "at": "ID309_TELOP_TEXT_TEXT:157"
   },
   {
    "ja": "分かれ目なのかな",
-   "en": "",
+   "en": "Is this the turning point?",
    "at": "ID309_TELOP_TEXT_TEXT:158"
   },
   {
    "ja": "3倍だってー!",
-   "en": "",
+   "en": "Triple points!",
    "at": "ID309_TELOP_TEXT_TEXT:159"
   },
   {
    "ja": "ラストだぞー",
-   "en": "",
+   "en": "It's the last one!",
    "at": "ID309_TELOP_TEXT_TEXT:160"
   },
   {
    "ja": "最後の逆転ありえるぞ",
-   "en": "",
+   "en": "A last-minute comeback is possible!",
    "at": "ID309_TELOP_TEXT_TEXT:161"
   },
   {
    "ja": "最後は、キメてくれ",
-   "en": "",
+   "en": "Nail the last one.",
    "at": "ID309_TELOP_TEXT_TEXT:162"
   },
   {
    "ja": "最後こそ攻めてけ",
-   "en": "",
+   "en": "Attack, especially at the end.",
    "at": "ID309_TELOP_TEXT_TEXT:163"
   },
   {
    "ja": "これは大逆転の可能性あるね",
-   "en": "",
+   "en": "A big comeback is possible.",
    "at": "ID309_TELOP_TEXT_TEXT:164"
   },
   {
    "ja": "3倍はすごいな",
-   "en": "",
+   "en": "Triple is amazing.",
    "at": "ID309_TELOP_TEXT_TEXT:165"
   },
   {
    "ja": "何が起こるかわかりません",
-   "en": "",
+   "en": "Anything can happen.",
    "at": "ID309_TELOP_TEXT_TEXT:166"
   },
   {
    "ja": "これはすごい展開あるぞ",
-   "en": "",
+   "en": "Could be an amazing turn of events.",
    "at": "ID309_TELOP_TEXT_TEXT:167"
   },
   {
    "ja": "これは負けられないですね",
-   "en": "",
+   "en": "Can't lose this one.",
    "at": "ID309_TELOP_TEXT_TEXT:168"
   },
   {
    "ja": "これまた大胆なボーナスだ",
-   "en": "",
+   "en": "What a bold bonus.",
    "at": "ID309_TELOP_TEXT_TEXT:169"
   },
   {
    "ja": "何が起きてもおかしくはないな",
-   "en": "",
+   "en": "Anything could happen.",
    "at": "ID309_TELOP_TEXT_TEXT:170"
   },
   {
    "ja": "ラストは、間違えるなよー",
-   "en": "",
+   "en": "Don't mess up the last one!",
    "at": "ID309_TELOP_TEXT_TEXT:171"
   },
   {
    "ja": "ラストこそ狙っていけよー",
-   "en": "",
+   "en": "Aim well for the last one!",
    "at": "ID309_TELOP_TEXT_TEXT:172"
   },
   {
    "ja": "最後は、落ち着いていこう",
-   "en": "",
+   "en": "Stay calm for the last one.",
    "at": "ID309_TELOP_TEXT_TEXT:173"
   },
   {
    "ja": "「ｱ」とは、なかなか鋭いね",
-   "en": "",
+   "en": "\"ｱ\" is pretty sharp.",
    "at": "ID309_TELOP_TEXT_TEXT:176"
   },
   {
    "ja": "「ｱ」という発想はなかったね",
-   "en": "",
+   "en": "Never thought of \"ｱ\".",
    "at": "ID309_TELOP_TEXT_TEXT:177"
   },
   {
    "ja": "「ｱ」はいい発想だね",
-   "en": "",
+   "en": "\"ｱ\" is a good idea.",
    "at": "ID309_TELOP_TEXT_TEXT:178"
   },
   {
    "ja": "実は私も「ｱ」だよ",
-   "en": "",
+   "en": "Actually, I'm \"ｱ\" too.",
    "at": "ID309_TELOP_TEXT_TEXT:179"
   },
   {
    "ja": "「ｱ」は、ありえるね",
-   "en": "",
+   "en": "\"ｱ\" is possible.",
    "at": "ID309_TELOP_TEXT_TEXT:180"
   },
   {
@@ -896,372 +896,372 @@
   },
   {
    "ja": "「ｱ」なんて、ドキドキするね",
-   "en": "",
+   "en": "\"ｱ\" makes my heart race.",
    "at": "ID309_TELOP_TEXT_TEXT:182"
   },
   {
    "ja": "いったいどうなるんだろう",
-   "en": "",
+   "en": "What on earth will happen?",
    "at": "ID309_TELOP_TEXT_TEXT:183"
   },
   {
    "ja": "私の家庭も「ｱ」だよ",
-   "en": "",
+   "en": "My family is \"ｱ\" too.",
    "at": "ID309_TELOP_TEXT_TEXT:184"
   },
   {
    "ja": "いいセンスだと思う",
-   "en": "",
+   "en": "Good sense, I think.",
    "at": "ID309_TELOP_TEXT_TEXT:185"
   },
   {
    "ja": "この組み合わせは最高だね",
-   "en": "",
+   "en": "This combination is the best.",
    "at": "ID309_TELOP_TEXT_TEXT:186"
   },
   {
    "ja": "面白い組み合わせだね",
-   "en": "",
+   "en": "An interesting combination.",
    "at": "ID309_TELOP_TEXT_TEXT:187"
   },
   {
    "ja": "以外と多いかも",
-   "en": "",
+   "en": "Might be more than you'd think.",
    "at": "ID309_TELOP_TEXT_TEXT:188"
   },
   {
    "ja": "面白くてもヒット数があるかな？",
-   "en": "",
+   "en": "Funny, but will it get hits?",
    "at": "ID309_TELOP_TEXT_TEXT:189"
   },
   {
    "ja": "これは鉄板だね",
-   "en": "",
+   "en": "This is a sure thing.",
    "at": "ID309_TELOP_TEXT_TEXT:190"
   },
   {
    "ja": "これはいきそうだね",
-   "en": "",
+   "en": "This looks like it'll work.",
    "at": "ID309_TELOP_TEXT_TEXT:191"
   },
   {
    "ja": "想像もできないな",
-   "en": "",
+   "en": "I can't even imagine.",
    "at": "ID309_TELOP_TEXT_TEXT:192"
   },
   {
    "ja": "すごい家庭だな",
-   "en": "",
+   "en": "What an amazing family.",
    "at": "ID309_TELOP_TEXT_TEXT:193"
   },
   {
    "ja": "どんな家庭だよ",
-   "en": "",
+   "en": "What kind of family is that?",
    "at": "ID309_TELOP_TEXT_TEXT:194"
   },
   {
    "ja": "くそー残念だ",
-   "en": "",
+   "en": "Darn, too bad.",
    "at": "ID309_TELOP_TEXT_TEXT:195"
   },
   {
    "ja": "これは少なかったか",
-   "en": "",
+   "en": "That was a low one.",
    "at": "ID309_TELOP_TEXT_TEXT:196"
   },
   {
    "ja": "微妙だった",
-   "en": "",
+   "en": "That was so-so.",
    "at": "ID309_TELOP_TEXT_TEXT:197"
   },
   {
    "ja": "さすがに厳しいね",
-   "en": "",
+   "en": "That's tough, really.",
    "at": "ID309_TELOP_TEXT_TEXT:198"
   },
   {
    "ja": "相手が悪かったかー",
-   "en": "",
+   "en": "Bad matchup, huh?",
    "at": "ID309_TELOP_TEXT_TEXT:199"
   },
   {
    "ja": "いい組み合わせだと思ったのに",
-   "en": "",
+   "en": "I thought it was a good combination.",
    "at": "ID309_TELOP_TEXT_TEXT:200"
   },
   {
    "ja": "ここまで少ないとは・・・",
-   "en": "",
+   "en": "I didn't think it'd be this low...",
    "at": "ID309_TELOP_TEXT_TEXT:201"
   },
   {
    "ja": "ドンマイ!",
-   "en": "",
+   "en": "Don't sweat it!",
    "at": "ID309_TELOP_TEXT_TEXT:202"
   },
   {
    "ja": "一騎打ちだぞ",
-   "en": "",
+   "en": "A one-on-one showdown!",
    "at": "ID309_TELOP_TEXT_TEXT:203"
   },
   {
    "ja": "どっちが勝つんだ",
-   "en": "",
+   "en": "Who will win?",
    "at": "ID309_TELOP_TEXT_TEXT:204"
   },
   {
    "ja": "これはわからなくなってきたぞ",
-   "en": "",
+   "en": "Now it's anyone's game.",
    "at": "ID309_TELOP_TEXT_TEXT:205"
   },
   {
    "ja": "さて、どっちだ",
-   "en": "",
+   "en": "So, which one?",
    "at": "ID309_TELOP_TEXT_TEXT:206"
   },
   {
    "ja": "頂上決戦だ",
-   "en": "",
+   "en": "A summit showdown!",
    "at": "ID309_TELOP_TEXT_TEXT:207"
   },
   {
    "ja": "どっちが勝つか!",
-   "en": "",
+   "en": "Who will win!",
    "at": "ID309_TELOP_TEXT_TEXT:208"
   },
   {
    "ja": "わからないぞこれは",
-   "en": "",
+   "en": "Can't tell with this one.",
    "at": "ID309_TELOP_TEXT_TEXT:209"
   },
   {
    "ja": "さあ勝負!",
-   "en": "",
+   "en": "Let's go!",
    "at": "ID309_TELOP_TEXT_TEXT:210"
   },
   {
    "ja": "惜しいわ",
-   "en": "",
+   "en": "So close.",
    "at": "ID309_TELOP_TEXT_TEXT:211"
   },
   {
    "ja": "もう少しだったのにー",
-   "en": "",
+   "en": "It was so close!",
    "at": "ID309_TELOP_TEXT_TEXT:212"
   },
   {
    "ja": "あと少しだった",
-   "en": "",
+   "en": "Just a little short.",
    "at": "ID309_TELOP_TEXT_TEXT:213"
   },
   {
    "ja": "これはきわどかったわ",
-   "en": "",
+   "en": "That was a close one.",
    "at": "ID309_TELOP_TEXT_TEXT:214"
   },
   {
    "ja": "もう一歩だったわよ",
-   "en": "",
+   "en": "Just one step away.",
    "at": "ID309_TELOP_TEXT_TEXT:215"
   },
   {
    "ja": "これは難しかったわ",
-   "en": "",
+   "en": "That was a hard one.",
    "at": "ID309_TELOP_TEXT_TEXT:216"
   },
   {
    "ja": "これもいいと思ったのに",
-   "en": "",
+   "en": "I thought this was good too.",
    "at": "ID309_TELOP_TEXT_TEXT:217"
   },
   {
    "ja": "この組み合わせが一番か!",
-   "en": "",
+   "en": "So this combination is the best!",
    "at": "ID309_TELOP_TEXT_TEXT:218"
   },
   {
    "ja": "「ｴ」は欲しかった",
-   "en": "",
+   "en": "I wanted \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:219"
   },
   {
    "ja": "「ｴ」を取りたかった!",
-   "en": "",
+   "en": "I wanted to get \"ｴ\"!",
    "at": "ID309_TELOP_TEXT_TEXT:220"
   },
   {
    "ja": "これしか無かったよね",
-   "en": "",
+   "en": "That was the only choice, right?",
    "at": "ID309_TELOP_TEXT_TEXT:221"
   },
   {
    "ja": "こんな組み合わせがあるんだ",
-   "en": "",
+   "en": "So there's a combination like this.",
    "at": "ID309_TELOP_TEXT_TEXT:222"
   },
   {
    "ja": "この組み合わせとは、予想外だった",
-   "en": "",
+   "en": "Didn't expect this combination.",
    "at": "ID309_TELOP_TEXT_TEXT:223"
   },
   {
    "ja": "「ｴ」か、勉強になったよ",
-   "en": "",
+   "en": "\"ｴ\", huh? I learned something.",
    "at": "ID309_TELOP_TEXT_TEXT:224"
   },
   {
    "ja": "「ｴ」だとは思わなかった・・・",
-   "en": "",
+   "en": "Never thought it'd be \"ｴ\"...",
    "at": "ID309_TELOP_TEXT_TEXT:225"
   },
   {
    "ja": "ヒット数アップだ",
-   "en": "",
+   "en": "Hits up!",
    "at": "ID309_TELOP_TEXT_TEXT:226"
   },
   {
    "ja": "きたー、1.5倍か",
-   "en": "",
+   "en": "Here it is, ×1.5!",
    "at": "ID309_TELOP_TEXT_TEXT:227"
   },
   {
    "ja": "1.5倍だー",
-   "en": "",
+   "en": "×1.5!",
    "at": "ID309_TELOP_TEXT_TEXT:228"
   },
   {
    "ja": "ここでアイテムだ",
-   "en": "",
+   "en": "An item now!",
    "at": "ID309_TELOP_TEXT_TEXT:229"
   },
   {
    "ja": "アイテムでヒット数アップだ",
-   "en": "",
+   "en": "Hits up with an item!",
    "at": "ID309_TELOP_TEXT_TEXT:230"
   },
   {
    "ja": "ヒット数アップアイテムだ",
-   "en": "",
+   "en": "A Hits Up item!",
    "at": "ID309_TELOP_TEXT_TEXT:231"
   },
   {
    "ja": "ナイス! ヒット数アップだ",
-   "en": "",
+   "en": "Nice! Hits up!",
    "at": "ID309_TELOP_TEXT_TEXT:232"
   },
   {
    "ja": "ヒット数アップだぞー",
-   "en": "",
+   "en": "Hits up!",
    "at": "ID309_TELOP_TEXT_TEXT:233"
   },
   {
    "ja": "ヒット数を1.5倍だー",
-   "en": "",
+   "en": "Hits ×1.5!",
    "at": "ID309_TELOP_TEXT_TEXT:234"
   },
   {
    "ja": "あっ爆弾だったか",
-   "en": "",
+   "en": "Oh, it was a bomb.",
    "at": "ID309_TELOP_TEXT_TEXT:235"
   },
   {
    "ja": "爆弾は、ミスになるわ",
-   "en": "",
+   "en": "Bombs count as a miss.",
    "at": "ID309_TELOP_TEXT_TEXT:236"
   },
   {
    "ja": "爆弾をうったらダメだよ",
-   "en": "",
+   "en": "Don't shoot the bomb.",
    "at": "ID309_TELOP_TEXT_TEXT:237"
   },
   {
    "ja": "爆弾をうってしまったね",
-   "en": "",
+   "en": "You shot the bomb.",
    "at": "ID309_TELOP_TEXT_TEXT:238"
   },
   {
    "ja": "あー爆弾かー",
-   "en": "",
+   "en": "Aw, a bomb.",
    "at": "ID309_TELOP_TEXT_TEXT:239"
   },
   {
    "ja": "爆弾をうたないようにしないと",
-   "en": "",
+   "en": "Gotta avoid shooting bombs.",
    "at": "ID309_TELOP_TEXT_TEXT:240"
   },
   {
    "ja": "爆弾をうつとダメだわ",
-   "en": "",
+   "en": "Shooting a bomb is no good.",
    "at": "ID309_TELOP_TEXT_TEXT:241"
   },
   {
    "ja": "ｿさんの早撃ちテクに注目してます",
-   "en": "",
+   "en": "Watching ｿ's quick-draw technique.",
    "at": "ID309_TELOP_TEXT_TEXT:242"
   },
   {
    "ja": "ｿさんファイトファイトー",
-   "en": "",
+   "en": "Fight, fight, ｿ!",
    "at": "ID309_TELOP_TEXT_TEXT:243"
   },
   {
    "ja": "まだまだここからだよね",
-   "en": "",
+   "en": "It's just getting started.",
    "at": "ID309_TELOP_TEXT_TEXT:244"
   },
   {
    "ja": "俺はｿさんが来ると思う",
-   "en": "",
+   "en": "I think ｿ will come through.",
    "at": "ID309_TELOP_TEXT_TEXT:245"
   },
   {
    "ja": "ｿさんに注目してます",
-   "en": "",
+   "en": "Keeping an eye on ｿ.",
    "at": "ID309_TELOP_TEXT_TEXT:246"
   },
   {
    "ja": "次はどんなラウンドかな",
-   "en": "",
+   "en": "What kind of round is next?",
    "at": "ID309_TELOP_TEXT_TEXT:247"
   },
   {
    "ja": "この差はきわどいね",
-   "en": "",
+   "en": "This gap is close.",
    "at": "ID309_TELOP_TEXT_TEXT:248"
   },
   {
    "ja": "ちょっと興奮しちゃったよ",
-   "en": "",
+   "en": "I got a little excited.",
    "at": "ID309_TELOP_TEXT_TEXT:249"
   },
   {
    "ja": "ワクワクするね",
-   "en": "",
+   "en": "How exciting.",
    "at": "ID309_TELOP_TEXT_TEXT:250"
   },
   {
    "ja": "こんな戦いは珍しいな",
-   "en": "",
+   "en": "A rare kind of battle.",
    "at": "ID309_TELOP_TEXT_TEXT:251"
   },
   {
    "ja": "逆転のボーナスとかあるのかな",
-   "en": "",
+   "en": "Is there a comeback bonus?",
    "at": "ID309_TELOP_TEXT_TEXT:252"
   },
   {
    "ja": "ファイトファイト",
-   "en": "",
+   "en": "Fight, fight!",
    "at": "ID309_TELOP_TEXT_TEXT:253"
   },
   {
    "ja": "今の間にトイレに行こう",
-   "en": "",
+   "en": "I'll go to the bathroom now.",
    "at": "ID309_TELOP_TEXT_TEXT:254"
   },
   {
    "ja": "嵐の前の静けさだね",
-   "en": "",
+   "en": "The calm before the storm.",
    "at": "ID309_TELOP_TEXT_TEXT:255"
   },
   {
@@ -1421,7 +1421,7 @@
   },
   {
    "ja": "キャァー",
-   "en": "",
+   "en": "Eeek!",
    "at": "ID309_TELOP_TEXT_TEXT:288"
   },
   {
@@ -1601,7 +1601,7 @@
   },
   {
    "ja": "わー",
-   "en": "",
+   "en": "Waah!",
    "at": "ID309_TELOP_TEXT_TEXT:324"
   },
   {
@@ -1621,512 +1621,512 @@
   },
   {
    "ja": "負けているほど、早くうてるぞ",
-   "en": "",
+   "en": "The further behind you are, the sooner you can shoot.",
    "at": "ID309_TELOP_TEXT_TEXT:328"
   },
   {
    "ja": "勝っているほど、待つ時間が長いぞ",
-   "en": "",
+   "en": "The further ahead you are, the longer you wait.",
    "at": "ID309_TELOP_TEXT_TEXT:329"
   },
   {
    "ja": "負けていると、先にうてるよ",
-   "en": "",
+   "en": "If you're behind, you get to shoot first.",
    "at": "ID309_TELOP_TEXT_TEXT:330"
   },
   {
    "ja": "逆転もありえるよ",
-   "en": "",
+   "en": "A comeback is possible.",
    "at": "ID309_TELOP_TEXT_TEXT:331"
   },
   {
    "ja": "早い者勝ちだよ",
-   "en": "",
+   "en": "First come, first served.",
    "at": "ID309_TELOP_TEXT_TEXT:332"
   },
   {
    "ja": "先に取ってしまおう",
-   "en": "",
+   "en": "Grab it first.",
    "at": "ID309_TELOP_TEXT_TEXT:333"
   },
   {
    "ja": "はじまるわ",
-   "en": "",
+   "en": "Here it comes.",
    "at": "ID309_TELOP_TEXT_TEXT:334"
   },
   {
    "ja": "わくわくするわ",
-   "en": "",
+   "en": "How exciting.",
    "at": "ID309_TELOP_TEXT_TEXT:335"
   },
   {
    "ja": "頑張ってくださいね!",
-   "en": "",
+   "en": "Do your best!",
    "at": "ID309_TELOP_TEXT_TEXT:336"
   },
   {
    "ja": "手に汗握ります",
-   "en": "",
+   "en": "What a nail-biter.",
    "at": "ID309_TELOP_TEXT_TEXT:337"
   },
   {
    "ja": "ドキドキするわ",
-   "en": "",
+   "en": "My heart's racing.",
    "at": "ID309_TELOP_TEXT_TEXT:338"
   },
   {
    "ja": "そろそろかな？",
-   "en": "",
+   "en": "Almost time?",
    "at": "ID309_TELOP_TEXT_TEXT:339"
   },
   {
    "ja": "もう始まるんじゃない？",
-   "en": "",
+   "en": "Isn't it about to start?",
    "at": "ID309_TELOP_TEXT_TEXT:340"
   },
   {
    "ja": "リモコンを構える準備だ",
-   "en": "",
+   "en": "Get ready to aim the Wii Remote.",
    "at": "ID309_TELOP_TEXT_TEXT:341"
   },
   {
    "ja": "ドキドキ、ワクワク",
-   "en": "",
+   "en": "Thrilled and nervous!",
    "at": "ID309_TELOP_TEXT_TEXT:342"
   },
   {
    "ja": "まだかなー",
-   "en": "",
+   "en": "Is it time yet?",
    "at": "ID309_TELOP_TEXT_TEXT:343"
   },
   {
    "ja": "狙うのは得意かい？",
-   "en": "",
+   "en": "Good at aiming?",
    "at": "ID309_TELOP_TEXT_TEXT:344"
   },
   {
    "ja": "キタキタ!",
-   "en": "",
+   "en": "Here it comes!",
    "at": "ID309_TELOP_TEXT_TEXT:345"
   },
   {
    "ja": "ポインターでしっかり狙おう",
-   "en": "",
+   "en": "Aim carefully with the pointer.",
    "at": "ID309_TELOP_TEXT_TEXT:346"
   },
   {
    "ja": "撃てるのは一回だけだよ!",
-   "en": "",
+   "en": "You can only shoot once!",
    "at": "ID309_TELOP_TEXT_TEXT:347"
   },
   {
    "ja": "慎重に狙ってね!",
-   "en": "",
+   "en": "Aim carefully!",
    "at": "ID309_TELOP_TEXT_TEXT:348"
   },
   {
    "ja": "外したら終わるからな",
-   "en": "",
+   "en": "Miss and it's over.",
    "at": "ID309_TELOP_TEXT_TEXT:349"
   },
   {
    "ja": "一度しか撃てないのは、厳しいですね",
-   "en": "",
+   "en": "Only one shot is tough.",
    "at": "ID309_TELOP_TEXT_TEXT:350"
   },
   {
    "ja": "案外当たらないんだよな",
-   "en": "",
+   "en": "It's surprisingly hard to hit.",
    "at": "ID309_TELOP_TEXT_TEXT:351"
   },
   {
    "ja": "取られちゃうこともあるしね",
-   "en": "",
+   "en": "And they might get taken.",
    "at": "ID309_TELOP_TEXT_TEXT:352"
   },
   {
    "ja": "ステージが暗くなるみたい",
-   "en": "",
+   "en": "The stage seems to go dark.",
    "at": "ID309_TELOP_TEXT_TEXT:353"
   },
   {
    "ja": "お題も暗くなるから注意だよ",
-   "en": "",
+   "en": "The Topic goes dark too, careful.",
    "at": "ID309_TELOP_TEXT_TEXT:354"
   },
   {
    "ja": "しっかり画面に向けてね",
-   "en": "",
+   "en": "Point it right at the screen.",
    "at": "ID309_TELOP_TEXT_TEXT:355"
   },
   {
    "ja": "目を離すなよ",
-   "en": "",
+   "en": "Don't look away.",
    "at": "ID309_TELOP_TEXT_TEXT:356"
   },
   {
    "ja": "記憶力もいりますよ",
-   "en": "",
+   "en": "You'll need memory too.",
    "at": "ID309_TELOP_TEXT_TEXT:357"
   },
   {
    "ja": "マトは動く場合もあるらしいよ",
-   "en": "",
+   "en": "Targets may move, apparently.",
    "at": "ID309_TELOP_TEXT_TEXT:358"
   },
   {
    "ja": "狙う先が暗いぞ",
-   "en": "",
+   "en": "Where you aim is dark.",
    "at": "ID309_TELOP_TEXT_TEXT:359"
   },
   {
    "ja": "狙う場所が暗いぞー",
-   "en": "",
+   "en": "Where you aim is dark!",
    "at": "ID309_TELOP_TEXT_TEXT:360"
   },
   {
    "ja": "配置を覚えとけばいいよ",
-   "en": "",
+   "en": "Just memorize the layout.",
    "at": "ID309_TELOP_TEXT_TEXT:361"
   },
   {
    "ja": "マトの動きも計算しよう",
-   "en": "",
+   "en": "Factor in the targets' movement too.",
    "at": "ID309_TELOP_TEXT_TEXT:362"
   },
   {
    "ja": "ｲさんは、大丈夫かな？",
-   "en": "",
+   "en": "Will ｲ be OK?",
    "at": "ID309_TELOP_TEXT_TEXT:363"
   },
   {
    "ja": "今回は時間が短いわ",
-   "en": "",
+   "en": "Time is short this time.",
    "at": "ID309_TELOP_TEXT_TEXT:364"
   },
   {
    "ja": "ｵさんの早撃ちなら、問題ナッシング",
-   "en": "",
+   "en": "With ｵ's quick-draw, no problem.",
    "at": "ID309_TELOP_TEXT_TEXT:365"
   },
   {
    "ja": "時間との戦いか",
-   "en": "",
+   "en": "A race against time.",
    "at": "ID309_TELOP_TEXT_TEXT:366"
   },
   {
    "ja": "時間を止められたらいいのにね",
-   "en": "",
+   "en": "If only we could stop time.",
    "at": "ID309_TELOP_TEXT_TEXT:367"
   },
   {
    "ja": "おっさんくさい言葉だな",
-   "en": "",
+   "en": "That sounds like an old man.",
    "at": "ID309_TELOP_TEXT_TEXT:368"
   },
   {
    "ja": "マトの数に惑わされないで",
-   "en": "",
+   "en": "Don't be fooled by the number of targets.",
    "at": "ID309_TELOP_TEXT_TEXT:369"
   },
   {
    "ja": "マトがたくさん出るぞー",
-   "en": "",
+   "en": "Lots of targets are coming!",
    "at": "ID309_TELOP_TEXT_TEXT:370"
   },
   {
    "ja": "マトがいっぱいでるよ",
-   "en": "",
+   "en": "Lots of targets will appear!",
    "at": "ID309_TELOP_TEXT_TEXT:371"
   },
   {
    "ja": "私の目と頭では、処理の限界が・・・",
-   "en": "",
+   "en": "My eyes and brain are at their limit...",
    "at": "ID309_TELOP_TEXT_TEXT:372"
   },
   {
    "ja": "ｵさんの早撃ちは、通用しないかもな",
-   "en": "",
+   "en": "ｵ's quick-draw might not work here.",
    "at": "ID309_TELOP_TEXT_TEXT:373"
   },
   {
    "ja": "ｲさんに、もってこいかもしれないな",
-   "en": "",
+   "en": "This might be perfect for ｲ.",
    "at": "ID309_TELOP_TEXT_TEXT:374"
   },
   {
    "ja": "マトが多いから、撃ち間違えないように",
-   "en": "",
+   "en": "Lots of targets, so don't shoot the wrong one.",
    "at": "ID309_TELOP_TEXT_TEXT:375"
   },
   {
    "ja": "こんなにマトが多いと迷うな",
-   "en": "",
+   "en": "So many targets, it's confusing.",
    "at": "ID309_TELOP_TEXT_TEXT:376"
   },
   {
    "ja": "ロボットのようなセリフですね",
-   "en": "",
+   "en": "Sounds like something a robot would say.",
    "at": "ID309_TELOP_TEXT_TEXT:377"
   },
   {
    "ja": "マトが小さいからよく見て",
-   "en": "",
+   "en": "The targets are small, look closely.",
    "at": "ID309_TELOP_TEXT_TEXT:378"
   },
   {
    "ja": "小さいマトが出るわ",
-   "en": "",
+   "en": "Small targets will appear.",
    "at": "ID309_TELOP_TEXT_TEXT:379"
   },
   {
    "ja": "徐々にマトが大きくなるわ",
-   "en": "",
+   "en": "The targets gradually grow.",
    "at": "ID309_TELOP_TEXT_TEXT:380"
   },
   {
    "ja": "今回はマトが見づらいわ",
-   "en": "",
+   "en": "The targets are hard to see this time.",
    "at": "ID309_TELOP_TEXT_TEXT:381"
   },
   {
    "ja": "俺は我慢できないな",
-   "en": "",
+   "en": "I can't stand waiting.",
    "at": "ID309_TELOP_TEXT_TEXT:382"
   },
   {
    "ja": "ｲさん、我慢も大事だぞ",
-   "en": "",
+   "en": "ｲ, patience matters too.",
    "at": "ID309_TELOP_TEXT_TEXT:383"
   },
   {
    "ja": "だんだんマトが小さくなるぞ",
-   "en": "",
+   "en": "The targets gradually shrink.",
    "at": "ID309_TELOP_TEXT_TEXT:384"
   },
   {
    "ja": "早さも重要か？",
-   "en": "",
+   "en": "Is speed important too?",
    "at": "ID309_TELOP_TEXT_TEXT:385"
   },
   {
    "ja": "視力も必要？ なわけないか",
-   "en": "",
+   "en": "Need good eyesight too? Nah.",
    "at": "ID309_TELOP_TEXT_TEXT:386"
   },
   {
    "ja": "ｺさんの視力なら、問題ないはずです",
-   "en": "",
+   "en": "ｺ's eyesight should be fine.",
    "at": "ID309_TELOP_TEXT_TEXT:387"
   },
   {
    "ja": "ｲさんには、厳しいかもね",
-   "en": "",
+   "en": "Might be tough for ｲ.",
    "at": "ID309_TELOP_TEXT_TEXT:388"
   },
   {
    "ja": "マトが少ないからね!",
-   "en": "",
+   "en": "Few targets this time!",
    "at": "ID309_TELOP_TEXT_TEXT:389"
   },
   {
    "ja": "マトが少ないので注意だ",
-   "en": "",
+   "en": "Few targets, be careful.",
    "at": "ID309_TELOP_TEXT_TEXT:390"
   },
   {
    "ja": "少ないマトを取り合うんだ",
-   "en": "",
+   "en": "Fight over the few targets.",
    "at": "ID309_TELOP_TEXT_TEXT:391"
   },
   {
    "ja": "マトが少ないみたい",
-   "en": "",
+   "en": "Looks like there are few targets.",
    "at": "ID309_TELOP_TEXT_TEXT:392"
   },
   {
    "ja": "マトが少ないぞ",
-   "en": "",
+   "en": "Few targets!",
    "at": "ID309_TELOP_TEXT_TEXT:393"
   },
   {
    "ja": "マトの数が少ないようです",
-   "en": "",
+   "en": "There seem to be few targets.",
    "at": "ID309_TELOP_TEXT_TEXT:394"
   },
   {
    "ja": "イス取りゲームみたいなの？",
-   "en": "",
+   "en": "Like musical chairs?",
    "at": "ID309_TELOP_TEXT_TEXT:395"
   },
   {
    "ja": "撃てない人が確実にでるのか",
-   "en": "",
+   "en": "Someone definitely won't get to shoot.",
    "at": "ID309_TELOP_TEXT_TEXT:396"
   },
   {
    "ja": "撃てない人はかわいそうだな",
-   "en": "",
+   "en": "I feel bad for whoever can't shoot.",
    "at": "ID309_TELOP_TEXT_TEXT:397"
   },
   {
    "ja": "判断力もためされるのか",
-   "en": "",
+   "en": "Judgment gets tested too.",
    "at": "ID309_TELOP_TEXT_TEXT:398"
   },
   {
    "ja": "これぞ早撃ちだな",
-   "en": "",
+   "en": "This is real quick-draw.",
    "at": "ID309_TELOP_TEXT_TEXT:399"
   },
   {
    "ja": "正確さより、マトを撃て!",
-   "en": "",
+   "en": "Forget accuracy, just shoot!",
    "at": "ID309_TELOP_TEXT_TEXT:400"
   },
   {
    "ja": "なんでも良いから撃て!",
-   "en": "",
+   "en": "Shoot anything!",
    "at": "ID309_TELOP_TEXT_TEXT:401"
   },
   {
    "ja": "見えたら撃てよ!",
-   "en": "",
+   "en": "Shoot when you see it!",
    "at": "ID309_TELOP_TEXT_TEXT:402"
   },
   {
    "ja": "他の事は忘れて撃とう!",
-   "en": "",
+   "en": "Forget everything else and shoot!",
    "at": "ID309_TELOP_TEXT_TEXT:403"
   },
   {
    "ja": "ボタンを押す準備はできてるか？",
-   "en": "",
+   "en": "Ready to press the button?",
    "at": "ID309_TELOP_TEXT_TEXT:404"
   },
   {
    "ja": "マト取りゲームだな",
-   "en": "",
+   "en": "A target-grab game.",
    "at": "ID309_TELOP_TEXT_TEXT:405"
   },
   {
    "ja": "タルを壊してマトを探そう",
-   "en": "",
+   "en": "Break the barrels to find targets.",
    "at": "ID309_TELOP_TEXT_TEXT:406"
   },
   {
    "ja": "タルを壊せばマトが出てくるよ",
-   "en": "",
+   "en": "Break the barrels and targets appear.",
    "at": "ID309_TELOP_TEXT_TEXT:407"
   },
   {
    "ja": "ｲさんも勝てるチャンスがあるね",
-   "en": "",
+   "en": "ｲ has a chance to win too.",
    "at": "ID309_TELOP_TEXT_TEXT:408"
   },
   {
    "ja": "爆弾も隠れてるから、気をつけてな",
-   "en": "",
+   "en": "Bombs are hidden too, careful.",
    "at": "ID309_TELOP_TEXT_TEXT:409"
   },
   {
    "ja": "爆弾を撃つなよ",
-   "en": "",
+   "en": "Don't shoot the bombs.",
    "at": "ID309_TELOP_TEXT_TEXT:410"
   },
   {
    "ja": "順位によってうてる時間が違うのか",
-   "en": "",
+   "en": "Shooting time depends on rank?",
    "at": "ID309_TELOP_TEXT_TEXT:411"
   },
   {
    "ja": "負けている人が、先にうてるのか",
-   "en": "",
+   "en": "Whoever's behind gets to shoot first?",
    "at": "ID309_TELOP_TEXT_TEXT:412"
   },
   {
    "ja": "負けていると早くうてるぞ",
-   "en": "",
+   "en": "Behind means you shoot sooner!",
    "at": "ID309_TELOP_TEXT_TEXT:413"
   },
   {
    "ja": "負けてると早くうてるぞ",
-   "en": "",
+   "en": "Behind means you shoot sooner!",
    "at": "ID309_TELOP_TEXT_TEXT:414"
   },
   {
    "ja": "負けている人からうてるぞ",
-   "en": "",
+   "en": "Whoever's behind shoots first!",
    "at": "ID309_TELOP_TEXT_TEXT:415"
   },
   {
    "ja": "負けていると早くうてるね",
-   "en": "",
+   "en": "Behind means you shoot sooner.",
    "at": "ID309_TELOP_TEXT_TEXT:416"
   },
   {
    "ja": "勝っている人ほど不利になるよ",
-   "en": "",
+   "en": "The further ahead, the bigger the handicap.",
    "at": "ID309_TELOP_TEXT_TEXT:417"
   },
   {
    "ja": "ここは落としたくないな",
-   "en": "",
+   "en": "Don't want to drop this one.",
    "at": "ID309_TELOP_TEXT_TEXT:418"
   },
   {
    "ja": "早く撃ちたいよ!",
-   "en": "",
+   "en": "I want to shoot already!",
    "at": "ID309_TELOP_TEXT_TEXT:419"
   },
   {
    "ja": "マトが減っていっちゃうよ",
-   "en": "",
+   "en": "The targets are running out!",
    "at": "ID309_TELOP_TEXT_TEXT:420"
   },
   {
    "ja": "落ち着いて考えよう",
-   "en": "",
+   "en": "Calm down and think.",
    "at": "ID309_TELOP_TEXT_TEXT:421"
   },
   {
    "ja": "勝っている人には不利よ",
-   "en": "",
+   "en": "It's a handicap for whoever's ahead.",
    "at": "ID309_TELOP_TEXT_TEXT:422"
   },
   {
    "ja": "残り物には福があるんだよ",
-   "en": "",
+   "en": "Good things come to those who wait.",
    "at": "ID309_TELOP_TEXT_TEXT:423"
   },
   {
    "ja": "「ｳ」にはあれかな？",
-   "en": "",
+   "en": "For \"ｳ\", maybe that one?",
    "at": "ID309_TELOP_TEXT_TEXT:424"
   },
   {
    "ja": "「ｳ」ね、「ｳ」",
-   "en": "",
+   "en": "\"ｳ\", \"ｳ\".",
    "at": "ID309_TELOP_TEXT_TEXT:425"
   },
   {
    "ja": "落ち着いていこう",
-   "en": "",
+   "en": "Stay calm.",
    "at": "ID309_TELOP_TEXT_TEXT:426"
   },
   {
    "ja": "んー、「ｳ」か",
-   "en": "",
+   "en": "Hmm, \"ｳ\", huh?",
    "at": "ID309_TELOP_TEXT_TEXT:427"
   },
   {
    "ja": "ファイトだぞ",
-   "en": "",
+   "en": "Fight!",
    "at": "ID309_TELOP_TEXT_TEXT:428"
   },
   {
    "ja": "直感でいけー",
-   "en": "",
+   "en": "Go with your gut!",
    "at": "ID309_TELOP_TEXT_TEXT:429"
   },
   {
@@ -2136,317 +2136,317 @@
   },
   {
    "ja": "「ｳ」といえば？",
-   "en": "",
+   "en": "What goes with \"ｳ\"?",
    "at": "ID309_TELOP_TEXT_TEXT:431"
   },
   {
    "ja": "「ｳ」とくれば・・・",
-   "en": "",
+   "en": "When it comes to \"ｳ\"...",
    "at": "ID309_TELOP_TEXT_TEXT:432"
   },
   {
    "ja": "「ｳ」と組み合わせて",
-   "en": "",
+   "en": "Combine it with \"ｳ\".",
    "at": "ID309_TELOP_TEXT_TEXT:433"
   },
   {
    "ja": "慎重にいくんだ",
-   "en": "",
+   "en": "Carefully now.",
    "at": "ID309_TELOP_TEXT_TEXT:434"
   },
   {
    "ja": "お題は、「ｳ」だぞ",
-   "en": "",
+   "en": "The Topic is \"ｳ\".",
    "at": "ID309_TELOP_TEXT_TEXT:435"
   },
   {
    "ja": "そこよ!",
-   "en": "",
+   "en": "There!",
    "at": "ID309_TELOP_TEXT_TEXT:436"
   },
   {
    "ja": "時間切れに注意よ",
-   "en": "",
+   "en": "Watch out for time running out.",
    "at": "ID309_TELOP_TEXT_TEXT:437"
   },
   {
    "ja": "時間に注意してね",
-   "en": "",
+   "en": "Watch the time.",
    "at": "ID309_TELOP_TEXT_TEXT:438"
   },
   {
    "ja": "あなたならいけるわ",
-   "en": "",
+   "en": "You can do it.",
    "at": "ID309_TELOP_TEXT_TEXT:439"
   },
   {
    "ja": "ここは直感よ!",
-   "en": "",
+   "en": "Go with your gut here!",
    "at": "ID309_TELOP_TEXT_TEXT:440"
   },
   {
    "ja": "しっかり狙ってね",
-   "en": "",
+   "en": "Aim carefully.",
    "at": "ID309_TELOP_TEXT_TEXT:441"
   },
   {
    "ja": "あなたを信じてるわ",
-   "en": "",
+   "en": "I believe in you.",
    "at": "ID309_TELOP_TEXT_TEXT:442"
   },
   {
    "ja": "組み合わせをよく考えてね",
-   "en": "",
+   "en": "Think hard about the combination.",
    "at": "ID309_TELOP_TEXT_TEXT:443"
   },
   {
    "ja": "慌てないでね",
-   "en": "",
+   "en": "Don't panic.",
    "at": "ID309_TELOP_TEXT_TEXT:444"
   },
   {
    "ja": "カタくなるなよ",
-   "en": "",
+   "en": "Don't tense up.",
    "at": "ID309_TELOP_TEXT_TEXT:445"
   },
   {
    "ja": "そうよ、そこ!",
-   "en": "",
+   "en": "Yes, there!",
    "at": "ID309_TELOP_TEXT_TEXT:446"
   },
   {
    "ja": "そろそろ時間だ",
-   "en": "",
+   "en": "Almost time.",
    "at": "ID309_TELOP_TEXT_TEXT:447"
   },
   {
    "ja": "早い者勝ちだぞ",
-   "en": "",
+   "en": "First come, first served!",
    "at": "ID309_TELOP_TEXT_TEXT:448"
   },
   {
    "ja": "時間切れになるよ",
-   "en": "",
+   "en": "Time's running out.",
    "at": "ID309_TELOP_TEXT_TEXT:449"
   },
   {
    "ja": "おーい、大丈夫か？",
-   "en": "",
+   "en": "Hey, you OK?",
    "at": "ID309_TELOP_TEXT_TEXT:450"
   },
   {
    "ja": "もう撃たないと・・・",
-   "en": "",
+   "en": "You have to shoot now...",
    "at": "ID309_TELOP_TEXT_TEXT:451"
   },
   {
    "ja": "早く撃とうぜ",
-   "en": "",
+   "en": "Shoot already!",
    "at": "ID309_TELOP_TEXT_TEXT:452"
   },
   {
    "ja": "もう待てないぞ・・・",
-   "en": "",
+   "en": "I can't wait any longer...",
    "at": "ID309_TELOP_TEXT_TEXT:453"
   },
   {
    "ja": "「ｷ」では「ｴ」に勝てないわ",
-   "en": "",
+   "en": "\"ｷ\" can't beat \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:454"
   },
   {
    "ja": "さすがに「ｷ」は、「ｴ」に勝てないわよ",
-   "en": "",
+   "en": "There's no way \"ｷ\" beats \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:455"
   },
   {
    "ja": "「ｴ」に「ｷ」程度では無謀ね",
-   "en": "",
+   "en": "\"ｷ\" against \"ｴ\" is reckless.",
    "at": "ID309_TELOP_TEXT_TEXT:456"
   },
   {
    "ja": "「ｷ」が「ｴ」より少ないなんて!",
-   "en": "",
+   "en": "\"ｷ\" has fewer than \"ｴ\"!",
    "at": "ID309_TELOP_TEXT_TEXT:457"
   },
   {
    "ja": "一番ヒット数の多いマトをうったね",
-   "en": "",
+   "en": "You shot the target with the most hits.",
    "at": "ID309_TELOP_TEXT_TEXT:458"
   },
   {
    "ja": "ヒット数が1番多いマトだったね",
-   "en": "",
+   "en": "It was the target with the most hits.",
    "at": "ID309_TELOP_TEXT_TEXT:459"
   },
   {
    "ja": "これはいい勝負だったわ",
-   "en": "",
+   "en": "That was a good match.",
    "at": "ID309_TELOP_TEXT_TEXT:460"
   },
   {
    "ja": "ｵさんの実力が出たね",
-   "en": "",
+   "en": "ｵ showed their skill.",
    "at": "ID309_TELOP_TEXT_TEXT:461"
   },
   {
    "ja": "ｵさんには勝ちが似合います",
-   "en": "",
+   "en": "Winning suits ｵ.",
    "at": "ID309_TELOP_TEXT_TEXT:462"
   },
   {
    "ja": "これぞｵさんの実力!",
-   "en": "",
+   "en": "This is ｵ's true skill!",
    "at": "ID309_TELOP_TEXT_TEXT:463"
   },
   {
    "ja": "1位は「ｴ」に決まってるわ",
-   "en": "",
+   "en": "\"ｴ\" was bound to be 1st.",
    "at": "ID309_TELOP_TEXT_TEXT:464"
   },
   {
    "ja": "ｵさんこそ1位が相応しいわ",
-   "en": "",
+   "en": "ｵ deserves 1st place.",
    "at": "ID309_TELOP_TEXT_TEXT:465"
   },
   {
    "ja": "ｵさんは早撃ち名人よ",
-   "en": "",
+   "en": "ｵ is a quick-draw master.",
    "at": "ID309_TELOP_TEXT_TEXT:466"
   },
   {
    "ja": "おー、さすがｵさんね",
-   "en": "",
+   "en": "Ooh, that's ｵ for you.",
    "at": "ID309_TELOP_TEXT_TEXT:467"
   },
   {
    "ja": "これぞｵさんの実力ですね",
-   "en": "",
+   "en": "This is ｵ's true skill.",
    "at": "ID309_TELOP_TEXT_TEXT:468"
   },
   {
    "ja": "ｵさんには誰も敵いません",
-   "en": "",
+   "en": "Nobody can match ｵ.",
    "at": "ID309_TELOP_TEXT_TEXT:469"
   },
   {
    "ja": "この勝負、ｵさんの勝ちだわ",
-   "en": "",
+   "en": "ｵ wins this match.",
    "at": "ID309_TELOP_TEXT_TEXT:470"
   },
   {
    "ja": "私も「ｴ」に興味があるわ",
-   "en": "",
+   "en": "I'm interested in \"ｴ\" too.",
    "at": "ID309_TELOP_TEXT_TEXT:471"
   },
   {
    "ja": "「ｴ」のチョイスがステキね",
-   "en": "",
+   "en": "\"ｴ\" is a lovely choice.",
    "at": "ID309_TELOP_TEXT_TEXT:472"
   },
   {
    "ja": "「ｴ」のフレーズにシビレちゃう",
-   "en": "",
+   "en": "The phrase \"ｴ\" gives me chills.",
    "at": "ID309_TELOP_TEXT_TEXT:473"
   },
   {
    "ja": "「ｴ」が1位に決まってるわ",
-   "en": "",
+   "en": "\"ｴ\" was bound to be 1st.",
    "at": "ID309_TELOP_TEXT_TEXT:474"
   },
   {
    "ja": "「ｷ」では「ｴ」に勝てなかった",
-   "en": "",
+   "en": "\"ｷ\" couldn't beat \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:475"
   },
   {
    "ja": "さすがに「ｷ」は、「ｴ」に勝てません",
-   "en": "",
+   "en": "There's no way \"ｷ\" beats \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:476"
   },
   {
    "ja": "「ｴ」に「ｷ」は無謀よね",
-   "en": "",
+   "en": "\"ｷ\" against \"ｴ\" is reckless.",
    "at": "ID309_TELOP_TEXT_TEXT:477"
   },
   {
    "ja": "「ｷ」が「ｴ」より少ないなんて",
-   "en": "",
+   "en": "\"ｷ\" has fewer than \"ｴ\"...",
    "at": "ID309_TELOP_TEXT_TEXT:478"
   },
   {
    "ja": "「ｷ」だと思ったのに",
-   "en": "",
+   "en": "I thought it was \"ｷ\".",
    "at": "ID309_TELOP_TEXT_TEXT:479"
   },
   {
    "ja": "惜しかったよ、ｶさん",
-   "en": "",
+   "en": "So close, ｶ.",
    "at": "ID309_TELOP_TEXT_TEXT:480"
   },
   {
    "ja": "私は「ｷ」も個性的で好きよ",
-   "en": "",
+   "en": "I like \"ｷ\" too, it's unique.",
    "at": "ID309_TELOP_TEXT_TEXT:481"
   },
   {
    "ja": "「ｴ」が1位だったか",
-   "en": "",
+   "en": "So \"ｴ\" was 1st.",
    "at": "ID309_TELOP_TEXT_TEXT:482"
   },
   {
    "ja": "なるほど「ｴ」もありえるわ",
-   "en": "",
+   "en": "I see, \"ｴ\" makes sense too.",
    "at": "ID309_TELOP_TEXT_TEXT:483"
   },
   {
    "ja": "世間では「ｴ」が求められているのね",
-   "en": "",
+   "en": "So the world wants \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:484"
   },
   {
    "ja": "ｿの本気に期待です",
-   "en": "",
+   "en": "Expecting ｿ to get serious.",
    "at": "ID309_TELOP_TEXT_TEXT:485"
   },
   {
    "ja": "ファイトです、ｿさん",
-   "en": "",
+   "en": "Fight, ｿ!",
    "at": "ID309_TELOP_TEXT_TEXT:486"
   },
   {
    "ja": "「ｳ」の組み合わせは難しかった",
-   "en": "",
+   "en": "Combining with \"ｳ\" was hard.",
    "at": "ID309_TELOP_TEXT_TEXT:487"
   },
   {
    "ja": "やられた、ヒット数アップだ",
-   "en": "",
+   "en": "Got us, a Hits Up.",
    "at": "ID309_TELOP_TEXT_TEXT:488"
   },
   {
    "ja": "くそ、ヒット数アップか",
-   "en": "",
+   "en": "Darn, a Hits Up.",
    "at": "ID309_TELOP_TEXT_TEXT:489"
   },
   {
    "ja": "ここで1.5倍かー",
-   "en": "",
+   "en": "×1.5 now?",
    "at": "ID309_TELOP_TEXT_TEXT:490"
   },
   {
    "ja": "1.5倍されたぞ",
-   "en": "",
+   "en": "They got ×1.5.",
    "at": "ID309_TELOP_TEXT_TEXT:491"
   },
   {
    "ja": "納得の結果だね",
-   "en": "",
+   "en": "A convincing result.",
    "at": "ID309_TELOP_TEXT_TEXT:492"
   },
   {
    "ja": "思ったとおり",
-   "en": "",
+   "en": "Just as I thought.",
    "at": "ID309_TELOP_TEXT_TEXT:493"
   },
   {
@@ -2456,7 +2456,7 @@
   },
   {
    "ja": "すごいぞー",
-   "en": "",
+   "en": "Amazing!",
    "at": "ID309_TELOP_TEXT_TEXT:495"
   },
   {
@@ -2466,177 +2466,177 @@
   },
   {
    "ja": "さすがだね",
-   "en": "",
+   "en": "That's impressive.",
    "at": "ID309_TELOP_TEXT_TEXT:497"
   },
   {
    "ja": "お見事ですぜー",
-   "en": "",
+   "en": "Splendid!",
    "at": "ID309_TELOP_TEXT_TEXT:498"
   },
   {
    "ja": "そう思うね",
-   "en": "",
+   "en": "I think so.",
    "at": "ID309_TELOP_TEXT_TEXT:499"
   },
   {
    "ja": "その調子!",
-   "en": "",
+   "en": "Keep it up!",
    "at": "ID309_TELOP_TEXT_TEXT:500"
   },
   {
    "ja": "「ｴ」は最高の響きだよ",
-   "en": "",
+   "en": "\"ｴ\" has the best ring.",
    "at": "ID309_TELOP_TEXT_TEXT:501"
   },
   {
    "ja": "「ｴ」のフレーズは感動するね",
-   "en": "",
+   "en": "The phrase \"ｴ\" is moving.",
    "at": "ID309_TELOP_TEXT_TEXT:502"
   },
   {
    "ja": "でも「ｷ」もイケてるよ!",
-   "en": "",
+   "en": "But \"ｷ\" is cool too!",
    "at": "ID309_TELOP_TEXT_TEXT:503"
   },
   {
    "ja": "ある意味「ｷ」も興味深いよ",
-   "en": "",
+   "en": "In a way, \"ｷ\" is interesting too.",
    "at": "ID309_TELOP_TEXT_TEXT:504"
   },
   {
    "ja": "「ｴ」の響きは癖になっちゃうね",
-   "en": "",
+   "en": "The ring of \"ｴ\" is addictive.",
    "at": "ID309_TELOP_TEXT_TEXT:505"
   },
   {
    "ja": "「ｴ」のフレーズは掛け軸にしたいね",
-   "en": "",
+   "en": "I'd hang \"ｴ\" on the wall.",
    "at": "ID309_TELOP_TEXT_TEXT:506"
   },
   {
    "ja": "ｵさんが「ｴ」ブームを作るね",
-   "en": "",
+   "en": "ｵ will start an \"ｴ\" boom.",
    "at": "ID309_TELOP_TEXT_TEXT:507"
   },
   {
    "ja": "日頃の「ｴ」への関心の結果だよ",
-   "en": "",
+   "en": "That's from your daily interest in \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:508"
   },
   {
    "ja": "ｵさんは、「ｴ」博士だけのことはあるね",
-   "en": "",
+   "en": "That's ｵ, the \"ｴ\" expert.",
    "at": "ID309_TELOP_TEXT_TEXT:509"
   },
   {
    "ja": "「ｴ」が1位とは意外だった",
-   "en": "",
+   "en": "Surprised \"ｴ\" was 1st.",
    "at": "ID309_TELOP_TEXT_TEXT:510"
   },
   {
    "ja": "「ｴ」と聞くとたしかに1位かも",
-   "en": "",
+   "en": "Hearing \"ｴ\", it might be 1st.",
    "at": "ID309_TELOP_TEXT_TEXT:511"
   },
   {
    "ja": "「ｴ」という発想は無かったなー",
-   "en": "",
+   "en": "Never thought of \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:512"
   },
   {
    "ja": "「ｴ」とは、ある意味引っ掛けか",
-   "en": "",
+   "en": "\"ｴ\" was a trick, in a way.",
    "at": "ID309_TELOP_TEXT_TEXT:513"
   },
   {
    "ja": "「ｷ」もある層にはファンがいるみたい",
-   "en": "",
+   "en": "\"ｷ\" seems to have fans in some circles.",
    "at": "ID309_TELOP_TEXT_TEXT:514"
   },
   {
    "ja": "でも「ｷ」という響きも個性的でいいね",
-   "en": "",
+   "en": "But \"ｷ\" has a unique ring too.",
    "at": "ID309_TELOP_TEXT_TEXT:515"
   },
   {
    "ja": "いつの間に? 「ｴ」が浸透していたなんて!",
-   "en": "",
+   "en": "When did \"ｴ\" catch on like that?!",
    "at": "ID309_TELOP_TEXT_TEXT:516"
   },
   {
    "ja": "まさか「ｴ」だったとは",
-   "en": "",
+   "en": "Never thought it'd be \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:517"
   },
   {
    "ja": "裏を突いて「ｴ」だったか",
-   "en": "",
+   "en": "A sneaky \"ｴ\", huh?",
    "at": "ID309_TELOP_TEXT_TEXT:518"
   },
   {
    "ja": "ｵさんといえば「ｴ」だよ",
-   "en": "",
+   "en": "ｵ means \"ｴ\".",
    "at": "ID309_TELOP_TEXT_TEXT:519"
   },
   {
    "ja": "ハイセンスながら「ｴ」には納得だ",
-   "en": "",
+   "en": "Classy, but \"ｴ\" makes sense.",
    "at": "ID309_TELOP_TEXT_TEXT:520"
   },
   {
    "ja": "「ｴ」はなんだかドキドキしちゃう響きね",
-   "en": "",
+   "en": "\"ｴ\" has a thrilling ring.",
    "at": "ID309_TELOP_TEXT_TEXT:521"
   },
   {
    "ja": "興味深いね",
-   "en": "",
+   "en": "Interesting.",
    "at": "ID309_TELOP_TEXT_TEXT:522"
   },
   {
    "ja": "身にしみるね",
-   "en": "",
+   "en": "That hits home.",
    "at": "ID309_TELOP_TEXT_TEXT:523"
   },
   {
    "ja": "油断したか",
-   "en": "",
+   "en": "Got careless?",
    "at": "ID309_TELOP_TEXT_TEXT:524"
   },
   {
    "ja": "ほう、なかなかのガンマンですな",
-   "en": "",
+   "en": "Well, quite the gunslinger.",
    "at": "ID309_TELOP_TEXT_TEXT:526"
   },
   {
    "ja": "それにしても華麗な動きであった",
-   "en": "",
+   "en": "What graceful moves, though.",
    "at": "ID309_TELOP_TEXT_TEXT:527"
   },
   {
    "ja": "焦って手元が狂うようでは、まだまだですぜ・・・",
-   "en": "",
+   "en": "If haste throws off your aim, you've still got a ways to go...",
    "at": "ID309_TELOP_TEXT_TEXT:528"
   },
   {
    "ja": "わくわく!",
-   "en": "",
+   "en": "How exciting!",
    "at": "ID309_TELOP_TEXT_TEXT:529"
   },
   {
    "ja": "ファイトー",
-   "en": "",
+   "en": "Fight!",
    "at": "ID309_TELOP_TEXT_TEXT:530"
   },
   {
    "ja": "「ｳ」・・・、「ｳ」・・・",
-   "en": "",
+   "en": "\"ｳ\"... \"ｳ\"...",
    "at": "ID309_TELOP_TEXT_TEXT:531"
   },
   {
    "ja": "このポインター、綺麗だなー",
-   "en": "",
+   "en": "This pointer is pretty.",
    "at": "ID309_TELOP_TEXT_TEXT:532"
   },
   {
@@ -2646,32 +2646,32 @@
   },
   {
    "ja": "キャッキャ",
-   "en": "",
+   "en": "Eee-hee!",
    "at": "ID309_TELOP_TEXT_TEXT:534"
   },
   {
    "ja": "うぉぉ",
-   "en": "",
+   "en": "Whoaaa!",
    "at": "ID309_TELOP_TEXT_TEXT:535"
   },
   {
    "ja": "イエーィ",
-   "en": "",
+   "en": "Yeah!",
    "at": "ID309_TELOP_TEXT_TEXT:537"
   },
   {
    "ja": "シャー",
-   "en": "",
+   "en": "Yesss!",
    "at": "ID309_TELOP_TEXT_TEXT:538"
   },
   {
    "ja": "おぉぉぉお",
-   "en": "",
+   "en": "Ooooooh!",
    "at": "ID309_TELOP_TEXT_TEXT:539"
   },
   {
    "ja": "ワーイ♪",
-   "en": "",
+   "en": "Yay♪",
    "at": "ID309_TELOP_TEXT_TEXT:543"
   },
   {

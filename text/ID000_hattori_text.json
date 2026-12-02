@@ -60,12 +60,12 @@
   },
   {
    "ja": "目的地",
-   "en": "Destination",
+   "en": "Goal",
    "at": "000_HATTORI_TEXT:2007"
   },
   {
    "ja": "現在地",
-   "en": "Current Location",
+   "en": "Position",
    "at": "000_HATTORI_TEXT:2008"
   },
   {
@@ -195,7 +195,7 @@
   },
   {
    "ja": "目的地まで",
-   "en": "To Destination",
+   "en": "To Goal",
    "at": "000_HATTORI_TEXT:2034"
   },
   {
@@ -255,7 +255,7 @@
   },
   {
    "ja": "今回の到達ステージ数",
-   "en": "Stages Reached This Time",
+   "en": "Stages Reached",
    "at": "000_HATTORI_TEXT:2046"
   },
   {
@@ -290,7 +290,7 @@
   },
   {
    "ja": "検 索",
-   "en": "Search",
+   "en": "Find",
    "at": "000_HATTORI_TEXT:2053"
   },
   {
@@ -315,7 +315,7 @@
   },
   {
    "ja": "件！",
-   "en": "results!",
+   "en": "hits!",
    "at": "000_HATTORI_TEXT:2058"
   },
   {
@@ -350,7 +350,7 @@
   },
   {
    "ja": "今回クリアしたステージ数",
-   "en": "Stages Cleared This Time",
+   "en": "Stages Cleared",
    "at": "000_HATTORI_TEXT:2065"
   },
   {
@@ -370,17 +370,17 @@
   },
   {
    "ja": "短距離",
-   "en": "Short Trip",
+   "en": "Short",
    "at": "000_HATTORI_TEXT:2069"
   },
   {
    "ja": "中距離",
-   "en": "Medium Trip",
+   "en": "Medium",
    "at": "000_HATTORI_TEXT:2070"
   },
   {
    "ja": "長距離",
-   "en": "Long Trip",
+   "en": "Long",
    "at": "000_HATTORI_TEXT:2071"
   },
   {
@@ -405,7 +405,7 @@
   },
   {
    "ja": "順位ボーナス",
-   "en": "Ranking Bonus",
+   "en": "Rank Bonus",
    "at": "000_HATTORI_TEXT:2077"
   },
   {
@@ -445,7 +445,7 @@
   },
   {
    "ja": "現在の検索レート",
-   "en": "Current Search Rate",
+   "en": "Search Rate",
    "at": "000_HATTORI_TEXT:2085"
   },
   {
@@ -485,7 +485,7 @@
   },
   {
    "ja": "折り返し地点",
-   "en": "Halfway Point",
+   "en": "Halfway",
    "at": "000_HATTORI_TEXT:2096"
   },
   {
@@ -575,7 +575,7 @@
   },
   {
    "ja": "今回の最高到達ステージ数",
-   "en": "Best Stage Reached This Time",
+   "en": "Best Stage This Time",
    "at": "000_HATTORI_TEXT:2115"
   },
   {
@@ -610,17 +610,17 @@
   },
   {
    "ja": "トップ１回休みマス",
-   "en": "Leader Loses a Turn Space",
+   "en": "Leader Skips",
    "at": "000_HATTORI_TEXT:2124"
   },
   {
    "ja": "ちいきよこどりマス",
-   "en": "Region Steal Space",
+   "en": "Region Steal",
    "at": "000_HATTORI_TEXT:2125"
   },
   {
    "ja": "１移動マス",
-   "en": "Move 1 Space",
+   "en": "Move 1",
    "at": "000_HATTORI_TEXT:2126"
   },
   {
@@ -630,7 +630,7 @@
   },
   {
    "ja": "１回休みマス",
-   "en": "Lose a Turn Space",
+   "en": "Skip a Turn",
    "at": "000_HATTORI_TEXT:2128"
   },
   {
@@ -670,7 +670,7 @@
   },
   {
    "ja": "１回休み",
-   "en": "Lose a Turn",
+   "en": "Skip Turn",
    "at": "000_HATTORI_TEXT:2136"
   },
   {
@@ -690,7 +690,7 @@
   },
   {
    "ja": "回",
-   "en": "times",
+   "en": "x",
    "at": "000_HATTORI_TEXT:2140"
   },
   {
@@ -750,12 +750,12 @@
   },
   {
    "ja": "裏ステージ",
-   "en": "Hidden Stages",
+   "en": "Reverse Stages",
    "at": "000_HATTORI_TEXT:2152"
   },
   {
    "ja": "表ステージ",
-   "en": "Main Stages",
+   "en": "Normal Stages",
    "at": "000_HATTORI_TEXT:2153"
   },
   {
@@ -815,7 +815,7 @@
   },
   {
    "ja": "勝ち負けのきまり方",
-   "en": "How the Winner Is Decided",
+   "en": "How to Win",
    "at": "000_HATTORI_TEXT:2172"
   },
   {
@@ -925,7 +925,7 @@
   },
   {
    "ja": "1回休みマス",
-   "en": "Lose a Turn Space",
+   "en": "Skip a Turn",
    "at": "000_HATTORI_TEXT:2204"
   },
   {
@@ -945,17 +945,17 @@
   },
   {
    "ja": "誰かを１回休みマス",
-   "en": "Make Someone Lose a Turn Space",
+   "en": "Someone Skips",
    "at": "000_HATTORI_TEXT:2208"
   },
   {
    "ja": "誰かを１マス移動マス",
-   "en": "Move Someone 1 Space",
+   "en": "Move Someone 1",
    "at": "000_HATTORI_TEXT:2209"
   },
   {
    "ja": "誰かにワープマス",
-   "en": "Warp to Someone Space",
+   "en": "Warp to Someone",
    "at": "000_HATTORI_TEXT:2210"
   },
   {
@@ -1085,12 +1085,12 @@
   },
   {
    "ja": "全体を見る",
-   "en": "See Everything",
+   "en": "View All",
    "at": "000_HATTORI_TEXT:2238"
   },
   {
    "ja": "問題",
-   "en": "Question",
+   "en": "Q.",
    "at": "000_HATTORI_TEXT:2239"
   },
   {
@@ -1545,7 +1545,7 @@
   },
   {
    "ja": "集めたヒット数の順位でボーナス！\nヒット数を集めつつゴールへいそげ！",
-   "en": "Bonus points for your hits ranking!\nCollect hits and race to the goal!",
+   "en": "Position",
    "at": "000_HATTORI_ALERT:2008"
   },
   {

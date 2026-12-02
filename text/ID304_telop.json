@@ -6,32 +6,32 @@
  "strings": [
   {
    "ja": "まってました!",
-   "en": "",
+   "en": "I've been waiting for this!",
    "at": "ID304_TELOP_TEXT_TEXT:1"
   },
   {
    "ja": "きたぁぁー",
-   "en": "",
+   "en": "Here it comes!",
    "at": "ID304_TELOP_TEXT_TEXT:2"
   },
   {
    "ja": "チャンスだね",
-   "en": "",
+   "en": "Here's a chance.",
    "at": "ID304_TELOP_TEXT_TEXT:3"
   },
   {
    "ja": "これはラッキー",
-   "en": "",
+   "en": "How lucky.",
    "at": "ID304_TELOP_TEXT_TEXT:4"
   },
   {
    "ja": "運がめぐってきたね",
-   "en": "",
+   "en": "Luck's coming around.",
    "at": "ID304_TELOP_TEXT_TEXT:5"
   },
   {
    "ja": "チャンス到来だ",
-   "en": "",
+   "en": "A chance has arrived!",
    "at": "ID304_TELOP_TEXT_TEXT:6"
   },
   {
@@ -41,17 +41,17 @@
   },
   {
    "ja": "ここから勝負だ",
-   "en": "",
+   "en": "The match starts here.",
    "at": "ID304_TELOP_TEXT_TEXT:8"
   },
   {
    "ja": "さてどうなる",
-   "en": "",
+   "en": "Now, what'll happen?",
    "at": "ID304_TELOP_TEXT_TEXT:9"
   },
   {
    "ja": "運命のルーレットだね",
-   "en": "",
+   "en": "The roulette of fate.",
    "at": "ID304_TELOP_TEXT_TEXT:10"
   },
   {
@@ -61,62 +61,62 @@
   },
   {
    "ja": "あそこだ!",
-   "en": "",
+   "en": "There!",
    "at": "ID304_TELOP_TEXT_TEXT:12"
   },
   {
    "ja": "この結果で大きく変わるね",
-   "en": "",
+   "en": "This result changes a lot.",
    "at": "ID304_TELOP_TEXT_TEXT:13"
   },
   {
    "ja": "あれに止まれ",
-   "en": "",
+   "en": "Stop on that one!",
    "at": "ID304_TELOP_TEXT_TEXT:14"
   },
   {
    "ja": "来い! 来い!",
-   "en": "",
+   "en": "Come on! Come on!",
    "at": "ID304_TELOP_TEXT_TEXT:15"
   },
   {
    "ja": "そうだそこ",
-   "en": "",
+   "en": "Yes, there.",
    "at": "ID304_TELOP_TEXT_TEXT:16"
   },
   {
    "ja": "もう少しズレてくれー",
-   "en": "",
+   "en": "Shift a little more!",
    "at": "ID304_TELOP_TEXT_TEXT:17"
   },
   {
    "ja": "それだー",
-   "en": "",
+   "en": "That one!",
    "at": "ID304_TELOP_TEXT_TEXT:18"
   },
   {
    "ja": "それはやめてくれー",
-   "en": "",
+   "en": "Not that one!",
    "at": "ID304_TELOP_TEXT_TEXT:19"
   },
   {
    "ja": "そこだけは勘弁してー",
-   "en": "",
+   "en": "Anything but there!",
    "at": "ID304_TELOP_TEXT_TEXT:20"
   },
   {
    "ja": "よし、そこだ!",
-   "en": "",
+   "en": "All right, there!",
    "at": "ID304_TELOP_TEXT_TEXT:21"
   },
   {
    "ja": "それだけはやめて",
-   "en": "",
+   "en": "Anything but that.",
    "at": "ID304_TELOP_TEXT_TEXT:22"
   },
   {
    "ja": "日頃の行いの結果かな",
-   "en": "",
+   "en": "Karma at work, maybe.",
    "at": "ID304_TELOP_TEXT_TEXT:23"
   },
   {
@@ -126,32 +126,32 @@
   },
   {
    "ja": "これはひどい",
-   "en": "",
+   "en": "That's terrible.",
    "at": "ID304_TELOP_TEXT_TEXT:25"
   },
   {
    "ja": "えげつないね",
-   "en": "",
+   "en": "That's harsh.",
    "at": "ID304_TELOP_TEXT_TEXT:26"
   },
   {
    "ja": "ついてないね",
-   "en": "",
+   "en": "Unlucky.",
    "at": "ID304_TELOP_TEXT_TEXT:27"
   },
   {
    "ja": "運が悪かった",
-   "en": "",
+   "en": "Bad luck.",
    "at": "ID304_TELOP_TEXT_TEXT:28"
   },
   {
    "ja": "どんまい",
-   "en": "",
+   "en": "Don't sweat it.",
    "at": "ID304_TELOP_TEXT_TEXT:29"
   },
   {
    "ja": "これは得したね",
-   "en": "",
+   "en": "That's a bonus.",
    "at": "ID304_TELOP_TEXT_TEXT:30"
   },
   {
@@ -161,902 +161,902 @@
   },
   {
    "ja": "どひゃー",
-   "en": "",
+   "en": "Yikes!",
    "at": "ID304_TELOP_TEXT_TEXT:32"
   },
   {
    "ja": "ピンチですね",
-   "en": "",
+   "en": "A pinch.",
    "at": "ID304_TELOP_TEXT_TEXT:33"
   },
   {
    "ja": "いやな予感がするね",
-   "en": "",
+   "en": "I have a bad feeling.",
    "at": "ID304_TELOP_TEXT_TEXT:34"
   },
   {
    "ja": "これは危険です",
-   "en": "",
+   "en": "This is dangerous.",
    "at": "ID304_TELOP_TEXT_TEXT:35"
   },
   {
    "ja": "ゲェーッ",
-   "en": "",
+   "en": "Gaaah!",
    "at": "ID304_TELOP_TEXT_TEXT:36"
   },
   {
    "ja": "これ、まずいんじゃない?",
-   "en": "",
+   "en": "Isn't this bad?",
    "at": "ID304_TELOP_TEXT_TEXT:37"
   },
   {
    "ja": "ここで来るかぁ",
-   "en": "",
+   "en": "Now, of all times?",
    "at": "ID304_TELOP_TEXT_TEXT:38"
   },
   {
    "ja": "これはピンチですよ",
-   "en": "",
+   "en": "This is a pinch.",
    "at": "ID304_TELOP_TEXT_TEXT:39"
   },
   {
    "ja": "これは厳しい展開だ",
-   "en": "",
+   "en": "A tough turn of events.",
    "at": "ID304_TELOP_TEXT_TEXT:40"
   },
   {
    "ja": "やめて、やめてぇ",
-   "en": "",
+   "en": "Stop it, stop it!",
    "at": "ID304_TELOP_TEXT_TEXT:41"
   },
   {
    "ja": "ヤツをねらえ!",
-   "en": "",
+   "en": "Target them!",
    "at": "ID304_TELOP_TEXT_TEXT:42"
   },
   {
    "ja": "やっちゃえ!",
-   "en": "",
+   "en": "Go for it!",
    "at": "ID304_TELOP_TEXT_TEXT:43"
   },
   {
    "ja": "う、うろたえるな",
-   "en": "",
+   "en": "D-don't panic.",
    "at": "ID304_TELOP_TEXT_TEXT:44"
   },
   {
    "ja": "まあ、勝ち過ぎは面白くないしね",
-   "en": "",
+   "en": "Well, winning too much isn't fun anyway.",
    "at": "ID304_TELOP_TEXT_TEXT:45"
   },
   {
    "ja": "来ると思ってた",
-   "en": "",
+   "en": "I knew it was coming.",
    "at": "ID304_TELOP_TEXT_TEXT:46"
   },
   {
    "ja": "面白い展開だね",
-   "en": "",
+   "en": "An interesting turn.",
    "at": "ID304_TELOP_TEXT_TEXT:47"
   },
   {
    "ja": "追いつくチャンスだね",
-   "en": "",
+   "en": "A chance to catch up.",
    "at": "ID304_TELOP_TEXT_TEXT:48"
   },
   {
    "ja": "変化が生まれるね",
-   "en": "",
+   "en": "Things will change.",
    "at": "ID304_TELOP_TEXT_TEXT:49"
   },
   {
    "ja": "風が吹いてきたね",
-   "en": "",
+   "en": "The wind is blowing.",
    "at": "ID304_TELOP_TEXT_TEXT:50"
   },
   {
    "ja": "おや、これはもしかして?",
-   "en": "",
+   "en": "Oh, could this be...?",
    "at": "ID304_TELOP_TEXT_TEXT:51"
   },
   {
    "ja": "あとで影響するかも",
-   "en": "",
+   "en": "This might matter later.",
    "at": "ID304_TELOP_TEXT_TEXT:52"
   },
   {
    "ja": "ターニングポイントかな",
-   "en": "",
+   "en": "A turning point?",
    "at": "ID304_TELOP_TEXT_TEXT:53"
   },
   {
    "ja": "さあ、どうなる?",
-   "en": "",
+   "en": "Now, what'll happen?",
    "at": "ID304_TELOP_TEXT_TEXT:54"
   },
   {
    "ja": "はりきっていこう",
-   "en": "",
+   "en": "Let's go all out.",
    "at": "ID304_TELOP_TEXT_TEXT:55"
   },
   {
    "ja": "がんばっていきましょう",
-   "en": "",
+   "en": "Let's do our best.",
    "at": "ID304_TELOP_TEXT_TEXT:56"
   },
   {
    "ja": "落ち着いていこう",
-   "en": "",
+   "en": "Stay calm.",
    "at": "ID304_TELOP_TEXT_TEXT:57"
   },
   {
    "ja": "自分を信じて!",
-   "en": "",
+   "en": "Believe in yourself!",
    "at": "ID304_TELOP_TEXT_TEXT:58"
   },
   {
    "ja": "「ｱ」パネルを狙うんだ!",
-   "en": "",
+   "en": "Aim for the \"ｱ\" panel!",
    "at": "ID304_TELOP_TEXT_TEXT:59"
   },
   {
    "ja": "「ｱ」パネルが狙い目だね",
-   "en": "",
+   "en": "The \"ｱ\" panel is a good target.",
    "at": "ID304_TELOP_TEXT_TEXT:60"
   },
   {
    "ja": "「ｱ」だ「ｱ」",
-   "en": "",
+   "en": "\"ｱ\"! \"ｱ\"!",
    "at": "ID304_TELOP_TEXT_TEXT:61"
   },
   {
    "ja": "そうそう「ｱ」パネルだ",
-   "en": "",
+   "en": "Yes, the \"ｱ\" panel!",
    "at": "ID304_TELOP_TEXT_TEXT:62"
   },
   {
    "ja": "「ｲ」を置こうよ",
-   "en": "",
+   "en": "Let's place \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:63"
   },
   {
    "ja": "「ｲ」の出番だ",
-   "en": "",
+   "en": "Time for \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:64"
   },
   {
    "ja": "「ｲ」を置くなら今",
-   "en": "",
+   "en": "Now's the time to place \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:65"
   },
   {
    "ja": "「ｱ」パネルがオススメ",
-   "en": "",
+   "en": "I recommend the \"ｱ\" panel.",
    "at": "ID304_TELOP_TEXT_TEXT:66"
   },
   {
    "ja": "「ｱ」パネルは手堅いね",
-   "en": "",
+   "en": "The \"ｱ\" panel is a safe bet.",
    "at": "ID304_TELOP_TEXT_TEXT:67"
   },
   {
    "ja": "「ｱ」がチャンスかな",
-   "en": "",
+   "en": "\"ｱ\" might be a chance.",
    "at": "ID304_TELOP_TEXT_TEXT:68"
   },
   {
    "ja": "教えるついでに・・・食事でも行かない？",
-   "en": "",
+   "en": "While I'm teaching you... want to grab dinner?",
    "at": "ID304_TELOP_TEXT_TEXT:69"
   },
   {
    "ja": "はぁ?",
-   "en": "",
+   "en": "Huh?",
    "at": "ID304_TELOP_TEXT_TEXT:70"
   },
   {
    "ja": "せめて、お茶でも!",
-   "en": "",
+   "en": "At least some tea!",
    "at": "ID304_TELOP_TEXT_TEXT:71"
   },
   {
    "ja": "ひとりで行けば?",
-   "en": "",
+   "en": "Why not go by yourself?",
    "at": "ID304_TELOP_TEXT_TEXT:72"
   },
   {
    "ja": "ごめん",
-   "en": "",
+   "en": "Sorry.",
    "at": "ID304_TELOP_TEXT_TEXT:73"
   },
   {
    "ja": "「ｱ」を狙うべきじゃない?",
-   "en": "",
+   "en": "Shouldn't you aim for \"ｱ\"?",
    "at": "ID304_TELOP_TEXT_TEXT:74"
   },
   {
    "ja": "「ｱ」だってば!",
-   "en": "",
+   "en": "I said \"ｱ\"!",
    "at": "ID304_TELOP_TEXT_TEXT:75"
   },
   {
    "ja": "ここは「ｲ」を置くべきかな",
-   "en": "",
+   "en": "Maybe place \"ｲ\" here.",
    "at": "ID304_TELOP_TEXT_TEXT:76"
   },
   {
    "ja": "「ｱ」パネルはチャンスだよ",
-   "en": "",
+   "en": "The \"ｱ\" panel is a chance.",
    "at": "ID304_TELOP_TEXT_TEXT:77"
   },
   {
    "ja": "今しかないよ「ｲ」を置くのは",
-   "en": "",
+   "en": "Now's the only time to place \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:78"
   },
   {
    "ja": "「ｱ」パネルを取っておきたいね",
-   "en": "",
+   "en": "I want to grab the \"ｱ\" panel.",
    "at": "ID304_TELOP_TEXT_TEXT:79"
   },
   {
    "ja": "「ｲ」で組み合わせるんだ",
-   "en": "",
+   "en": "Combine it with \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:80"
   },
   {
    "ja": "そこ、「ｱ」パネルだよ",
-   "en": "",
+   "en": "There, the \"ｱ\" panel.",
    "at": "ID304_TELOP_TEXT_TEXT:81"
   },
   {
    "ja": "ここで「ｲ」を置きたいところ",
-   "en": "",
+   "en": "I'd like to place \"ｲ\" here.",
    "at": "ID304_TELOP_TEXT_TEXT:82"
   },
   {
    "ja": "「ｱ」パネルを取りにいきたいね",
-   "en": "",
+   "en": "I want to go for the \"ｱ\" panel.",
    "at": "ID304_TELOP_TEXT_TEXT:83"
   },
   {
    "ja": "微妙じゃない?",
-   "en": "",
+   "en": "Isn't it iffy?",
    "at": "ID304_TELOP_TEXT_TEXT:84"
   },
   {
    "ja": "そのとおりだよ",
-   "en": "",
+   "en": "Exactly.",
    "at": "ID304_TELOP_TEXT_TEXT:85"
   },
   {
    "ja": "えー、そうかな",
-   "en": "",
+   "en": "Hmm, you think?",
    "at": "ID304_TELOP_TEXT_TEXT:86"
   },
   {
    "ja": "そう思うな",
-   "en": "",
+   "en": "I think so.",
    "at": "ID304_TELOP_TEXT_TEXT:87"
   },
   {
    "ja": "同感だよ",
-   "en": "",
+   "en": "Agreed.",
    "at": "ID304_TELOP_TEXT_TEXT:88"
   },
   {
    "ja": "ありえるね",
-   "en": "",
+   "en": "Possible.",
    "at": "ID304_TELOP_TEXT_TEXT:89"
   },
   {
    "ja": "可能性は、あると思うね",
-   "en": "",
+   "en": "I think there's a chance.",
    "at": "ID304_TELOP_TEXT_TEXT:90"
   },
   {
    "ja": "なくはないですね",
-   "en": "",
+   "en": "Not impossible.",
    "at": "ID304_TELOP_TEXT_TEXT:91"
   },
   {
    "ja": "いい情報だね",
-   "en": "",
+   "en": "Good info.",
    "at": "ID304_TELOP_TEXT_TEXT:92"
   },
   {
    "ja": "いいヒントだよ",
-   "en": "",
+   "en": "A good hint.",
    "at": "ID304_TELOP_TEXT_TEXT:93"
   },
   {
    "ja": "ナイスヒント",
-   "en": "",
+   "en": "Nice hint.",
    "at": "ID304_TELOP_TEXT_TEXT:94"
   },
   {
    "ja": "その手があったか",
-   "en": "",
+   "en": "Oh, that's a good idea.",
    "at": "ID304_TELOP_TEXT_TEXT:95"
   },
   {
    "ja": "最後だぞー",
-   "en": "",
+   "en": "The last one!",
    "at": "ID304_TELOP_TEXT_TEXT:96"
   },
   {
    "ja": "ここからが勝負やな",
-   "en": "",
+   "en": "This is where it counts.",
    "at": "ID304_TELOP_TEXT_TEXT:97"
   },
   {
    "ja": "逆転ホームランあるね",
-   "en": "",
+   "en": "A comeback home run is possible.",
    "at": "ID304_TELOP_TEXT_TEXT:98"
   },
   {
    "ja": "これは一発逆転の予感やね",
-   "en": "",
+   "en": "I sense a one-shot comeback.",
    "at": "ID304_TELOP_TEXT_TEXT:99"
   },
   {
    "ja": "最後はすてみの作戦だ",
-   "en": "",
+   "en": "Last one, go all in.",
    "at": "ID304_TELOP_TEXT_TEXT:100"
   },
   {
    "ja": "大きい展開がくるね",
-   "en": "",
+   "en": "Something big is coming.",
    "at": "ID304_TELOP_TEXT_TEXT:101"
   },
   {
    "ja": "逆転の芽があるね",
-   "en": "",
+   "en": "There's a chance of a comeback.",
    "at": "ID304_TELOP_TEXT_TEXT:102"
   },
   {
    "ja": "実力を見せてもらおうか!",
-   "en": "",
+   "en": "Let's see your skill!",
    "at": "ID304_TELOP_TEXT_TEXT:103"
   },
   {
    "ja": "まさかここで終わらないよね?",
-   "en": "",
+   "en": "It won't end here, will it?",
    "at": "ID304_TELOP_TEXT_TEXT:104"
   },
   {
    "ja": "諦めたら、おしまいだって!",
-   "en": "",
+   "en": "If you give up, it's over!",
    "at": "ID304_TELOP_TEXT_TEXT:105"
   },
   {
    "ja": "ツッコミすぎて疲れたよ",
-   "en": "",
+   "en": "I'm tired of all these retorts.",
    "at": "ID304_TELOP_TEXT_TEXT:106"
   },
   {
    "ja": "ビンゴ狙っていけー",
-   "en": "",
+   "en": "Go for a bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:107"
   },
   {
    "ja": "あれを取ればビンゴだ!",
-   "en": "",
+   "en": "Take that and it's bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:108"
   },
   {
    "ja": "1列そろえばビンゴだね",
-   "en": "",
+   "en": "Line up a row for bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:109"
   },
   {
    "ja": "1列そろえてボーナスだ",
-   "en": "",
+   "en": "Line up a row for a bonus!",
    "at": "ID304_TELOP_TEXT_TEXT:110"
   },
   {
    "ja": "ここでビンゴを決めよう",
-   "en": "",
+   "en": "Get bingo here.",
    "at": "ID304_TELOP_TEXT_TEXT:111"
   },
   {
    "ja": "1列そろえるとボーナスだ",
-   "en": "",
+   "en": "Line up a row for a bonus!",
    "at": "ID304_TELOP_TEXT_TEXT:112"
   },
   {
    "ja": "1列そろうとビンゴになるぞ",
-   "en": "",
+   "en": "Line up a row for bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:113"
   },
   {
    "ja": "ビンゴボーナスは重要だぞ",
-   "en": "",
+   "en": "The bingo bonus is important.",
    "at": "ID304_TELOP_TEXT_TEXT:114"
   },
   {
    "ja": "ボーナス点数狙えるわよ",
-   "en": "",
+   "en": "You can go for bonus points.",
    "at": "ID304_TELOP_TEXT_TEXT:115"
   },
   {
    "ja": "ボーナスで勝利に近づくわ",
-   "en": "",
+   "en": "The bonus gets you closer to winning.",
    "at": "ID304_TELOP_TEXT_TEXT:116"
   },
   {
    "ja": "あのリーチを崩そう",
-   "en": "",
+   "en": "Let's break up that reach.",
    "at": "ID304_TELOP_TEXT_TEXT:117"
   },
   {
    "ja": "ここはブロックしないとね",
-   "en": "",
+   "en": "Gotta block here.",
    "at": "ID304_TELOP_TEXT_TEXT:118"
   },
   {
    "ja": "やすやすとビンゴさせたらアカン",
-   "en": "",
+   "en": "Don't let them get bingo so easily.",
    "at": "ID304_TELOP_TEXT_TEXT:119"
   },
   {
    "ja": "させるな、いけー",
-   "en": "",
+   "en": "Don't let them! Go!",
    "at": "ID304_TELOP_TEXT_TEXT:120"
   },
   {
    "ja": "ここはビンゴを狙いたいね",
-   "en": "",
+   "en": "I want to go for bingo here.",
    "at": "ID304_TELOP_TEXT_TEXT:121"
   },
   {
    "ja": "言葉の相性を見極めよう",
-   "en": "",
+   "en": "Figure out which words go together.",
    "at": "ID304_TELOP_TEXT_TEXT:122"
   },
   {
    "ja": "今のうちに考えとこう",
-   "en": "",
+   "en": "Let's think it over now.",
    "at": "ID304_TELOP_TEXT_TEXT:123"
   },
   {
    "ja": "ここは戦略的に",
-   "en": "",
+   "en": "Be strategic here.",
    "at": "ID304_TELOP_TEXT_TEXT:124"
   },
   {
    "ja": "感性で選ぶのも手だよね",
-   "en": "",
+   "en": "Choosing by feel is an option too.",
    "at": "ID304_TELOP_TEXT_TEXT:125"
   },
   {
    "ja": "どれが正解かなぁ",
-   "en": "",
+   "en": "Which one is right?",
    "at": "ID304_TELOP_TEXT_TEXT:126"
   },
   {
    "ja": "逆にあっちかな",
-   "en": "",
+   "en": "The other one, maybe?",
    "at": "ID304_TELOP_TEXT_TEXT:127"
   },
   {
    "ja": "迷っている感じだね",
-   "en": "",
+   "en": "Looks like you're torn.",
    "at": "ID304_TELOP_TEXT_TEXT:128"
   },
   {
    "ja": "あの言葉もありえるね",
-   "en": "",
+   "en": "That word is possible too.",
    "at": "ID304_TELOP_TEXT_TEXT:129"
   },
   {
    "ja": "あれと、あっちかなー",
-   "en": "",
+   "en": "That one and that one, maybe?",
    "at": "ID304_TELOP_TEXT_TEXT:130"
   },
   {
    "ja": "ここは冷静にいこう",
-   "en": "",
+   "en": "Stay calm here.",
    "at": "ID304_TELOP_TEXT_TEXT:131"
   },
   {
    "ja": "着実に取っていこう",
-   "en": "",
+   "en": "Take them steadily.",
    "at": "ID304_TELOP_TEXT_TEXT:132"
   },
   {
    "ja": "点数狙いでいこうか",
-   "en": "",
+   "en": "Let's go for points.",
    "at": "ID304_TELOP_TEXT_TEXT:133"
   },
   {
    "ja": "迷うねー",
-   "en": "",
+   "en": "Tough choice.",
    "at": "ID304_TELOP_TEXT_TEXT:134"
   },
   {
    "ja": "考え中かな",
-   "en": "",
+   "en": "Thinking?",
    "at": "ID304_TELOP_TEXT_TEXT:135"
   },
   {
    "ja": "どうした?",
-   "en": "",
+   "en": "What's wrong?",
    "at": "ID304_TELOP_TEXT_TEXT:136"
   },
   {
    "ja": "悩みどころだね",
-   "en": "",
+   "en": "A tough call.",
    "at": "ID304_TELOP_TEXT_TEXT:137"
   },
   {
    "ja": "「ｱ」だと思うんだけどなー",
-   "en": "",
+   "en": "I think it's \"ｱ\"...",
    "at": "ID304_TELOP_TEXT_TEXT:138"
   },
   {
    "ja": "「ｱ」じゃないかな",
-   "en": "",
+   "en": "Isn't it \"ｱ\"?",
    "at": "ID304_TELOP_TEXT_TEXT:139"
   },
   {
    "ja": "思い切って「ｲ」を置こうか",
-   "en": "",
+   "en": "Let's go bold and place \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:140"
   },
   {
    "ja": "「ｲ」を置くなら今だ",
-   "en": "",
+   "en": "Now's the time to place \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:141"
   },
   {
    "ja": "集中集中",
-   "en": "",
+   "en": "Focus, focus.",
    "at": "ID304_TELOP_TEXT_TEXT:142"
   },
   {
    "ja": "あれに賭けてみよう!",
-   "en": "",
+   "en": "Let's bet on that one!",
    "at": "ID304_TELOP_TEXT_TEXT:143"
   },
   {
    "ja": "どちらもありえるね",
-   "en": "",
+   "en": "Either could be right.",
    "at": "ID304_TELOP_TEXT_TEXT:144"
   },
   {
    "ja": "人によるところがあるね",
-   "en": "",
+   "en": "It depends on the person.",
    "at": "ID304_TELOP_TEXT_TEXT:145"
   },
   {
    "ja": "悩んで答えが出るのかい",
-   "en": "",
+   "en": "Will pondering get you an answer?",
    "at": "ID304_TELOP_TEXT_TEXT:146"
   },
   {
    "ja": "「ｱ」でいいんじゃない?",
-   "en": "",
+   "en": "Isn't \"ｱ\" fine?",
    "at": "ID304_TELOP_TEXT_TEXT:147"
   },
   {
    "ja": "「ｱ」、「ｱ」だぞ",
-   "en": "",
+   "en": "\"ｱ\"! It's \"ｱ\"!",
    "at": "ID304_TELOP_TEXT_TEXT:148"
   },
   {
    "ja": "ここで「ｲ」を置きたいね",
-   "en": "",
+   "en": "I want to place \"ｲ\" here.",
    "at": "ID304_TELOP_TEXT_TEXT:149"
   },
   {
    "ja": "長考してるね",
-   "en": "",
+   "en": "Thinking long and hard.",
    "at": "ID304_TELOP_TEXT_TEXT:150"
   },
   {
    "ja": "慌てずにいこうか",
-   "en": "",
+   "en": "Let's not rush.",
    "at": "ID304_TELOP_TEXT_TEXT:151"
   },
   {
    "ja": "組み合わせを冷静に見ていこう",
-   "en": "",
+   "en": "Look at the combinations calmly.",
    "at": "ID304_TELOP_TEXT_TEXT:152"
   },
   {
    "ja": "落ち着いてやればいけるよ!",
-   "en": "",
+   "en": "Stay calm and you'll do it!",
    "at": "ID304_TELOP_TEXT_TEXT:153"
   },
   {
    "ja": "言葉の繋がりが、あるはずだ",
-   "en": "",
+   "en": "There must be a link between the words.",
    "at": "ID304_TELOP_TEXT_TEXT:154"
   },
   {
    "ja": "まだ諦めんな",
-   "en": "",
+   "en": "Don't give up yet.",
    "at": "ID304_TELOP_TEXT_TEXT:155"
   },
   {
    "ja": "手が止まったかな",
-   "en": "",
+   "en": "Hands stopped?",
    "at": "ID304_TELOP_TEXT_TEXT:156"
   },
   {
    "ja": "よく考えれば大丈夫",
-   "en": "",
+   "en": "Think it through and you're fine.",
    "at": "ID304_TELOP_TEXT_TEXT:157"
   },
   {
    "ja": "急いで選ぼう",
-   "en": "",
+   "en": "Choose quickly!",
    "at": "ID304_TELOP_TEXT_TEXT:158"
   },
   {
    "ja": "はやく選ぼう",
-   "en": "",
+   "en": "Let's choose quickly.",
    "at": "ID304_TELOP_TEXT_TEXT:159"
   },
   {
    "ja": "早く選ぶんだ",
-   "en": "",
+   "en": "Choose quickly!",
    "at": "ID304_TELOP_TEXT_TEXT:160"
   },
   {
    "ja": "時間だぞー",
-   "en": "",
+   "en": "Time's up!",
    "at": "ID304_TELOP_TEXT_TEXT:161"
   },
   {
    "ja": "急げ急げ",
-   "en": "",
+   "en": "Hurry, hurry!",
    "at": "ID304_TELOP_TEXT_TEXT:162"
   },
   {
    "ja": "直感がカギだよ",
-   "en": "",
+   "en": "Instinct is key.",
    "at": "ID304_TELOP_TEXT_TEXT:163"
   },
   {
    "ja": "あぶないあぶない",
-   "en": "",
+   "en": "Close one, close one.",
    "at": "ID304_TELOP_TEXT_TEXT:164"
   },
   {
    "ja": "時間切れ目前!",
-   "en": "",
+   "en": "Time's almost up!",
    "at": "ID304_TELOP_TEXT_TEXT:165"
   },
   {
    "ja": "ヤバイよヤバイよ",
-   "en": "",
+   "en": "Uh-oh, uh-oh!",
    "at": "ID304_TELOP_TEXT_TEXT:166"
   },
   {
    "ja": "早く選んで",
-   "en": "",
+   "en": "Choose quickly.",
    "at": "ID304_TELOP_TEXT_TEXT:167"
   },
   {
    "ja": "時間切れになるよ",
-   "en": "",
+   "en": "Time's running out.",
    "at": "ID304_TELOP_TEXT_TEXT:168"
   },
   {
    "ja": "時間切れだってば",
-   "en": "",
+   "en": "I said time's up.",
    "at": "ID304_TELOP_TEXT_TEXT:169"
   },
   {
    "ja": "マズイぞー",
-   "en": "",
+   "en": "This is bad!",
    "at": "ID304_TELOP_TEXT_TEXT:170"
   },
   {
    "ja": "急ぎなさいよ",
-   "en": "",
+   "en": "Hurry up!",
    "at": "ID304_TELOP_TEXT_TEXT:171"
   },
   {
    "ja": "慌てないで",
-   "en": "",
+   "en": "Don't panic.",
    "at": "ID304_TELOP_TEXT_TEXT:172"
   },
   {
    "ja": "タイムオーバーだよ",
-   "en": "",
+   "en": "Time over.",
    "at": "ID304_TELOP_TEXT_TEXT:173"
   },
   {
    "ja": "ざーんねん無念",
-   "en": "",
+   "en": "Too bad, so sad.",
    "at": "ID304_TELOP_TEXT_TEXT:174"
   },
   {
    "ja": "次があるよ。ドンマイ",
-   "en": "",
+   "en": "There's next time. Don't sweat it.",
    "at": "ID304_TELOP_TEXT_TEXT:175"
   },
   {
    "ja": "はやくしないから",
-   "en": "",
+   "en": "Because you didn't hurry.",
    "at": "ID304_TELOP_TEXT_TEXT:176"
   },
   {
    "ja": "あーらら",
-   "en": "",
+   "en": "Oh dear.",
    "at": "ID304_TELOP_TEXT_TEXT:177"
   },
   {
    "ja": "考えすぎだよ",
-   "en": "",
+   "en": "You're overthinking it.",
    "at": "ID304_TELOP_TEXT_TEXT:178"
   },
   {
    "ja": "もっと直感で選ぼう!",
-   "en": "",
+   "en": "Choose more by instinct!",
    "at": "ID304_TELOP_TEXT_TEXT:179"
   },
   {
    "ja": "なやむより行動!",
-   "en": "",
+   "en": "Act, don't agonize!",
    "at": "ID304_TELOP_TEXT_TEXT:180"
   },
   {
    "ja": "しかたないね",
-   "en": "",
+   "en": "Can't be helped.",
    "at": "ID304_TELOP_TEXT_TEXT:181"
   },
   {
    "ja": "なにやってんの、もう!",
-   "en": "",
+   "en": "What are you doing, jeez!",
    "at": "ID304_TELOP_TEXT_TEXT:182"
   },
   {
    "ja": "ここで「ｳ」か",
-   "en": "",
+   "en": "\"ｳ\" here, huh?",
    "at": "ID304_TELOP_TEXT_TEXT:183"
   },
   {
    "ja": "ここで「ｳ」とは・・・",
-   "en": "",
+   "en": "\"ｳ\" here, of all things...",
    "at": "ID304_TELOP_TEXT_TEXT:184"
   },
   {
    "ja": "「ｳ」は、いけるでしょ",
-   "en": "",
+   "en": "\"ｳ\" should work.",
    "at": "ID304_TELOP_TEXT_TEXT:185"
   },
   {
    "ja": "ｺさんの趣味が出てますね",
-   "en": "",
+   "en": "ｺ's taste is showing.",
    "at": "ID304_TELOP_TEXT_TEXT:186"
   },
   {
    "ja": "「ｳ」が、気になる?",
-   "en": "",
+   "en": "Curious about \"ｳ\"?",
    "at": "ID304_TELOP_TEXT_TEXT:187"
   },
   {
    "ja": "「ｳ」とは、意味深だ・・・",
-   "en": "",
+   "en": "\"ｳ\"... how meaningful...",
    "at": "ID304_TELOP_TEXT_TEXT:188"
   },
   {
    "ja": "「ｳ」でくるとは",
-   "en": "",
+   "en": "Going with \"ｳ\", huh?",
    "at": "ID304_TELOP_TEXT_TEXT:189"
   },
   {
    "ja": "「ｳ」ってありなの?",
-   "en": "",
+   "en": "Is \"ｳ\" allowed?",
    "at": "ID304_TELOP_TEXT_TEXT:190"
   },
   {
    "ja": "「ｳ」は、どうかな?",
-   "en": "",
+   "en": "How about \"ｳ\"?",
    "at": "ID304_TELOP_TEXT_TEXT:191"
   },
   {
    "ja": "「ｳ」は、ありえるね",
-   "en": "",
+   "en": "\"ｳ\" is possible.",
    "at": "ID304_TELOP_TEXT_TEXT:192"
   },
   {
    "ja": "ｺさんらしい選択ですね",
-   "en": "",
+   "en": "A very ｺ choice.",
    "at": "ID304_TELOP_TEXT_TEXT:193"
   },
   {
    "ja": "いい場所を狙いに行きました",
-   "en": "",
+   "en": "Went for a good spot.",
    "at": "ID304_TELOP_TEXT_TEXT:194"
   },
   {
    "ja": "ｺさんは、鋭いね",
-   "en": "",
+   "en": "ｺ is sharp.",
    "at": "ID304_TELOP_TEXT_TEXT:195"
   },
   {
    "ja": "ｺさんは、いい視点を持っているよ",
-   "en": "",
+   "en": "ｺ has a good perspective.",
    "at": "ID304_TELOP_TEXT_TEXT:196"
   },
   {
    "ja": "あえて「ｳ」かな",
-   "en": "",
+   "en": "Deliberately \"ｳ\", maybe?",
    "at": "ID304_TELOP_TEXT_TEXT:197"
   },
   {
    "ja": "気になる組み合わせですね",
-   "en": "",
+   "en": "An intriguing combination.",
    "at": "ID304_TELOP_TEXT_TEXT:198"
   },
   {
    "ja": "ｺさんならではの組み合わせだね",
-   "en": "",
+   "en": "A combination only ｺ would make.",
    "at": "ID304_TELOP_TEXT_TEXT:199"
   },
   {
    "ja": "「ｳ」は、深いよ",
-   "en": "",
+   "en": "\"ｳ\" is deep.",
    "at": "ID304_TELOP_TEXT_TEXT:200"
   },
   {
    "ja": "物好きな選択ですね",
-   "en": "",
+   "en": "A quirky choice.",
    "at": "ID304_TELOP_TEXT_TEXT:201"
   },
   {
    "ja": "「ｳ」とは新鮮です",
-   "en": "",
+   "en": "\"ｳ\" is refreshing.",
    "at": "ID304_TELOP_TEXT_TEXT:202"
   },
   {
    "ja": "「ｳ」なんてありなの?",
-   "en": "",
+   "en": "\"ｳ\" is allowed?",
    "at": "ID304_TELOP_TEXT_TEXT:203"
   },
   {
    "ja": "なるほど、「ｳ」ね",
-   "en": "",
+   "en": "I see, \"ｳ\".",
    "at": "ID304_TELOP_TEXT_TEXT:204"
   },
   {
    "ja": "「ｳ」ねぇ",
-   "en": "",
+   "en": "\"ｳ\", huh?",
    "at": "ID304_TELOP_TEXT_TEXT:205"
   },
   {
    "ja": "同感ですね",
-   "en": "",
+   "en": "Agreed.",
    "at": "ID304_TELOP_TEXT_TEXT:206"
   },
   {
    "ja": "同感だね",
-   "en": "",
+   "en": "Agreed.",
    "at": "ID304_TELOP_TEXT_TEXT:207"
   },
   {
    "ja": "狙いにきたね",
-   "en": "",
+   "en": "Going for it.",
    "at": "ID304_TELOP_TEXT_TEXT:208"
   },
   {
    "ja": "俺もそう思うね",
-   "en": "",
+   "en": "I think so too.",
    "at": "ID304_TELOP_TEXT_TEXT:209"
   },
   {
    "ja": "俺もそう思うよ",
-   "en": "",
+   "en": "I think so too.",
    "at": "ID304_TELOP_TEXT_TEXT:210"
   },
   {
    "ja": "んー微妙かな",
-   "en": "",
+   "en": "Hmm, iffy.",
    "at": "ID304_TELOP_TEXT_TEXT:211"
   },
   {
@@ -1066,137 +1066,137 @@
   },
   {
    "ja": "うんそうだね",
-   "en": "",
+   "en": "Yeah, right.",
    "at": "ID304_TELOP_TEXT_TEXT:213"
   },
   {
    "ja": "うーん、そうかな?",
-   "en": "",
+   "en": "Hmm, you think?",
    "at": "ID304_TELOP_TEXT_TEXT:214"
   },
   {
    "ja": "いや、そうかも",
-   "en": "",
+   "en": "No, maybe so.",
    "at": "ID304_TELOP_TEXT_TEXT:215"
   },
   {
    "ja": "うん、そうだよ",
-   "en": "",
+   "en": "Yeah, that's right.",
    "at": "ID304_TELOP_TEXT_TEXT:216"
   },
   {
    "ja": "えー、本当?",
-   "en": "",
+   "en": "What, really?",
    "at": "ID304_TELOP_TEXT_TEXT:217"
   },
   {
    "ja": "本音はどうでしょう?",
-   "en": "",
+   "en": "What do you really think?",
    "at": "ID304_TELOP_TEXT_TEXT:218"
   },
   {
    "ja": "マジで?",
-   "en": "",
+   "en": "Seriously?",
    "at": "ID304_TELOP_TEXT_TEXT:219"
   },
   {
    "ja": "かもしれないね",
-   "en": "",
+   "en": "Maybe.",
    "at": "ID304_TELOP_TEXT_TEXT:220"
   },
   {
    "ja": "そういう考えもあるね",
-   "en": "",
+   "en": "That's one way to think.",
    "at": "ID304_TELOP_TEXT_TEXT:221"
   },
   {
    "ja": "これはすごいの来るね",
-   "en": "",
+   "en": "Something amazing is coming.",
    "at": "ID304_TELOP_TEXT_TEXT:222"
   },
   {
    "ja": "いい組み合わせだね",
-   "en": "",
+   "en": "A good combination.",
    "at": "ID304_TELOP_TEXT_TEXT:223"
   },
   {
    "ja": "いいセンスだよ",
-   "en": "",
+   "en": "Good sense.",
    "at": "ID304_TELOP_TEXT_TEXT:224"
   },
   {
    "ja": "ある意味才能を感じるね",
-   "en": "",
+   "en": "I sense talent, in a way.",
    "at": "ID304_TELOP_TEXT_TEXT:225"
   },
   {
    "ja": "ある意味面白いよ",
-   "en": "",
+   "en": "Funny, in a way.",
    "at": "ID304_TELOP_TEXT_TEXT:226"
   },
   {
    "ja": "いい意味ですごいね",
-   "en": "",
+   "en": "Amazing, in a good way.",
    "at": "ID304_TELOP_TEXT_TEXT:227"
   },
   {
    "ja": "いい意味で驚いたよ",
-   "en": "",
+   "en": "Surprised, in a good way.",
    "at": "ID304_TELOP_TEXT_TEXT:228"
   },
   {
    "ja": "いい意味でビックリだね",
-   "en": "",
+   "en": "Shocked, in a good way.",
    "at": "ID304_TELOP_TEXT_TEXT:229"
   },
   {
    "ja": "さあどうだ!",
-   "en": "",
+   "en": "Now, how's this!",
    "at": "ID304_TELOP_TEXT_TEXT:230"
   },
   {
    "ja": "検索してみましょう",
-   "en": "",
+   "en": "Let's search.",
    "at": "ID304_TELOP_TEXT_TEXT:231"
   },
   {
    "ja": "これは自信あるよ",
-   "en": "",
+   "en": "I'm confident about this one.",
    "at": "ID304_TELOP_TEXT_TEXT:232"
   },
   {
    "ja": "頼む。来てくれ",
-   "en": "",
+   "en": "Please. Come on.",
    "at": "ID304_TELOP_TEXT_TEXT:233"
   },
   {
    "ja": "取れると思うけど",
-   "en": "",
+   "en": "I think we can take it.",
    "at": "ID304_TELOP_TEXT_TEXT:234"
   },
   {
    "ja": "厳しいだろうなぁ",
-   "en": "",
+   "en": "Probably tough.",
    "at": "ID304_TELOP_TEXT_TEXT:235"
   },
   {
    "ja": "結果が気になるな",
-   "en": "",
+   "en": "I'm curious about the result.",
    "at": "ID304_TELOP_TEXT_TEXT:236"
   },
   {
    "ja": "結果は見え見えだけどね",
-   "en": "",
+   "en": "The result's obvious, though.",
    "at": "ID304_TELOP_TEXT_TEXT:237"
   },
   {
    "ja": "どうかなぁ?",
-   "en": "",
+   "en": "I wonder.",
    "at": "ID304_TELOP_TEXT_TEXT:238"
   },
   {
    "ja": "これはいけるんじゃないの?",
-   "en": "",
+   "en": "Won't this work?",
    "at": "ID304_TELOP_TEXT_TEXT:239"
   },
   {
@@ -1206,147 +1206,147 @@
   },
   {
    "ja": "うそでしょー",
-   "en": "",
+   "en": "No way!",
    "at": "ID304_TELOP_TEXT_TEXT:241"
   },
   {
    "ja": "おいおい!",
-   "en": "",
+   "en": "Hey, hey!",
    "at": "ID304_TELOP_TEXT_TEXT:242"
   },
   {
    "ja": "なにっ!",
-   "en": "",
+   "en": "What!",
    "at": "ID304_TELOP_TEXT_TEXT:243"
   },
   {
    "ja": "ちょっと!",
-   "en": "",
+   "en": "Hey now!",
    "at": "ID304_TELOP_TEXT_TEXT:244"
   },
   {
    "ja": "わわっ",
-   "en": "",
+   "en": "Whoa!",
    "at": "ID304_TELOP_TEXT_TEXT:245"
   },
   {
    "ja": "フェイント?",
-   "en": "",
+   "en": "A fake-out?",
    "at": "ID304_TELOP_TEXT_TEXT:246"
   },
   {
    "ja": "まさか",
-   "en": "",
+   "en": "No way.",
    "at": "ID304_TELOP_TEXT_TEXT:247"
   },
   {
    "ja": "ええっ!",
-   "en": "",
+   "en": "What?!",
    "at": "ID304_TELOP_TEXT_TEXT:248"
   },
   {
    "ja": "うわッ",
-   "en": "",
+   "en": "Whoa!",
    "at": "ID304_TELOP_TEXT_TEXT:249"
   },
   {
    "ja": "なんだって?",
-   "en": "",
+   "en": "What did you say?",
    "at": "ID304_TELOP_TEXT_TEXT:250"
   },
   {
    "ja": "フェイクかよ!",
-   "en": "",
+   "en": "A fake?!",
    "at": "ID304_TELOP_TEXT_TEXT:251"
   },
   {
    "ja": "行かないの?",
-   "en": "",
+   "en": "Not going?",
    "at": "ID304_TELOP_TEXT_TEXT:252"
   },
   {
    "ja": "お、驚かないぜ!",
-   "en": "",
+   "en": "I-I'm not surprised!",
    "at": "ID304_TELOP_TEXT_TEXT:253"
   },
   {
    "ja": "まずまずですね",
-   "en": "",
+   "en": "Not bad.",
    "at": "ID304_TELOP_TEXT_TEXT:254"
   },
   {
    "ja": "ぶっちゃけ、無難かな?",
-   "en": "",
+   "en": "Honestly, a safe pick?",
    "at": "ID304_TELOP_TEXT_TEXT:255"
   },
   {
    "ja": "堅い。手堅いね",
-   "en": "",
+   "en": "Solid. Very solid.",
    "at": "ID304_TELOP_TEXT_TEXT:256"
   },
   {
    "ja": "よし! ナイスゲット!",
-   "en": "",
+   "en": "All right! Nice grab!",
    "at": "ID304_TELOP_TEXT_TEXT:257"
   },
   {
    "ja": "そりゃ、取れるわね",
-   "en": "",
+   "en": "Of course you'd get it.",
    "at": "ID304_TELOP_TEXT_TEXT:258"
   },
   {
    "ja": "こんなもんかな",
-   "en": "",
+   "en": "About what I expected.",
    "at": "ID304_TELOP_TEXT_TEXT:259"
   },
   {
    "ja": "狙い通りかい?",
-   "en": "",
+   "en": "Was that the plan?",
    "at": "ID304_TELOP_TEXT_TEXT:260"
   },
   {
    "ja": "冷静な判断です",
-   "en": "",
+   "en": "A calm decision.",
    "at": "ID304_TELOP_TEXT_TEXT:261"
   },
   {
    "ja": "ある意味いい選択です",
-   "en": "",
+   "en": "A good choice, in a way.",
    "at": "ID304_TELOP_TEXT_TEXT:262"
   },
   {
    "ja": "早まったかも",
-   "en": "",
+   "en": "Maybe too hasty.",
    "at": "ID304_TELOP_TEXT_TEXT:263"
   },
   {
    "ja": "もっと伸びてほしかったね",
-   "en": "",
+   "en": "Wish it had grown more.",
    "at": "ID304_TELOP_TEXT_TEXT:264"
   },
   {
    "ja": "このヒット数は、不安だね",
-   "en": "",
+   "en": "These hits are worrying.",
    "at": "ID304_TELOP_TEXT_TEXT:265"
   },
   {
    "ja": "まだ油断できないね",
-   "en": "",
+   "en": "Can't relax yet.",
    "at": "ID304_TELOP_TEXT_TEXT:266"
   },
   {
    "ja": "取れる確率、100パーセント",
-   "en": "",
+   "en": "100 percent chance to take it.",
    "at": "ID304_TELOP_TEXT_TEXT:267"
   },
   {
    "ja": "もう取ってるよ",
-   "en": "",
+   "en": "Already took it.",
    "at": "ID304_TELOP_TEXT_TEXT:268"
   },
   {
    "ja": "当たり前だろ",
-   "en": "",
+   "en": "Obviously.",
    "at": "ID304_TELOP_TEXT_TEXT:269"
   },
   {
@@ -1356,267 +1356,267 @@
   },
   {
    "ja": "奪いましたね",
-   "en": "",
+   "en": "Stole it!",
    "at": "ID304_TELOP_TEXT_TEXT:271"
   },
   {
    "ja": "お見事と言わざるを得ないね",
-   "en": "",
+   "en": "Gotta say, splendid.",
    "at": "ID304_TELOP_TEXT_TEXT:272"
   },
   {
    "ja": "華麗なパネルゲットだったよ",
-   "en": "",
+   "en": "A graceful panel grab.",
    "at": "ID304_TELOP_TEXT_TEXT:273"
   },
   {
    "ja": "グッジョブ",
-   "en": "",
+   "en": "Good job.",
    "at": "ID304_TELOP_TEXT_TEXT:274"
   },
   {
    "ja": "ナイスプレイ!",
-   "en": "",
+   "en": "Nice play!",
    "at": "ID304_TELOP_TEXT_TEXT:275"
   },
   {
    "ja": "順調だね!",
-   "en": "",
+   "en": "Going smoothly!",
    "at": "ID304_TELOP_TEXT_TEXT:276"
   },
   {
    "ja": "ｺさんの実力だね",
-   "en": "",
+   "en": "That's ｺ's skill.",
    "at": "ID304_TELOP_TEXT_TEXT:277"
   },
   {
    "ja": "ファン1号にしてほしい",
-   "en": "",
+   "en": "Make me your number one fan.",
    "at": "ID304_TELOP_TEXT_TEXT:278"
   },
   {
    "ja": "ｺさんのサインがほしいです",
-   "en": "",
+   "en": "I want ｺ's autograph.",
    "at": "ID304_TELOP_TEXT_TEXT:279"
   },
   {
    "ja": "この展開が見たかった",
-   "en": "",
+   "en": "This is what I wanted to see.",
    "at": "ID304_TELOP_TEXT_TEXT:281"
   },
   {
    "ja": "しっかり決めてくれますね",
-   "en": "",
+   "en": "You really nail it.",
    "at": "ID304_TELOP_TEXT_TEXT:282"
   },
   {
    "ja": "ｺさんのセンスの勝利",
-   "en": "",
+   "en": "A win for ｺ's good sense.",
    "at": "ID304_TELOP_TEXT_TEXT:283"
   },
   {
    "ja": "これは粘り勝ちやね",
-   "en": "",
+   "en": "Won by hanging on.",
    "at": "ID304_TELOP_TEXT_TEXT:284"
   },
   {
    "ja": "作戦勝ちです",
-   "en": "",
+   "en": "A strategic win.",
    "at": "ID304_TELOP_TEXT_TEXT:285"
   },
   {
    "ja": "「ｳ」の底力やね",
-   "en": "",
+   "en": "The hidden power of \"ｳ\".",
    "at": "ID304_TELOP_TEXT_TEXT:286"
   },
   {
    "ja": "「ｳ」のおかげさまやね",
-   "en": "",
+   "en": "All thanks to \"ｳ\".",
    "at": "ID304_TELOP_TEXT_TEXT:287"
   },
   {
    "ja": "「ｳ」のパワーが発揮されたね",
-   "en": "",
+   "en": "\"ｳ\" showed its power.",
    "at": "ID304_TELOP_TEXT_TEXT:288"
   },
   {
    "ja": "「ｳ」のブームがくるね",
-   "en": "",
+   "en": "An \"ｳ\" boom is coming.",
    "at": "ID304_TELOP_TEXT_TEXT:289"
   },
   {
    "ja": "「ｳ」の魅力が伝わったよ",
-   "en": "",
+   "en": "The charm of \"ｳ\" came through.",
    "at": "ID304_TELOP_TEXT_TEXT:290"
   },
   {
    "ja": "最後にキメたね",
-   "en": "",
+   "en": "Nailed it at the end.",
    "at": "ID304_TELOP_TEXT_TEXT:291"
   },
   {
    "ja": "ラストにやってくれました",
-   "en": "",
+   "en": "Pulled it off at the end.",
    "at": "ID304_TELOP_TEXT_TEXT:292"
   },
   {
    "ja": "これで勝負はいただいたぜ",
-   "en": "",
+   "en": "This match is ours.",
    "at": "ID304_TELOP_TEXT_TEXT:293"
   },
   {
    "ja": "勝ちは目の前だー",
-   "en": "",
+   "en": "Victory is right there!",
    "at": "ID304_TELOP_TEXT_TEXT:294"
   },
   {
    "ja": "最後に狙いにいったね",
-   "en": "",
+   "en": "Went for it at the end.",
    "at": "ID304_TELOP_TEXT_TEXT:295"
   },
   {
    "ja": "最後にこれはすごい",
-   "en": "",
+   "en": "Amazing at the end.",
    "at": "ID304_TELOP_TEXT_TEXT:296"
   },
   {
    "ja": "もう結果がわかりません",
-   "en": "",
+   "en": "Can't tell the result anymore.",
    "at": "ID304_TELOP_TEXT_TEXT:297"
   },
   {
    "ja": "いいラストプレイだ",
-   "en": "",
+   "en": "A great last play.",
    "at": "ID304_TELOP_TEXT_TEXT:298"
   },
   {
    "ja": "やってくれると思っていました",
-   "en": "",
+   "en": "I knew you'd pull it off.",
    "at": "ID304_TELOP_TEXT_TEXT:299"
   },
   {
    "ja": "これで結果が大きく変わるぞ",
-   "en": "",
+   "en": "This changes the result a lot.",
    "at": "ID304_TELOP_TEXT_TEXT:300"
   },
   {
    "ja": "これはいける、いけるぞー",
-   "en": "",
+   "en": "This'll work, it'll work!",
    "at": "ID304_TELOP_TEXT_TEXT:301"
   },
   {
    "ja": "勝利は、君のものだー",
-   "en": "",
+   "en": "Victory is yours!",
    "at": "ID304_TELOP_TEXT_TEXT:302"
   },
   {
    "ja": "このパネルで、このヒット数はすごい",
-   "en": "",
+   "en": "These hits with this panel are amazing.",
    "at": "ID304_TELOP_TEXT_TEXT:303"
   },
   {
    "ja": "このパネルで、このヒット数が出せるのかー",
-   "en": "",
+   "en": "You can get these hits with this panel?",
    "at": "ID304_TELOP_TEXT_TEXT:304"
   },
   {
    "ja": "まさかこのパネルで、ここまでいくとは・・・",
-   "en": "",
+   "en": "Never thought this panel would go this far...",
    "at": "ID304_TELOP_TEXT_TEXT:305"
   },
   {
    "ja": "このパネルで、この点数を出せるとは・・・",
-   "en": "",
+   "en": "Never thought this panel could score this...",
    "at": "ID304_TELOP_TEXT_TEXT:306"
   },
   {
    "ja": "このパネルで、よくやった",
-   "en": "",
+   "en": "Well done with this panel.",
    "at": "ID304_TELOP_TEXT_TEXT:307"
   },
   {
    "ja": "大接戦です",
-   "en": "",
+   "en": "A super close match.",
    "at": "ID304_TELOP_TEXT_TEXT:308"
   },
   {
    "ja": "これは惜しい",
-   "en": "",
+   "en": "So close.",
    "at": "ID304_TELOP_TEXT_TEXT:309"
   },
   {
    "ja": "ギリギリの戦いですね",
-   "en": "",
+   "en": "A razor-close fight.",
    "at": "ID304_TELOP_TEXT_TEXT:310"
   },
   {
    "ja": "女神はキミにほほ笑んだようだ",
-   "en": "",
+   "en": "Lady Luck smiled on you.",
    "at": "ID304_TELOP_TEXT_TEXT:311"
   },
   {
    "ja": "結局、勝負なんて紙一重さ",
-   "en": "",
+   "en": "In the end, matches are razor-thin.",
    "at": "ID304_TELOP_TEXT_TEXT:312"
   },
   {
    "ja": "勝ちは勝ちだからねぇ",
-   "en": "",
+   "en": "A win is a win.",
    "at": "ID304_TELOP_TEXT_TEXT:313"
   },
   {
    "ja": "うまい勝ち方だね",
-   "en": "",
+   "en": "A smart way to win.",
    "at": "ID304_TELOP_TEXT_TEXT:314"
   },
   {
    "ja": "風は今キミに吹いてるよ",
-   "en": "",
+   "en": "The wind is blowing your way.",
    "at": "ID304_TELOP_TEXT_TEXT:315"
   },
   {
    "ja": "勝負師の戦い方だね",
-   "en": "",
+   "en": "A gambler's way of fighting.",
    "at": "ID304_TELOP_TEXT_TEXT:316"
   },
   {
    "ja": "勝利の味をしめたかい?",
-   "en": "",
+   "en": "Got a taste for victory?",
    "at": "ID304_TELOP_TEXT_TEXT:317"
   },
   {
    "ja": "ｳでよく勝ったね",
-   "en": "",
+   "en": "Won with ｳ, nice.",
    "at": "ID304_TELOP_TEXT_TEXT:318"
   },
   {
    "ja": "頭のヒキダシ多いね",
-   "en": "",
+   "en": "Lots of drawers in that brain.",
    "at": "ID304_TELOP_TEXT_TEXT:319"
   },
   {
    "ja": "激しい戦いだね",
-   "en": "",
+   "en": "A fierce battle.",
    "at": "ID304_TELOP_TEXT_TEXT:320"
   },
   {
    "ja": "火花が見えるようだね",
-   "en": "",
+   "en": "I can almost see sparks.",
    "at": "ID304_TELOP_TEXT_TEXT:321"
   },
   {
    "ja": "競ってるなぁ",
-   "en": "",
+   "en": "Close competition.",
    "at": "ID304_TELOP_TEXT_TEXT:322"
   },
   {
    "ja": "取り合ってるね",
-   "en": "",
+   "en": "Fighting over it.",
    "at": "ID304_TELOP_TEXT_TEXT:323"
   },
   {
    "ja": "様子をみよう",
-   "en": "",
+   "en": "Let's wait and see.",
    "at": "ID304_TELOP_TEXT_TEXT:324"
   },
   {
@@ -1626,17 +1626,17 @@
   },
   {
    "ja": "取り合いになりそう",
-   "en": "",
+   "en": "Looks like a tug-of-war.",
    "at": "ID304_TELOP_TEXT_TEXT:326"
   },
   {
    "ja": "やられたぁ",
-   "en": "",
+   "en": "Got us!",
    "at": "ID304_TELOP_TEXT_TEXT:327"
   },
   {
    "ja": "くそー、どんまいです",
-   "en": "",
+   "en": "Darn, don't sweat it.",
    "at": "ID304_TELOP_TEXT_TEXT:328"
   },
   {
@@ -1646,307 +1646,307 @@
   },
   {
    "ja": "マジですか？",
-   "en": "",
+   "en": "Seriously?",
    "at": "ID304_TELOP_TEXT_TEXT:330"
   },
   {
    "ja": "油断した・・・",
-   "en": "",
+   "en": "Got careless...",
    "at": "ID304_TELOP_TEXT_TEXT:331"
   },
   {
    "ja": "くそぅ、やられた",
-   "en": "",
+   "en": "Darn, got us.",
    "at": "ID304_TELOP_TEXT_TEXT:332"
   },
   {
    "ja": "くそ、奪われた",
-   "en": "",
+   "en": "Darn, stolen.",
    "at": "ID304_TELOP_TEXT_TEXT:333"
   },
   {
    "ja": "残念ですぅ",
-   "en": "",
+   "en": "Too bad.",
    "at": "ID304_TELOP_TEXT_TEXT:334"
   },
   {
    "ja": "このパネルを奪われるとは",
-   "en": "",
+   "en": "Can't believe they stole this panel.",
    "at": "ID304_TELOP_TEXT_TEXT:335"
   },
   {
    "ja": "マジかよー",
-   "en": "",
+   "en": "Seriously?!",
    "at": "ID304_TELOP_TEXT_TEXT:336"
   },
   {
    "ja": "チクショォォォ",
-   "en": "",
+   "en": "Daaarn it!",
    "at": "ID304_TELOP_TEXT_TEXT:337"
   },
   {
    "ja": "あー取られた",
-   "en": "",
+   "en": "Aw, taken.",
    "at": "ID304_TELOP_TEXT_TEXT:338"
   },
   {
    "ja": "後で取り返そう",
-   "en": "",
+   "en": "Let's take it back later.",
    "at": "ID304_TELOP_TEXT_TEXT:339"
   },
   {
    "ja": "ここから増やしていこう",
-   "en": "",
+   "en": "Let's build up from here.",
    "at": "ID304_TELOP_TEXT_TEXT:340"
   },
   {
    "ja": "取られるのも時間の問題やね",
-   "en": "",
+   "en": "Only a matter of time before it's taken.",
    "at": "ID304_TELOP_TEXT_TEXT:341"
   },
   {
    "ja": "玄人なポジショニングやね",
-   "en": "",
+   "en": "Expert positioning.",
    "at": "ID304_TELOP_TEXT_TEXT:342"
   },
   {
    "ja": "通好みの位置取りやね",
-   "en": "",
+   "en": "A connoisseur's spot.",
    "at": "ID304_TELOP_TEXT_TEXT:343"
   },
   {
    "ja": "微妙な場所だね",
-   "en": "",
+   "en": "A tricky spot.",
    "at": "ID304_TELOP_TEXT_TEXT:344"
   },
   {
    "ja": "いいパネル取ったね",
-   "en": "",
+   "en": "You got a good panel.",
    "at": "ID304_TELOP_TEXT_TEXT:345"
   },
   {
    "ja": "この位置が大事やね",
-   "en": "",
+   "en": "This position is important.",
    "at": "ID304_TELOP_TEXT_TEXT:346"
   },
   {
    "ja": "このパネルは大事にしたいね",
-   "en": "",
+   "en": "Want to protect this panel.",
    "at": "ID304_TELOP_TEXT_TEXT:347"
   },
   {
    "ja": "取られないように注意だね",
-   "en": "",
+   "en": "Careful not to get it taken.",
    "at": "ID304_TELOP_TEXT_TEXT:348"
   },
   {
    "ja": "きわどいとこ取るね",
-   "en": "",
+   "en": "Grabbing a risky spot.",
    "at": "ID304_TELOP_TEXT_TEXT:349"
   },
   {
    "ja": "ゲームのことが、わかってるね",
-   "en": "",
+   "en": "You really get the game.",
    "at": "ID304_TELOP_TEXT_TEXT:350"
   },
   {
    "ja": "狙いどころが、通ですね",
-   "en": "",
+   "en": "An expert's target.",
    "at": "ID304_TELOP_TEXT_TEXT:351"
   },
   {
    "ja": "誰かに取られないといいけどね",
-   "en": "",
+   "en": "Hope nobody takes it.",
    "at": "ID304_TELOP_TEXT_TEXT:352"
   },
   {
    "ja": "ナイスビンゴだ",
-   "en": "",
+   "en": "Nice bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:353"
   },
   {
    "ja": "芸術的なビンゴだ",
-   "en": "",
+   "en": "An artistic bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:354"
   },
   {
    "ja": "おお、ビンゴ!",
-   "en": "",
+   "en": "Ooh, bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:355"
   },
   {
    "ja": "ビンゴだ!",
-   "en": "",
+   "en": "Bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:356"
   },
   {
    "ja": "ビンゴだスゲー",
-   "en": "",
+   "en": "Bingo! Awesome!",
    "at": "ID304_TELOP_TEXT_TEXT:357"
   },
   {
    "ja": "やってくれました",
-   "en": "",
+   "en": "You pulled it off.",
    "at": "ID304_TELOP_TEXT_TEXT:358"
   },
   {
    "ja": "やると思っていたよ",
-   "en": "",
+   "en": "I knew you would.",
    "at": "ID304_TELOP_TEXT_TEXT:359"
   },
   {
    "ja": "おおーすごい",
-   "en": "",
+   "en": "Ooh, amazing!",
    "at": "ID304_TELOP_TEXT_TEXT:360"
   },
   {
    "ja": "ボーナス点数ゲットだ",
-   "en": "",
+   "en": "Bonus points!",
    "at": "ID304_TELOP_TEXT_TEXT:361"
   },
   {
    "ja": "あとあと効いてくるね",
-   "en": "",
+   "en": "That'll pay off later.",
    "at": "ID304_TELOP_TEXT_TEXT:362"
   },
   {
    "ja": "お見事だね",
-   "en": "",
+   "en": "Splendid.",
    "at": "ID304_TELOP_TEXT_TEXT:363"
   },
   {
    "ja": "勝ちはもらったかな?",
-   "en": "",
+   "en": "Is the win ours?",
    "at": "ID304_TELOP_TEXT_TEXT:364"
   },
   {
    "ja": "さすがｺさん",
-   "en": "",
+   "en": "That's ｺ for you.",
    "at": "ID304_TELOP_TEXT_TEXT:365"
   },
   {
    "ja": "ｺさんの実力を見た",
-   "en": "",
+   "en": "I saw ｺ's skill.",
    "at": "ID304_TELOP_TEXT_TEXT:366"
   },
   {
    "ja": "土壇場にきたー",
-   "en": "",
+   "en": "At the last moment!",
    "at": "ID304_TELOP_TEXT_TEXT:367"
   },
   {
    "ja": "最後にビンゴきたー",
-   "en": "",
+   "en": "A bingo at the end!",
    "at": "ID304_TELOP_TEXT_TEXT:368"
   },
   {
    "ja": "このタイミングで、ビンゴはすごい",
-   "en": "",
+   "en": "A bingo at this timing is amazing.",
    "at": "ID304_TELOP_TEXT_TEXT:369"
   },
   {
    "ja": "このビンゴで、勝負は決まったかー",
-   "en": "",
+   "en": "Did this bingo decide the match?",
    "at": "ID304_TELOP_TEXT_TEXT:370"
   },
   {
    "ja": "ラストにこれをねらってたのかー",
-   "en": "",
+   "en": "So you were aiming for this at the end!",
    "at": "ID304_TELOP_TEXT_TEXT:371"
   },
   {
    "ja": "トドメの一撃だー",
-   "en": "",
+   "en": "The finishing blow!",
    "at": "ID304_TELOP_TEXT_TEXT:372"
   },
   {
    "ja": "フィニッシュだー",
-   "en": "",
+   "en": "Finish!",
    "at": "ID304_TELOP_TEXT_TEXT:373"
   },
   {
    "ja": "この実力は、嘘じゃない",
-   "en": "",
+   "en": "This skill is the real deal.",
    "at": "ID304_TELOP_TEXT_TEXT:374"
   },
   {
    "ja": "スーパープレイだ",
-   "en": "",
+   "en": "A super play!",
    "at": "ID304_TELOP_TEXT_TEXT:375"
   },
   {
    "ja": "あなどれないやつだ",
-   "en": "",
+   "en": "Can't underestimate them.",
    "at": "ID304_TELOP_TEXT_TEXT:376"
   },
   {
    "ja": "やり手ですね",
-   "en": "",
+   "en": "A real pro.",
    "at": "ID304_TELOP_TEXT_TEXT:377"
   },
   {
    "ja": "策略家ですね",
-   "en": "",
+   "en": "A strategist.",
    "at": "ID304_TELOP_TEXT_TEXT:378"
   },
   {
    "ja": "強さが証明されたね",
-   "en": "",
+   "en": "Strength proven.",
    "at": "ID304_TELOP_TEXT_TEXT:379"
   },
   {
    "ja": "今回のMVPは決定だね",
-   "en": "",
+   "en": "This round's MVP is decided.",
    "at": "ID304_TELOP_TEXT_TEXT:380"
   },
   {
    "ja": "リーチきたぞー",
-   "en": "",
+   "en": "Here's a reach!",
    "at": "ID304_TELOP_TEXT_TEXT:381"
   },
   {
    "ja": "ビンゴ狙え",
-   "en": "",
+   "en": "Go for bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:382"
   },
   {
    "ja": "いい作戦だね",
-   "en": "",
+   "en": "A good strategy.",
    "at": "ID304_TELOP_TEXT_TEXT:383"
   },
   {
    "ja": "次はあそこを狙うかな",
-   "en": "",
+   "en": "Going for that spot next?",
    "at": "ID304_TELOP_TEXT_TEXT:384"
   },
   {
    "ja": "あと1つあと1つ",
-   "en": "",
+   "en": "One more, one more.",
    "at": "ID304_TELOP_TEXT_TEXT:385"
   },
   {
    "ja": "リーチだ、チャンスだ",
-   "en": "",
+   "en": "A reach, here's a chance.",
    "at": "ID304_TELOP_TEXT_TEXT:386"
   },
   {
    "ja": "ビンゴチャンスだー",
-   "en": "",
+   "en": "A bingo chance!",
    "at": "ID304_TELOP_TEXT_TEXT:387"
   },
   {
    "ja": "なかなかの策略家だよ",
-   "en": "",
+   "en": "Quite the strategist.",
    "at": "ID304_TELOP_TEXT_TEXT:388"
   },
   {
    "ja": "リーチリーチ",
-   "en": "",
+   "en": "Reach, reach!",
    "at": "ID304_TELOP_TEXT_TEXT:389"
   },
   {
    "ja": "順調ですね",
-   "en": "",
+   "en": "Going smoothly.",
    "at": "ID304_TELOP_TEXT_TEXT:390"
   },
   {
@@ -1956,32 +1956,32 @@
   },
   {
    "ja": "まだわからないね",
-   "en": "",
+   "en": "Can't tell yet.",
    "at": "ID304_TELOP_TEXT_TEXT:392"
   },
   {
    "ja": "逆転ありそうなんだよねー",
-   "en": "",
+   "en": "A comeback seems possible.",
    "at": "ID304_TELOP_TEXT_TEXT:393"
   },
   {
    "ja": "ふーむ",
-   "en": "",
+   "en": "Hmm.",
    "at": "ID304_TELOP_TEXT_TEXT:394"
   },
   {
    "ja": "みんなまだ本気じゃないね",
-   "en": "",
+   "en": "Nobody's serious yet.",
    "at": "ID304_TELOP_TEXT_TEXT:395"
   },
   {
    "ja": "順調な人ほど危ないね",
-   "en": "",
+   "en": "The ones doing well are in danger.",
    "at": "ID304_TELOP_TEXT_TEXT:396"
   },
   {
    "ja": "みんなでトップを倒そうよ",
-   "en": "",
+   "en": "Let's all take down the leader.",
    "at": "ID304_TELOP_TEXT_TEXT:397"
   },
   {
@@ -1991,67 +1991,67 @@
   },
   {
    "ja": "「ｶ」パネルが効いてるね",
-   "en": "",
+   "en": "The \"ｶ\" panel is paying off.",
    "at": "ID304_TELOP_TEXT_TEXT:399"
   },
   {
    "ja": "「ｶ」パネルが強力だね",
-   "en": "",
+   "en": "The \"ｶ\" panel is powerful.",
    "at": "ID304_TELOP_TEXT_TEXT:400"
   },
   {
    "ja": "「ｶ」パネルがどうなるかが、カギだね",
-   "en": "",
+   "en": "The key is what happens to the \"ｶ\" panel.",
    "at": "ID304_TELOP_TEXT_TEXT:401"
   },
   {
    "ja": "あの「ｶ」パネルを取れるやつはいないのか",
-   "en": "",
+   "en": "Can't anyone take that \"ｶ\" panel?",
    "at": "ID304_TELOP_TEXT_TEXT:402"
   },
   {
    "ja": "今にｵの本気が見れるね",
-   "en": "",
+   "en": "Soon we'll see ｵ get serious.",
    "at": "ID304_TELOP_TEXT_TEXT:403"
   },
   {
    "ja": "次は、ｿさんに火がつくね",
-   "en": "",
+   "en": "Next, ｿ will get fired up.",
    "at": "ID304_TELOP_TEXT_TEXT:404"
   },
   {
    "ja": "ｿさんの実力はここからよ",
-   "en": "",
+   "en": "ｿ's real skill starts now.",
    "at": "ID304_TELOP_TEXT_TEXT:405"
   },
   {
    "ja": "ｿさんの動きに期待です",
-   "en": "",
+   "en": "Looking forward to ｿ's moves.",
    "at": "ID304_TELOP_TEXT_TEXT:406"
   },
   {
    "ja": "ここは、ｿさんに期待よ",
-   "en": "",
+   "en": "Counting on ｿ here.",
    "at": "ID304_TELOP_TEXT_TEXT:407"
   },
   {
    "ja": "今にｿさんの実力が見られるわ",
-   "en": "",
+   "en": "Soon we'll see ｿ's skill.",
    "at": "ID304_TELOP_TEXT_TEXT:408"
   },
   {
    "ja": "次は、ｿさんに注目です",
-   "en": "",
+   "en": "Next, all eyes on ｿ.",
    "at": "ID304_TELOP_TEXT_TEXT:409"
   },
   {
    "ja": "次のラウンドはどうなる",
-   "en": "",
+   "en": "What'll happen next round?",
    "at": "ID304_TELOP_TEXT_TEXT:410"
   },
   {
    "ja": "近年稀に見る好勝負やね",
-   "en": "",
+   "en": "A rare great match.",
    "at": "ID304_TELOP_TEXT_TEXT:411"
   },
   {
@@ -2061,37 +2061,37 @@
   },
   {
    "ja": "さあこれからどうなるかな",
-   "en": "",
+   "en": "Now, what'll happen?",
    "at": "ID304_TELOP_TEXT_TEXT:413"
   },
   {
    "ja": "スター誕生の予感がします",
-   "en": "",
+   "en": "I sense a star being born.",
    "at": "ID304_TELOP_TEXT_TEXT:414"
   },
   {
    "ja": "盛り上がってきたね",
-   "en": "",
+   "en": "Things are heating up.",
    "at": "ID304_TELOP_TEXT_TEXT:415"
   },
   {
    "ja": "これからの展開が気になります",
-   "en": "",
+   "en": "Curious what happens next.",
    "at": "ID304_TELOP_TEXT_TEXT:416"
   },
   {
    "ja": "波乱の予感です",
-   "en": "",
+   "en": "I sense a twist.",
    "at": "ID304_TELOP_TEXT_TEXT:417"
   },
   {
    "ja": "逃げ切れるかな",
-   "en": "",
+   "en": "Can they hold the lead?",
    "at": "ID304_TELOP_TEXT_TEXT:418"
   },
   {
    "ja": "何かあるね",
-   "en": "",
+   "en": "Something's up.",
    "at": "ID304_TELOP_TEXT_TEXT:419"
   },
   {
@@ -2101,112 +2101,112 @@
   },
   {
    "ja": "やっぱりねー",
-   "en": "",
+   "en": "I knew it.",
    "at": "ID304_TELOP_TEXT_TEXT:421"
   },
   {
    "ja": "逆に負けて得るものもあるよ",
-   "en": "",
+   "en": "You can gain something from losing too.",
    "at": "ID304_TELOP_TEXT_TEXT:422"
   },
   {
    "ja": "ですよねー",
-   "en": "",
+   "en": "Right?",
    "at": "ID304_TELOP_TEXT_TEXT:423"
   },
   {
    "ja": "見方を変えれば勝ってたよー",
-   "en": "",
+   "en": "From another angle, you won.",
    "at": "ID304_TELOP_TEXT_TEXT:424"
   },
   {
    "ja": "次は勝てるさ",
-   "en": "",
+   "en": "You'll win next time.",
    "at": "ID304_TELOP_TEXT_TEXT:425"
   },
   {
    "ja": "そうかぁ",
-   "en": "",
+   "en": "I see.",
    "at": "ID304_TELOP_TEXT_TEXT:426"
   },
   {
    "ja": "うーん、残念",
-   "en": "",
+   "en": "Hmm, too bad.",
    "at": "ID304_TELOP_TEXT_TEXT:427"
   },
   {
    "ja": "あらら。残念",
-   "en": "",
+   "en": "Oh dear. Too bad.",
    "at": "ID304_TELOP_TEXT_TEXT:428"
   },
   {
    "ja": "盛り上げる演出ってやつだね",
-   "en": "",
+   "en": "Just a twist to make it exciting.",
    "at": "ID304_TELOP_TEXT_TEXT:429"
   },
   {
    "ja": "「ｳ」では、強引過ぎたね",
-   "en": "",
+   "en": "\"ｳ\" was too forced.",
    "at": "ID304_TELOP_TEXT_TEXT:430"
   },
   {
    "ja": "さすがに「ｳ」は、無理があったよ",
-   "en": "",
+   "en": "\"ｳ\" was a real stretch.",
    "at": "ID304_TELOP_TEXT_TEXT:431"
   },
   {
    "ja": "さすがに「ｳ」じゃ、厳しいね",
-   "en": "",
+   "en": "\"ｳ\" is tough, really.",
    "at": "ID304_TELOP_TEXT_TEXT:432"
   },
   {
    "ja": "見るからに「ｳ」は、マイナーだったね",
-   "en": "",
+   "en": "\"ｳ\" was obviously obscure.",
    "at": "ID304_TELOP_TEXT_TEXT:433"
   },
   {
    "ja": "「ｳ」は、キミだけの趣味かな",
-   "en": "",
+   "en": "Is \"ｳ\" just your taste?",
    "at": "ID304_TELOP_TEXT_TEXT:434"
   },
   {
    "ja": "たしかに「ｳ」は、あまり聞かないかな",
-   "en": "",
+   "en": "True, you don't hear \"ｳ\" much.",
    "at": "ID304_TELOP_TEXT_TEXT:435"
   },
   {
    "ja": "「ｳ」は、あまり言わないね",
-   "en": "",
+   "en": "People don't say \"ｳ\" much.",
    "at": "ID304_TELOP_TEXT_TEXT:436"
   },
   {
    "ja": "「ｳ」は、少数派みたいですね",
-   "en": "",
+   "en": "\"ｳ\" seems to be the minority.",
    "at": "ID304_TELOP_TEXT_TEXT:437"
   },
   {
    "ja": "たしかに「ｳ」は、あまり使わないよ",
-   "en": "",
+   "en": "True, \"ｳ\" isn't used much.",
    "at": "ID304_TELOP_TEXT_TEXT:438"
   },
   {
    "ja": "「ｳ」は、今作った言葉かい?",
-   "en": "",
+   "en": "Did you just make up \"ｳ\"?",
    "at": "ID304_TELOP_TEXT_TEXT:439"
   },
   {
    "ja": "「ｳ」は、苦しかったね",
-   "en": "",
+   "en": "\"ｳ\" was a struggle.",
    "at": "ID304_TELOP_TEXT_TEXT:440"
   },
   {
    "ja": "やっぱり「ｳ」は、微妙かな",
-   "en": "",
+   "en": "\"ｳ\" is iffy after all.",
    "at": "ID304_TELOP_TEXT_TEXT:441"
   },
   {
    "ja": "「ｳ」のブームは、まだ先だったね",
-   "en": "",
+   "en": "The \"ｳ\" boom hasn't come yet.",
    "at": "ID304_TELOP_TEXT_TEXT:442"
   },
   {
@@ -2541,7 +2541,7 @@
   },
   {
    "ja": "わー",
-   "en": "",
+   "en": "Waah!",
    "at": "ID304_TELOP_TEXT_TEXT:512"
   },
   {
@@ -2561,37 +2561,37 @@
   },
   {
    "ja": "もしもし、ｺさん?",
-   "en": "",
+   "en": "Hello, ｺ?",
    "at": "ID304_TELOP_TEXT_TEXT:516"
   },
   {
    "ja": "どの言葉を置いても間違いなくビンゴできますよ。",
-   "en": "",
+   "en": "Whichever word you place, you'll get bingo for sure.",
    "at": "ID304_TELOP_TEXT_TEXT:517"
   },
   {
    "ja": "「ｱ」か「ｲ」なら、きっといい結果が出ると思います。",
-   "en": "",
+   "en": "With \"ｱ\" or \"ｲ\", I think you'll get a good result.",
    "at": "ID304_TELOP_TEXT_TEXT:519"
   },
   {
    "ja": "「ｲ」か「ｱ」なら、きっといい結果が出ると思います。",
-   "en": "",
+   "en": "With \"ｲ\" or \"ｱ\", I think you'll get a good result.",
    "at": "ID304_TELOP_TEXT_TEXT:520"
   },
   {
    "ja": "繰り返します。",
-   "en": "",
+   "en": "I'll repeat.",
    "at": "ID304_TELOP_TEXT_TEXT:521"
   },
   {
    "ja": "「ｱ」か「ｲ」のどちらかで、ビンゴになります。",
-   "en": "",
+   "en": "Either \"ｱ\" or \"ｲ\" will get you bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:522"
   },
   {
    "ja": "「ｲ」か「ｱ」のどちらかで、ビンゴになります。",
-   "en": "",
+   "en": "Either \"ｲ\" or \"ｱ\" will get you bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:523"
   },
   {
@@ -2601,147 +2601,147 @@
   },
   {
    "ja": "「ｲ」か、「ｳ」のどちらかで、ビンゴだと思うよ。",
-   "en": "",
+   "en": "I think either \"ｲ\" or \"ｳ\" gets you bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:525"
   },
   {
    "ja": "「ｳ」か、「ｲ」のどちらかで、ビンゴだと思うよ。",
-   "en": "",
+   "en": "I think either \"ｳ\" or \"ｲ\" gets you bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:526"
   },
   {
    "ja": "繰り返すね。",
-   "en": "",
+   "en": "I'll say it again.",
    "at": "ID304_TELOP_TEXT_TEXT:527"
   },
   {
    "ja": "引き続き頑張って。",
-   "en": "",
+   "en": "Keep it up.",
    "at": "ID304_TELOP_TEXT_TEXT:528"
   },
   {
    "ja": "「ｲ」、「ｲ」を、どこかに置けば",
-   "en": "",
+   "en": "If you place \"ｲ\", \"ｲ\" somewhere,",
    "at": "ID304_TELOP_TEXT_TEXT:529"
   },
   {
    "ja": "良い結果が、出るかもしれません。",
-   "en": "",
+   "en": "you might get a good result.",
    "at": "ID304_TELOP_TEXT_TEXT:530"
   },
   {
    "ja": "ビンゴより、別の場所をねらいにいきましょう。",
-   "en": "",
+   "en": "Instead of bingo, aim for another spot.",
    "at": "ID304_TELOP_TEXT_TEXT:531"
   },
   {
    "ja": "ビンゴなら、ｱパネルが、お勧めです。",
-   "en": "",
+   "en": "For bingo, I recommend the ｱ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:532"
   },
   {
    "ja": "「ｳ」以外で、ｱパネルを狙いましょう。",
-   "en": "",
+   "en": "Aim for the ｱ panel with anything but \"ｳ\".",
    "at": "ID304_TELOP_TEXT_TEXT:534"
   },
   {
    "ja": "頑張ってください。",
-   "en": "",
+   "en": "Do your best.",
    "at": "ID304_TELOP_TEXT_TEXT:535"
   },
   {
    "ja": "「ｲ」。「ｲ」をどこかに置けば",
-   "en": "",
+   "en": "If you place \"ｲ\", \"ｲ\" somewhere,",
    "at": "ID304_TELOP_TEXT_TEXT:536"
   },
   {
    "ja": "良い結果が、返ってくるかもしれません。",
-   "en": "",
+   "en": "you might get a good result back.",
    "at": "ID304_TELOP_TEXT_TEXT:537"
   },
   {
    "ja": "ビンゴ狙いは、危険なので",
-   "en": "",
+   "en": "Going for bingo is risky,",
    "at": "ID304_TELOP_TEXT_TEXT:538"
   },
   {
    "ja": "違うパネルを狙いましょう。",
-   "en": "",
+   "en": "so aim for a different panel.",
    "at": "ID304_TELOP_TEXT_TEXT:539"
   },
   {
    "ja": "ここは、ｳパネルを、「ｴ」で奪って",
-   "en": "",
+   "en": "Here, steal the ｳ panel with \"ｴ\"",
    "at": "ID304_TELOP_TEXT_TEXT:540"
   },
   {
    "ja": "ビンゴを阻止しましょう。",
-   "en": "",
+   "en": "and block their bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:541"
   },
   {
    "ja": "「ｴ」以外で、ｲパネルを狙いましょう。",
-   "en": "",
+   "en": "Aim for the ｲ panel with anything but \"ｴ\".",
    "at": "ID304_TELOP_TEXT_TEXT:544"
   },
   {
    "ja": "「ｴ」以外ならｲパネルを奪えるかもしれません。",
-   "en": "",
+   "en": "Anything but \"ｴ\" might steal the ｲ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:545"
   },
   {
    "ja": "グッドラック。",
-   "en": "",
+   "en": "Good luck.",
    "at": "ID304_TELOP_TEXT_TEXT:546"
   },
   {
    "ja": "ｲパネルなら",
-   "en": "",
+   "en": "For the ｲ panel,",
    "at": "ID304_TELOP_TEXT_TEXT:548"
   },
   {
    "ja": "「ｳ」か「ｴ」のどちらかでいけるかも。",
-   "en": "",
+   "en": "either \"ｳ\" or \"ｴ\" might work.",
    "at": "ID304_TELOP_TEXT_TEXT:549"
   },
   {
    "ja": "「ｴ」か「ｳ」のどちらかでいけるかも。",
-   "en": "",
+   "en": "either \"ｴ\" or \"ｳ\" might work.",
    "at": "ID304_TELOP_TEXT_TEXT:550"
   },
   {
    "ja": "繰り返しますね。",
-   "en": "",
+   "en": "I'll repeat.",
    "at": "ID304_TELOP_TEXT_TEXT:551"
   },
   {
    "ja": "「ｳ」か「ｴ」のどちらかで、",
-   "en": "",
+   "en": "With either \"ｳ\" or \"ｴ\",",
    "at": "ID304_TELOP_TEXT_TEXT:552"
   },
   {
    "ja": "「ｴ」か「ｳ」のどちらかで、",
-   "en": "",
+   "en": "With either \"ｴ\" or \"ｳ\",",
    "at": "ID304_TELOP_TEXT_TEXT:553"
   },
   {
    "ja": "ｲパネルを、狙えばいいんですよ。",
-   "en": "",
+   "en": "just aim for the ｲ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:554"
   },
   {
    "ja": "「ｳ」、「ｳ」を、どこかに置けば、",
-   "en": "",
+   "en": "If you place \"ｳ\", \"ｳ\" somewhere,",
    "at": "ID304_TELOP_TEXT_TEXT:555"
   },
   {
    "ja": "逆転の可能性が、あるかもしれませんよ。",
-   "en": "",
+   "en": "a comeback might be possible.",
    "at": "ID304_TELOP_TEXT_TEXT:556"
   },
   {
    "ja": "ｲパネル以外を狙いにいきましょう。",
-   "en": "",
+   "en": "Aim for something other than the ｲ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:557"
   },
   {
@@ -2756,347 +2756,347 @@
   },
   {
    "ja": "ｱと、相性のいい言葉を見つけてやろう。",
-   "en": "",
+   "en": "I shall find a word that suits ｱ.",
    "at": "ID304_TELOP_TEXT_TEXT:560"
   },
   {
    "ja": "ｱには、ｲパネル。いや、ｳパネルかもしれん。",
-   "en": "",
+   "en": "For ｱ, the ｲ panel. No, perhaps the ｳ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:561"
   },
   {
    "ja": "ｱには、ｳパネル。いや、ｲパネルかもしれん。",
-   "en": "",
+   "en": "For ｱ, the ｳ panel. No, perhaps the ｲ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:562"
   },
   {
    "ja": "どちらかなら、いい結果になるであろう。",
-   "en": "",
+   "en": "Either will bring a good result.",
    "at": "ID304_TELOP_TEXT_TEXT:563"
   },
   {
    "ja": "もう一度言おう。",
-   "en": "",
+   "en": "I shall say it once more.",
    "at": "ID304_TELOP_TEXT_TEXT:564"
   },
   {
    "ja": "ｱには、ｲパネルか、ｳパネルじゃ",
-   "en": "",
+   "en": "For ｱ, the ｲ panel or the ｳ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:565"
   },
   {
    "ja": "ｱには、ｳパネルか、ｲパネルじゃ。",
-   "en": "",
+   "en": "For ｱ, the ｳ panel or the ｲ panel.",
    "at": "ID304_TELOP_TEXT_TEXT:566"
   },
   {
    "ja": "信じるも信じないも、お主次第じゃ。",
-   "en": "",
+   "en": "Whether you believe it is up to you.",
    "at": "ID304_TELOP_TEXT_TEXT:567"
   },
   {
    "ja": "これは大きいヒット数だぞー",
-   "en": "",
+   "en": "That's a big number of hits!",
    "at": "ID304_TELOP_TEXT_TEXT:568"
   },
   {
    "ja": "これは大ヒットだぞー",
-   "en": "",
+   "en": "That's a big hit!",
    "at": "ID304_TELOP_TEXT_TEXT:569"
   },
   {
    "ja": "大ヒットじゃないか、これは!",
-   "en": "",
+   "en": "Isn't this a big hit!",
    "at": "ID304_TELOP_TEXT_TEXT:570"
   },
   {
    "ja": "これは、すごいヒット数です",
-   "en": "",
+   "en": "That's an amazing number of hits.",
    "at": "ID304_TELOP_TEXT_TEXT:571"
   },
   {
    "ja": "すごいヒットが出たぞー",
-   "en": "",
+   "en": "An amazing hit!",
    "at": "ID304_TELOP_TEXT_TEXT:572"
   },
   {
    "ja": "こんな大きいヒット数は、見たこと無い",
-   "en": "",
+   "en": "I've never seen hits this big.",
    "at": "ID304_TELOP_TEXT_TEXT:573"
   },
   {
    "ja": "イマイチ伸びなかったね",
-   "en": "",
+   "en": "Didn't grow much.",
    "at": "ID304_TELOP_TEXT_TEXT:574"
   },
   {
    "ja": "このヒット数は厳しいわよ",
-   "en": "",
+   "en": "These hits are rough.",
    "at": "ID304_TELOP_TEXT_TEXT:575"
   },
   {
    "ja": "もっと伸びて欲しかった",
-   "en": "",
+   "en": "Wish it had grown more.",
    "at": "ID304_TELOP_TEXT_TEXT:576"
   },
   {
    "ja": "これでは、すぐ取られますわ",
-   "en": "",
+   "en": "This'll get taken right away.",
    "at": "ID304_TELOP_TEXT_TEXT:577"
   },
   {
    "ja": "心配なヒット数です",
-   "en": "",
+   "en": "Worrying hits.",
    "at": "ID304_TELOP_TEXT_TEXT:578"
   },
   {
    "ja": "微妙なヒット数だ",
-   "en": "",
+   "en": "So-so hits.",
    "at": "ID304_TELOP_TEXT_TEXT:579"
   },
   {
    "ja": "苦しいヒット数だ",
-   "en": "",
+   "en": "Painful hits.",
    "at": "ID304_TELOP_TEXT_TEXT:580"
   },
   {
    "ja": "狙い通りかい? ｺさん",
-   "en": "",
+   "en": "Was that the plan, ｺ?",
    "at": "ID304_TELOP_TEXT_TEXT:587"
   },
   {
    "ja": "「ｲ」じゃ、「ｱ」には勝てなかったなー",
-   "en": "",
+   "en": "\"ｲ\" couldn't beat \"ｱ\".",
    "at": "ID304_TELOP_TEXT_TEXT:594"
   },
   {
    "ja": "「ｱ」の真の実力が発揮されたわ",
-   "en": "",
+   "en": "\"ｱ\" showed its true power.",
    "at": "ID304_TELOP_TEXT_TEXT:595"
   },
   {
    "ja": "「ｱ」がここまで「ｲ」に差をつけるとは・・・",
-   "en": "",
+   "en": "Never thought \"ｱ\" would beat \"ｲ\" by this much...",
    "at": "ID304_TELOP_TEXT_TEXT:596"
   },
   {
    "ja": "すごいヒット数が出たね",
-   "en": "",
+   "en": "An amazing number of hits.",
    "at": "ID304_TELOP_TEXT_TEXT:604"
   },
   {
    "ja": "「ｱ」は、すごいヒットだった",
-   "en": "",
+   "en": "\"ｱ\" was an amazing hit.",
    "at": "ID304_TELOP_TEXT_TEXT:605"
   },
   {
    "ja": "「ｱ」の時代の到来を感じるね",
-   "en": "",
+   "en": "I sense the age of \"ｱ\" arriving.",
    "at": "ID304_TELOP_TEXT_TEXT:606"
   },
   {
    "ja": "圧倒的だったよ",
-   "en": "",
+   "en": "Overwhelming.",
    "at": "ID304_TELOP_TEXT_TEXT:607"
   },
   {
    "ja": "倍以上の差で奪ったね",
-   "en": "",
+   "en": "Stole it by more than double.",
    "at": "ID304_TELOP_TEXT_TEXT:608"
   },
   {
    "ja": "まさか「ｱ」が、「ｲ」にギリギリで勝つとは",
-   "en": "",
+   "en": "Never thought \"ｱ\" would barely beat \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:614"
   },
   {
    "ja": "さっきの「ｱ」と「ｲ」は、かなり接戦だったわ",
-   "en": "",
+   "en": "That \"ｱ\" and \"ｲ\" just now was really close.",
    "at": "ID304_TELOP_TEXT_TEXT:615"
   },
   {
    "ja": "「ｱ」と「ｲ」の闘い、見ごたえあったわ!",
-   "en": "",
+   "en": "The battle of \"ｱ\" vs. \"ｲ\" was worth watching!",
    "at": "ID304_TELOP_TEXT_TEXT:616"
   },
   {
    "ja": "きわどい勝負だね",
-   "en": "",
+   "en": "A close match.",
    "at": "ID304_TELOP_TEXT_TEXT:624"
   },
   {
    "ja": "この勝負は後世に語り続けるよ",
-   "en": "",
+   "en": "This match will be told for generations.",
    "at": "ID304_TELOP_TEXT_TEXT:625"
   },
   {
    "ja": "今回の見所だ",
-   "en": "",
+   "en": "The highlight this time.",
    "at": "ID304_TELOP_TEXT_TEXT:626"
   },
   {
    "ja": "「ｲ」に、「ｱ」は無謀すぎよ",
-   "en": "",
+   "en": "\"ｱ\" against \"ｲ\" was way too reckless.",
    "at": "ID304_TELOP_TEXT_TEXT:634"
   },
   {
    "ja": "「ｲ」の実力を思い知らされたよ",
-   "en": "",
+   "en": "I learned how strong \"ｲ\" is.",
    "at": "ID304_TELOP_TEXT_TEXT:635"
   },
   {
    "ja": "「ｲ」恐るべし!",
-   "en": "",
+   "en": "Fear \"ｲ\"!",
    "at": "ID304_TELOP_TEXT_TEXT:636"
   },
   {
    "ja": "一歩も譲らないね",
-   "en": "",
+   "en": "Neither gives an inch.",
    "at": "ID304_TELOP_TEXT_TEXT:644"
   },
   {
    "ja": "これから座右の銘を「ｲ」にするよ",
-   "en": "",
+   "en": "From now on, my motto will be \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:645"
   },
   {
    "ja": "いつの日か「ｲ」という山を越えよう!",
-   "en": "",
+   "en": "Someday, let's get over the mountain called \"ｲ\"!",
    "at": "ID304_TELOP_TEXT_TEXT:646"
   },
   {
    "ja": "「ｱ」は「ｲ」に勝つと思ったんだけどなー",
-   "en": "",
+   "en": "I thought \"ｱ\" would beat \"ｲ\"...",
    "at": "ID304_TELOP_TEXT_TEXT:654"
   },
   {
    "ja": "「ｱ」と「ｲ」の実力はほぼ互角のはず!",
-   "en": "",
+   "en": "\"ｱ\" and \"ｲ\" should be about even!",
    "at": "ID304_TELOP_TEXT_TEXT:655"
   },
   {
    "ja": "今日は「ｱ」のコンディションが悪かったわ",
-   "en": "",
+   "en": "\"ｱ\" was in bad shape today.",
    "at": "ID304_TELOP_TEXT_TEXT:656"
   },
   {
    "ja": "どんまいだよ",
-   "en": "",
+   "en": "Don't sweat it.",
    "at": "ID304_TELOP_TEXT_TEXT:664"
   },
   {
    "ja": "勝負は時の運でもあるさ",
-   "en": "",
+   "en": "Matches come down to luck too.",
    "at": "ID304_TELOP_TEXT_TEXT:665"
   },
   {
    "ja": "次は負けないようにガンバロー",
-   "en": "",
+   "en": "Let's not lose next time!",
    "at": "ID304_TELOP_TEXT_TEXT:666"
   },
   {
    "ja": "「ｶ」が今回のキーフレーズだったね",
-   "en": "",
+   "en": "\"ｶ\" was this round's key phrase.",
    "at": "ID304_TELOP_TEXT_TEXT:674"
   },
   {
    "ja": "今回は、「ｶ」が勝負を決めたね",
-   "en": "",
+   "en": "This time, \"ｶ\" decided the match.",
    "at": "ID304_TELOP_TEXT_TEXT:675"
   },
   {
    "ja": "今日の勝負は後世に語り続けるよ",
-   "en": "",
+   "en": "Today's match will be told for generations.",
    "at": "ID304_TELOP_TEXT_TEXT:676"
   },
   {
    "ja": "「ｶ」はいい言葉だったね。額に入れて飾ろうと思う",
-   "en": "",
+   "en": "\"ｶ\" was a good word. I'll frame it.",
    "at": "ID304_TELOP_TEXT_TEXT:677"
   },
   {
    "ja": "アイ・ラブ・「ｶ」",
-   "en": "",
+   "en": "I love \"ｶ\".",
    "at": "ID304_TELOP_TEXT_TEXT:678"
   },
   {
    "ja": "もしもし、ｺ?",
-   "en": "",
+   "en": "Hello, ｺ?",
    "at": "ID304_TELOP_TEXT_TEXT:685"
   },
   {
    "ja": "もしもし、ｺさん？",
-   "en": "",
+   "en": "Hello, ｺ?",
    "at": "ID304_TELOP_TEXT_TEXT:686"
   },
   {
    "ja": "も、もしもし?",
-   "en": "",
+   "en": "H-hello?",
    "at": "ID304_TELOP_TEXT_TEXT:687"
   },
   {
    "ja": "「ｶ」を制する人が、このゲームを制するね!",
-   "en": "",
+   "en": "Whoever rules \"ｶ\" rules this game!",
    "at": "ID304_TELOP_TEXT_TEXT:690"
   },
   {
    "ja": "「ｶ」はプロの仕業だ、気をつけた方がいいぜ",
-   "en": "",
+   "en": "\"ｶ\" is a pro's work, watch out.",
    "at": "ID304_TELOP_TEXT_TEXT:691"
   },
   {
    "ja": "まさに「ｶ」は芸術、ブログに書いておこう",
-   "en": "",
+   "en": "\"ｶ\" is pure art. I'll blog about it.",
    "at": "ID304_TELOP_TEXT_TEXT:692"
   },
   {
    "ja": "どうか「ｶ」パネルが取れますように・・・",
-   "en": "",
+   "en": "Please let me get the \"ｶ\" panel...",
    "at": "ID304_TELOP_TEXT_TEXT:693"
   },
   {
    "ja": "ｴ先輩、マジ半端ねぇっす",
-   "en": "",
+   "en": "ｴ, you're seriously incredible!",
    "at": "ID304_TELOP_TEXT_TEXT:694"
   },
   {
    "ja": "今日の主役は、ｴさんだ",
-   "en": "",
+   "en": "Today's star is ｴ.",
    "at": "ID304_TELOP_TEXT_TEXT:695"
   },
   {
    "ja": "まさに、やる気、元気、ｴだね!",
-   "en": "",
+   "en": "Truly: drive, energy, and ｴ!",
    "at": "ID304_TELOP_TEXT_TEXT:696"
   },
   {
    "ja": "ｴ先生、大人げなさすぎでは?",
-   "en": "",
+   "en": "Teacher ｴ, isn't that a bit childish?",
    "at": "ID304_TELOP_TEXT_TEXT:697"
   },
   {
    "ja": "まだｿさんは、本気出してないだけなんだよ!",
-   "en": "",
+   "en": "ｿ just isn't trying yet!",
    "at": "ID304_TELOP_TEXT_TEXT:698"
   },
   {
    "ja": "能あるｿは、爪を隠しているね",
-   "en": "",
+   "en": "A clever ｿ hides their claws.",
    "at": "ID304_TELOP_TEXT_TEXT:699"
   },
   {
    "ja": "ここだけの話、ｵ氏は、ｴを下剋上するって言ってたよ",
-   "en": "",
+   "en": "Just between us, ｵ said they'd overthrow ｴ.",
    "at": "ID304_TELOP_TEXT_TEXT:700"
   },
   {
    "ja": "ｵは、ｴさんが好きだから、手を抜いているんだって",
-   "en": "",
+   "en": "ｵ likes ｴ, so they're going easy.",
    "at": "ID304_TELOP_TEXT_TEXT:701"
   },
   {
    "ja": "ｿさんに温かい声援をお願いします!",
-   "en": "",
+   "en": "Please give ｿ a warm cheer!",
    "at": "ID304_TELOP_TEXT_TEXT:702"
   },
   {
@@ -3111,1182 +3111,1182 @@
   },
   {
    "ja": "今回の一番のヒット数が出たー",
-   "en": "",
+   "en": "The most hits this round!",
    "at": "ID304_TELOP_TEXT_TEXT:708"
   },
   {
    "ja": "今回の最大ヒット数きたー",
-   "en": "",
+   "en": "This round's max hits!",
    "at": "ID304_TELOP_TEXT_TEXT:709"
   },
   {
    "ja": "最大ヒット数更新だー",
-   "en": "",
+   "en": "New max hits!",
    "at": "ID304_TELOP_TEXT_TEXT:710"
   },
   {
    "ja": "今回最大のヒット数だー",
-   "en": "",
+   "en": "The most hits this round!",
    "at": "ID304_TELOP_TEXT_TEXT:711"
   },
   {
    "ja": "本日の一番の大ヒットだぞー",
-   "en": "",
+   "en": "Today's biggest hit!",
    "at": "ID304_TELOP_TEXT_TEXT:712"
   },
   {
    "ja": "ｳパネルを、「ｴ」で邪魔するのです。",
-   "en": "",
+   "en": "Block the ｳ panel with \"ｴ\".",
    "at": "ID304_TELOP_TEXT_TEXT:715"
   },
   {
    "ja": "「ｲ」を置くのをオススメするね",
-   "en": "",
+   "en": "I recommend placing \"ｲ\".",
    "at": "ID304_TELOP_TEXT_TEXT:716"
   },
   {
    "ja": "迷っているなら「ｱ」だ",
-   "en": "",
+   "en": "If you're unsure, \"ｱ\".",
    "at": "ID304_TELOP_TEXT_TEXT:717"
   },
   {
    "ja": "勢いで「ｲ」なんてのもいいじゃない?",
-   "en": "",
+   "en": "Why not \"ｲ\" on a whim?",
    "at": "ID304_TELOP_TEXT_TEXT:718"
   },
   {
    "ja": "ｺ、ファイトだ",
-   "en": "",
+   "en": "ｺ, fight!",
    "at": "ID304_TELOP_TEXT_TEXT:719"
   },
   {
    "ja": "大丈夫ですか、ｺさん",
-   "en": "",
+   "en": "Are you OK, ｺ?",
    "at": "ID304_TELOP_TEXT_TEXT:720"
   },
   {
    "ja": "ｺ、ｺ",
-   "en": "",
+   "en": "ｺ, ｺ.",
    "at": "ID304_TELOP_TEXT_TEXT:721"
   },
   {
    "ja": "冷静だ、ｺさん",
-   "en": "",
+   "en": "Stay calm, ｺ.",
    "at": "ID304_TELOP_TEXT_TEXT:722"
   },
   {
    "ja": "ｺさん、急いでー",
-   "en": "",
+   "en": "ｺ, hurry!",
    "at": "ID304_TELOP_TEXT_TEXT:723"
   },
   {
    "ja": "さて、結果はどうかな?",
-   "en": "",
+   "en": "Now, what's the result?",
    "at": "ID304_TELOP_TEXT_TEXT:724"
   },
   {
    "ja": "誰が勝ったんだ?",
-   "en": "",
+   "en": "Who won?",
    "at": "ID304_TELOP_TEXT_TEXT:727"
   },
   {
    "ja": "気になるー",
-   "en": "",
+   "en": "I'm curious!",
    "at": "ID304_TELOP_TEXT_TEXT:728"
   },
   {
    "ja": "逆転か?",
-   "en": "",
+   "en": "A comeback?",
    "at": "ID304_TELOP_TEXT_TEXT:729"
   },
   {
    "ja": "ｺさーん",
-   "en": "",
+   "en": "ｺ!",
    "at": "ID304_TELOP_TEXT_TEXT:731"
   },
   {
    "ja": "ファイトー",
-   "en": "",
+   "en": "Fight!",
    "at": "ID304_TELOP_TEXT_TEXT:732"
   },
   {
    "ja": "ガンバレー",
-   "en": "",
+   "en": "Go for it!",
    "at": "ID304_TELOP_TEXT_TEXT:733"
   },
   {
    "ja": "がんばってー",
-   "en": "",
+   "en": "Do your best!",
    "at": "ID304_TELOP_TEXT_TEXT:734"
   },
   {
    "ja": "ここで手札交換をしよう",
-   "en": "",
+   "en": "Let's swap hands here.",
    "at": "ID304_TELOP_TEXT_TEXT:735"
   },
   {
    "ja": "最後は、手札交換にかけてみよう",
-   "en": "",
+   "en": "For the last one, bet on a hand swap.",
    "at": "ID304_TELOP_TEXT_TEXT:736"
   },
   {
    "ja": "手札交換ボタンを押すんだ",
-   "en": "",
+   "en": "Press the Hand Swap button.",
    "at": "ID304_TELOP_TEXT_TEXT:737"
   },
   {
    "ja": "今だ、手札交換をするんだ",
-   "en": "",
+   "en": "Now! Swap your hand!",
    "at": "ID304_TELOP_TEXT_TEXT:738"
   },
   {
    "ja": "最後こそ、手札交換を使え!",
-   "en": "",
+   "en": "Use Hand Swap now, at the end!",
    "at": "ID304_TELOP_TEXT_TEXT:739"
   },
   {
    "ja": "強い手札がくるかも!",
-   "en": "",
+   "en": "A strong hand might come!",
    "at": "ID304_TELOP_TEXT_TEXT:740"
   },
   {
    "ja": "手札交換を使うんだ",
-   "en": "",
+   "en": "Use Hand Swap.",
    "at": "ID304_TELOP_TEXT_TEXT:741"
   },
   {
    "ja": "奪える言葉がくるかも",
-   "en": "",
+   "en": "A word that can steal might come.",
    "at": "ID304_TELOP_TEXT_TEXT:742"
   },
   {
    "ja": "いい言葉がくるはず!",
-   "en": "",
+   "en": "A good word should come!",
    "at": "ID304_TELOP_TEXT_TEXT:743"
   },
   {
    "ja": "逆転の言葉がくるかも",
-   "en": "",
+   "en": "A comeback word might come.",
    "at": "ID304_TELOP_TEXT_TEXT:744"
   },
   {
    "ja": "まだまだいけるわ",
-   "en": "",
+   "en": "You've still got this.",
    "at": "ID304_TELOP_TEXT_TEXT:745"
   },
   {
    "ja": "まだまだこれからよね!",
-   "en": "",
+   "en": "It's just getting started!",
    "at": "ID304_TELOP_TEXT_TEXT:746"
   },
   {
    "ja": "まだ逆転できるわよ",
-   "en": "",
+   "en": "You can still come back.",
    "at": "ID304_TELOP_TEXT_TEXT:747"
   },
   {
    "ja": "ｿさんの追い上げに期待だ",
-   "en": "",
+   "en": "Hoping ｿ catches up.",
    "at": "ID304_TELOP_TEXT_TEXT:748"
   },
   {
    "ja": "強気でいくんだ、ｿさん!",
-   "en": "",
+   "en": "Be bold, ｿ!",
    "at": "ID304_TELOP_TEXT_TEXT:749"
   },
   {
    "ja": "まだまだこれからだぞー",
-   "en": "",
+   "en": "It's just getting started!",
    "at": "ID304_TELOP_TEXT_TEXT:750"
   },
   {
    "ja": "フレー、フレー、ｿ !",
-   "en": "",
+   "en": "Go, go, ｿ!",
    "at": "ID304_TELOP_TEXT_TEXT:751"
   },
   {
    "ja": "ｴは、歴史に名を刻むね",
-   "en": "",
+   "en": "ｴ will go down in history.",
    "at": "ID304_TELOP_TEXT_TEXT:752"
   },
   {
    "ja": "やっぱりｴは、つえー",
-   "en": "",
+   "en": "ｴ is strong after all.",
    "at": "ID304_TELOP_TEXT_TEXT:753"
   },
   {
    "ja": "ｴさんの実力は本物よ!",
-   "en": "",
+   "en": "ｴ's skill is the real deal!",
    "at": "ID304_TELOP_TEXT_TEXT:754"
   },
   {
    "ja": "L、O、V、E、ラブ、リー、ｴ!",
-   "en": "",
+   "en": "L, O, V, E, lovely ｴ!",
    "at": "ID304_TELOP_TEXT_TEXT:755"
   },
   {
    "ja": "強い、すごい、ｴ!",
-   "en": "",
+   "en": "Strong, amazing, ｴ!",
    "at": "ID304_TELOP_TEXT_TEXT:756"
   },
   {
    "ja": "ｴさん油断してはだめですわ",
-   "en": "",
+   "en": "ｴ, don't get careless.",
    "at": "ID304_TELOP_TEXT_TEXT:757"
   },
   {
    "ja": "列が揃うように狙っていこう",
-   "en": "",
+   "en": "Aim to line up a row.",
    "at": "ID304_TELOP_TEXT_TEXT:758"
   },
   {
    "ja": "一列並ぶとビンゴよ",
-   "en": "",
+   "en": "Line up a row for bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:759"
   },
   {
    "ja": "列が揃うように取るとボーナスだぞ",
-   "en": "",
+   "en": "Take them to line up a row for a bonus.",
    "at": "ID304_TELOP_TEXT_TEXT:760"
   },
   {
    "ja": "一列自分の色にしてビンゴだ",
-   "en": "",
+   "en": "Make a whole row your color for bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:761"
   },
   {
    "ja": "油断はできないけど、ひと安心できそうな数来たな!",
-   "en": "",
+   "en": "Can't relax, but that's a reassuring number!",
    "at": "ID304_TELOP_TEXT_TEXT:763"
   },
   {
    "ja": "この数は勝負で有利に働くだろう!",
-   "en": "",
+   "en": "This number will help in the match!",
    "at": "ID304_TELOP_TEXT_TEXT:764"
   },
   {
    "ja": "へぇ、こんな数になるのか。面白いな",
-   "en": "",
+   "en": "Huh, it comes out like this. Interesting.",
    "at": "ID304_TELOP_TEXT_TEXT:765"
   },
   {
    "ja": "ほう、なかなか",
-   "en": "",
+   "en": "Oho, not bad.",
    "at": "ID304_TELOP_TEXT_TEXT:766"
   },
   {
    "ja": "やるねぇ!!",
-   "en": "",
+   "en": "Nice one!!",
    "at": "ID304_TELOP_TEXT_TEXT:767"
   },
   {
    "ja": "ｺのいきおいが止まらない! 止められない!",
-   "en": "",
+   "en": "ｺ's momentum won't stop! Can't be stopped!",
    "at": "ID304_TELOP_TEXT_TEXT:768"
   },
   {
    "ja": "圧倒的じゃないかー",
-   "en": "",
+   "en": "Overwhelming!",
    "at": "ID304_TELOP_TEXT_TEXT:769"
   },
   {
    "ja": "調子いいねぇ!!",
-   "en": "",
+   "en": "On a roll!!",
    "at": "ID304_TELOP_TEXT_TEXT:770"
   },
   {
    "ja": "こんだけ出たら、取られたくないね",
-   "en": "",
+   "en": "With that many, you don't want it taken.",
    "at": "ID304_TELOP_TEXT_TEXT:771"
   },
   {
    "ja": "ビンゴ狙っていこう",
-   "en": "",
+   "en": "Let's go for bingo.",
    "at": "ID304_TELOP_TEXT_TEXT:773"
   },
   {
    "ja": "ビンゴ取る者、勝負を制す!! ・・・・・・かもよ?",
-   "en": "",
+   "en": "Whoever gets bingo wins the match!! ...maybe?",
    "at": "ID304_TELOP_TEXT_TEXT:774"
   },
   {
    "ja": "次のターゲット、見誤らないようにね!",
-   "en": "",
+   "en": "Don't misjudge your next target!",
    "at": "ID304_TELOP_TEXT_TEXT:775"
   },
   {
    "ja": "ｺさんは、どこまで予測してるんだ!?",
-   "en": "",
+   "en": "How far ahead is ｺ thinking!?",
    "at": "ID304_TELOP_TEXT_TEXT:776"
   },
   {
    "ja": "そのままビンゴへゴーゴー!!",
-   "en": "",
+   "en": "Go, go, straight to bingo!!",
    "at": "ID304_TELOP_TEXT_TEXT:777"
   },
   {
    "ja": "リーチパネル取られませんように!",
-   "en": "",
+   "en": "Hope nobody takes the reach panel!",
    "at": "ID304_TELOP_TEXT_TEXT:778"
   },
   {
    "ja": "確実にビンゴ狙おうぜ!",
-   "en": "",
+   "en": "Let's go for a sure bingo!",
    "at": "ID304_TELOP_TEXT_TEXT:779"
   },
   {
    "ja": "ｺさんが勝ちそうな気がしてきたよ",
-   "en": "",
+   "en": "I'm starting to think ｺ will win.",
    "at": "ID304_TELOP_TEXT_TEXT:780"
   },
   {
    "ja": "このままいけるいける、いけるって!",
-   "en": "",
+   "en": "Keep going, you can do it, you can!",
    "at": "ID304_TELOP_TEXT_TEXT:781"
   },
   {
    "ja": "次のラウンドにヤマが来る",
-   "en": "",
+   "en": "The climax comes next round.",
    "at": "ID304_TELOP_TEXT_TEXT:782"
   },
   {
    "ja": "この戦術は参考にさせてもらおう",
-   "en": "",
+   "en": "I'll learn from this strategy.",
    "at": "ID304_TELOP_TEXT_TEXT:783"
   },
   {
    "ja": "次もこう、うまくいくんだろうか",
-   "en": "",
+   "en": "Will it go this well next time too?",
    "at": "ID304_TELOP_TEXT_TEXT:784"
   },
   {
    "ja": "そう来るかー",
-   "en": "",
+   "en": "So that's how it is.",
    "at": "ID304_TELOP_TEXT_TEXT:785"
   },
   {
    "ja": "そう来たかー",
-   "en": "",
+   "en": "Didn't see that coming.",
    "at": "ID304_TELOP_TEXT_TEXT:786"
   },
   {
    "ja": "やすやすとビンゴさせてくれそうにないよ",
-   "en": "",
+   "en": "They won't let you get bingo easily.",
    "at": "ID304_TELOP_TEXT_TEXT:787"
   },
   {
    "ja": "ノッてるねぇ",
-   "en": "",
+   "en": "On a roll!",
    "at": "ID304_TELOP_TEXT_TEXT:788"
   },
   {
    "ja": "この勢い、消したくないよー",
-   "en": "",
+   "en": "I don't want to lose this momentum!",
    "at": "ID304_TELOP_TEXT_TEXT:789"
   },
   {
    "ja": "次の順番までに、攻略方法考えよう!",
-   "en": "",
+   "en": "Let's think of a strategy before the next turn!",
    "at": "ID304_TELOP_TEXT_TEXT:790"
   },
   {
    "ja": "リーチだからこそ油断しないでね!!",
-   "en": "",
+   "en": "You've got a reach, so don't relax!!",
    "at": "ID304_TELOP_TEXT_TEXT:791"
   },
   {
    "ja": "よっしゃー!!",
-   "en": "",
+   "en": "All right!!",
    "at": "ID304_TELOP_TEXT_TEXT:792"
   },
   {
    "ja": "ちょっと無謀だったかな",
-   "en": "",
+   "en": "Was that too reckless?",
    "at": "ID304_TELOP_TEXT_TEXT:793"
   },
   {
    "ja": "勇気と無謀は違うんだぜ",
-   "en": "",
+   "en": "Courage and recklessness are different.",
    "at": "ID304_TELOP_TEXT_TEXT:794"
   },
   {
    "ja": "アチャー",
-   "en": "",
+   "en": "Oops!",
    "at": "ID304_TELOP_TEXT_TEXT:795"
   },
   {
    "ja": "若いねぇ・・・いや、幼いのかねぇ",
-   "en": "",
+   "en": "So young... or just childish?",
    "at": "ID304_TELOP_TEXT_TEXT:796"
   },
   {
    "ja": "まだまだだね",
-   "en": "",
+   "en": "Still a ways to go.",
    "at": "ID304_TELOP_TEXT_TEXT:797"
   },
   {
    "ja": "未熟者めが!! これしきのことで諦めてはイカン!!",
-   "en": "",
+   "en": "Fool!! Don't give up over something like this!!",
    "at": "ID304_TELOP_TEXT_TEXT:798"
   },
   {
    "ja": "うーん、これは早まったねー",
-   "en": "",
+   "en": "Hmm, that was hasty.",
    "at": "ID304_TELOP_TEXT_TEXT:799"
   },
   {
    "ja": "急いては事を仕損じるとは言ったもんだ",
-   "en": "",
+   "en": "Haste makes waste, as they say.",
    "at": "ID304_TELOP_TEXT_TEXT:800"
   },
   {
    "ja": "常に攻めに徹するその姿勢、嫌いじゃないぜ!!",
-   "en": "",
+   "en": "Always on the attack. I like that!!",
    "at": "ID304_TELOP_TEXT_TEXT:801"
   },
   {
    "ja": "今はまだ、そのときではなかったのかもしれないな",
-   "en": "",
+   "en": "Maybe it just wasn't the time yet.",
    "at": "ID304_TELOP_TEXT_TEXT:802"
   },
   {
    "ja": "なんのときさ?",
-   "en": "",
+   "en": "Time for what?",
    "at": "ID304_TELOP_TEXT_TEXT:803"
   },
   {
    "ja": "ありゃ",
-   "en": "",
+   "en": "Whoops.",
    "at": "ID304_TELOP_TEXT_TEXT:804"
   },
   {
    "ja": "目の付けどころは良かったのだが・・・",
-   "en": "",
+   "en": "Good eye, but...",
    "at": "ID304_TELOP_TEXT_TEXT:805"
   },
   {
    "ja": "やっぱりゲットしに行くからには、奪い取りたいよなぁ",
-   "en": "",
+   "en": "If you're going for it, you want to steal it.",
    "at": "ID304_TELOP_TEXT_TEXT:806"
   },
   {
    "ja": "ｺさんでもそこは奪えなかったかぁ",
-   "en": "",
+   "en": "Even ｺ couldn't steal that one.",
    "at": "ID304_TELOP_TEXT_TEXT:807"
   },
   {
    "ja": "もう少し、視点を変えて考える必要があったかもね",
-   "en": "",
+   "en": "Might've needed a different angle.",
    "at": "ID304_TELOP_TEXT_TEXT:808"
   },
   {
    "ja": "次の番で狙うも良し、別のパネルを狙うのもありだな",
-   "en": "",
+   "en": "Go for it next turn, or aim for another panel.",
    "at": "ID304_TELOP_TEXT_TEXT:809"
   },
   {
    "ja": "すごく惜しいと思ったよ!!",
-   "en": "",
+   "en": "That was so close!!",
    "at": "ID304_TELOP_TEXT_TEXT:810"
   },
   {
    "ja": "理不尽だな!!",
-   "en": "",
+   "en": "That's unfair!!",
    "at": "ID304_TELOP_TEXT_TEXT:811"
   },
   {
    "ja": "ここでそれはないよ!",
-   "en": "",
+   "en": "Not that, not now!",
    "at": "ID304_TELOP_TEXT_TEXT:812"
   },
   {
    "ja": "なんてひどい",
-   "en": "",
+   "en": "How cruel.",
    "at": "ID304_TELOP_TEXT_TEXT:813"
   },
   {
    "ja": "これ、されるのすごくイヤッ!!",
-   "en": "",
+   "en": "I really hate when that happens!!",
    "at": "ID304_TELOP_TEXT_TEXT:815"
   },
   {
    "ja": "展開が読めなくなってきたぞ!",
-   "en": "",
+   "en": "Can't predict what's next!",
    "at": "ID304_TELOP_TEXT_TEXT:816"
   },
   {
    "ja": "チャンスですね!!",
-   "en": "",
+   "en": "Here's a chance!!",
    "at": "ID304_TELOP_TEXT_TEXT:817"
   },
   {
    "ja": "これはどんでん返しになる予感",
-   "en": "",
+   "en": "I sense a plot twist.",
    "at": "ID304_TELOP_TEXT_TEXT:818"
   },
   {
    "ja": "欲しいところに来るか?!",
-   "en": "",
+   "en": "Will it land where you want?!",
    "at": "ID304_TELOP_TEXT_TEXT:819"
   },
   {
    "ja": "吉と出るか凶と出るか",
-   "en": "",
+   "en": "Will it turn out well or badly?",
    "at": "ID304_TELOP_TEXT_TEXT:820"
   },
   {
    "ja": "キレイに並んだね",
-   "en": "",
+   "en": "Lined up nicely.",
    "at": "ID304_TELOP_TEXT_TEXT:821"
   },
   {
    "ja": "そこを取ったのはすごく良い判断だ",
-   "en": "",
+   "en": "Taking that one was a great call.",
    "at": "ID304_TELOP_TEXT_TEXT:822"
   },
   {
    "ja": "これで勝負がわからなくなったよ",
-   "en": "",
+   "en": "Now the match is anyone's game.",
    "at": "ID304_TELOP_TEXT_TEXT:823"
   },
   {
    "ja": "誰が勝ってもおかしくない",
-   "en": "",
+   "en": "Anyone could win.",
    "at": "ID304_TELOP_TEXT_TEXT:824"
   },
   {
    "ja": "ビンゴだよ!ｺさんすごい!",
-   "en": "",
+   "en": "Bingo! ｺ is amazing!",
    "at": "ID304_TELOP_TEXT_TEXT:825"
   },
   {
    "ja": "次はどういう手で攻めるのかな",
-   "en": "",
+   "en": "What strategy will they use next?",
    "at": "ID304_TELOP_TEXT_TEXT:826"
   },
   {
    "ja": "このビンゴで新しい風が吹くな",
-   "en": "",
+   "en": "This bingo brings a fresh wind.",
    "at": "ID304_TELOP_TEXT_TEXT:827"
   },
   {
    "ja": "大事に大事に",
-   "en": "",
+   "en": "Carefully, carefully.",
    "at": "ID304_TELOP_TEXT_TEXT:828"
   },
   {
    "ja": "慌てないでね",
-   "en": "",
+   "en": "Don't panic.",
    "at": "ID304_TELOP_TEXT_TEXT:829"
   },
   {
    "ja": "焦りは禁物ですよ",
-   "en": "",
+   "en": "Don't rush.",
    "at": "ID304_TELOP_TEXT_TEXT:830"
   },
   {
    "ja": "気合いで押し切れ!",
-   "en": "",
+   "en": "Push through with spirit!",
    "at": "ID304_TELOP_TEXT_TEXT:831"
   },
   {
    "ja": "攻めていこうぜ",
-   "en": "",
+   "en": "Let's attack!",
    "at": "ID304_TELOP_TEXT_TEXT:832"
   },
   {
    "ja": "最後まで油断するなよ?",
-   "en": "",
+   "en": "Don't relax till the end, OK?",
    "at": "ID304_TELOP_TEXT_TEXT:833"
   },
   {
    "ja": "ここでキメるぜ",
-   "en": "",
+   "en": "Let's finish it here.",
    "at": "ID304_TELOP_TEXT_TEXT:834"
   },
   {
    "ja": "しまっていこう!",
-   "en": "",
+   "en": "Let's tighten up!",
    "at": "ID304_TELOP_TEXT_TEXT:835"
   },
   {
    "ja": "最後の輝きを見せてくれ!",
-   "en": "",
+   "en": "Show us your final shine!",
    "at": "ID304_TELOP_TEXT_TEXT:836"
   },
   {
    "ja": "ビンゴは勝利のカギだ!",
-   "en": "",
+   "en": "Bingo is the key to victory!",
    "at": "ID304_TELOP_TEXT_TEXT:837"
   },
   {
    "ja": "さぁ押せ押せぇー",
-   "en": "",
+   "en": "Push, push!",
    "at": "ID304_TELOP_TEXT_TEXT:838"
   },
   {
    "ja": "ビンゴチャーンス!",
-   "en": "",
+   "en": "Bingo chance!",
    "at": "ID304_TELOP_TEXT_TEXT:839"
   },
   {
    "ja": "ここはビンゴ狙いでしょう",
-   "en": "",
+   "en": "Gotta go for bingo here.",
    "at": "ID304_TELOP_TEXT_TEXT:840"
   },
   {
    "ja": "ビンゴにこだわりすぎるなよ?",
-   "en": "",
+   "en": "Don't get too hung up on bingo, OK?",
    "at": "ID304_TELOP_TEXT_TEXT:841"
   },
   {
    "ja": "相手の様子にも気をつけろ!",
-   "en": "",
+   "en": "Watch what the others are doing too!",
    "at": "ID304_TELOP_TEXT_TEXT:842"
   },
   {
    "ja": "他のビンゴをブロックだ",
-   "en": "",
+   "en": "Block the other bingos.",
    "at": "ID304_TELOP_TEXT_TEXT:843"
   },
   {
    "ja": "自分を信じて",
-   "en": "",
+   "en": "Believe in yourself.",
    "at": "ID304_TELOP_TEXT_TEXT:844"
   },
   {
    "ja": "自分のペースでいきましょう",
-   "en": "",
+   "en": "Go at your own pace.",
    "at": "ID304_TELOP_TEXT_TEXT:845"
   },
   {
    "ja": "盛り上がってまいりました!",
-   "en": "",
+   "en": "Things are heating up!",
    "at": "ID304_TELOP_TEXT_TEXT:846"
   },
   {
    "ja": "おっと急いで",
-   "en": "",
+   "en": "Whoa, hurry.",
    "at": "ID304_TELOP_TEXT_TEXT:847"
   },
   {
    "ja": "こういう時こそ冷静に",
-   "en": "",
+   "en": "Stay calm at times like this.",
    "at": "ID304_TELOP_TEXT_TEXT:848"
   },
   {
    "ja": "あきらめんなよ!",
-   "en": "",
+   "en": "Don't give up!",
    "at": "ID304_TELOP_TEXT_TEXT:849"
   },
   {
    "ja": "ねばれねばれ!",
-   "en": "",
+   "en": "Hang on, hang on!",
    "at": "ID304_TELOP_TEXT_TEXT:850"
   },
   {
    "ja": "オーケー落ち着こう",
-   "en": "",
+   "en": "OK, let's calm down.",
    "at": "ID304_TELOP_TEXT_TEXT:851"
   },
   {
    "ja": "まぁまぁ、これからこれから",
-   "en": "",
+   "en": "Now, now, it's just getting started.",
    "at": "ID304_TELOP_TEXT_TEXT:852"
   },
   {
    "ja": "いざとなったらフィーリングだよ",
-   "en": "",
+   "en": "When in doubt, go by feel.",
    "at": "ID304_TELOP_TEXT_TEXT:853"
   },
   {
    "ja": "じっくり責めるのは悪くないぜ",
-   "en": "",
+   "en": "Taking your time isn't bad.",
    "at": "ID304_TELOP_TEXT_TEXT:854"
   },
   {
    "ja": "なぁに、これしきどうということはないさ",
-   "en": "",
+   "en": "Bah, this is nothing.",
    "at": "ID304_TELOP_TEXT_TEXT:855"
   },
   {
    "ja": "時間にも注意しようね",
-   "en": "",
+   "en": "Watch the time too.",
    "at": "ID304_TELOP_TEXT_TEXT:856"
   },
   {
    "ja": "なるほど、そうくるか",
-   "en": "",
+   "en": "I see, so that's your move.",
    "at": "ID304_TELOP_TEXT_TEXT:857"
   },
   {
    "ja": "私もコレだと思う!",
-   "en": "",
+   "en": "I think it's this one too!",
    "at": "ID304_TELOP_TEXT_TEXT:858"
   },
   {
    "ja": "その発想はなかった",
-   "en": "",
+   "en": "Never thought of that.",
    "at": "ID304_TELOP_TEXT_TEXT:859"
   },
   {
    "ja": "ｺさん的なチョイスだね",
-   "en": "",
+   "en": "A very ｺ choice.",
    "at": "ID304_TELOP_TEXT_TEXT:860"
   },
   {
    "ja": "「ｳ」は意外にいきそうだね",
-   "en": "",
+   "en": "\"ｳ\" might work, surprisingly.",
    "at": "ID304_TELOP_TEXT_TEXT:861"
   },
   {
    "ja": "さっぱり読めないな",
-   "en": "",
+   "en": "Can't read it at all.",
    "at": "ID304_TELOP_TEXT_TEXT:862"
   },
   {
    "ja": "さぁ伸びろ伸びろぉー",
-   "en": "",
+   "en": "Come on, grow, grow!",
    "at": "ID304_TELOP_TEXT_TEXT:863"
   },
   {
    "ja": "どうなんだろうなぁ",
-   "en": "",
+   "en": "I wonder.",
    "at": "ID304_TELOP_TEXT_TEXT:864"
   },
   {
    "ja": "注目の一番ですね",
-   "en": "",
+   "en": "A match to watch.",
    "at": "ID304_TELOP_TEXT_TEXT:865"
   },
   {
    "ja": "いけいけーっ!",
-   "en": "",
+   "en": "Go, go!",
    "at": "ID304_TELOP_TEXT_TEXT:866"
   },
   {
    "ja": "おおおおっ?!",
-   "en": "",
+   "en": "Whoa whoa?!",
    "at": "ID304_TELOP_TEXT_TEXT:867"
   },
   {
    "ja": "なんだなんだ",
-   "en": "",
+   "en": "What's going on?",
    "at": "ID304_TELOP_TEXT_TEXT:868"
   },
   {
    "ja": "ちょ・・・待てよ!",
-   "en": "",
+   "en": "Wait... hold on!",
    "at": "ID304_TELOP_TEXT_TEXT:869"
   },
   {
    "ja": "そんなのアリ?",
-   "en": "",
+   "en": "Is that allowed?",
    "at": "ID304_TELOP_TEXT_TEXT:870"
   },
   {
    "ja": "なにがなんだか",
-   "en": "",
+   "en": "I don't know what's happening.",
    "at": "ID304_TELOP_TEXT_TEXT:871"
   },
   {
    "ja": "一丁上がり!",
-   "en": "",
+   "en": "One done!",
    "at": "ID304_TELOP_TEXT_TEXT:872"
   },
   {
    "ja": "なかなかやるね",
-   "en": "",
+   "en": "Not bad.",
    "at": "ID304_TELOP_TEXT_TEXT:873"
   },
   {
    "ja": "いい判断だったよ",
-   "en": "",
+   "en": "That was a good call.",
    "at": "ID304_TELOP_TEXT_TEXT:874"
   },
   {
    "ja": "うまいねぇ",
-   "en": "",
+   "en": "Nice.",
    "at": "ID304_TELOP_TEXT_TEXT:875"
   },
   {
    "ja": "いいとこ取ったね",
-   "en": "",
+   "en": "You got a good spot.",
    "at": "ID304_TELOP_TEXT_TEXT:876"
   },
   {
    "ja": "さすがですね",
-   "en": "",
+   "en": "Impressive.",
    "at": "ID304_TELOP_TEXT_TEXT:877"
   },
   {
    "ja": "しっかり決めてくるなぁ",
-   "en": "",
+   "en": "You really nail it.",
    "at": "ID304_TELOP_TEXT_TEXT:878"
   },
   {
    "ja": "余裕が感じられるね",
-   "en": "",
+   "en": "You seem relaxed.",
    "at": "ID304_TELOP_TEXT_TEXT:879"
   },
   {
    "ja": "よっしゃー! ナイス!",
-   "en": "",
+   "en": "All right! Nice!",
    "at": "ID304_TELOP_TEXT_TEXT:880"
   },
   {
    "ja": "素晴らしいチョイスでした",
-   "en": "",
+   "en": "A wonderful choice.",
    "at": "ID304_TELOP_TEXT_TEXT:881"
   },
   {
    "ja": "よし、やりきったな",
-   "en": "",
+   "en": "All right, you did it.",
    "at": "ID304_TELOP_TEXT_TEXT:882"
   },
   {
    "ja": "結果発表が楽しみだね",
-   "en": "",
+   "en": "Can't wait for the results.",
    "at": "ID304_TELOP_TEXT_TEXT:883"
   },
   {
    "ja": "このパネルゲットが吉と出るか・・・",
-   "en": "",
+   "en": "Will this panel grab pay off...",
    "at": "ID304_TELOP_TEXT_TEXT:884"
   },
   {
    "ja": "攻めて正解だったね",
-   "en": "",
+   "en": "Attacking was the right call.",
    "at": "ID304_TELOP_TEXT_TEXT:885"
   },
   {
    "ja": "ｺさんの底力を見せてもらいました",
-   "en": "",
+   "en": "We saw ｺ's hidden strength.",
    "at": "ID304_TELOP_TEXT_TEXT:886"
   },
   {
    "ja": "ふむふむ・・・",
-   "en": "",
+   "en": "Hmm, hmm...",
    "at": "ID304_TELOP_TEXT_TEXT:887"
   },
   {
    "ja": "この結果は参考になるかもね",
-   "en": "",
+   "en": "This result might be useful.",
    "at": "ID304_TELOP_TEXT_TEXT:888"
   },
   {
    "ja": "流れが変わってきたかな?",
-   "en": "",
+   "en": "Is the tide turning?",
    "at": "ID304_TELOP_TEXT_TEXT:889"
   },
   {
    "ja": "こっちにも攻めて来るかな?",
-   "en": "",
+   "en": "Will they come after us too?",
    "at": "ID304_TELOP_TEXT_TEXT:890"
   },
   {
    "ja": "なかなか積極的だなぁ",
-   "en": "",
+   "en": "Pretty aggressive.",
    "at": "ID304_TELOP_TEXT_TEXT:891"
   },
   {
    "ja": "まぁ、たまには勝たせてあげないとね",
-   "en": "",
+   "en": "Well, gotta let them win sometimes.",
    "at": "ID304_TELOP_TEXT_TEXT:892"
   },
   {
    "ja": "なかなかやるじゃないか",
-   "en": "",
+   "en": "Not bad at all.",
    "at": "ID304_TELOP_TEXT_TEXT:893"
   },
   {
    "ja": "サービスタイムはここまでだ",
-   "en": "",
+   "en": "Service time is over.",
    "at": "ID304_TELOP_TEXT_TEXT:894"
   },
   {
    "ja": "なんてこったい",
-   "en": "",
+   "en": "Oh, no way.",
    "at": "ID304_TELOP_TEXT_TEXT:895"
   },
   {
    "ja": "あらららら・・・",
-   "en": "",
+   "en": "Oh dear, dear...",
    "at": "ID304_TELOP_TEXT_TEXT:896"
   },
   {
    "ja": "よーし、そろった!",
-   "en": "",
+   "en": "All right, lined up!",
    "at": "ID304_TELOP_TEXT_TEXT:897"
   },
   {
    "ja": "もらったね",
-   "en": "",
+   "en": "Got it.",
    "at": "ID304_TELOP_TEXT_TEXT:898"
   },
   {
    "ja": "勝利へまっしぐらだ",
-   "en": "",
+   "en": "Heading straight for victory.",
    "at": "ID304_TELOP_TEXT_TEXT:899"
   },
   {
    "ja": "まだまだいけるね",
-   "en": "",
+   "en": "You've still got this.",
    "at": "ID304_TELOP_TEXT_TEXT:900"
   },
   {
    "ja": "いいねいいねー",
-   "en": "",
+   "en": "Nice, nice!",
    "at": "ID304_TELOP_TEXT_TEXT:901"
   },
   {
    "ja": "ここでビンゴは効くぞー?",
-   "en": "",
+   "en": "A bingo now would be huge!",
    "at": "ID304_TELOP_TEXT_TEXT:902"
   },
   {
    "ja": "うおおぉぉ!",
-   "en": "",
+   "en": "Whoaaa!",
    "at": "ID304_TELOP_TEXT_TEXT:903"
   },
   {
    "ja": "シビれるプレイですね",
-   "en": "",
+   "en": "A thrilling play.",
    "at": "ID304_TELOP_TEXT_TEXT:904"
   },
   {
    "ja": "リーチきたね",
-   "en": "",
+   "en": "A reach!",
    "at": "ID304_TELOP_TEXT_TEXT:905"
   },
   {
    "ja": "んー、楽しくなってきた!",
-   "en": "",
+   "en": "Ooh, this is getting fun!",
    "at": "ID304_TELOP_TEXT_TEXT:906"
   },
   {
    "ja": "着実にそろえていこう",
-   "en": "",
+   "en": "Line them up steadily.",
    "at": "ID304_TELOP_TEXT_TEXT:907"
   },
   {
    "ja": "安定してますねー",
-   "en": "",
+   "en": "Very stable.",
    "at": "ID304_TELOP_TEXT_TEXT:908"
   },
   {
    "ja": "勝負はまだこれからだ",
-   "en": "",
+   "en": "The match is just getting started.",
    "at": "ID304_TELOP_TEXT_TEXT:909"
   },
   {
    "ja": "なるほどなるほど",
-   "en": "",
+   "en": "I see, I see.",
    "at": "ID304_TELOP_TEXT_TEXT:910"
   },
   {
    "ja": "これからの動きが楽しみだね",
-   "en": "",
+   "en": "Can't wait to see the next moves.",
    "at": "ID304_TELOP_TEXT_TEXT:911"
   },
   {
    "ja": "そろそろ本気を見せてもらおうか",
-   "en": "",
+   "en": "Time to see you get serious.",
    "at": "ID304_TELOP_TEXT_TEXT:912"
   },
   {
    "ja": "俺はあの人がキーだと思うね",
-   "en": "",
+   "en": "I think that person is the key.",
    "at": "ID304_TELOP_TEXT_TEXT:913"
   },
   {
    "ja": "チャレンジは悪くなかった",
-   "en": "",
+   "en": "The challenge wasn't bad.",
    "at": "ID304_TELOP_TEXT_TEXT:914"
   },
   {
    "ja": "私はアリだと思ったんだけどなー",
-   "en": "",
+   "en": "I thought it could work...",
    "at": "ID304_TELOP_TEXT_TEXT:915"
   },
   {
    "ja": "なかなか固いね",
-   "en": "",
+   "en": "Pretty solid.",
    "at": "ID304_TELOP_TEXT_TEXT:916"
   },
   {
    "ja": "ノープロブレム!",
-   "en": "",
+   "en": "No problem!",
    "at": "ID304_TELOP_TEXT_TEXT:917"
   },
   {
    "ja": "気を取り直して次! 次!",
-   "en": "",
+   "en": "Shake it off, next! Next!",
    "at": "ID304_TELOP_TEXT_TEXT:918"
   },
   {
    "ja": "「ｳ」も面白いと思ったけどな",
-   "en": "",
+   "en": "I thought \"ｳ\" was interesting too.",
    "at": "ID304_TELOP_TEXT_TEXT:919"
   },
   {
    "ja": "うーん、「ｳ」はレアだったか",
-   "en": "",
+   "en": "Hmm, \"ｳ\" was too rare, huh?",
    "at": "ID304_TELOP_TEXT_TEXT:920"
   },
   {
    "ja": "「ｳ」って発想は新しすぎたのか・・・",
-   "en": "",
+   "en": "Was \"ｳ\" too new an idea...",
    "at": "ID304_TELOP_TEXT_TEXT:921"
   },
   {
    "ja": "ドキドキしてきた・・・",
-   "en": "",
+   "en": "I'm getting nervous...",
    "at": "ID304_TELOP_TEXT_TEXT:922"
   },
   {
    "ja": "さあ、結果を見てみましょう",
-   "en": "",
+   "en": "Now, let's see the results.",
    "at": "ID304_TELOP_TEXT_TEXT:923"
   },
   {
    "ja": "みんなナイスファイトだったぞ",
-   "en": "",
+   "en": "Nice fight, everyone.",
    "at": "ID304_TELOP_TEXT_TEXT:924"
   },
   {
    "ja": "心の準備はいいかな?",
-   "en": "",
+   "en": "Ready?",
    "at": "ID304_TELOP_TEXT_TEXT:925"
   },
   {
    "ja": "手に汗握ったね",
-   "en": "",
+   "en": "What a nail-biter.",
    "at": "ID304_TELOP_TEXT_TEXT:926"
   },
   {
    "ja": "ここは、手札交換にかけるのもアリだね",
-   "en": "",
+   "en": "Betting on a hand swap is an option here.",
    "at": "ID304_TELOP_TEXT_TEXT:927"
   },
   {
    "ja": "手札交換でリフレッシュしてみよう",
-   "en": "",
+   "en": "Refresh with a hand swap.",
    "at": "ID304_TELOP_TEXT_TEXT:928"
   },
   {
    "ja": "俺なら手札交換してみるかな",
-   "en": "",
+   "en": "I'd try a hand swap.",
    "at": "ID304_TELOP_TEXT_TEXT:929"
   },
   {
    "ja": "そう言えば手札交換使ってる?",
-   "en": "",
+   "en": "By the way, are you using Hand Swap?",
    "at": "ID304_TELOP_TEXT_TEXT:930"
   },
   {
    "ja": "ちょっと流れを変えてみようか",
-   "en": "",
+   "en": "Let's change the flow a bit.",
    "at": "ID304_TELOP_TEXT_TEXT:931"
   },
   {
    "ja": "序盤はこんなもんでしょう",
-   "en": "",
+   "en": "That's about right for the early game.",
    "at": "ID304_TELOP_TEXT_TEXT:932"
   },
   {
    "ja": "まだ先はある、落ち着いて",
-   "en": "",
+   "en": "There's still a long way, stay calm.",
    "at": "ID304_TELOP_TEXT_TEXT:933"
   },
   {
    "ja": "ｿさんの本領はこれからだよ",
-   "en": "",
+   "en": "ｿ's true strength starts now.",
    "at": "ID304_TELOP_TEXT_TEXT:934"
   },
   {
    "ja": "さあ、ｿの逆転劇のはじまりだ!",
-   "en": "",
+   "en": "Now, ｿ's comeback begins!",
    "at": "ID304_TELOP_TEXT_TEXT:935"
   },
   {
    "ja": "さーて、本番のはじまりだぜ",
-   "en": "",
+   "en": "Now the real show begins.",
    "at": "ID304_TELOP_TEXT_TEXT:936"
   },
   {
    "ja": "俺はｴがトップだと信じてたよ",
-   "en": "",
+   "en": "I believed ｴ would be on top.",
    "at": "ID304_TELOP_TEXT_TEXT:937"
   },
   {
    "ja": "ｴさんをリスペクトせざるをえない",
-   "en": "",
+   "en": "I have to respect ｴ.",
    "at": "ID304_TELOP_TEXT_TEXT:938"
   },
   {
    "ja": "ｴさんなら当然ですね",
-   "en": "",
+   "en": "Of course, for ｴ.",
    "at": "ID304_TELOP_TEXT_TEXT:939"
   },
   {
    "ja": "あなどれないな、ｴ・・・",
-   "en": "",
+   "en": "Can't underestimate ｴ...",
    "at": "ID304_TELOP_TEXT_TEXT:940"
   },
   {
    "ja": "ｴさんの動向に注目しましょう",
-   "en": "",
+   "en": "Let's watch ｴ's moves.",
    "at": "ID304_TELOP_TEXT_TEXT:941"
   },
   {
    "ja": "横取りに注意",
-   "en": "",
+   "en": "Watch out for steals.",
    "at": "ID304_TELOP_TEXT_TEXT:942"
   },
   {
    "ja": "とられそうだな",
-   "en": "",
+   "en": "Looks like it'll get taken.",
    "at": "ID304_TELOP_TEXT_TEXT:943"
   },
   {
    "ja": "安心できない",
-   "en": "",
+   "en": "Can't relax.",
    "at": "ID304_TELOP_TEXT_TEXT:944"
   },
   {
    "ja": "奪われるかも・・・",
-   "en": "",
+   "en": "Might get stolen...",
    "at": "ID304_TELOP_TEXT_TEXT:945"
   },
   {
    "ja": "すぐ取られそう・・・",
-   "en": "",
+   "en": "Looks like it'll get taken soon...",
    "at": "ID304_TELOP_TEXT_TEXT:946"
   },
   {
    "ja": "安心するなよ",
-   "en": "",
+   "en": "Don't relax.",
    "at": "ID304_TELOP_TEXT_TEXT:947"
   },
   {
    "ja": "余裕はないな",
-   "en": "",
+   "en": "No room to spare.",
    "at": "ID304_TELOP_TEXT_TEXT:948"
   },
   {
    "ja": "心配なヒット数だ",
-   "en": "",
+   "en": "Worrying hits.",
    "at": "ID304_TELOP_TEXT_TEXT:949"
   },
   {
    "ja": "気は抜けないな",
-   "en": "",
+   "en": "Can't let your guard down.",
    "at": "ID304_TELOP_TEXT_TEXT:950"
   },
   {
    "ja": "しばらく安全かも",
-   "en": "",
+   "en": "Might be safe for a while.",
    "at": "ID304_TELOP_TEXT_TEXT:951"
   },
   {
@@ -4296,72 +4296,72 @@
   },
   {
    "ja": "勝負がわからなくなったな",
-   "en": "",
+   "en": "Now the match is anyone's game.",
    "at": "ID304_TELOP_TEXT_TEXT:953"
   },
   {
    "ja": "よくあるイベントか!",
-   "en": "",
+   "en": "A common event!",
    "at": "ID304_TELOP_TEXT_TEXT:954"
   },
   {
    "ja": "お決まりのアレだね",
-   "en": "",
+   "en": "The usual thing.",
    "at": "ID304_TELOP_TEXT_TEXT:955"
   },
   {
    "ja": "どう転ぶか見ものだな!",
-   "en": "",
+   "en": "It'll be fun to see how it turns out!",
    "at": "ID304_TELOP_TEXT_TEXT:956"
   },
   {
    "ja": "吉と出るか、凶と出るか・・・",
-   "en": "",
+   "en": "Will it turn out well or badly...",
    "at": "ID304_TELOP_TEXT_TEXT:957"
   },
   {
    "ja": "これで勝てる!",
-   "en": "",
+   "en": "We can win with this!",
    "at": "ID304_TELOP_TEXT_TEXT:958"
   },
   {
    "ja": "これからが本当の勝負だ!",
-   "en": "",
+   "en": "The real match starts now!",
    "at": "ID304_TELOP_TEXT_TEXT:959"
   },
   {
    "ja": "おぉっ! これは!",
-   "en": "",
+   "en": "Whoa! This is...!",
    "at": "ID304_TELOP_TEXT_TEXT:960"
   },
   {
    "ja": "いっけー!",
-   "en": "",
+   "en": "Go!",
    "at": "ID304_TELOP_TEXT_TEXT:961"
   },
   {
    "ja": "もうちょいもうちょい",
-   "en": "",
+   "en": "A bit more, a bit more.",
    "at": "ID304_TELOP_TEXT_TEXT:962"
   },
   {
    "ja": "お願いします!",
-   "en": "",
+   "en": "Please!",
    "at": "ID304_TELOP_TEXT_TEXT:963"
   },
   {
    "ja": "どうなるどうなる?",
-   "en": "",
+   "en": "What'll happen, what'll happen?",
    "at": "ID304_TELOP_TEXT_TEXT:964"
   },
   {
    "ja": "来い来い来い来い!",
-   "en": "",
+   "en": "Come on, come on, come on!",
    "at": "ID304_TELOP_TEXT_TEXT:965"
   },
   {
    "ja": "あそこを狙うんだ!",
-   "en": "",
+   "en": "Aim for that spot!",
    "at": "ID304_TELOP_TEXT_TEXT:966"
   },
   {
@@ -4371,167 +4371,167 @@
   },
   {
    "ja": "しゃあないよ・・・",
-   "en": "",
+   "en": "Can't be helped...",
    "at": "ID304_TELOP_TEXT_TEXT:968"
   },
   {
    "ja": "神のいたずらか",
-   "en": "",
+   "en": "A prank of the gods.",
    "at": "ID304_TELOP_TEXT_TEXT:969"
   },
   {
    "ja": "来たよーこれは!",
-   "en": "",
+   "en": "Here it comes!",
    "at": "ID304_TELOP_TEXT_TEXT:970"
   },
   {
    "ja": "面白くなってきたな",
-   "en": "",
+   "en": "This is getting interesting.",
    "at": "ID304_TELOP_TEXT_TEXT:971"
   },
   {
    "ja": "んー、まぁまぁかな",
-   "en": "",
+   "en": "Hmm, so-so.",
    "at": "ID304_TELOP_TEXT_TEXT:972"
   },
   {
    "ja": "そこ行きますか",
-   "en": "",
+   "en": "Going there?",
    "at": "ID304_TELOP_TEXT_TEXT:973"
   },
   {
    "ja": "な、なんだってー!",
-   "en": "",
+   "en": "Wh-what did you say?!",
    "at": "ID304_TELOP_TEXT_TEXT:974"
   },
   {
    "ja": "ぐわーっ!",
-   "en": "",
+   "en": "Gwaaah!",
    "at": "ID304_TELOP_TEXT_TEXT:975"
   },
   {
    "ja": "オーマイガーッ!",
-   "en": "",
+   "en": "Oh my gosh!",
    "at": "ID304_TELOP_TEXT_TEXT:976"
   },
   {
    "ja": "ありゃりゃ・・・",
-   "en": "",
+   "en": "Oh dear, dear...",
    "at": "ID304_TELOP_TEXT_TEXT:977"
   },
   {
    "ja": "ツイてないねぇ",
-   "en": "",
+   "en": "Unlucky.",
    "at": "ID304_TELOP_TEXT_TEXT:978"
   },
   {
    "ja": "マジ? このタイミングでか",
-   "en": "",
+   "en": "Seriously? At this timing?",
    "at": "ID304_TELOP_TEXT_TEXT:979"
   },
   {
    "ja": "ここでとか無いわ",
-   "en": "",
+   "en": "Not now, come on.",
    "at": "ID304_TELOP_TEXT_TEXT:980"
   },
   {
    "ja": "きっついイベントやな",
-   "en": "",
+   "en": "A brutal event.",
    "at": "ID304_TELOP_TEXT_TEXT:981"
   },
   {
    "ja": "こりゃきついわ",
-   "en": "",
+   "en": "This is rough.",
    "at": "ID304_TELOP_TEXT_TEXT:982"
   },
   {
    "ja": "うわぁ、ついてない",
-   "en": "",
+   "en": "Ugh, so unlucky.",
    "at": "ID304_TELOP_TEXT_TEXT:983"
   },
   {
    "ja": "こりゃあかんやろ",
-   "en": "",
+   "en": "This is no good.",
    "at": "ID304_TELOP_TEXT_TEXT:984"
   },
   {
    "ja": "こんなイベント聞いてへんわぁ",
-   "en": "",
+   "en": "Nobody told me about this event.",
    "at": "ID304_TELOP_TEXT_TEXT:985"
   },
   {
    "ja": "なんで俺なん",
-   "en": "",
+   "en": "Why me?",
    "at": "ID304_TELOP_TEXT_TEXT:986"
   },
   {
    "ja": "ちゃう奴ねらってぇな",
-   "en": "",
+   "en": "Go after someone else.",
    "at": "ID304_TELOP_TEXT_TEXT:987"
   },
   {
    "ja": "誰の陰謀や!",
-   "en": "",
+   "en": "Whose conspiracy is this!",
    "at": "ID304_TELOP_TEXT_TEXT:988"
   },
   {
    "ja": "あそこに止まるとマズイな",
-   "en": "",
+   "en": "Stopping there would be bad.",
    "at": "ID304_TELOP_TEXT_TEXT:989"
   },
   {
    "ja": "コワイコワイ・・・",
-   "en": "",
+   "en": "Scary, scary...",
    "at": "ID304_TELOP_TEXT_TEXT:990"
   },
   {
    "ja": "あそこはヤバイぞー",
-   "en": "",
+   "en": "That spot is bad news!",
    "at": "ID304_TELOP_TEXT_TEXT:991"
   },
   {
    "ja": "気合いで避けろ!",
-   "en": "",
+   "en": "Dodge it with willpower!",
    "at": "ID304_TELOP_TEXT_TEXT:992"
   },
   {
    "ja": "どうなっちゃうんだコレは",
-   "en": "",
+   "en": "What's going to happen here?",
    "at": "ID304_TELOP_TEXT_TEXT:993"
   },
   {
    "ja": "まだまだーっ!",
-   "en": "",
+   "en": "Not yet!",
    "at": "ID304_TELOP_TEXT_TEXT:994"
   },
   {
    "ja": "これはキビシーッ!",
-   "en": "",
+   "en": "This is rough!",
    "at": "ID304_TELOP_TEXT_TEXT:995"
   },
   {
    "ja": "おっとっと・・・",
-   "en": "",
+   "en": "Whoa, whoa...",
    "at": "ID304_TELOP_TEXT_TEXT:996"
   },
   {
    "ja": "シブいとこ来たねぇ",
-   "en": "",
+   "en": "A tough spot.",
    "at": "ID304_TELOP_TEXT_TEXT:997"
   },
   {
    "ja": "ピンチはチャンス!",
-   "en": "",
+   "en": "A pinch is a chance!",
    "at": "ID304_TELOP_TEXT_TEXT:998"
   },
   {
    "ja": "ちょっマジかよ",
-   "en": "",
+   "en": "Wait, seriously?",
    "at": "ID304_TELOP_TEXT_TEXT:999"
   },
   {
    "ja": "やめてぇな",
-   "en": "",
+   "en": "Cut it out.",
    "at": "ID304_TELOP_TEXT_TEXT:1000"
   },
   {
@@ -4541,17 +4541,17 @@
   },
   {
    "ja": "自分じゃなくて良かったぁ",
-   "en": "",
+   "en": "Glad it wasn't me.",
    "at": "ID304_TELOP_TEXT_TEXT:1002"
   },
   {
    "ja": "ここからが本番か",
-   "en": "",
+   "en": "So it starts for real now.",
    "at": "ID304_TELOP_TEXT_TEXT:1003"
   },
   {
    "ja": "勝負の時だな",
-   "en": "",
+   "en": "Time for the showdown.",
    "at": "ID304_TELOP_TEXT_TEXT:1004"
   }
  ]

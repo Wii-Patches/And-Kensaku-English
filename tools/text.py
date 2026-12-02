@@ -78,13 +78,29 @@ def extract(root, out):
     print(f"{len(found)} tables, {sum(len(t['strings']) for t in found.values())} strings")
 
 
+# The game wraps lines per character, but breaks at the last U+200B on a line when there is one
+# (0x800a5d98/0x800a5ec4 in main.dol), so a U+200B after every space gives word wrap.
+# The Message Board letters go through the system's own renderer instead.
+NOWRAP = {"ID911_main_message_text"}
+# Robot speech bubbles wrap on their own; line breaks placed for the Japanese text only get in the way.
+REFLOW = re.compile(r"ID403_teacher_text|ID\w+_robo_text")
+
+
+def wrappable(en, reflow=False):
+    if reflow:
+        en = en.replace("\n", " ")
+    return re.sub(" (?!\u200b)", " \u200b", en)
+
+
 def translations(text_dir):
     """table name -> {ja: en} for every translated string."""
     out = {}
     for f in sorted(os.listdir(text_dir)):
         if f.endswith(".json"):
             t = json.load(open(os.path.join(text_dir, f), encoding="utf-8"))
-            out[f[:-5]] = {s["ja"]: "" if s["en"] == "<empty>" else s["en"] for s in t["strings"] if s["en"]}
+            reflow = bool(REFLOW.fullmatch(f[:-5]))
+            fix = (lambda en: en) if f[:-5] in NOWRAP else (lambda en: wrappable(en, reflow))
+            out[f[:-5]] = {s["ja"]: "" if s["en"] == "<empty>" else fix(s["en"]) for s in t["strings"] if s["en"]}
     return out
 
 
@@ -107,6 +123,15 @@ def apply(p, tr):
         if blob != p.get(name, "tr2"):
             p.set(name, "tr2", blob)
             changed = True
+    key = ("ID000_share_jp_hyphenation", "tr2")
+    if key in p.members and p.get(*key):
+        # Lists of characters that may not end (1) or start (2) a line. ASCII " is in both, which in
+        # English splits any quoted word that ends a line; quotes open and close with the same mark.
+        t = Tr2(p.get(*key))
+        for e in t.sections[0].entries:
+            e[1] = e[1].replace('"', "")
+        p.set(*key, t.build())
+        changed = True
     return changed
 
 

@@ -103,7 +103,7 @@ class Tr2:
         moved = False
         for i, (s, (idx, off, hs, _, _)) in enumerate(zip(self.sections, self.entries)):
             blob = s.build()
-            if blob is s.raw and not moved:  # untouched and still where it was: keep its offset (and any gap)
+            if blob is s.raw and not moved and off >= len(out):  # untouched and still where it was: keep its offset (and any gap)
                 at = off
             else:
                 at = len(out) + (-len(out) % 0x10)
