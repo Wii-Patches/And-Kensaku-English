@@ -1,0 +1,303 @@
+{
+ "bingo_get_new_logo-45697b": {
+  "archives": [
+   "src/304_bingo/304_bingo.res.rz",
+   "src/310_panel9/310_panel9.res.rz"
+  ],
+  "name": "bingo_get_new_logo",
+  "orig": "45697bc572bfac4f8b9d633e573ca854"
+ },
+ "bingo_reach_new_logo-d1980e": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz",
+   "src/304_bingo/304_bingo.res.rz",
+   "src/310_panel9/310_panel9.res.rz"
+  ],
+  "name": "bingo_reach_new_logo",
+  "orig": "d1980e5b87ecb6ebc84cf228657d332e"
+ },
+ "extension_text-c68e8d": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "extension_text",
+  "orig": "c68e8dda48dd5578d0d85491560a95d0"
+ },
+ "fail-8127b8": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "fail",
+  "orig": "8127b8ed9bb964dea332c71c17dde0de"
+ },
+ "final_text-5e56ab": {
+  "archives": [
+   "src/309_shooting/309_shooting.res.rz",
+   "src/menu/menu.res.rz"
+  ],
+  "name": "final_text",
+  "orig": "5e56ab455e72cbeb8d763061853c1e12"
+ },
+ "game_fin_text-032705": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "game_fin_text",
+  "orig": "032705c9a0660558bc6317c0c97d7cf7"
+ },
+ "goal_text-9f16e7": {
+  "archives": [
+   "src/307_waiwai/307_waiwai.res.rz"
+  ],
+  "name": "goal_text",
+  "orig": "9f16e7b8798c0717cbc60991ee8fab43"
+ },
+ "kaishi_text-d18602": {
+  "archives": [
+   "src/menu/menu.res.rz",
+   "src/user_yui/user_yui.res.rz"
+  ],
+  "name": "kaishi_text",
+  "orig": "d186024848de35e83575f385e3a1c526"
+ },
+ "kekka_text_big-244301": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "kekka_text_big",
+  "orig": "244301a5d122b672e34f08390210c41d"
+ },
+ "no_step_start-ae9d2d": {
+  "archives": [
+   "src/102_step/102_step.res.rz"
+  ],
+  "name": "no_step_start",
+  "orig": "ae9d2d55ab685cdd3d5445d9825ceb80"
+ },
+ "ok-0ef727": {
+  "archives": [
+   "src/107_narabekae/107_narabekae.res.rz"
+  ],
+  "name": "ok",
+  "orig": "0ef7271e3a8e2923f5af0dd05c6e7571"
+ },
+ "round_fin_text-87ee40": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "round_fin_text",
+  "orig": "87ee4065648cdc5052a625328aff77f5"
+ },
+ "round_text_ch-c1914c": {
+  "archives": [
+   "src/309_shooting/309_shooting.res.rz",
+   "src/menu/menu.res.rz",
+   "src/user_yui/user_yui.res.rz"
+  ],
+  "name": "round_text_ch",
+  "orig": "c1914c3a3ec4502a7239a0772aa69123"
+ },
+ "search_balloon_font_fail-462af7": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz",
+   "src/304_bingo/304_bingo.res.rz",
+   "src/307_waiwai/307_waiwai.res.rz",
+   "src/309_shooting/309_shooting.res.rz",
+   "src/310_panel9/310_panel9.res.rz",
+   "src/502_dotch/502_dotch.res.rz",
+   "src/user_yui/user_yui.res.rz"
+  ],
+  "name": "search_balloon_font_fail",
+  "orig": "462af7479710410f1aabfa6689e3a499"
+ },
+ "search_balloon_font_success-6ddef5": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz",
+   "src/304_bingo/304_bingo.res.rz",
+   "src/307_waiwai/307_waiwai.res.rz",
+   "src/309_shooting/309_shooting.res.rz",
+   "src/310_panel9/310_panel9.res.rz",
+   "src/502_dotch/502_dotch.res.rz",
+   "src/user_yui/user_yui.res.rz"
+  ],
+  "name": "search_balloon_font_success",
+  "orig": "6ddef51aff6452dffa66d9ac67733f7f"
+ },
+ "search_box-db6c43": {
+  "archives": [
+   "src/109_shiritori/109_shiritori.res.rz"
+  ],
+  "name": "search_box",
+  "orig": "db6c431787fb0d8df2194bdebab18917"
+ },
+ "serach_startbutton-6fe456": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz",
+   "src/304_bingo/304_bingo.res.rz",
+   "src/307_waiwai/307_waiwai.res.rz",
+   "src/309_shooting/309_shooting.res.rz",
+   "src/310_panel9/310_panel9.res.rz",
+   "src/502_dotch/502_dotch.res.rz",
+   "src/503_blog/503_blog.res.rz",
+   "src/user_yui/user_yui.res.rz"
+  ],
+  "name": "serach_startbutton",
+  "orig": "6fe45644b2be79d5125a669d87fcd766"
+ },
+ "serach_startbutton_109-36297f": {
+  "archives": [
+   "src/109_shiritori/109_shiritori.res.rz"
+  ],
+  "name": "serach_startbutton_109",
+  "orig": "36297f603b6f96c36762c64f17b7e953"
+ },
+ "serach_startbutton_quarter-e6b2f4": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz",
+   "src/304_bingo/304_bingo.res.rz",
+   "src/307_waiwai/307_waiwai.res.rz",
+   "src/309_shooting/309_shooting.res.rz",
+   "src/310_panel9/310_panel9.res.rz",
+   "src/502_dotch/502_dotch.res.rz",
+   "src/user_yui/user_yui.res.rz"
+  ],
+  "name": "serach_startbutton_quarter",
+  "orig": "e6b2f410c9bf9334cd1ea1d3648dd562"
+ },
+ "shooting_countstart_start-da4545": {
+  "archives": [
+   "src/309_shooting/309_shooting.res.rz"
+  ],
+  "name": "shooting_countstart_start",
+  "orig": "da4545bfd234826aaa21c0e8e9707b11"
+ },
+ "shooting_goodlogo-a6c21f": {
+  "archives": [
+   "src/309_shooting/309_shooting.res.rz",
+   "src/user_uchida/user_uchida.res.rz"
+  ],
+  "name": "shooting_goodlogo",
+  "orig": "a6c21f5f7bf9e546c9c54e5aa957a015"
+ },
+ "shuffle_text-1bf1a2": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz",
+   "src/game/game.res.rz",
+   "src/prot/prot.res.rz",
+   "src/user_seguchi/user_seguchi.res.rz"
+  ],
+  "name": "shuffle_text",
+  "orig": "1bf1a28e1cb330cd0a4ec17dc045c5ee"
+ },
+ "stage_text_ch-7ee92d": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "stage_text_ch",
+  "orig": "7ee92d2d5ef64ea5e8d269e51cfe96d5"
+ },
+ "start_kensaku-a3a085": {
+  "archives": [
+   "src/menu/menu.res.rz",
+   "src/user_asaba/user_asaba.res.rz"
+  ],
+  "name": "start_kensaku",
+  "orig": "a3a08566962111c1382b87e5c090658c"
+ },
+ "start_text-99a126": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "start_text",
+  "orig": "99a1267763c541c3d2f28d53c620f5b4"
+ },
+ "success2-0b66a5": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "success2",
+  "orig": "0b66a5898a5a5a2f82b5e023a0397d02"
+ },
+ "success_text-023062": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "success_text",
+  "orig": "023062ccd0d1e42d3a95aac5704f5659"
+ },
+ "t_102-917530": {
+  "archives": [
+   "src/102_step/102_step.res.rz"
+  ],
+  "name": "t_102",
+  "orig": "9175300e70176e696cd03edd1e1da5c5"
+ },
+ "t_103-6e9301": {
+  "archives": [
+   "src/103_kakunou/103_kakunou.res.rz",
+   "src/user_yamagata/user_yamagata.res.rz"
+  ],
+  "name": "t_103",
+  "orig": "6e93012d6b588efff9b22178c3cdbd75"
+ },
+ "t_302-93a801": {
+  "archives": [
+   "src/302_wall/302_wall.res.rz"
+  ],
+  "name": "t_302",
+  "orig": "93a8019234cfc83601776832599fe66f"
+ },
+ "t_401-9deb8a": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_401",
+  "orig": "9deb8ac3cc23ae161f2ac35023604dce"
+ },
+ "t_shun-1b91c6": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_shun",
+  "orig": "1b91c6f1e93b8877ee95d0a512974dc8"
+ },
+ "tassei-707d29": {
+  "archives": [
+   "src/303_balance/303_balance.res.rz"
+  ],
+  "name": "tassei",
+  "orig": "707d29e0ce3610b5102534be3840f1dc"
+ },
+ "time_up_text-125a49": {
+  "archives": [
+   "src/302_wall/302_wall.res.rz"
+  ],
+  "name": "time_up_text",
+  "orig": "125a491ffa80391370e8f558a819ca3a"
+ },
+ "timeup_logo-b65a78": {
+  "archives": [
+   "src/302_wall/302_wall.res.rz",
+   "src/304_bingo/304_bingo.res.rz",
+   "src/309_shooting/309_shooting.res.rz",
+   "src/310_panel9/310_panel9.res.rz",
+   "src/502_dotch/502_dotch.res.rz"
+  ],
+  "name": "timeup_logo",
+  "orig": "b65a787dd986f36f29171e3bd09db440"
+ },
+ "turn_fin_text-1fe357": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "turn_fin_text",
+  "orig": "1fe357c894a1ff5f12c20bbae96d17f7"
+ },
+ "tx_genre-8c5ae7": {
+  "archives": [
+   "src/menu/menu.res.rz"
+  ],
+  "name": "tx_genre",
+  "orig": "8c5ae72c4e0522f83a0c5271429172fd"
+ }
+}

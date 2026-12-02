@@ -49,12 +49,15 @@ def tables(p):
 
 # The update data in files/upd (word lists and quiz content), signed by Sign.dat.
 UPD = ["Double00", "Double01", "Double02", "Misc", "Phrase", "Puzzle"]
-UPD_TEXT = ["Misc", "Phrase"]
+UPD_TEXT = ["Misc", "Phrase", "Puzzle"]
 # Kana readings feed the helper calls' speech, and the crossword and word-chain puzzles are built from kana.
 # The Dotch and blog quizzes come from yawfc's English questions instead (see tools/build.py).
 # "entry" is the kana-kanji converter's user dictionary (paired with "reading"): the game asserts
 # in tvmConstructUserDic if an entry isn't Japanese.
 UPD_SKIP = re.compile(r"YOMI|reading|CROSSWORD|SHIRITORI|DOTCH|BLOG|^entry$")
+# Puzzle holds kana-based word-chain and crossword data; only the stage names and genre labels are translated.
+PUZZLE_SKIP = re.compile(r"^(?!\w*_(NAME|WORD_GENRE)$)")
+UPD_SKIPS = {"Puzzle": PUZZLE_SKIP}
 # Sign.dat holds an HMAC-SHA1 of each full-size file, in UPD order, keyed with the words at 0x804a00a0 in
 # main.dol XORed with 95**5 (wordUpdateCheckSignature).
 SIGN_KEYS = [bytes.fromhex(k) for k in (
@@ -110,7 +113,7 @@ def extract(root, out):
                 found[name] = {"files": [rel], "strings": strings}
     for name in UPD_TEXT:
         rel = f"upd/{name}.tr2"
-        found["upd_" + name] = {"files": [rel], "strings": collect(Tr2(open(os.path.join(root, rel), "rb").read()), UPD_SKIP)}
+        found["upd_" + name] = {"files": [rel], "strings": collect(Tr2(open(os.path.join(root, rel), "rb").read()), UPD_SKIPS.get(name, UPD_SKIP))}
     os.makedirs(out, exist_ok=True)
     for name, t in found.items():
         path = os.path.join(out, name + ".json")

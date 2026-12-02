@@ -1,0 +1,3812 @@
+{
+ "files": [
+  "upd/Puzzle.tr2"
+ ],
+ "strings": [
+  {
+   "ja": "野菜",
+   "en": "Vegetables",
+   "at": "504_CROSSWORD_STAGE1_WORD_GENRE:1"
+  },
+  {
+   "ja": "れんしゅう・野菜",
+   "en": "Practice: Vegetables",
+   "at": "504_CROSSWORD_STAGE1_NAME:1"
+  },
+  {
+   "ja": "着るもの",
+   "en": "Clothing",
+   "at": "504_CROSSWORD_STAGE2_WORD_GENRE:1"
+  },
+  {
+   "ja": "身につけるもの",
+   "en": "Wearables",
+   "at": "504_CROSSWORD_STAGE2_WORD_GENRE:3"
+  },
+  {
+   "ja": "きほん1・着るもの",
+   "en": "Basics 1: Clothing",
+   "at": "504_CROSSWORD_STAGE2_NAME:1"
+  },
+  {
+   "ja": "食べ物",
+   "en": "Food",
+   "at": "504_CROSSWORD_STAGE3_WORD_GENRE:1"
+  },
+  {
+   "ja": "きほん2・食べ物",
+   "en": "Basics 2: Food",
+   "at": "504_CROSSWORD_STAGE3_NAME:1"
+  },
+  {
+   "ja": "果実",
+   "en": "Fruit",
+   "at": "504_CROSSWORD_STAGE4_WORD_GENRE:1"
+  },
+  {
+   "ja": "きほん3・果物",
+   "en": "Basics 3: Fruit",
+   "at": "504_CROSSWORD_STAGE4_NAME:1"
+  },
+  {
+   "ja": "はきもの",
+   "en": "Footwear",
+   "at": "504_CROSSWORD_STAGE5_WORD_GENRE:3"
+  },
+  {
+   "ja": "きほん4・着るもの",
+   "en": "Basics 4: Clothing",
+   "at": "504_CROSSWORD_STAGE5_NAME:1"
+  },
+  {
+   "ja": "妖怪",
+   "en": "Yokai",
+   "at": "504_CROSSWORD_STAGE6_WORD_GENRE:1"
+  },
+  {
+   "ja": "仕事 役割",
+   "en": "Work Role",
+   "at": "504_CROSSWORD_STAGE6_WORD_GENRE:2"
+  },
+  {
+   "ja": "みたことあるかな",
+   "en": "Seen It Before?",
+   "at": "504_CROSSWORD_STAGE6_NAME:1"
+  },
+  {
+   "ja": "ノーヒント",
+   "en": "No Hint",
+   "at": "504_CROSSWORD_STAGE7_WORD_GENRE:1"
+  },
+  {
+   "ja": "ふわふわぷかっと",
+   "en": "Fluffy Floaty",
+   "at": "504_CROSSWORD_STAGE7_NAME:1"
+  },
+  {
+   "ja": "生活  お金",
+   "en": "Daily Life Money",
+   "at": "504_CROSSWORD_STAGE8_WORD_GENRE:1"
+  },
+  {
+   "ja": "財産 受け継がれるもの",
+   "en": "Assets Inheritance",
+   "at": "504_CROSSWORD_STAGE8_WORD_GENRE:2"
+  },
+  {
+   "ja": "学校",
+   "en": "School",
+   "at": "504_CROSSWORD_STAGE8_WORD_GENRE:3"
+  },
+  {
+   "ja": "めんどくさーい!",
+   "en": "So Tedious!",
+   "at": "504_CROSSWORD_STAGE8_NAME:1"
+  },
+  {
+   "ja": "状態",
+   "en": "State",
+   "at": "504_CROSSWORD_STAGE9_WORD_GENRE:5"
+  },
+  {
+   "ja": "ぽんぽんポンっ!",
+   "en": "Pop Pop Pop!",
+   "at": "504_CROSSWORD_STAGE9_NAME:1"
+  },
+  {
+   "ja": "結婚 慣用句",
+   "en": "Marriage Idiom",
+   "at": "504_CROSSWORD_STAGE10_WORD_GENRE:1"
+  },
+  {
+   "ja": "ほぐしてとかして",
+   "en": "Loosen and Melt",
+   "at": "504_CROSSWORD_STAGE10_NAME:1"
+  },
+  {
+   "ja": "料理",
+   "en": "Cooking",
+   "at": "504_CROSSWORD_STAGE11_WORD_GENRE:1"
+  },
+  {
+   "ja": "家電",
+   "en": "Appliances",
+   "at": "504_CROSSWORD_STAGE11_WORD_GENRE:2"
+  },
+  {
+   "ja": "お酒",
+   "en": "Liquor",
+   "at": "504_CROSSWORD_STAGE11_WORD_GENRE:3"
+  },
+  {
+   "ja": "頭がクラクーラ?",
+   "en": "Head Spinning?",
+   "at": "504_CROSSWORD_STAGE11_NAME:1"
+  },
+  {
+   "ja": "洋服",
+   "en": "Clothes",
+   "at": "504_CROSSWORD_STAGE12_WORD_GENRE:1"
+  },
+  {
+   "ja": "昆虫",
+   "en": "Insects",
+   "at": "504_CROSSWORD_STAGE12_WORD_GENRE:2"
+  },
+  {
+   "ja": "お金",
+   "en": "Money",
+   "at": "504_CROSSWORD_STAGE12_WORD_GENRE:3"
+  },
+  {
+   "ja": "穀物",
+   "en": "Grains",
+   "at": "504_CROSSWORD_STAGE12_WORD_GENRE:4"
+  },
+  {
+   "ja": "職業",
+   "en": "Occupation",
+   "at": "504_CROSSWORD_STAGE12_WORD_GENRE:5"
+  },
+  {
+   "ja": "そこで一言ッ!",
+   "en": "Say a Word!",
+   "at": "504_CROSSWORD_STAGE12_NAME:1"
+  },
+  {
+   "ja": "食器",
+   "en": "Tableware",
+   "at": "504_CROSSWORD_STAGE13_WORD_GENRE:1"
+  },
+  {
+   "ja": "趣味",
+   "en": "Hobby",
+   "at": "504_CROSSWORD_STAGE13_WORD_GENRE:5"
+  },
+  {
+   "ja": "くだもの",
+   "en": "Fruit",
+   "at": "504_CROSSWORD_STAGE13_WORD_GENRE:6"
+  },
+  {
+   "ja": "コンピュータ IT",
+   "en": "Computers IT",
+   "at": "504_CROSSWORD_STAGE13_WORD_GENRE:7"
+  },
+  {
+   "ja": "休日はのんびり",
+   "en": "Relaxing Holiday",
+   "at": "504_CROSSWORD_STAGE13_NAME:1"
+  },
+  {
+   "ja": "調理器具 つかむもの",
+   "en": "Cookware Grippers",
+   "at": "504_CROSSWORD_STAGE14_WORD_GENRE:2"
+  },
+  {
+   "ja": "調理器具 肉まん",
+   "en": "Cookware Meat Bun",
+   "at": "504_CROSSWORD_STAGE14_WORD_GENRE:3"
+  },
+  {
+   "ja": "調理器具",
+   "en": "Cookware",
+   "at": "504_CROSSWORD_STAGE14_WORD_GENRE:4"
+  },
+  {
+   "ja": "調理器具 日本",
+   "en": "Cookware Japan",
+   "at": "504_CROSSWORD_STAGE14_WORD_GENRE:5"
+  },
+  {
+   "ja": "おかあさんごはんは?",
+   "en": "Mom, What's for Dinner?",
+   "at": "504_CROSSWORD_STAGE14_NAME:1"
+  },
+  {
+   "ja": "権利 用語",
+   "en": "Rights Terms",
+   "at": "504_CROSSWORD_STAGE15_WORD_GENRE:2"
+  },
+  {
+   "ja": "オシャレしたいの",
+   "en": "Want to Look Sharp",
+   "at": "504_CROSSWORD_STAGE15_NAME:1"
+  },
+  {
+   "ja": "どうぶつ 爬虫類",
+   "en": "Animals Reptiles",
+   "at": "504_CROSSWORD_STAGE16_WORD_GENRE:2"
+  },
+  {
+   "ja": "どうぶつ 哺乳類",
+   "en": "Animals Mammals",
+   "at": "504_CROSSWORD_STAGE16_WORD_GENRE:3"
+  },
+  {
+   "ja": "建築物",
+   "en": "Buildings",
+   "at": "504_CROSSWORD_STAGE16_WORD_GENRE:5"
+  },
+  {
+   "ja": "山のどうぶつ",
+   "en": "Mountain Animals",
+   "at": "504_CROSSWORD_STAGE16_WORD_GENRE:6"
+  },
+  {
+   "ja": "地形 名所",
+   "en": "Terrain Landmarks",
+   "at": "504_CROSSWORD_STAGE16_WORD_GENRE:7"
+  },
+  {
+   "ja": "料理 和食",
+   "en": "Cooking Japanese Food",
+   "at": "504_CROSSWORD_STAGE16_WORD_GENRE:10"
+  },
+  {
+   "ja": "もしもし事件です",
+   "en": "Hello, It's a Case!",
+   "at": "504_CROSSWORD_STAGE16_NAME:1"
+  },
+  {
+   "ja": "社会",
+   "en": "Society",
+   "at": "504_CROSSWORD_STAGE17_WORD_GENRE:3"
+  },
+  {
+   "ja": "どうぶつ",
+   "en": "Animals",
+   "at": "504_CROSSWORD_STAGE17_WORD_GENRE:4"
+  },
+  {
+   "ja": "キッチン",
+   "en": "Kitchen",
+   "at": "504_CROSSWORD_STAGE17_WORD_GENRE:5"
+  },
+  {
+   "ja": "漬物の一種",
+   "en": "A Pickle",
+   "at": "504_CROSSWORD_STAGE17_WORD_GENRE:8"
+  },
+  {
+   "ja": "お金 用語",
+   "en": "Money Terms",
+   "at": "504_CROSSWORD_STAGE17_WORD_GENRE:10"
+  },
+  {
+   "ja": "ボクでもわかるもん",
+   "en": "Even I Know This",
+   "at": "504_CROSSWORD_STAGE17_NAME:1"
+  },
+  {
+   "ja": "洋服 夏",
+   "en": "Clothes Summer",
+   "at": "504_CROSSWORD_STAGE18_WORD_GENRE:1"
+  },
+  {
+   "ja": "ファッション",
+   "en": "Fashion",
+   "at": "504_CROSSWORD_STAGE18_WORD_GENRE:2"
+  },
+  {
+   "ja": "文房具",
+   "en": "Stationery",
+   "at": "504_CROSSWORD_STAGE18_WORD_GENRE:3"
+  },
+  {
+   "ja": "和食",
+   "en": "Japanese Food",
+   "at": "504_CROSSWORD_STAGE18_WORD_GENRE:4"
+  },
+  {
+   "ja": "似合うかな",
+   "en": "Does It Suit Me?",
+   "at": "504_CROSSWORD_STAGE18_NAME:1"
+  },
+  {
+   "ja": "食器 お茶",
+   "en": "Tableware Tea",
+   "at": "504_CROSSWORD_STAGE19_WORD_GENRE:1"
+  },
+  {
+   "ja": "コンピューター用語",
+   "en": "Computer Terms",
+   "at": "504_CROSSWORD_STAGE19_WORD_GENRE:2"
+  },
+  {
+   "ja": "お菓子 洋菓子",
+   "en": "Sweets Western Sweets",
+   "at": "504_CROSSWORD_STAGE19_WORD_GENRE:4"
+  },
+  {
+   "ja": "武道",
+   "en": "Martial Arts",
+   "at": "504_CROSSWORD_STAGE19_WORD_GENRE:5"
+  },
+  {
+   "ja": "スナック菓子",
+   "en": "Snacks",
+   "at": "504_CROSSWORD_STAGE19_WORD_GENRE:6"
+  },
+  {
+   "ja": "のりもの",
+   "en": "Vehicles",
+   "at": "504_CROSSWORD_STAGE19_WORD_GENRE:7"
+  },
+  {
+   "ja": "午後はまったり",
+   "en": "Lazy Afternoon",
+   "at": "504_CROSSWORD_STAGE19_NAME:1"
+  },
+  {
+   "ja": "職業 学問",
+   "en": "Occupation Academics",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:1"
+  },
+  {
+   "ja": "どうぶつ 魚",
+   "en": "Animals Fish",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:2"
+  },
+  {
+   "ja": "スポーツ",
+   "en": "Sports",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:3"
+  },
+  {
+   "ja": "どうぶつ 海の哺乳類",
+   "en": "Animals Marine Mammals",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:4"
+  },
+  {
+   "ja": "飲み物",
+   "en": "Drinks",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:5"
+  },
+  {
+   "ja": "職業 情報",
+   "en": "Occupation Information",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:6"
+  },
+  {
+   "ja": "人間関係 状態",
+   "en": "Relationships State",
+   "at": "504_CROSSWORD_STAGE20_WORD_GENRE:7"
+  },
+  {
+   "ja": "広い空においしい水",
+   "en": "Wide Sky, Tasty Water",
+   "at": "504_CROSSWORD_STAGE20_NAME:1"
+  },
+  {
+   "ja": "トロピカルフルーツ",
+   "en": "Tropical Fruit",
+   "at": "504_CROSSWORD_STAGE21_WORD_GENRE:1"
+  },
+  {
+   "ja": "行為",
+   "en": "Actions",
+   "at": "504_CROSSWORD_STAGE21_WORD_GENRE:2"
+  },
+  {
+   "ja": "縁起物 イベント",
+   "en": "Lucky Charms Events",
+   "at": "504_CROSSWORD_STAGE21_WORD_GENRE:4"
+  },
+  {
+   "ja": "あまいうまい",
+   "en": "Sweet and Yummy",
+   "at": "504_CROSSWORD_STAGE21_NAME:1"
+  },
+  {
+   "ja": "資材 デザイン",
+   "en": "Materials Design",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:1"
+  },
+  {
+   "ja": "歴史人物 文学",
+   "en": "Historical Figures Literature",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:2"
+  },
+  {
+   "ja": "ファッション イベント",
+   "en": "Fashion Events",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:3"
+  },
+  {
+   "ja": "デザイン 情報",
+   "en": "Design Information",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:5"
+  },
+  {
+   "ja": "金属 元素",
+   "en": "Metal Elements",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:6"
+  },
+  {
+   "ja": "人物評価",
+   "en": "Reputation",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:7"
+  },
+  {
+   "ja": "帽子",
+   "en": "Hats",
+   "at": "504_CROSSWORD_STAGE22_WORD_GENRE:8"
+  },
+  {
+   "ja": "続きは明日",
+   "en": "To Be Continued Tomorrow",
+   "at": "504_CROSSWORD_STAGE22_NAME:1"
+  },
+  {
+   "ja": "燃料 デッサン",
+   "en": "Fuel Drawing",
+   "at": "504_CROSSWORD_STAGE23_WORD_GENRE:1"
+  },
+  {
+   "ja": "様式 古典",
+   "en": "Style Classics",
+   "at": "504_CROSSWORD_STAGE23_WORD_GENRE:2"
+  },
+  {
+   "ja": "料理 沖縄料理",
+   "en": "Cooking Okinawan Food",
+   "at": "504_CROSSWORD_STAGE23_WORD_GENRE:3"
+  },
+  {
+   "ja": "食材 肉",
+   "en": "Ingredients Meat",
+   "at": "504_CROSSWORD_STAGE23_WORD_GENRE:4"
+  },
+  {
+   "ja": "事務用品 印刷",
+   "en": "Office Supplies Printing",
+   "at": "504_CROSSWORD_STAGE23_WORD_GENRE:5"
+  },
+  {
+   "ja": "設備 医薬品",
+   "en": "Equipment Medicine",
+   "at": "504_CROSSWORD_STAGE23_WORD_GENRE:6"
+  },
+  {
+   "ja": "こんがりしたら",
+   "en": "Once It's Golden",
+   "at": "504_CROSSWORD_STAGE23_NAME:1"
+  },
+  {
+   "ja": "電気機器",
+   "en": "Electronics",
+   "at": "504_CROSSWORD_STAGE24_WORD_GENRE:1"
+  },
+  {
+   "ja": "栄養 成分",
+   "en": "Nutrition Components",
+   "at": "504_CROSSWORD_STAGE24_WORD_GENRE:2"
+  },
+  {
+   "ja": "行事 記念日",
+   "en": "Observances Anniversaries",
+   "at": "504_CROSSWORD_STAGE24_WORD_GENRE:6"
+  },
+  {
+   "ja": "仕事 社会",
+   "en": "Work Society",
+   "at": "504_CROSSWORD_STAGE24_WORD_GENRE:7"
+  },
+  {
+   "ja": "耳をかたむけて",
+   "en": "Lend an Ear",
+   "at": "504_CROSSWORD_STAGE24_NAME:1"
+  },
+  {
+   "ja": "職業 法律",
+   "en": "Occupation Law",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:2"
+  },
+  {
+   "ja": "設備",
+   "en": "Equipment",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:3"
+  },
+  {
+   "ja": "液体 燃料 食材",
+   "en": "Liquids Fuel Ingredients",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:4"
+  },
+  {
+   "ja": "文学 学問",
+   "en": "Literature Academics",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:5"
+  },
+  {
+   "ja": "からだの一部",
+   "en": "Body Parts",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:6"
+  },
+  {
+   "ja": "料理 洋食",
+   "en": "Cooking Western Food",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:8"
+  },
+  {
+   "ja": "織物",
+   "en": "Textiles",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:9"
+  },
+  {
+   "ja": "調味料",
+   "en": "Seasoning",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:11"
+  },
+  {
+   "ja": "工具",
+   "en": "Tools",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:12"
+  },
+  {
+   "ja": "照明",
+   "en": "Lighting",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:13"
+  },
+  {
+   "ja": "情報 ネットワーク IT",
+   "en": "Information Networks IT",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:14"
+  },
+  {
+   "ja": "地理 地名",
+   "en": "Geography Place Names",
+   "at": "504_CROSSWORD_STAGE25_WORD_GENRE:15"
+  },
+  {
+   "ja": "おやすみまえに",
+   "en": "Before Bedtime",
+   "at": "504_CROSSWORD_STAGE25_NAME:1"
+  },
+  {
+   "ja": "植物 食材",
+   "en": "Plants Ingredients",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:1"
+  },
+  {
+   "ja": "生活 食事",
+   "en": "Daily Life Meals",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:2"
+  },
+  {
+   "ja": "生活 美容",
+   "en": "Daily Life Beauty",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:3"
+  },
+  {
+   "ja": "どうぶつ 鳥",
+   "en": "Animals Birds",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:4"
+  },
+  {
+   "ja": "容器",
+   "en": "Containers",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:5"
+  },
+  {
+   "ja": "植物 花",
+   "en": "Plants Flowers",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:6"
+  },
+  {
+   "ja": "気体 燃料",
+   "en": "Gas Fuel",
+   "at": "504_CROSSWORD_STAGE26_WORD_GENRE:9"
+  },
+  {
+   "ja": "そろそろお昼だ",
+   "en": "Almost Lunchtime",
+   "at": "504_CROSSWORD_STAGE26_NAME:1"
+  },
+  {
+   "ja": "記念日",
+   "en": "Anniversaries",
+   "at": "504_CROSSWORD_STAGE27_WORD_GENRE:1"
+  },
+  {
+   "ja": "縁起物",
+   "en": "Lucky Charms",
+   "at": "504_CROSSWORD_STAGE27_WORD_GENRE:2"
+  },
+  {
+   "ja": "行事",
+   "en": "Observances",
+   "at": "504_CROSSWORD_STAGE27_WORD_GENRE:3"
+  },
+  {
+   "ja": "紙 七夕 夏",
+   "en": "Paper Tanabata Summer",
+   "at": "504_CROSSWORD_STAGE27_WORD_GENRE:4"
+  },
+  {
+   "ja": "魚",
+   "en": "Fish",
+   "at": "504_CROSSWORD_STAGE27_WORD_GENRE:6"
+  },
+  {
+   "ja": "特別な日だから",
+   "en": "A Special Day",
+   "at": "504_CROSSWORD_STAGE27_NAME:1"
+  },
+  {
+   "ja": "容器 リサイクル",
+   "en": "Containers Recycling",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:1"
+  },
+  {
+   "ja": "機関 建築物",
+   "en": "Institutions Buildings",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:2"
+  },
+  {
+   "ja": "情報 ネットワーク",
+   "en": "Information Networks",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:3"
+  },
+  {
+   "ja": "家庭 生活",
+   "en": "Home Daily Life",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:4"
+  },
+  {
+   "ja": "文化 音楽",
+   "en": "Culture Music",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:6"
+  },
+  {
+   "ja": "社会 会社",
+   "en": "Society Companies",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:7"
+  },
+  {
+   "ja": "建築物 通路",
+   "en": "Buildings Passages",
+   "at": "504_CROSSWORD_STAGE28_WORD_GENRE:9"
+  },
+  {
+   "ja": "缶はダメだよ",
+   "en": "No Cans!",
+   "at": "504_CROSSWORD_STAGE28_NAME:1"
+  },
+  {
+   "ja": "動物 魚",
+   "en": "Animals Fish",
+   "at": "504_CROSSWORD_STAGE29_WORD_GENRE:1"
+  },
+  {
+   "ja": "食材 加工品",
+   "en": "Ingredients Processed Goods",
+   "at": "504_CROSSWORD_STAGE29_WORD_GENRE:2"
+  },
+  {
+   "ja": "歴史 人物 人名",
+   "en": "History People Names",
+   "at": "504_CROSSWORD_STAGE29_WORD_GENRE:3"
+  },
+  {
+   "ja": "イベント",
+   "en": "Events",
+   "at": "504_CROSSWORD_STAGE29_WORD_GENRE:4"
+  },
+  {
+   "ja": "自然 液体",
+   "en": "Nature Liquids",
+   "at": "504_CROSSWORD_STAGE29_WORD_GENRE:5"
+  },
+  {
+   "ja": "泳いで暴れて",
+   "en": "Swim and Thrash",
+   "at": "504_CROSSWORD_STAGE29_NAME:1"
+  },
+  {
+   "ja": "組織",
+   "en": "Organizations",
+   "at": "504_CROSSWORD_STAGE30_WORD_GENRE:3"
+  },
+  {
+   "ja": "部位",
+   "en": "Parts",
+   "at": "504_CROSSWORD_STAGE30_WORD_GENRE:4"
+  },
+  {
+   "ja": "料理 ごちそう",
+   "en": "Cooking Feast",
+   "at": "504_CROSSWORD_STAGE30_WORD_GENRE:5"
+  },
+  {
+   "ja": "建築物 ショッピング",
+   "en": "Buildings Shopping",
+   "at": "504_CROSSWORD_STAGE30_WORD_GENRE:6"
+  },
+  {
+   "ja": "お金 制度",
+   "en": "Money Systems",
+   "at": "504_CROSSWORD_STAGE30_WORD_GENRE:8"
+  },
+  {
+   "ja": "レアがいいかなぁ",
+   "en": "Rare, Maybe?",
+   "at": "504_CROSSWORD_STAGE30_NAME:1"
+  },
+  {
+   "ja": "建築物 文化",
+   "en": "Buildings Culture",
+   "at": "504_CROSSWORD_STAGE31_WORD_GENRE:1"
+  },
+  {
+   "ja": "金属",
+   "en": "Metal",
+   "at": "504_CROSSWORD_STAGE31_WORD_GENRE:2"
+  },
+  {
+   "ja": "社会 人間関係",
+   "en": "Society Relationships",
+   "at": "504_CROSSWORD_STAGE31_WORD_GENRE:4"
+  },
+  {
+   "ja": "三角形 土産物",
+   "en": "Triangles Souvenirs",
+   "at": "504_CROSSWORD_STAGE31_WORD_GENRE:5"
+  },
+  {
+   "ja": "どうぶつ 甲殻類",
+   "en": "Animals Crustaceans",
+   "at": "504_CROSSWORD_STAGE31_WORD_GENRE:6"
+  },
+  {
+   "ja": "布 服飾 日用品",
+   "en": "Cloth Apparel Daily Goods",
+   "at": "504_CROSSWORD_STAGE31_WORD_GENRE:7"
+  },
+  {
+   "ja": "パリっと気合だ!",
+   "en": "Crisp and Fired Up!",
+   "at": "504_CROSSWORD_STAGE31_NAME:1"
+  },
+  {
+   "ja": "状態 技術",
+   "en": "State Technology",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:2"
+  },
+  {
+   "ja": "内臓",
+   "en": "Organs",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:3"
+  },
+  {
+   "ja": "漁 道具 武器",
+   "en": "Fishing Implements Weapons",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:4"
+  },
+  {
+   "ja": "衛星 天文学",
+   "en": "Satellites Astronomy",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:5"
+  },
+  {
+   "ja": "地理 財産",
+   "en": "Geography Assets",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:6"
+  },
+  {
+   "ja": "日用品 電気機器",
+   "en": "Daily Goods Electronics",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:7"
+  },
+  {
+   "ja": "洋服 バレエ",
+   "en": "Clothes Ballet",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:8"
+  },
+  {
+   "ja": "音楽 人名 作曲家",
+   "en": "Music Names Composers",
+   "at": "504_CROSSWORD_STAGE32_WORD_GENRE:9"
+  },
+  {
+   "ja": "星の魔笛",
+   "en": "Star Magic Flute",
+   "at": "504_CROSSWORD_STAGE32_NAME:1"
+  },
+  {
+   "ja": "どうぶつ 昆虫",
+   "en": "Animals Insects",
+   "at": "504_CROSSWORD_STAGE33_WORD_GENRE:3"
+  },
+  {
+   "ja": "職業 地位",
+   "en": "Occupation Rank",
+   "at": "504_CROSSWORD_STAGE33_WORD_GENRE:5"
+  },
+  {
+   "ja": "楽器 音楽",
+   "en": "Instruments Music",
+   "at": "504_CROSSWORD_STAGE33_WORD_GENRE:6"
+  },
+  {
+   "ja": "鳴らして突撃",
+   "en": "Sound It and Charge",
+   "at": "504_CROSSWORD_STAGE33_NAME:1"
+  },
+  {
+   "ja": "地理 地域",
+   "en": "Geography Regions",
+   "at": "504_CROSSWORD_STAGE34_WORD_GENRE:1"
+  },
+  {
+   "ja": "祭り 設備",
+   "en": "Festivals Equipment",
+   "at": "504_CROSSWORD_STAGE34_WORD_GENRE:2"
+  },
+  {
+   "ja": "液体 燃料",
+   "en": "Liquids Fuel",
+   "at": "504_CROSSWORD_STAGE34_WORD_GENRE:4"
+  },
+  {
+   "ja": "社会 権利",
+   "en": "Society Rights",
+   "at": "504_CROSSWORD_STAGE34_WORD_GENRE:5"
+  },
+  {
+   "ja": "地名 地理",
+   "en": "Place Names Geography",
+   "at": "504_CROSSWORD_STAGE34_WORD_GENRE:6"
+  },
+  {
+   "ja": "遠慮しないで",
+   "en": "Don't Hold Back",
+   "at": "504_CROSSWORD_STAGE34_NAME:1"
+  },
+  {
+   "ja": "家電 調理器具",
+   "en": "Appliances Cookware",
+   "at": "504_CROSSWORD_STAGE35_WORD_GENRE:2"
+  },
+  {
+   "ja": "地理 自然災害",
+   "en": "Geography Natural Disasters",
+   "at": "504_CROSSWORD_STAGE35_WORD_GENRE:3"
+  },
+  {
+   "ja": "道具",
+   "en": "Implements",
+   "at": "504_CROSSWORD_STAGE35_WORD_GENRE:4"
+  },
+  {
+   "ja": "宝石",
+   "en": "Gems",
+   "at": "504_CROSSWORD_STAGE35_WORD_GENRE:5"
+  },
+  {
+   "ja": "管楽器",
+   "en": "Wind Instruments",
+   "at": "504_CROSSWORD_STAGE35_WORD_GENRE:7"
+  },
+  {
+   "ja": "吹いて噴いてボン!",
+   "en": "Blow, Spout, Boom!",
+   "at": "504_CROSSWORD_STAGE35_NAME:1"
+  },
+  {
+   "ja": "甘味料 基準",
+   "en": "Sweeteners Standards",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:2"
+  },
+  {
+   "ja": "洋服 ファッション",
+   "en": "Clothes Fashion",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:3"
+  },
+  {
+   "ja": "植物 細胞",
+   "en": "Plants Cells",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:6"
+  },
+  {
+   "ja": "行動 遊び",
+   "en": "Behavior Play",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:7"
+  },
+  {
+   "ja": "のりもの 建設機械",
+   "en": "Vehicles Construction Machines",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:8"
+  },
+  {
+   "ja": "仏像 歴史",
+   "en": "Buddha Statues History",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:10"
+  },
+  {
+   "ja": "美容 スポーツ用語",
+   "en": "Beauty Sports Terms",
+   "at": "504_CROSSWORD_STAGE36_WORD_GENRE:11"
+  },
+  {
+   "ja": "大地に立つ!",
+   "en": "Stand on the Earth!",
+   "at": "504_CROSSWORD_STAGE36_NAME:1"
+  },
+  {
+   "ja": "炎症",
+   "en": "Inflammation",
+   "at": "504_CROSSWORD_STAGE37_WORD_GENRE:1"
+  },
+  {
+   "ja": "貝",
+   "en": "Shellfish",
+   "at": "504_CROSSWORD_STAGE37_WORD_GENRE:2"
+  },
+  {
+   "ja": "情報 社会",
+   "en": "Information Society",
+   "at": "504_CROSSWORD_STAGE37_WORD_GENRE:4"
+  },
+  {
+   "ja": "気体",
+   "en": "Gas",
+   "at": "504_CROSSWORD_STAGE37_WORD_GENRE:5"
+  },
+  {
+   "ja": "歴史 人物",
+   "en": "History People",
+   "at": "504_CROSSWORD_STAGE37_WORD_GENRE:6"
+  },
+  {
+   "ja": "記念日 個人情報",
+   "en": "Anniversaries Personal Info",
+   "at": "504_CROSSWORD_STAGE37_WORD_GENRE:7"
+  },
+  {
+   "ja": "壁に耳あり肌キレイ",
+   "en": "Walls Have Ears, Skin Is Clear",
+   "at": "504_CROSSWORD_STAGE37_NAME:1"
+  },
+  {
+   "ja": "行事 祝日",
+   "en": "Observances Holidays",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:1"
+  },
+  {
+   "ja": "様式 趣味",
+   "en": "Style Hobby",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:2"
+  },
+  {
+   "ja": "趣味 レジャー",
+   "en": "Hobby Leisure",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:4"
+  },
+  {
+   "ja": "お菓子 洋菓子 ケーキ",
+   "en": "Sweets Western Sweets Cake",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:5"
+  },
+  {
+   "ja": "資材 金属",
+   "en": "Materials Metal",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:6"
+  },
+  {
+   "ja": "歴史人物 医学",
+   "en": "Historical Figures Medical Science",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:7"
+  },
+  {
+   "ja": "エネルギー 設備",
+   "en": "Energy Equipment",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:8"
+  },
+  {
+   "ja": "美術",
+   "en": "Fine Art",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:9"
+  },
+  {
+   "ja": "どうぶつ 両生類",
+   "en": "Animals Amphibians",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:10"
+  },
+  {
+   "ja": "社会 自然",
+   "en": "Society Nature",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:11"
+  },
+  {
+   "ja": "ファッション 髪型",
+   "en": "Fashion Hairstyles",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:14"
+  },
+  {
+   "ja": "容器 お茶",
+   "en": "Containers Tea",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:16"
+  },
+  {
+   "ja": "容器 和食",
+   "en": "Containers Japanese Food",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:17"
+  },
+  {
+   "ja": "植物",
+   "en": "Plants",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:18"
+  },
+  {
+   "ja": "デザイン 伝統工芸 ガラス",
+   "en": "Design Traditional Crafts Glass",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:19"
+  },
+  {
+   "ja": "病気",
+   "en": "Illness",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:20"
+  },
+  {
+   "ja": "情報",
+   "en": "Information",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:21"
+  },
+  {
+   "ja": "姿勢",
+   "en": "Posture",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:22"
+  },
+  {
+   "ja": "音楽",
+   "en": "Music",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:23"
+  },
+  {
+   "ja": "のみもの",
+   "en": "Beverages",
+   "at": "504_CROSSWORD_STAGE38_WORD_GENRE:24"
+  },
+  {
+   "ja": "ケロケロモーモー♪",
+   "en": "Ribbit Moo Moo♪",
+   "at": "504_CROSSWORD_STAGE38_NAME:1"
+  },
+  {
+   "ja": "くだもの 季語",
+   "en": "Fruit Season Words",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:2"
+  },
+  {
+   "ja": "お金 取引",
+   "en": "Money Trade",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:3"
+  },
+  {
+   "ja": "ルール 交通",
+   "en": "Rules Traffic",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:4"
+  },
+  {
+   "ja": "お金 ネットワーク",
+   "en": "Money Networks",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:7"
+  },
+  {
+   "ja": "スポーツ 武道",
+   "en": "Sports Martial Arts",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:9"
+  },
+  {
+   "ja": "歴史",
+   "en": "History",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:10"
+  },
+  {
+   "ja": "海の植物",
+   "en": "Sea Plants",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:11"
+  },
+  {
+   "ja": "地理 地域 地名",
+   "en": "Geography Regions Place Names",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:12"
+  },
+  {
+   "ja": "産業 技術",
+   "en": "Industry Technology",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:13"
+  },
+  {
+   "ja": "衛生",
+   "en": "Hygiene",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:14"
+  },
+  {
+   "ja": "自然",
+   "en": "Nature",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:15"
+  },
+  {
+   "ja": "美容",
+   "en": "Beauty",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:17"
+  },
+  {
+   "ja": "歴史 地理 地名",
+   "en": "History Geography Place Names",
+   "at": "504_CROSSWORD_STAGE39_WORD_GENRE:18"
+  },
+  {
+   "ja": "ロマンティックだね",
+   "en": "How Romantic",
+   "at": "504_CROSSWORD_STAGE39_NAME:1"
+  },
+  {
+   "ja": "スポーツ 趣味",
+   "en": "Sports Hobby",
+   "at": "504_CROSSWORD_STAGE40_WORD_GENRE:2"
+  },
+  {
+   "ja": "道具 酸化を防止",
+   "en": "Implements Antioxidant",
+   "at": "504_CROSSWORD_STAGE40_WORD_GENRE:3"
+  },
+  {
+   "ja": "記念日 イベント",
+   "en": "Anniversaries Events",
+   "at": "504_CROSSWORD_STAGE40_WORD_GENRE:4"
+  },
+  {
+   "ja": "健康&安全第一",
+   "en": "Health & Safety First",
+   "at": "504_CROSSWORD_STAGE40_NAME:1"
+  },
+  {
+   "ja": "ファッション 髪飾り",
+   "en": "Fashion Hair Accessories",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:1"
+  },
+  {
+   "ja": "香味料",
+   "en": "Flavoring",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:2"
+  },
+  {
+   "ja": "行動 比喩",
+   "en": "Behavior Metaphor",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:4"
+  },
+  {
+   "ja": "のみもの お酒",
+   "en": "Beverages Liquor",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:6"
+  },
+  {
+   "ja": "髪 からだの一部",
+   "en": "Hair Body Parts",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:8"
+  },
+  {
+   "ja": "未来 見込み 発展性",
+   "en": "Future Prospects Potential",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:9"
+  },
+  {
+   "ja": "素材 ファッション",
+   "en": "Raw Material Fashion",
+   "at": "504_CROSSWORD_STAGE41_WORD_GENRE:10"
+  },
+  {
+   "ja": "香りを楽しむ",
+   "en": "Enjoy the Aroma",
+   "at": "504_CROSSWORD_STAGE41_NAME:1"
+  },
+  {
+   "ja": "顔の一部",
+   "en": "Facial Features",
+   "at": "504_CROSSWORD_STAGE42_WORD_GENRE:2"
+  },
+  {
+   "ja": "事務用品",
+   "en": "Office Supplies",
+   "at": "504_CROSSWORD_STAGE42_WORD_GENRE:3"
+  },
+  {
+   "ja": "食品 加工品",
+   "en": "Food Products Processed Goods",
+   "at": "504_CROSSWORD_STAGE42_WORD_GENRE:4"
+  },
+  {
+   "ja": "どうぶつ 魚 子ども",
+   "en": "Animals Fish Children",
+   "at": "504_CROSSWORD_STAGE42_WORD_GENRE:5"
+  },
+  {
+   "ja": "コンピューター ネットワーク",
+   "en": "Computers Networks",
+   "at": "504_CROSSWORD_STAGE42_WORD_GENRE:6"
+  },
+  {
+   "ja": "小さなあいつ",
+   "en": "That Little Guy",
+   "at": "504_CROSSWORD_STAGE42_NAME:1"
+  },
+  {
+   "ja": "インテリア",
+   "en": "Interior",
+   "at": "504_CROSSWORD_STAGE43_WORD_GENRE:1"
+  },
+  {
+   "ja": "音楽 覆い",
+   "en": "Music Covering",
+   "at": "504_CROSSWORD_STAGE43_WORD_GENRE:5"
+  },
+  {
+   "ja": "天文学",
+   "en": "Astronomy",
+   "at": "504_CROSSWORD_STAGE43_WORD_GENRE:6"
+  },
+  {
+   "ja": "形容動詞 行動",
+   "en": "Adjectival Noun Behavior",
+   "at": "504_CROSSWORD_STAGE43_WORD_GENRE:7"
+  },
+  {
+   "ja": "どうぞお静かに",
+   "en": "Quiet, Please",
+   "at": "504_CROSSWORD_STAGE43_NAME:1"
+  },
+  {
+   "ja": "工芸品",
+   "en": "Crafts",
+   "at": "504_CROSSWORD_STAGE44_WORD_GENRE:2"
+  },
+  {
+   "ja": "行事 季語 容器",
+   "en": "Observances Season Words Containers",
+   "at": "504_CROSSWORD_STAGE44_WORD_GENRE:3"
+  },
+  {
+   "ja": "価値 行事 契約",
+   "en": "Value Observances Contracts",
+   "at": "504_CROSSWORD_STAGE44_WORD_GENRE:6"
+  },
+  {
+   "ja": "ならんでならんで!",
+   "en": "Line Up, Line Up!",
+   "at": "504_CROSSWORD_STAGE44_NAME:1"
+  },
+  {
+   "ja": "エネルギー 生活",
+   "en": "Energy Daily Life",
+   "at": "504_CROSSWORD_STAGE45_WORD_GENRE:1"
+  },
+  {
+   "ja": "行事 季語",
+   "en": "Observances Season Words",
+   "at": "504_CROSSWORD_STAGE45_WORD_GENRE:4"
+  },
+  {
+   "ja": "行動 本 学問",
+   "en": "Behavior Books Academics",
+   "at": "504_CROSSWORD_STAGE45_WORD_GENRE:5"
+  },
+  {
+   "ja": "観光地 地名",
+   "en": "Sightseeing Place Names",
+   "at": "504_CROSSWORD_STAGE45_WORD_GENRE:7"
+  },
+  {
+   "ja": "節約しましょ",
+   "en": "Let's Save",
+   "at": "504_CROSSWORD_STAGE45_NAME:1"
+  },
+  {
+   "ja": "食品 パン",
+   "en": "Food Products Bread",
+   "at": "504_CROSSWORD_STAGE46_WORD_GENRE:1"
+  },
+  {
+   "ja": "タンパク質 からだの一部",
+   "en": "Protein Body Parts",
+   "at": "504_CROSSWORD_STAGE46_WORD_GENRE:2"
+  },
+  {
+   "ja": "加工品 食品",
+   "en": "Processed Goods Food Products",
+   "at": "504_CROSSWORD_STAGE46_WORD_GENRE:4"
+  },
+  {
+   "ja": "ファッション ヘアケア",
+   "en": "Fashion Hair Care",
+   "at": "504_CROSSWORD_STAGE46_WORD_GENRE:5"
+  },
+  {
+   "ja": "歴史人物 物理学",
+   "en": "Historical Figures Physics",
+   "at": "504_CROSSWORD_STAGE46_WORD_GENRE:6"
+  },
+  {
+   "ja": "焼きすぎ注意",
+   "en": "Don't Overcook",
+   "at": "504_CROSSWORD_STAGE46_NAME:1"
+  },
+  {
+   "ja": "黒い食材",
+   "en": "Black Foods",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:1"
+  },
+  {
+   "ja": "地名 食材",
+   "en": "Place Names Ingredients",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:2"
+  },
+  {
+   "ja": "植物 花 地名",
+   "en": "Plants Flowers Place Names",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:6"
+  },
+  {
+   "ja": "スポーツ 道具",
+   "en": "Sports Implements",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:7"
+  },
+  {
+   "ja": "鈴 季語",
+   "en": "Bells Season Words",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:9"
+  },
+  {
+   "ja": "油 燃料",
+   "en": "Oil Fuel",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:10"
+  },
+  {
+   "ja": "基準",
+   "en": "Standards",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:11"
+  },
+  {
+   "ja": "経済 社会 お金",
+   "en": "Economy Society Money",
+   "at": "504_CROSSWORD_STAGE47_WORD_GENRE:12"
+  },
+  {
+   "ja": "どこにあるっけ?",
+   "en": "Where Is It?",
+   "at": "504_CROSSWORD_STAGE47_NAME:1"
+  },
+  {
+   "ja": "どうぶつ 翼竜",
+   "en": "Animals Pterosaurs",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:1"
+  },
+  {
+   "ja": "のりもの 防具",
+   "en": "Vehicles Armor",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:2"
+  },
+  {
+   "ja": "防具",
+   "en": "Armor",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:3"
+  },
+  {
+   "ja": "心",
+   "en": "Heart",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:4"
+  },
+  {
+   "ja": "食器 茶器",
+   "en": "Tableware Tea Ware",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:6"
+  },
+  {
+   "ja": "褒賞 歴史人物",
+   "en": "Rewards Historical Figures",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:7"
+  },
+  {
+   "ja": "歴史 建築物",
+   "en": "History Buildings",
+   "at": "504_CROSSWORD_STAGE48_WORD_GENRE:8"
+  },
+  {
+   "ja": "イッツ賞タイム!",
+   "en": "It's Prize Time!",
+   "at": "504_CROSSWORD_STAGE48_NAME:1"
+  },
+  {
+   "ja": "楽器 スポーツ",
+   "en": "Instruments Sports",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:1"
+  },
+  {
+   "ja": "生活 社会",
+   "en": "Daily Life Society",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:2"
+  },
+  {
+   "ja": "中華料理 香辛料",
+   "en": "Chinese Food Spices",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:3"
+  },
+  {
+   "ja": "職業 会社",
+   "en": "Occupation Companies",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:5"
+  },
+  {
+   "ja": "高校 部活動",
+   "en": "High School Clubs",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:6"
+  },
+  {
+   "ja": "鉱石 宝石",
+   "en": "Ore Gems",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:7"
+  },
+  {
+   "ja": "仕事 社会 時間",
+   "en": "Work Society Time",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:8"
+  },
+  {
+   "ja": "食材 水産加工物",
+   "en": "Ingredients Seafood Products",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:9"
+  },
+  {
+   "ja": "鉱物 宝石",
+   "en": "Minerals Gems",
+   "at": "504_CROSSWORD_STAGE49_WORD_GENRE:10"
+  },
+  {
+   "ja": "打って割ってパカッ!",
+   "en": "Hit, Crack, Pop!",
+   "at": "504_CROSSWORD_STAGE49_NAME:1"
+  },
+  {
+   "ja": "木管楽器",
+   "en": "Woodwinds",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:1"
+  },
+  {
+   "ja": "法律",
+   "en": "Law",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:2"
+  },
+  {
+   "ja": "花",
+   "en": "Flowers",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:3"
+  },
+  {
+   "ja": "設備 製法",
+   "en": "Equipment Methods",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:4"
+  },
+  {
+   "ja": "予知 予想",
+   "en": "Foresight Prediction",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:5"
+  },
+  {
+   "ja": "仕事",
+   "en": "Work",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:7"
+  },
+  {
+   "ja": "日用品",
+   "en": "Daily Goods",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:8"
+  },
+  {
+   "ja": "麺類",
+   "en": "Noodles",
+   "at": "504_CROSSWORD_STAGE50_WORD_GENRE:11"
+  },
+  {
+   "ja": "おいしい仕事",
+   "en": "A Tasty Job",
+   "at": "504_CROSSWORD_STAGE50_NAME:1"
+  },
+  {
+   "ja": "自然災害 天候",
+   "en": "Natural Disasters Weather",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:1"
+  },
+  {
+   "ja": "公共設備",
+   "en": "Public Facilities",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:2"
+  },
+  {
+   "ja": "のみもの お茶",
+   "en": "Beverages Tea",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:3"
+  },
+  {
+   "ja": "目 眼疾患",
+   "en": "Eyes Eye Diseases",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:4"
+  },
+  {
+   "ja": "行動",
+   "en": "Behavior",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:5"
+  },
+  {
+   "ja": "生物学",
+   "en": "Biology",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:6"
+  },
+  {
+   "ja": "嗜好品 雑貨",
+   "en": "Luxury Goods Sundries",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:8"
+  },
+  {
+   "ja": "行動 社会",
+   "en": "Behavior Society",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:10"
+  },
+  {
+   "ja": "画像 趣味 記録",
+   "en": "Images Hobby Records",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:11"
+  },
+  {
+   "ja": "心 行動",
+   "en": "Heart Behavior",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:12"
+  },
+  {
+   "ja": "学問",
+   "en": "Academics",
+   "at": "504_CROSSWORD_STAGE51_WORD_GENRE:13"
+  },
+  {
+   "ja": "スッキリさせましょ",
+   "en": "Let's Freshen Up",
+   "at": "504_CROSSWORD_STAGE51_NAME:1"
+  },
+  {
+   "ja": "学問 表記",
+   "en": "Academics Notation",
+   "at": "504_CROSSWORD_STAGE52_WORD_GENRE:3"
+  },
+  {
+   "ja": "固定具 医療器具",
+   "en": "Fasteners Medical Tools",
+   "at": "504_CROSSWORD_STAGE52_WORD_GENRE:5"
+  },
+  {
+   "ja": "ファッション 洋服",
+   "en": "Fashion Clothes",
+   "at": "504_CROSSWORD_STAGE52_WORD_GENRE:6"
+  },
+  {
+   "ja": "植物 木",
+   "en": "Plants Trees",
+   "at": "504_CROSSWORD_STAGE52_WORD_GENRE:8"
+  },
+  {
+   "ja": "イベント 社会",
+   "en": "Events Society",
+   "at": "504_CROSSWORD_STAGE52_WORD_GENRE:9"
+  },
+  {
+   "ja": "場所",
+   "en": "Places",
+   "at": "504_CROSSWORD_STAGE52_WORD_GENRE:10"
+  },
+  {
+   "ja": "プでもブでもよし",
+   "en": "Pu or Bu, Either Way",
+   "at": "504_CROSSWORD_STAGE52_NAME:1"
+  },
+  {
+   "ja": "経済 お金",
+   "en": "Economy Money",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:1"
+  },
+  {
+   "ja": "掃除器具 道具",
+   "en": "Cleaning Tools Implements",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:2"
+  },
+  {
+   "ja": "料理 和食 ごちそう",
+   "en": "Cooking Japanese Food Feast",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:3"
+  },
+  {
+   "ja": "岩石 資材",
+   "en": "Rocks Materials",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:4"
+  },
+  {
+   "ja": "道具 ファッション",
+   "en": "Implements Fashion",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:5"
+  },
+  {
+   "ja": "樹脂 接着剤",
+   "en": "Resin Adhesives",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:6"
+  },
+  {
+   "ja": "取引 経済 社会",
+   "en": "Trade Economy Society",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:7"
+  },
+  {
+   "ja": "旅行 学校 イベント",
+   "en": "Travel School Events",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:8"
+  },
+  {
+   "ja": "インテリア 照明",
+   "en": "Interior Lighting",
+   "at": "504_CROSSWORD_STAGE53_WORD_GENRE:9"
+  },
+  {
+   "ja": "ボクのおこづかい",
+   "en": "My Allowance",
+   "at": "504_CROSSWORD_STAGE53_NAME:1"
+  },
+  {
+   "ja": "履き物",
+   "en": "Footgear",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:2"
+  },
+  {
+   "ja": "生活 制限",
+   "en": "Daily Life Limits",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:3"
+  },
+  {
+   "ja": "高等学校 イベント",
+   "en": "Senior High Events",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:4"
+  },
+  {
+   "ja": "伝承 文学",
+   "en": "Folklore Literature",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:5"
+  },
+  {
+   "ja": "食材 野菜",
+   "en": "Ingredients Vegetables",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:6"
+  },
+  {
+   "ja": "地域 社会 現象",
+   "en": "Regions Society Phenomena",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:7"
+  },
+  {
+   "ja": "軟体動物",
+   "en": "Mollusks",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:8"
+  },
+  {
+   "ja": "服飾 ファッション",
+   "en": "Apparel Fashion",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:9"
+  },
+  {
+   "ja": "暖房",
+   "en": "Heating",
+   "at": "504_CROSSWORD_STAGE54_WORD_GENRE:10"
+  },
+  {
+   "ja": "うさぎがピョン!",
+   "en": "Bunny Hop!",
+   "at": "504_CROSSWORD_STAGE54_NAME:1"
+  },
+  {
+   "ja": "IT 電気機器",
+   "en": "IT Electronics",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:2"
+  },
+  {
+   "ja": "地域 社会 情報",
+   "en": "Regions Society Information",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:3"
+  },
+  {
+   "ja": "どうぶつ ネコ科",
+   "en": "Animals Cat Family",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:4"
+  },
+  {
+   "ja": "音 雑貨",
+   "en": "Sound Sundries",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:5"
+  },
+  {
+   "ja": "液体",
+   "en": "Liquids",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:6"
+  },
+  {
+   "ja": "お酒 医療",
+   "en": "Liquor Healthcare",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:7"
+  },
+  {
+   "ja": "楽器",
+   "en": "Instruments",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:8"
+  },
+  {
+   "ja": "自然 分類",
+   "en": "Nature Classification",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:9"
+  },
+  {
+   "ja": "行動 生活 社会",
+   "en": "Behavior Daily Life Society",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:10"
+  },
+  {
+   "ja": "建築設備",
+   "en": "Building Fixtures",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:11"
+  },
+  {
+   "ja": "本 デザイン",
+   "en": "Books Design",
+   "at": "504_CROSSWORD_STAGE55_WORD_GENRE:12"
+  },
+  {
+   "ja": "どらねこの狙う部屋",
+   "en": "The Room the Stray Cat Eyes",
+   "at": "504_CROSSWORD_STAGE55_NAME:1"
+  },
+  {
+   "ja": "イベント 道具",
+   "en": "Events Implements",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:4"
+  },
+  {
+   "ja": "金属 容器",
+   "en": "Metal Containers",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:5"
+  },
+  {
+   "ja": "会社 仕事 お金",
+   "en": "Companies Work Money",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:6"
+  },
+  {
+   "ja": "工芸品 デザイン",
+   "en": "Crafts Design",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:7"
+  },
+  {
+   "ja": "音 機械",
+   "en": "Sound Machines",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:10"
+  },
+  {
+   "ja": "人間 社会 単位",
+   "en": "Humans Society Units",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:11"
+  },
+  {
+   "ja": "釣り具",
+   "en": "Fishing Gear",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:13"
+  },
+  {
+   "ja": "空間",
+   "en": "Space",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:14"
+  },
+  {
+   "ja": "調味料 油脂",
+   "en": "Seasoning Fats",
+   "at": "504_CROSSWORD_STAGE56_WORD_GENRE:15"
+  },
+  {
+   "ja": "いらっしゃいませ!",
+   "en": "Welcome!",
+   "at": "504_CROSSWORD_STAGE56_NAME:1"
+  },
+  {
+   "ja": "季節",
+   "en": "Seasons",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:2"
+  },
+  {
+   "ja": "学問 学校",
+   "en": "Academics School",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:3"
+  },
+  {
+   "ja": "地理 地形 地名",
+   "en": "Geography Terrain Place Names",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:6"
+  },
+  {
+   "ja": "建築物 家庭 生活",
+   "en": "Buildings Home Daily Life",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:7"
+  },
+  {
+   "ja": "呼称 数学",
+   "en": "Titles Math",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:9"
+  },
+  {
+   "ja": "仕事 行事",
+   "en": "Work Observances",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:10"
+  },
+  {
+   "ja": "仕事 IT",
+   "en": "Work IT",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:11"
+  },
+  {
+   "ja": "部品",
+   "en": "Spare Parts",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:13"
+  },
+  {
+   "ja": "地域",
+   "en": "Regions",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:14"
+  },
+  {
+   "ja": "設備 地理",
+   "en": "Equipment Geography",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:16"
+  },
+  {
+   "ja": "燃料 危険物",
+   "en": "Fuel Hazardous Items",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:17"
+  },
+  {
+   "ja": "生活 社会 人間",
+   "en": "Daily Life Society Humans",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:18"
+  },
+  {
+   "ja": "織物 手芸",
+   "en": "Textiles Handicrafts",
+   "at": "504_CROSSWORD_STAGE57_WORD_GENRE:19"
+  },
+  {
+   "ja": "なに食べようか?",
+   "en": "What Shall We Eat?",
+   "at": "504_CROSSWORD_STAGE57_NAME:1"
+  },
+  {
+   "ja": "電化製品 記録",
+   "en": "Electrical Goods Records",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:1"
+  },
+  {
+   "ja": "身だしなみ",
+   "en": "Grooming",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:2"
+  },
+  {
+   "ja": "仕事 学問",
+   "en": "Work Academics",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:4"
+  },
+  {
+   "ja": "デザイン 美術",
+   "en": "Design Fine Art",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:5"
+  },
+  {
+   "ja": "交通 設備",
+   "en": "Traffic Equipment",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:6"
+  },
+  {
+   "ja": "単位",
+   "en": "Units",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:8"
+  },
+  {
+   "ja": "仕事 季語",
+   "en": "Work Season Words",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:9"
+  },
+  {
+   "ja": "社会 会社 学校",
+   "en": "Society Companies School",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:10"
+  },
+  {
+   "ja": "金属 資材",
+   "en": "Metal Materials",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:11"
+  },
+  {
+   "ja": "紙 告知",
+   "en": "Paper Notice",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:14"
+  },
+  {
+   "ja": "氷菓",
+   "en": "Frozen Treats",
+   "at": "504_CROSSWORD_STAGE58_WORD_GENRE:15"
+  },
+  {
+   "ja": "ヒヤっとドキドキ",
+   "en": "Chilly and Thrilling",
+   "at": "504_CROSSWORD_STAGE58_NAME:1"
+  },
+  {
+   "ja": "調理法",
+   "en": "Cooking Methods",
+   "at": "504_CROSSWORD_STAGE59_WORD_GENRE:2"
+  },
+  {
+   "ja": "行動 攻撃 ダメージ",
+   "en": "Behavior Attacks Damage",
+   "at": "504_CROSSWORD_STAGE59_WORD_GENRE:3"
+  },
+  {
+   "ja": "金物 医療器具",
+   "en": "Hardware Medical Tools",
+   "at": "504_CROSSWORD_STAGE59_WORD_GENRE:5"
+  },
+  {
+   "ja": "職業 エンターテインメント",
+   "en": "Occupation Entertainment",
+   "at": "504_CROSSWORD_STAGE59_WORD_GENRE:8"
+  },
+  {
+   "ja": "消毒 科学",
+   "en": "Disinfection Science",
+   "at": "504_CROSSWORD_STAGE59_WORD_GENRE:10"
+  },
+  {
+   "ja": "ガラス 円形",
+   "en": "Glass Circles",
+   "at": "504_CROSSWORD_STAGE59_WORD_GENRE:11"
+  },
+  {
+   "ja": "あなたのお好みで",
+   "en": "Your Pick",
+   "at": "504_CROSSWORD_STAGE59_NAME:1"
+  },
+  {
+   "ja": "写真 人物 芸術",
+   "en": "Photos People Arts",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:1"
+  },
+  {
+   "ja": "天文学 星座 冬",
+   "en": "Astronomy Constellations Winter",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:2"
+  },
+  {
+   "ja": "様式 建築物 デザイン",
+   "en": "Style Buildings Design",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:3"
+  },
+  {
+   "ja": "趣味 スポーツ",
+   "en": "Hobby Sports",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:4"
+  },
+  {
+   "ja": "キッチン用品",
+   "en": "Kitchenware",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:5"
+  },
+  {
+   "ja": "施設 流通",
+   "en": "Facilities Distribution",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:6"
+  },
+  {
+   "ja": "加工品 食材 魚",
+   "en": "Processed Goods Ingredients Fish",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:7"
+  },
+  {
+   "ja": "商売 経済",
+   "en": "Business Economy",
+   "at": "504_CROSSWORD_STAGE60_WORD_GENRE:8"
+  },
+  {
+   "ja": "レトロ&リーズナブル",
+   "en": "Retro & Reasonable",
+   "at": "504_CROSSWORD_STAGE60_NAME:1"
+  },
+  {
+   "ja": "企業形態 株",
+   "en": "Company Types Stocks",
+   "at": "504_CROSSWORD_STAGE61_WORD_GENRE:1"
+  },
+  {
+   "ja": "手紙 社会 手続き",
+   "en": "Letters Society Procedures",
+   "at": "504_CROSSWORD_STAGE61_WORD_GENRE:2"
+  },
+  {
+   "ja": "食品添加物",
+   "en": "Food Additives",
+   "at": "504_CROSSWORD_STAGE61_WORD_GENRE:3"
+  },
+  {
+   "ja": "芸術 デザイン",
+   "en": "Arts Design",
+   "at": "504_CROSSWORD_STAGE61_WORD_GENRE:4"
+  },
+  {
+   "ja": "人工物 繊維",
+   "en": "Man-Made Things Fibers",
+   "at": "504_CROSSWORD_STAGE61_WORD_GENRE:5"
+  },
+  {
+   "ja": "調味料 甘味料",
+   "en": "Seasoning Sweeteners",
+   "at": "504_CROSSWORD_STAGE61_WORD_GENRE:8"
+  },
+  {
+   "ja": "すっぱい怖い  ",
+   "en": "Sour and Scary",
+   "at": "504_CROSSWORD_STAGE61_NAME:1"
+  },
+  {
+   "ja": "七福神 縁起物",
+   "en": "Seven Lucky Gods Lucky Charms",
+   "at": "504_CROSSWORD_STAGE62_WORD_GENRE:1"
+  },
+  {
+   "ja": "音楽 ファッション",
+   "en": "Music Fashion",
+   "at": "504_CROSSWORD_STAGE62_WORD_GENRE:2"
+  },
+  {
+   "ja": "薬品 科学",
+   "en": "Drugs Science",
+   "at": "504_CROSSWORD_STAGE62_WORD_GENRE:3"
+  },
+  {
+   "ja": "ダンス スポーツ",
+   "en": "Dance Sports",
+   "at": "504_CROSSWORD_STAGE62_WORD_GENRE:4"
+  },
+  {
+   "ja": "自然 地学",
+   "en": "Nature Earth Science",
+   "at": "504_CROSSWORD_STAGE62_WORD_GENRE:6"
+  },
+  {
+   "ja": "生活",
+   "en": "Daily Life",
+   "at": "504_CROSSWORD_STAGE62_WORD_GENRE:7"
+  },
+  {
+   "ja": "クールに笑って",
+   "en": "Laugh Cool",
+   "at": "504_CROSSWORD_STAGE62_NAME:1"
+  },
+  {
+   "ja": "課題 学校",
+   "en": "Assignments School",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:1"
+  },
+  {
+   "ja": "社会 生活",
+   "en": "Society Daily Life",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:2"
+  },
+  {
+   "ja": "学校 旅行",
+   "en": "School Travel",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:3"
+  },
+  {
+   "ja": "設備 スポーツ",
+   "en": "Equipment Sports",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:4"
+  },
+  {
+   "ja": "祭り 学校行事",
+   "en": "Festivals School Events",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:5"
+  },
+  {
+   "ja": "式典 学校行事",
+   "en": "Ceremonies School Events",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:6"
+  },
+  {
+   "ja": "研修 部活動",
+   "en": "Seminars Clubs",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:7"
+  },
+  {
+   "ja": "学校 食事",
+   "en": "School Meals",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:9"
+  },
+  {
+   "ja": "卒業後行事",
+   "en": "After Graduation",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:10"
+  },
+  {
+   "ja": "学校 イベント",
+   "en": "School Events",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:11"
+  },
+  {
+   "ja": "学問 授業",
+   "en": "Academics Classes",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:12"
+  },
+  {
+   "ja": "学校行事",
+   "en": "School Events",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:13"
+  },
+  {
+   "ja": "役職 学校",
+   "en": "Positions School",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:14"
+  },
+  {
+   "ja": "学校行事 学問",
+   "en": "School Events Academics",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:15"
+  },
+  {
+   "ja": "科目 実習 学問",
+   "en": "Subjects Practicals Academics",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:16"
+  },
+  {
+   "ja": "校内活動 学校",
+   "en": "School Activities School",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:17"
+  },
+  {
+   "ja": "科目 学問 日本文学",
+   "en": "Subjects Academics Japanese Literature",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:18"
+  },
+  {
+   "ja": "音楽 式典",
+   "en": "Music Ceremonies",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:20"
+  },
+  {
+   "ja": "評価 仕事 学問",
+   "en": "Evaluation Work Academics",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:21"
+  },
+  {
+   "ja": "設備 観測地点",
+   "en": "Equipment Observation Sites",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:23"
+  },
+  {
+   "ja": "評価 書類 学校",
+   "en": "Evaluation Documents School",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:24"
+  },
+  {
+   "ja": "休暇 冬",
+   "en": "Vacation Winter",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:25"
+  },
+  {
+   "ja": "学校行事 音楽",
+   "en": "School Events Music",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:26"
+  },
+  {
+   "ja": "休暇 夏",
+   "en": "Vacation Summer",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:27"
+  },
+  {
+   "ja": "学校 設備 情報",
+   "en": "School Equipment Information",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:28"
+  },
+  {
+   "ja": "課題 学校 夏",
+   "en": "Assignments School Summer",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:31"
+  },
+  {
+   "ja": "科目 学問",
+   "en": "Subjects Academics",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:32"
+  },
+  {
+   "ja": "あいさつ 会社 学校",
+   "en": "Greetings Companies School",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:33"
+  },
+  {
+   "ja": "科目 歴史 学問",
+   "en": "Subjects History Academics",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:34"
+  },
+  {
+   "ja": "人間関係 社会",
+   "en": "Relationships Society",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:35"
+  },
+  {
+   "ja": "行動 家事",
+   "en": "Behavior Housework",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:36"
+  },
+  {
+   "ja": "学問 スポーツ",
+   "en": "Academics Sports",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:37"
+  },
+  {
+   "ja": "建築物 設備",
+   "en": "Buildings Equipment",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:39"
+  },
+  {
+   "ja": "役職 当番",
+   "en": "Positions On Duty",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:40"
+  },
+  {
+   "ja": "算数 数学",
+   "en": "Arithmetic Math",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:41"
+  },
+  {
+   "ja": "課題 学問",
+   "en": "Assignments Academics",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:45"
+  },
+  {
+   "ja": "道具 算数 学校",
+   "en": "Implements Arithmetic School",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:46"
+  },
+  {
+   "ja": "施設 学校 設備",
+   "en": "Facilities School Equipment",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:47"
+  },
+  {
+   "ja": "学校 本",
+   "en": "School Books",
+   "at": "504_CROSSWORD_STAGE63_WORD_GENRE:48"
+  },
+  {
+   "ja": "先生あのね!",
+   "en": "Teacher, You Know What?",
+   "at": "504_CROSSWORD_STAGE63_NAME:1"
+  },
+  {
+   "ja": "単位 グループ",
+   "en": "Units Groups",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:1"
+  },
+  {
+   "ja": "ダンス",
+   "en": "Dance",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:2"
+  },
+  {
+   "ja": "繊維 生地",
+   "en": "Fibers Fabric",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:3"
+  },
+  {
+   "ja": "化学物質 薬品",
+   "en": "Chemicals Drugs",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:4"
+  },
+  {
+   "ja": "仕事 ホテル",
+   "en": "Work Hotels",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:5"
+  },
+  {
+   "ja": "衣服 仕事 スポーツ",
+   "en": "Garments Work Sports",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:6"
+  },
+  {
+   "ja": "スペース",
+   "en": "Spaces",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:7"
+  },
+  {
+   "ja": "キッチン雑貨 陶器",
+   "en": "Kitchen Goods Pottery",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:8"
+  },
+  {
+   "ja": "職業 呼び込み",
+   "en": "Occupation Touting",
+   "at": "504_CROSSWORD_STAGE64_WORD_GENRE:9"
+  },
+  {
+   "ja": "わんわんダンス!",
+   "en": "Woof Woof Dance!",
+   "at": "504_CROSSWORD_STAGE64_NAME:1"
+  },
+  {
+   "ja": "容器 運送業",
+   "en": "Containers Shipping",
+   "at": "504_CROSSWORD_STAGE65_WORD_GENRE:3"
+  },
+  {
+   "ja": "食品 スープ",
+   "en": "Food Products Soup",
+   "at": "504_CROSSWORD_STAGE65_WORD_GENRE:4"
+  },
+  {
+   "ja": "音をたてないで",
+   "en": "Don't Make a Sound",
+   "at": "504_CROSSWORD_STAGE65_NAME:1"
+  },
+  {
+   "ja": "単位 重量",
+   "en": "Units Weight",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:2"
+  },
+  {
+   "ja": "ゲーム サブカルチャー",
+   "en": "Games Subculture",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:4"
+  },
+  {
+   "ja": "自然 資材",
+   "en": "Nature Materials",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:5"
+  },
+  {
+   "ja": "液体 資源",
+   "en": "Liquids Resources",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:6"
+  },
+  {
+   "ja": "呼称",
+   "en": "Titles",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:8"
+  },
+  {
+   "ja": "情報 信書 書類",
+   "en": "Information Correspondence Documents",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:9"
+  },
+  {
+   "ja": "調味料 和食",
+   "en": "Seasoning Japanese Food",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:10"
+  },
+  {
+   "ja": "電気器具 家電",
+   "en": "Electric Devices Appliances",
+   "at": "504_CROSSWORD_STAGE66_WORD_GENRE:11"
+  },
+  {
+   "ja": "足元には",
+   "en": "Watch Your Feet",
+   "at": "504_CROSSWORD_STAGE66_NAME:1"
+  },
+  {
+   "ja": "社会 仕事 会社",
+   "en": "Society Work Companies",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:1"
+  },
+  {
+   "ja": "和服",
+   "en": "Kimono",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:2"
+  },
+  {
+   "ja": "お菓子 和菓子",
+   "en": "Sweets Japanese Sweets",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:3"
+  },
+  {
+   "ja": "細菌",
+   "en": "Bacteria",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:4"
+  },
+  {
+   "ja": "天候 自然現象",
+   "en": "Weather Natural Phenomena",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:5"
+  },
+  {
+   "ja": "燃料 油 危険物",
+   "en": "Fuel Oil Hazardous Items",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:7"
+  },
+  {
+   "ja": "伝承 季語",
+   "en": "Folklore Season Words",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:8"
+  },
+  {
+   "ja": "和服　ファッション",
+   "en": "Kimono Fashion",
+   "at": "504_CROSSWORD_STAGE67_WORD_GENRE:10"
+  },
+  {
+   "ja": "夏の憂鬱",
+   "en": "Summer Blues",
+   "at": "504_CROSSWORD_STAGE67_NAME:1"
+  },
+  {
+   "ja": "塗料",
+   "en": "Paint",
+   "at": "504_CROSSWORD_STAGE68_WORD_GENRE:3"
+  },
+  {
+   "ja": "漁業 魚",
+   "en": "Fisheries Fish",
+   "at": "504_CROSSWORD_STAGE68_WORD_GENRE:5"
+  },
+  {
+   "ja": "食材",
+   "en": "Ingredients",
+   "at": "504_CROSSWORD_STAGE68_WORD_GENRE:6"
+  },
+  {
+   "ja": "スポーツ スタイル",
+   "en": "Sports Looks",
+   "at": "504_CROSSWORD_STAGE68_WORD_GENRE:11"
+  },
+  {
+   "ja": "廃棄物",
+   "en": "Waste",
+   "at": "504_CROSSWORD_STAGE68_WORD_GENRE:12"
+  },
+  {
+   "ja": "しっかり守って",
+   "en": "Guard It Well",
+   "at": "504_CROSSWORD_STAGE68_NAME:1"
+  },
+  {
+   "ja": "名詞 文法",
+   "en": "Nouns Grammar",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:3"
+  },
+  {
+   "ja": "行動 食事 お酒",
+   "en": "Behavior Meals Liquor",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:4"
+  },
+  {
+   "ja": "どうぶつ 貝類",
+   "en": "Animals Shells",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:5"
+  },
+  {
+   "ja": "食材 米",
+   "en": "Ingredients Rice",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:6"
+  },
+  {
+   "ja": "食材 パン",
+   "en": "Ingredients Bread",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:7"
+  },
+  {
+   "ja": "情報 伝達手段",
+   "en": "Information Communication",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:9"
+  },
+  {
+   "ja": "紙 素材",
+   "en": "Paper Raw Material",
+   "at": "504_CROSSWORD_STAGE69_WORD_GENRE:13"
+  },
+  {
+   "ja": "底にある危機",
+   "en": "Danger at the Bottom",
+   "at": "504_CROSSWORD_STAGE69_NAME:1"
+  },
+  {
+   "ja": "野菜 緑黄色野菜",
+   "en": "Vegetables Green & Yellow Veggies",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:2"
+  },
+  {
+   "ja": "野菜 食材",
+   "en": "Vegetables Ingredients",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:3"
+  },
+  {
+   "ja": "行事 季語 人形",
+   "en": "Observances Season Words Dolls",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:5"
+  },
+  {
+   "ja": "行事 ゲーム 季語",
+   "en": "Observances Games Season Words",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:6"
+  },
+  {
+   "ja": "魚 海のどうぶつ",
+   "en": "Fish Sea Animals",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:7"
+  },
+  {
+   "ja": "実は野菜",
+   "en": "Actually a Vegetable",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:8"
+  },
+  {
+   "ja": "仕事 お金",
+   "en": "Work Money",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:9"
+  },
+  {
+   "ja": "地域 自然 季語",
+   "en": "Regions Nature Season Words",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:10"
+  },
+  {
+   "ja": "冬の風物詩",
+   "en": "Winter Scenes",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:11"
+  },
+  {
+   "ja": "食材 おつまみ",
+   "en": "Ingredients Bar Snacks",
+   "at": "504_CROSSWORD_STAGE70_WORD_GENRE:12"
+  },
+  {
+   "ja": "身も心もホッカホカ",
+   "en": "Body and Soul, Toasty Warm",
+   "at": "504_CROSSWORD_STAGE70_NAME:1"
+  },
+  {
+   "ja": "心 人間 情報",
+   "en": "Heart Humans Information",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:2"
+  },
+  {
+   "ja": "暖房器具",
+   "en": "Heaters",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:5"
+  },
+  {
+   "ja": "形式 手法",
+   "en": "Format Techniques",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:6"
+  },
+  {
+   "ja": "食材 洋食",
+   "en": "Ingredients Western Food",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:7"
+  },
+  {
+   "ja": "工業製品 資材",
+   "en": "Industrial Goods Materials",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:8"
+  },
+  {
+   "ja": "中華料理",
+   "en": "Chinese Food",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:9"
+  },
+  {
+   "ja": "貝類",
+   "en": "Shells",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:10"
+  },
+  {
+   "ja": "文法",
+   "en": "Grammar",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:11"
+  },
+  {
+   "ja": "世界遺産",
+   "en": "World Heritage",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:12"
+  },
+  {
+   "ja": "整髪料",
+   "en": "Hair Products",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:13"
+  },
+  {
+   "ja": "加工品 食材 料理",
+   "en": "Processed Goods Ingredients Cooking",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:15"
+  },
+  {
+   "ja": "技 スポーツ",
+   "en": "Skill Sports",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:16"
+  },
+  {
+   "ja": "植物 香味野菜",
+   "en": "Plants Aromatic Veggies",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:17"
+  },
+  {
+   "ja": "職業 経済 形態",
+   "en": "Occupation Economy Form",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:18"
+  },
+  {
+   "ja": "家",
+   "en": "House",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:19"
+  },
+  {
+   "ja": "伝統工芸 陶器",
+   "en": "Traditional Crafts Pottery",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:21"
+  },
+  {
+   "ja": "野菜 根菜",
+   "en": "Vegetables Root Vegetables",
+   "at": "504_CROSSWORD_STAGE71_WORD_GENRE:22"
+  },
+  {
+   "ja": "感激だね!",
+   "en": "How Moving!",
+   "at": "504_CROSSWORD_STAGE71_NAME:1"
+  },
+  {
+   "ja": "読み物",
+   "en": "Reading",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:2"
+  },
+  {
+   "ja": "料理 製法",
+   "en": "Cooking Methods",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:4"
+  },
+  {
+   "ja": "娯楽",
+   "en": "Amusement",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:6"
+  },
+  {
+   "ja": "経済 企業",
+   "en": "Economy Enterprise",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:7"
+  },
+  {
+   "ja": "権利",
+   "en": "Rights",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:8"
+  },
+  {
+   "ja": "装飾品 サービス",
+   "en": "Accessories Services",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:9"
+  },
+  {
+   "ja": "植物 野菜",
+   "en": "Plants Vegetables",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:10"
+  },
+  {
+   "ja": "テレビ番組 歴史",
+   "en": "TV Shows History",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:11"
+  },
+  {
+   "ja": "人間",
+   "en": "Humans",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:13"
+  },
+  {
+   "ja": "科学 技法",
+   "en": "Science Craft Methods",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:16"
+  },
+  {
+   "ja": "歴史 政治",
+   "en": "History Politics",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:17"
+  },
+  {
+   "ja": "サービス 取引 契約",
+   "en": "Services Trade Contracts",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:21"
+  },
+  {
+   "ja": "職業 スポーツ",
+   "en": "Occupation Sports",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:22"
+  },
+  {
+   "ja": "身分証",
+   "en": "ID",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:24"
+  },
+  {
+   "ja": "生地",
+   "en": "Fabric",
+   "at": "504_CROSSWORD_STAGE72_WORD_GENRE:25"
+  },
+  {
+   "ja": "ドライにいこう",
+   "en": "Let's Go Dry",
+   "at": "504_CROSSWORD_STAGE72_NAME:1"
+  },
+  {
+   "ja": "地理 水域",
+   "en": "Geography Waters",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:1"
+  },
+  {
+   "ja": "手相",
+   "en": "Palmistry",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:3"
+  },
+  {
+   "ja": "のみもの お酒 ワイン",
+   "en": "Beverages Liquor Wine",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:4"
+  },
+  {
+   "ja": "スポーツ 伝統",
+   "en": "Sports Tradition",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:5"
+  },
+  {
+   "ja": "電磁波",
+   "en": "Electromagnetic Waves",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:7"
+  },
+  {
+   "ja": "寝具",
+   "en": "Bedding",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:9"
+  },
+  {
+   "ja": "行動 社会 会社",
+   "en": "Behavior Society Companies",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:10"
+  },
+  {
+   "ja": "収納器具 インテリア",
+   "en": "Storage Interior",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:11"
+  },
+  {
+   "ja": "料理 食材 加工品",
+   "en": "Cooking Ingredients Processed Goods",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:13"
+  },
+  {
+   "ja": "医薬品",
+   "en": "Medicine",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:16"
+  },
+  {
+   "ja": "情報 言葉",
+   "en": "Information Words",
+   "at": "504_CROSSWORD_STAGE73_WORD_GENRE:17"
+  },
+  {
+   "ja": "乾杯の言葉",
+   "en": "Words for a Toast",
+   "at": "504_CROSSWORD_STAGE73_NAME:1"
+  },
+  {
+   "ja": "文法 記号",
+   "en": "Grammar Symbols",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:3"
+  },
+  {
+   "ja": "習慣",
+   "en": "Habits",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:6"
+  },
+  {
+   "ja": "どうぶつ 犬",
+   "en": "Animals Dogs",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:11"
+  },
+  {
+   "ja": "武器",
+   "en": "Weapons",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:14"
+  },
+  {
+   "ja": "価値 基準",
+   "en": "Value Standards",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:15"
+  },
+  {
+   "ja": "建築物 防災設備",
+   "en": "Buildings Disaster Gear",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:17"
+  },
+  {
+   "ja": "伝統行事 イベント",
+   "en": "Traditional Events Events",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:18"
+  },
+  {
+   "ja": "地位",
+   "en": "Rank",
+   "at": "504_CROSSWORD_STAGE74_WORD_GENRE:19"
+  },
+  {
+   "ja": "進め全速力",
+   "en": "Full Speed Ahead",
+   "at": "504_CROSSWORD_STAGE74_NAME:1"
+  },
+  {
+   "ja": "精密機器 カメラ",
+   "en": "Precision Devices Cameras",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:1"
+  },
+  {
+   "ja": "液体 科学",
+   "en": "Liquids Science",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:4"
+  },
+  {
+   "ja": "中世 軍事集団",
+   "en": "Middle Ages Military Groups",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:8"
+  },
+  {
+   "ja": "調味料 中華料理",
+   "en": "Seasoning Chinese Food",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:10"
+  },
+  {
+   "ja": "歴史 建築物 像",
+   "en": "History Buildings Statues",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:11"
+  },
+  {
+   "ja": "職業 情報 社会",
+   "en": "Occupation Information Society",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:12"
+  },
+  {
+   "ja": "電気 自然現象",
+   "en": "Electricity Natural Phenomena",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:17"
+  },
+  {
+   "ja": "からだの一部 毛",
+   "en": "Body Parts Fur",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:24"
+  },
+  {
+   "ja": "記念 長寿",
+   "en": "Commemoration Longevity",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:25"
+  },
+  {
+   "ja": "音楽 情報",
+   "en": "Music Information",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:26"
+  },
+  {
+   "ja": "のりもの 宇宙学",
+   "en": "Vehicles Cosmology",
+   "at": "504_CROSSWORD_STAGE75_WORD_GENRE:27"
+  },
+  {
+   "ja": "キラっとナイト",
+   "en": "Twinkling Night",
+   "at": "504_CROSSWORD_STAGE75_NAME:1"
+  },
+  {
+   "ja": "生理現象 液体",
+   "en": "Body Functions Liquids",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:1"
+  },
+  {
+   "ja": "健康",
+   "en": "Health",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:3"
+  },
+  {
+   "ja": "資材 図工 造形",
+   "en": "Materials Arts & Crafts Modeling",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:4"
+  },
+  {
+   "ja": "どうぶつ 化石 節足動物",
+   "en": "Animals Fossils Arthropods",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:5"
+  },
+  {
+   "ja": "地域 地名",
+   "en": "Regions Place Names",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:7"
+  },
+  {
+   "ja": "自然現象",
+   "en": "Natural Phenomena",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:9"
+  },
+  {
+   "ja": "物質 核物質 燃料",
+   "en": "Matter Nuclear Material Fuel",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:10"
+  },
+  {
+   "ja": "繊維",
+   "en": "Fibers",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:11"
+  },
+  {
+   "ja": "歴史 宗教 芸術",
+   "en": "History Religion Arts",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:12"
+  },
+  {
+   "ja": "行動 社会 生活",
+   "en": "Behavior Society Daily Life",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:14"
+  },
+  {
+   "ja": "医学",
+   "en": "Medical Science",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:18"
+  },
+  {
+   "ja": "神事",
+   "en": "Shinto Rites",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:20"
+  },
+  {
+   "ja": "自然現象 地域",
+   "en": "Natural Phenomena Regions",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:22"
+  },
+  {
+   "ja": "電車 交通機関",
+   "en": "Trains Transit",
+   "at": "504_CROSSWORD_STAGE76_WORD_GENRE:23"
+  },
+  {
+   "ja": "さっと流して",
+   "en": "Quick Rinse",
+   "at": "504_CROSSWORD_STAGE76_NAME:1"
+  },
+  {
+   "ja": "伝承 妖怪",
+   "en": "Folklore Yokai",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:1"
+  },
+  {
+   "ja": "作法 しぐさ",
+   "en": "Etiquette Gestures",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:2"
+  },
+  {
+   "ja": "歴史人物 地理",
+   "en": "Historical Figures Geography",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:5"
+  },
+  {
+   "ja": "人物 評価",
+   "en": "People Evaluation",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:6"
+  },
+  {
+   "ja": "IT コンピュータ",
+   "en": "IT Computers",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:7"
+  },
+  {
+   "ja": "お金 価値",
+   "en": "Money Value",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:8"
+  },
+  {
+   "ja": "服飾 髪",
+   "en": "Apparel Hair",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:10"
+  },
+  {
+   "ja": "加工 技術",
+   "en": "Processing Technology",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:11"
+  },
+  {
+   "ja": "液体 劇物",
+   "en": "Liquids Poisons",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:12"
+  },
+  {
+   "ja": "IT デザイン",
+   "en": "IT Design",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:14"
+  },
+  {
+   "ja": "飲み物 お茶",
+   "en": "Drinks Tea",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:15"
+  },
+  {
+   "ja": "資材",
+   "en": "Materials",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:16"
+  },
+  {
+   "ja": "着るもの インナー",
+   "en": "Clothing Innerwear",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:17"
+  },
+  {
+   "ja": "音声 音楽",
+   "en": "Voice Music",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:18"
+  },
+  {
+   "ja": "個性 特徴",
+   "en": "Personality Features",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:19"
+  },
+  {
+   "ja": "アルコール お酒",
+   "en": "Alcohol Liquor",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:20"
+  },
+  {
+   "ja": "服飾",
+   "en": "Apparel",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:23"
+  },
+  {
+   "ja": "汚れ",
+   "en": "Stains",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:24"
+  },
+  {
+   "ja": "時間",
+   "en": "Time",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:27"
+  },
+  {
+   "ja": "通信 もちもの",
+   "en": "Communications Belongings",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:30"
+  },
+  {
+   "ja": "元素",
+   "en": "Elements",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:32"
+  },
+  {
+   "ja": "行動 趣味",
+   "en": "Behavior Hobby",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:33"
+  },
+  {
+   "ja": "仕事 第一次産業",
+   "en": "Work Primary Industry",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:35"
+  },
+  {
+   "ja": "インターネット",
+   "en": "Internet",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:38"
+  },
+  {
+   "ja": "生理現象",
+   "en": "Body Functions",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:40"
+  },
+  {
+   "ja": "雑貨 本",
+   "en": "Sundries Books",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:41"
+  },
+  {
+   "ja": "花 油 燃料",
+   "en": "Flowers Oil Fuel",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:42"
+  },
+  {
+   "ja": "明かり",
+   "en": "Lights",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:43"
+  },
+  {
+   "ja": "機械 お金",
+   "en": "Machines Money",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:45"
+  },
+  {
+   "ja": "本",
+   "en": "Books",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:46"
+  },
+  {
+   "ja": "遺産 建築物",
+   "en": "Legacy Buildings",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:47"
+  },
+  {
+   "ja": "成分",
+   "en": "Components",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:48"
+  },
+  {
+   "ja": "宿題",
+   "en": "Homework",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:50"
+  },
+  {
+   "ja": "稽古 仕事 演劇",
+   "en": "Practice Work Theater",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:53"
+  },
+  {
+   "ja": "金属 劇物",
+   "en": "Metal Poisons",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:54"
+  },
+  {
+   "ja": "おもちゃ",
+   "en": "Toys",
+   "at": "504_CROSSWORD_STAGE77_WORD_GENRE:55"
+  },
+  {
+   "ja": "まぁまぁ大きい!",
+   "en": "Pretty Big!",
+   "at": "504_CROSSWORD_STAGE77_NAME:1"
+  },
+  {
+   "ja": "和歌 人名",
+   "en": "Waka Poetry Names",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:1"
+  },
+  {
+   "ja": "様式",
+   "en": "Style",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:3"
+  },
+  {
+   "ja": "ラッピング",
+   "en": "Wrapping",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:5"
+  },
+  {
+   "ja": "歴史人物 作曲家",
+   "en": "Historical Figures Composers",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:7"
+  },
+  {
+   "ja": "容器 科学",
+   "en": "Containers Science",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:8"
+  },
+  {
+   "ja": "エネルギー 自然",
+   "en": "Energy Nature",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:11"
+  },
+  {
+   "ja": "病院 医学 仕事",
+   "en": "Hospitals Medical Science Work",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:12"
+  },
+  {
+   "ja": "ファッション 装飾",
+   "en": "Fashion Decoration",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:14"
+  },
+  {
+   "ja": "お金 社会 義務",
+   "en": "Money Society Obligation",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:15"
+  },
+  {
+   "ja": "病院 病気 ケガ",
+   "en": "Hospitals Illness Injuries",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:16"
+  },
+  {
+   "ja": "地形 地理",
+   "en": "Terrain Geography",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:19"
+  },
+  {
+   "ja": "仕事 建築",
+   "en": "Work Architecture",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:20"
+  },
+  {
+   "ja": "道具 ゲーム",
+   "en": "Implements Games",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:21"
+  },
+  {
+   "ja": "からだの一部 髪",
+   "en": "Body Parts Hair",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:23"
+  },
+  {
+   "ja": "海の生き物",
+   "en": "Sea Creatures",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:24"
+  },
+  {
+   "ja": "武士 防具",
+   "en": "Samurai Armor",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:27"
+  },
+  {
+   "ja": "飲み物 お酒",
+   "en": "Drinks Liquor",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:28"
+  },
+  {
+   "ja": "楽器 演劇 音楽",
+   "en": "Instruments Theater Music",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:29"
+  },
+  {
+   "ja": "食材 根菜",
+   "en": "Ingredients Root Vegetables",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:30"
+  },
+  {
+   "ja": "会社",
+   "en": "Companies",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:31"
+  },
+  {
+   "ja": "記録",
+   "en": "Records",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:32"
+  },
+  {
+   "ja": "雑誌",
+   "en": "Magazines",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:35"
+  },
+  {
+   "ja": "ファッション 髪",
+   "en": "Fashion Hair",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:36"
+  },
+  {
+   "ja": "作業着 宇宙学",
+   "en": "Work Clothes Cosmology",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:37"
+  },
+  {
+   "ja": "生活 社会 ルール",
+   "en": "Daily Life Society Rules",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:41"
+  },
+  {
+   "ja": "病気 医学",
+   "en": "Illness Medical Science",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:43"
+  },
+  {
+   "ja": "体力測定",
+   "en": "Fitness Tests",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:44"
+  },
+  {
+   "ja": "容器 生活",
+   "en": "Containers Daily Life",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:45"
+  },
+  {
+   "ja": "季語",
+   "en": "Season Words",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:47"
+  },
+  {
+   "ja": "政治 機関 仕事",
+   "en": "Politics Institutions Work",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:50"
+  },
+  {
+   "ja": "金属 道具 生活",
+   "en": "Metal Implements Daily Life",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:53"
+  },
+  {
+   "ja": "アルコール 飲み物",
+   "en": "Alcohol Drinks",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:55"
+  },
+  {
+   "ja": "人形 工芸品",
+   "en": "Dolls Crafts",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:56"
+  },
+  {
+   "ja": "お菓子",
+   "en": "Sweets",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:62"
+  },
+  {
+   "ja": "心 人間関係",
+   "en": "Heart Relationships",
+   "at": "504_CROSSWORD_STAGE78_WORD_GENRE:65"
+  },
+  {
+   "ja": "ほんとでっかい!",
+   "en": "Really Huge!",
+   "at": "504_CROSSWORD_STAGE78_NAME:1"
+  },
+  {
+   "ja": "歴史 分類",
+   "en": "History Classification",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:1"
+  },
+  {
+   "ja": "税金 社会",
+   "en": "Taxes Society",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:2"
+  },
+  {
+   "ja": "施設 レクリエーション",
+   "en": "Facilities Recreation",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:4"
+  },
+  {
+   "ja": "建築物 交通機関",
+   "en": "Buildings Transit",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:5"
+  },
+  {
+   "ja": "ギリシャ神話 伝説",
+   "en": "Greek Myth Legends",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:6"
+  },
+  {
+   "ja": "ステータス スタイル",
+   "en": "Status Looks",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:9"
+  },
+  {
+   "ja": "電気 単位",
+   "en": "Electricity Units",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:10"
+  },
+  {
+   "ja": "地理 地名 河川",
+   "en": "Geography Place Names Rivers",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:11"
+  },
+  {
+   "ja": "社会 お金 経済",
+   "en": "Society Money Economy",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:12"
+  },
+  {
+   "ja": "どうぶつ 深海魚",
+   "en": "Animals Deep-Sea Fish",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:15"
+  },
+  {
+   "ja": "どうぶつ 熱帯魚",
+   "en": "Animals Tropical Fish",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:16"
+  },
+  {
+   "ja": "海の生きもの",
+   "en": "Marine Life",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:17"
+  },
+  {
+   "ja": "企業 地位",
+   "en": "Enterprise Rank",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:18"
+  },
+  {
+   "ja": "歴史 文化 社会",
+   "en": "History Culture Society",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:19"
+  },
+  {
+   "ja": "標識 社会 危険",
+   "en": "Signs Society Danger",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:20"
+  },
+  {
+   "ja": "記念行事 長寿",
+   "en": "Commemorations Longevity",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:21"
+  },
+  {
+   "ja": "ゲームジャンル",
+   "en": "Game Genres",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:22"
+  },
+  {
+   "ja": "祭器 歴史 縄文時代",
+   "en": "Ritual Tools History Jomon Period",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:23"
+  },
+  {
+   "ja": "歴史 人物 文学",
+   "en": "History People Literature",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:24"
+  },
+  {
+   "ja": "地理 海域",
+   "en": "Geography Seas",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:26"
+  },
+  {
+   "ja": "作法 和服",
+   "en": "Etiquette Kimono",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:27"
+  },
+  {
+   "ja": "医療器具",
+   "en": "Medical Tools",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:30"
+  },
+  {
+   "ja": "設備 社会 お金",
+   "en": "Equipment Society Money",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:32"
+  },
+  {
+   "ja": "お金 経済",
+   "en": "Money Economy",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:33"
+  },
+  {
+   "ja": "血液",
+   "en": "Blood",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:36"
+  },
+  {
+   "ja": "プロ野球",
+   "en": "Pro Baseball",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:39"
+  },
+  {
+   "ja": "情報 マスメディア",
+   "en": "Information Mass Media",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:43"
+  },
+  {
+   "ja": "地名",
+   "en": "Place Names",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:44"
+  },
+  {
+   "ja": "社会 人間関係 取引",
+   "en": "Society Relationships Trade",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:48"
+  },
+  {
+   "ja": "地理 地域 行事",
+   "en": "Geography Regions Observances",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:49"
+  },
+  {
+   "ja": "交通",
+   "en": "Traffic",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:50"
+  },
+  {
+   "ja": "陶器 工芸品",
+   "en": "Pottery Crafts",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:52"
+  },
+  {
+   "ja": "会社 社会 仕事",
+   "en": "Companies Society Work",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:53"
+  },
+  {
+   "ja": "料理 和食 漬物",
+   "en": "Cooking Japanese Food Pickles",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:55"
+  },
+  {
+   "ja": "デザイン イメージ",
+   "en": "Design Image",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:56"
+  },
+  {
+   "ja": "根菜 食材",
+   "en": "Root Vegetables Ingredients",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:58"
+  },
+  {
+   "ja": "生活 経済 お金",
+   "en": "Daily Life Economy Money",
+   "at": "504_CROSSWORD_STAGE79_WORD_GENRE:60"
+  },
+  {
+   "ja": "ちょっとでっかい",
+   "en": "A Bit Big",
+   "at": "504_CROSSWORD_STAGE79_NAME:1"
+  },
+  {
+   "ja": "部品 のりもの",
+   "en": "Spare Parts Vehicles",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:2"
+  },
+  {
+   "ja": "植物 甘味料",
+   "en": "Plants Sweeteners",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:3"
+  },
+  {
+   "ja": "仕事 エンターテインメント",
+   "en": "Work Entertainment",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:4"
+  },
+  {
+   "ja": "体の一部",
+   "en": "Body Part",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:8"
+  },
+  {
+   "ja": "ヘアケア　髪",
+   "en": "Hair Care Hair",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:9"
+  },
+  {
+   "ja": "贈り物",
+   "en": "Gifts",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:13"
+  },
+  {
+   "ja": "靴",
+   "en": "Shoes",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:14"
+  },
+  {
+   "ja": "お金　学校",
+   "en": "Money School",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:15"
+  },
+  {
+   "ja": "仕事　時間",
+   "en": "Work Time",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:16"
+  },
+  {
+   "ja": "心　研究",
+   "en": "Heart Research",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:17"
+  },
+  {
+   "ja": "本　歴史　和歌",
+   "en": "Books History Waka Poetry",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:21"
+  },
+  {
+   "ja": "犬 飼育形態",
+   "en": "Dogs Rearing Style",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:22"
+  },
+  {
+   "ja": "心　人間関係",
+   "en": "Heart Relationships",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:24"
+  },
+  {
+   "ja": "デザイン　流行",
+   "en": "Design Trends",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:25"
+  },
+  {
+   "ja": "繊維　織物　うさぎ",
+   "en": "Fibers Textiles Rabbits",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:26"
+  },
+  {
+   "ja": "義務　社会　仕事",
+   "en": "Obligation Society Work",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:27"
+  },
+  {
+   "ja": "どうぶつ　クマ",
+   "en": "Animals Bears",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:28"
+  },
+  {
+   "ja": "甘味料",
+   "en": "Sweeteners",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:31"
+  },
+  {
+   "ja": "人物評 形容詞",
+   "en": "Personality Traits Adjectives",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:32"
+  },
+  {
+   "ja": "宇宙学　天体",
+   "en": "Cosmology Celestial Bodies",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:34"
+  },
+  {
+   "ja": "演奏方法",
+   "en": "Playing Style",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:35"
+  },
+  {
+   "ja": "デザイン",
+   "en": "Design",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:36"
+  },
+  {
+   "ja": "ガラス",
+   "en": "Glass",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:40"
+  },
+  {
+   "ja": "お金 仕事",
+   "en": "Money Work",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:41"
+  },
+  {
+   "ja": "仕事 どうぶつ",
+   "en": "Work Animals",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:42"
+  },
+  {
+   "ja": "地域 旅行",
+   "en": "Regions Travel",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:43"
+  },
+  {
+   "ja": "化粧品",
+   "en": "Cosmetics",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:44"
+  },
+  {
+   "ja": "神話　人名",
+   "en": "Myths Names",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:45"
+  },
+  {
+   "ja": "社会 制度",
+   "en": "Society Systems",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:49"
+  },
+  {
+   "ja": "IT コンピュータ 時間",
+   "en": "IT Computers Time",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:50"
+  },
+  {
+   "ja": "生き物",
+   "en": "Creatures",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:51"
+  },
+  {
+   "ja": "建築 資材",
+   "en": "Architecture Materials",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:52"
+  },
+  {
+   "ja": "コンピュータ",
+   "en": "Computer",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:55"
+  },
+  {
+   "ja": "建築物 施設",
+   "en": "Buildings Facilities",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:57"
+  },
+  {
+   "ja": "文具",
+   "en": "Writing Tools",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:59"
+  },
+  {
+   "ja": "職業　心　学問",
+   "en": "Occupation Heart Academics",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:60"
+  },
+  {
+   "ja": "スポーツ トレーニング",
+   "en": "Sports Training",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:68"
+  },
+  {
+   "ja": "サービス",
+   "en": "Services",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:69"
+  },
+  {
+   "ja": "料理 加工品 和食",
+   "en": "Cooking Processed Goods Japanese Food",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:70"
+  },
+  {
+   "ja": "電気機器 生活",
+   "en": "Electronics Daily Life",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:71"
+  },
+  {
+   "ja": "歴史 学問 人名",
+   "en": "History Academics Names",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:72"
+  },
+  {
+   "ja": "本　童話",
+   "en": "Books Fairy Tales",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:74"
+  },
+  {
+   "ja": "仕事　学校",
+   "en": "Work School",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:77"
+  },
+  {
+   "ja": "建築物 宗教",
+   "en": "Buildings Religion",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:81"
+  },
+  {
+   "ja": "哺乳類",
+   "en": "Mammals",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:82"
+  },
+  {
+   "ja": "IT 企業",
+   "en": "IT Companies",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:86"
+  },
+  {
+   "ja": "企業 仕組み",
+   "en": "Enterprise Mechanisms",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:88"
+  },
+  {
+   "ja": "分類 謎",
+   "en": "Classification Mysteries",
+   "at": "504_CROSSWORD_STAGE80_WORD_GENRE:89"
+  },
+  {
+   "ja": "ほんと大きいね!",
+   "en": "Wow, That's Big!",
+   "at": "504_CROSSWORD_STAGE80_NAME:1"
+  }
+ ]
+}

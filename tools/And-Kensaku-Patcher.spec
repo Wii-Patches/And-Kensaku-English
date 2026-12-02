@@ -17,6 +17,7 @@ a = Analysis(
     pathex=[SPECPATH],
     binaries=dnd_binaries + ([(wit, '.')] if wit else []),
     datas=dnd_datas + [(os.path.join(ROOT, 'text'), 'text'), (os.path.join(ROOT, 'quiz'), 'quiz'),
+                       (os.path.join(ROOT, 'graphics'), 'graphics'),
                        (os.path.join(ROOT, 'assets', 'logo.png'), 'assets')],
     hiddenimports=dnd_hidden,
     hookspath=[],

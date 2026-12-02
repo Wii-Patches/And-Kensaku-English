@@ -36,6 +36,7 @@ import unicodedata
 
 from andkensaku_hits import Hits, g16
 from tr2 import Tr2
+import text
 
 KINDS = {"YEAR": 4, "SEASON": 12, "MONTH": 12, "WEEK": 4, "LOCAL": 4}
 FIELDS = {  # json key -> section field
@@ -124,6 +125,8 @@ def apply(phrase, q, base, used):
             new = list(q[key]) + [""] * (len(old) - len(q[key]))
         else:
             new = q[key]
+        # word wrap as the rest of the text: a U+200B after each space, so the game never breaks inside a word
+        new = [text.wrappable(s) for s in new] if isinstance(new, list) else text.wrappable(new)
         # shortcut: the real limits are the game's text boxes; the disc's widest text is a safe stand-in until tested
         for s in new if isinstance(new, list) else [new]:
             if width(s) > widest(phrase, field):
@@ -153,14 +156,14 @@ def apply_dotch(phrase, sets, hits):
         rows = by_size[len(st["q"])].pop(0)
         for n, (i, q) in enumerate(zip(rows, st["q"])):
             assert len(q) == 8, f"{st['set']!r}: a question needs 8 fields"
-            for field, text in zip(DOTCH_TEXT, q):
-                sec(field)[i] = text
+            for field, t in zip(DOTCH_TEXT, q):
+                sec(field)[i] = text.wrappable(t)  # word wrap, as in apply()
             sec("SELECT_YOMI1")[i], sec("SELECT_YOMI2")[i] = q[0].lower(), q[1].lower()
             sec("QUESTION")[i] = "Which gets more hits?"
             sec("SET_NAME")[i] = st["set"] if n == 0 else ""
             for field, lines in (("SET_GAYA_QUIZ", q[6]), ("SET_GAYA_COMMENT", q[7])):
                 assert len(lines) <= 4, f"{st['set']!r}: at most 4 chatter lines"
-                sec(field + "_ARRAY")[i] = list(lines) + [""] * (4 - len(lines))
+                sec(field + "_ARRAY")[i] = [text.wrappable(s) for s in lines] + [""] * (4 - len(lines))
                 voices = sec(field + "_VOICE_ARRAY")[i]
                 voices[len(lines):] = [0] * (4 - len(lines))  # the disc's unused lines all have voice 0
             h1, h2 = hits[q[0]], hits[q[1]]
