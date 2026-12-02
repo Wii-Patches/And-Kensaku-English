@@ -13,6 +13,7 @@ import sys
 
 import andkensaku_quiz
 import lz
+import graphics
 import text
 from tr2 import Tr2
 
@@ -73,7 +74,8 @@ def build(disc, out, full=True, offline=False, log=print):
     changed = []
     for rel in text.res_files(files):
         p = text.load(os.path.join(files, rel))
-        if not text.apply(p, tr):
+        drawn = graphics.apply(rel, p)
+        if not text.apply(p, tr) and not drawn:
             continue
         data = p.build()
         dst = os.path.join(out, "files", rel)
