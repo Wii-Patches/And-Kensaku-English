@@ -4,3 +4,9 @@ __pycache__/
 *.iso
 *.wbfs
 *.rvz
+*.bak
+build/
+dist/
+pyinst_dist/
+/tools/dist/
+.DS_Store

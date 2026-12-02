@@ -11,11 +11,13 @@ import shutil
 import subprocess
 import sys
 
+import andkensaku_quiz
 import lz
 import text
 from tr2 import Tr2
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# quiz/ and text/ sit next to tools/ in the repo and next to the executable in a frozen (PyInstaller) app
+ROOT = getattr(sys, "_MEIPASS", None) or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Phrase serial of the patched update data. A save keeps its own copy of the disc's update data and uses it
 # while its word and phrase serials are both >= the disc's (updateWordSerialOnNAND, 0x8008bad8). The disc's
 # phrase serial is WordUpdate_PhraseSerial in conf/app_env.conf (2010040601), so raising it there makes
@@ -23,15 +25,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SERIAL = 2010040602
 
 
-def update_files(files, out):
+def update_files(files, out, offline=False):
     """Translate the update data in files/upd and sign it again; the paths written, relative to files."""
     upd = {n: open(os.path.join(files, "upd", n + ".tr2"), "rb").read() for n in text.UPD}
     size = {n: len(d) for n, d in upd.items()}
     quiz = os.path.join(ROOT, "quiz")
     qfiles = [os.path.join(quiz, f) for f in sorted(os.listdir(quiz)) if f.endswith(".json") and f != "hits.json"]
     tmp = os.path.join(out, "quiz")
-    subprocess.run([sys.executable, "-B", os.path.join(ROOT, "tools", "andkensaku_quiz.py"),
-                    os.path.join(files, "upd"), tmp, *qfiles], check=True)
+    andkensaku_quiz.run(os.path.join(files, "upd"), tmp, qfiles, offline)
     upd["Phrase"] = open(os.path.join(tmp, "Phrase.tr2"), "rb").read()
     tr = text.translations(os.path.join(ROOT, "text"))
     for n in text.UPD_TEXT:
@@ -64,7 +65,9 @@ def update_files(files, out):
     return written
 
 
-def build(disc, out):
+def build(disc, out, full=True, offline=False, log=print):
+    """Write every changed file to <out>/files/; full also links the rest of the disc into <out>/disc (needs rsync).
+    Returns the changed paths, relative to the disc's files/. offline: never touch the network (the patcher's mode)."""
     files = os.path.join(disc, "files")
     tr = text.translations(os.path.join(ROOT, "text"))
     changed = []
@@ -78,17 +81,19 @@ def build(disc, out):
         with open(dst, "wb") as f:
             f.write(lz.compress(data) if rel.endswith(".rz") else data)
         changed.append(rel)
-        print(rel)
-    changed += update_files(files, out)
-    # A bootable copy: changed files plus hard links to the rest of the disc.
-    full = os.path.join(out, "disc")
-    shutil.rmtree(full, ignore_errors=True)
-    subprocess.run(["rsync", "-a", f"--link-dest={os.path.abspath(disc)}", disc + "/", full + "/"], check=True)
-    for rel in changed:
-        dst = os.path.join(full, "files", rel)
-        os.remove(dst)
-        os.link(os.path.join(out, "files", rel), dst)
-    print(f"{len(changed)} files changed")
+        log(rel)
+    changed += update_files(files, out, offline)
+    if full:
+        # A bootable copy: changed files plus hard links to the rest of the disc.
+        tree = os.path.join(out, "disc")
+        shutil.rmtree(tree, ignore_errors=True)
+        subprocess.run(["rsync", "-a", f"--link-dest={os.path.abspath(disc)}", disc + "/", tree + "/"], check=True)
+        for rel in changed:
+            dst = os.path.join(tree, "files", rel)
+            os.remove(dst)
+            os.link(os.path.join(out, "files", rel), dst)
+    log(f"{len(changed)} files changed")
+    return changed
 
 
 if __name__ == "__main__":

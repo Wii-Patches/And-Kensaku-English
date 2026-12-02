@@ -64,21 +64,27 @@ def fetch_wikipedia(term):
 class Hits:
     """Cached counts: {"source": ..., "counts": {term: count}}. Switching source refetches everything."""
 
-    def __init__(self, path):
+    def __init__(self, path, offline=False):
+        """offline: only the cache is used (the patcher's mode): no network, no SERPAPI_KEY, nothing written."""
         self.path = path
-        self.key = os.environ.get("SERPAPI_KEY")
+        self.offline = offline
+        self.key = None if offline else os.environ.get("SERPAPI_KEY")
         self.source = "google-serpapi" if self.key else "wikipedia"
         data = json.load(open(path)) if os.path.exists(path) else {}
         self.counts = data.get("counts", {}) if data.get("source") == self.source else {}
 
     def __getitem__(self, term):
         if term not in self.counts:
+            if self.offline:
+                raise KeyError(f"no cached hit count for {term!r} (run tools/andkensaku_hits.py to add it)")
             self.counts[term] = fetch_serpapi(term, self.key) if self.key else fetch_wikipedia(term)
             if len(self.counts) % 25 == 0:
                 self.save()
         return self.counts[term]
 
     def save(self):
+        if self.offline:
+            return
         with open(self.path, "w", encoding="utf-8") as f:
             json.dump({"source": self.source, "counts": dict(sorted(self.counts.items()))}, f, ensure_ascii=False, indent=0)
             f.write("\n")

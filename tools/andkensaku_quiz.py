@@ -29,6 +29,7 @@ import functools
 import datetime
 import json
 import os
+import shutil
 import statistics
 import sys
 import unicodedata
@@ -169,10 +170,8 @@ def apply_dotch(phrase, sets, hits):
     return bad
 
 
-def main():
-    if len(sys.argv) < 4:
-        sys.exit(__doc__)
-    src, out, files = sys.argv[1], sys.argv[2], sys.argv[3:]
+def run(src, out, files, offline=False):
+    """Write <out>/Phrase.tr2 (and copies of the other tables) from <src>; offline: hit counts from the cache only."""
     phrase = Tr2(open(os.path.join(src, "Phrase.tr2"), "rb").read())
     used, bad, dotch = {}, [], {}
     for qfile in files:
@@ -185,7 +184,7 @@ def main():
         print(qfile, len(items), "blog questions")
     assert len(dotch) <= 1, "Dotch files must share one folder (one hits.json)"
     for path, sets in dotch.items():
-        hits = Hits(path)
+        hits = Hits(path, offline)
         try:
             bad += apply_dotch(phrase, sets, hits)
         finally:
@@ -199,7 +198,14 @@ def main():
     for name in ("Double00.tr2", "Double01.tr2", "Double02.tr2", "Misc.tr2", "Puzzle.tr2"):
         dst = os.path.join(out, name)
         if not os.path.exists(dst):
-            os.link(os.path.join(src, name), dst)
+            shutil.copyfile(os.path.join(src, name), dst)
+
+
+def main():
+    if len(sys.argv) < 4:
+        sys.exit(__doc__)
+    run(sys.argv[1], sys.argv[2], sys.argv[3:])
+
 
 if __name__ == "__main__":
     main()
