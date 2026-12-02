@@ -16,6 +16,11 @@ import text
 from tr2 import Tr2
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Phrase serial of the patched update data. A save keeps its own copy of the disc's update data and uses it
+# while its word and phrase serials are both >= the disc's (updateWordSerialOnNAND, 0x8008bad8). The disc's
+# phrase serial is WordUpdate_PhraseSerial in conf/app_env.conf (2010040601), so raising it there makes
+# existing saves take the English tables. yawfc's downloads use dated serials above this.
+SERIAL = 2010040602
 
 
 def update_files(files, out, phrase=None):
@@ -28,6 +33,10 @@ def update_files(files, out, phrase=None):
     for n in text.UPD_TEXT:
         t = Tr2(upd[n])
         text.translate(t, tr.get("upd_" + n, {}), text.UPD_SKIP)
+        for s in t.sections:
+            for e in s.entries:
+                if (s.name, e[0]) == ("PHRASE_SERIAL", 1):
+                    e[1] = str(SERIAL)
         upd[n] = t.build(size[n])  # the game reads and signs them at full size
     upd["Sign"] = text.sign(upd)
     written = []
@@ -39,6 +48,15 @@ def update_files(files, out, phrase=None):
                 f.write(d)
             written.append(rel)
             print(rel)
+    rel = "conf/app_env.conf"  # the disc's phrase serial, compared with the save's
+    conf = open(os.path.join(files, rel), "rb").read()
+    old = b"\t\t2010040601,"
+    assert conf.count(old) == 1, "WordUpdate_PhraseSerial not found in app_env.conf"
+    os.makedirs(os.path.join(out, "files", "conf"), exist_ok=True)
+    with open(os.path.join(out, "files", rel), "wb") as f:
+        f.write(conf.replace(old, b"\t\t%d," % SERIAL))
+    written.append(rel)
+    print(rel)
     return written
 
 

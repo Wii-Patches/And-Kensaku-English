@@ -52,7 +52,9 @@ UPD = ["Double00", "Double01", "Double02", "Misc", "Phrase", "Puzzle"]
 UPD_TEXT = ["Misc", "Phrase"]
 # Kana readings feed the helper calls' speech, and the crossword and word-chain puzzles are built from kana.
 # The Dotch and blog quizzes come from yawfc's English questions instead (see tools/build.py).
-UPD_SKIP = re.compile(r"YOMI|reading|CROSSWORD|SHIRITORI|DOTCH|BLOG")
+# "entry" is the kana-kanji converter's user dictionary (paired with "reading"): the game asserts
+# in tvmConstructUserDic if an entry isn't Japanese.
+UPD_SKIP = re.compile(r"YOMI|reading|CROSSWORD|SHIRITORI|DOTCH|BLOG|^entry$")
 # Sign.dat holds an HMAC-SHA1 of each full-size file, in UPD order, keyed with the words at 0x804a00a0 in
 # main.dol XORed with 95**5 (wordUpdateCheckSignature).
 SIGN_KEYS = [bytes.fromhex(k) for k in (
