@@ -47,6 +47,54 @@ def tables(p):
             yield name
 
 
+# The update data in files/upd (word lists and quiz content), signed by Sign.dat.
+UPD = ["Double00", "Double01", "Double02", "Misc", "Phrase", "Puzzle"]
+UPD_TEXT = ["Misc", "Phrase"]
+# Kana readings feed the helper calls' speech, and the crossword and word-chain puzzles are built from kana.
+# The Dotch and blog quizzes come from yawfc's English questions instead (see tools/build.py).
+UPD_SKIP = re.compile(r"YOMI|reading|CROSSWORD|SHIRITORI|DOTCH|BLOG")
+# Sign.dat holds an HMAC-SHA1 of each full-size file, in UPD order, keyed with the words at 0x804a00a0 in
+# main.dol XORed with 95**5 (wordUpdateCheckSignature).
+SIGN_KEYS = [bytes.fromhex(k) for k in (
+    "364a80662b0ce163a0823662de3c8ed1", "c66eb6aa7bbceacb120c1562800ad087", "0b12eec869fecf48f9bb91c09a663ae3",
+    "4c3302ff5c67cd83e10f1f758dc39f46", "6ac705da746a4072b8f55948d393a93b", "850cfdcbbd41a8befc69b471197a6af3")]
+
+
+def collect(t, skip=None):
+    """The distinct Japanese strings of tr2 table t, as {"ja", "en", "at"} records."""
+    strings, seen = [], set()
+    for s in t.sections:
+        if skip and skip.search(s.name):
+            continue
+        for vid, v in s.entries:
+            for i, x in enumerate(v if isinstance(v, list) and v and isinstance(v[0], str) else [v]):
+                if isinstance(x, str) and JP.search(x) and x not in seen:
+                    seen.add(x)
+                    at = f"{s.name}:{vid}" + (f"[{i}]" if isinstance(v, list) else "")
+                    strings.append({"ja": x, "en": "", "at": at})
+    return strings
+
+
+def translate(t, m, skip=None):
+    """Replace the strings of tr2 table t found in m."""
+    for s in t.sections:
+        if skip and skip.search(s.name):
+            continue
+        for e in s.entries:
+            v = e[1]
+            if isinstance(v, str) and v in m:
+                e[1] = m[v]
+            elif isinstance(v, list) and v and isinstance(v[0], str) and any(x in m for x in v):
+                e[1] = [m.get(x, x) for x in v]
+
+
+def sign(upd):
+    """Sign.dat for the six update files (name -> full-size data)."""
+    import hashlib
+    import hmac
+    return b"".join(hmac.new(k, upd[n], hashlib.sha1).digest() for k, n in zip(SIGN_KEYS, UPD)).ljust(0x4000, b"\0")
+
+
 def extract(root, out):
     found = {}
     for rel in res_files(root):
@@ -55,16 +103,12 @@ def extract(root, out):
             if name in found:
                 found[name]["files"].append(rel)
                 continue
-            strings, seen = [], set()
-            for s in Tr2(p.get(name, "tr2")).sections:
-                for vid, v in s.entries:
-                    for i, x in enumerate(v if isinstance(v, list) and v and isinstance(v[0], str) else [v]):
-                        if isinstance(x, str) and JP.search(x) and x not in seen:
-                            seen.add(x)
-                            at = f"{s.name}:{vid}" + (f"[{i}]" if isinstance(v, list) else "")
-                            strings.append({"ja": x, "en": "", "at": at})
+            strings = collect(Tr2(p.get(name, "tr2")))
             if strings:
                 found[name] = {"files": [rel], "strings": strings}
+    for name in UPD_TEXT:
+        rel = f"upd/{name}.tr2"
+        found["upd_" + name] = {"files": [rel], "strings": collect(Tr2(open(os.path.join(root, rel), "rb").read()), UPD_SKIP)}
     os.makedirs(out, exist_ok=True)
     for name, t in found.items():
         path = os.path.join(out, name + ".json")
@@ -112,13 +156,7 @@ def apply(p, tr):
         if not m:
             continue
         t = Tr2(p.get(name, "tr2"))
-        for s in t.sections:
-            for e in s.entries:
-                v = e[1]
-                if isinstance(v, str) and v in m:
-                    e[1] = m[v]
-                elif isinstance(v, list) and v and isinstance(v[0], str) and any(x in m for x in v):
-                    e[1] = [m.get(x, x) for x in v]
+        translate(t, m)
         blob = t.build()
         if blob != p.get(name, "tr2"):
             p.set(name, "tr2", blob)
