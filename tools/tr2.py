@@ -23,6 +23,16 @@ def _end16(b, o):
     return o
 
 
+class _Values(dict):
+    def __init__(self, section):
+        super().__init__((vid, v) for vid, v in reversed(section.entries))
+        self._entries = section.entries
+
+    def __setitem__(self, vid, v):
+        next(e for e in self._entries if e[0] == vid)[1] = v
+        super().__setitem__(vid, v)
+
+
 class Section:
     def __init__(self, blob):
         self.header = bytearray(blob[:0x80])
@@ -40,8 +50,8 @@ class Section:
 
     @property
     def values(self):
-        """id -> value of the first entry with that id (read-only view)."""
-        return {vid: v for vid, v in reversed(self.entries)}
+        """id -> value of the first entry with that id; assigning sets that entry."""
+        return _Values(self)
 
     def _decode(self, b):
         if self.type in TEXT:
