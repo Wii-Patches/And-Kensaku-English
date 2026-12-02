@@ -1,0 +1,62 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんにちは。アナタに ぴったりの\nオススメを おしえましょう",
+   "en": "Hello. Allow me to recommend\nsomething that suits you\nperfectly.",
+   "at": "scene_sommelier_single_or_course:100"
+  },
+  {
+   "ja": "コースであそびますか?\nそれとも、単品であそびますか?",
+   "en": "Would you like to play a course?\nOr would you like to play\na single game?",
+   "at": "scene_sommelier_single_or_course:101"
+  },
+  {
+   "ja": "どちらのコースがおこのみですか?",
+   "en": "Which course would you prefer?",
+   "at": "scene_sommelier_select_course:100"
+  },
+  {
+   "ja": "こちらは はじめてですね。",
+   "en": "I see this is your first visit.",
+   "at": "scene_sommelier_first_intro:100"
+  },
+  {
+   "ja": "ゲームはよく あそばれますか？",
+   "en": "Do you play video games often?",
+   "at": "scene_sommelier_first_intro:101"
+  },
+  {
+   "ja": "いまの ごきぶんは？",
+   "en": "How are you feeling today?",
+   "at": "scene_sommelier_reco_or_random:100"
+  },
+  {
+   "ja": "どのような「あじつけ」が\nおこのみですか？",
+   "en": "What sort of \"flavor\"\nwould you prefer?",
+   "at": "scene_sommelier_ask_gametype:100"
+  },
+  {
+   "ja": "Wiiリモコンは何本お持ちですか？",
+   "en": "How many Wii Remotes do you have?",
+   "at": "scene_sommelier_ask_wii_remote:100"
+  },
+  {
+   "ja": "ナルホド。\nアナタに ぴったりの\nものが みつかりました",
+   "en": "I see.\nI've found just the thing\nfor you.",
+   "at": "scene_sommelier_recommendation:100"
+  },
+  {
+   "ja": "ワタクシの きょうの オススメは\nこちらに なります",
+   "en": "My recommendation for today\nis this one.",
+   "at": "scene_sommelier_recommendation:101"
+  },
+  {
+   "ja": "それでは ごゆっくり\nおたのしみください",
+   "en": "Please take your time\nand enjoy.",
+   "at": "scene_sommelier_recommendation:102"
+  }
+ ]
+}

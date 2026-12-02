@@ -1,0 +1,32 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "これまでに見た説明をもういちどみたいときは「ｧ」をえらんでください。",
+   "en": "To see explanations you've already seen again, choose \"ｧ.\"",
+   "at": "911_main_ticker_text:10"
+  },
+  {
+   "ja": "ケンサク経験値をたくさんあつめると、あたらしいゲームモードがプレイできるようになります。また、ケンサク経験値をふやしてより高い称号をゲットすると、あなたのMiiにごほうびがつきます。",
+   "en": "Collect lots of Search EXP to unlock new game modes. Earn more Search EXP to get higher titles, and your Mii will receive rewards.",
+   "at": "911_main_ticker_text:11"
+  },
+  {
+   "ja": "おすきなコースをえらんでください。",
+   "en": "Choose the course you like.",
+   "at": "911_main_ticker_text:20"
+  },
+  {
+   "ja": "設定したい項目をえらんでください。",
+   "en": "Choose the setting you want to change.",
+   "at": "911_main_ticker_text:30"
+  },
+  {
+   "ja": "この画面の設定を反映するには、Wiiをインターネットにつなげる必要があります。",
+   "en": "To apply the settings on this screen, your Wii must be connected to the Internet.",
+   "at": "911_main_ticker_text:31"
+  }
+ ]
+}

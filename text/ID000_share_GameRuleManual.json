@@ -1,0 +1,177 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ヒット数が多くなるよう\nコトバを組み合わせて、\n階段を伸ばしましょう！",
+   "en": "Combine words to get\nlots of hits and make\nthe stairs longer!",
+   "at": "game_rule_text:102"
+  },
+  {
+   "ja": "ヒット数が多くなるよう\nパネルを当てはめて、\n目標ヒット数を\nめざしましょう！",
+   "en": "Fit the panels to get\nlots of hits and aim\nfor the target hits!",
+   "at": "game_rule_text:103"
+  },
+  {
+   "ja": "コトバを、ヒット数が\n多い順番に\nならべなおしましょう！",
+   "en": "Rearrange the words\nfrom most hits to\nfewest!",
+   "at": "game_rule_text:107"
+  },
+  {
+   "ja": "パネルをはめて\nちょうどよいヒット数の\n文章を作り、クリア枠\nを めざしましょう！",
+   "en": "Fit the panels to make\na sentence with just\nthe right hits and aim\nfor the clear box!",
+   "at": "game_rule_text:109"
+  },
+  {
+   "ja": "コトバを組み合わせて、\n相手より多いヒット数で\nダメージを与え、\n戦いに勝ちましょう！",
+   "en": "Combine words to beat\nyour opponent's hits,\ndeal damage and\nwin the battle!",
+   "at": "game_rule_text:201"
+  },
+  {
+   "ja": "ヒット数が一番少ない\nコトバを選んでしまうと\n大バクハツです！",
+   "en": "Pick the word with\nthe fewest hits and\nit's a big KABOOM!",
+   "at": "game_rule_text:302"
+  },
+  {
+   "ja": "バランスがくずれない\nようにコトバを選び、\nできるだけ多くの鳥を\n出してあげましょう！",
+   "en": "Pick words without\nupsetting the balance\nand set as many birds\nfree as you can!",
+   "at": "game_rule_text:303"
+  },
+  {
+   "ja": "コトバリストのコトバと\nパネルに書かれた\nコトバを組み合わせて、\n高いヒット数を\nめざしましょう！",
+   "en": "Combine words from\nthe Word List with the\nwords on the panels\nand aim for lots\nof hits!",
+   "at": "game_rule_text:304"
+  },
+  {
+   "ja": "欠番",
+   "en": "(Unused)",
+   "at": "game_rule_text:306"
+  },
+  {
+   "ja": "ちょうどいいヒット数の\n組み合わせを選び、\n次の星をめざしましょう\n行きすぎても失敗です！",
+   "en": "Pick combos with just\nthe right hits to\nreach the next star.\nOvershoot and you fail!",
+   "at": "game_rule_text:307"
+  },
+  {
+   "ja": "お題と組み合わせて\nヒット数が多そうな\nマトを、すばやく\nうちましょう！",
+   "en": "Quickly shoot targets\nthat look like they'll\nget lots of hits with\nthe Topic!",
+   "at": "game_rule_text:309"
+  },
+  {
+   "ja": "インターネット上では、\nどちらのコトバが\nよく使われるでしょうか?\n予想してみましょう!",
+   "en": "Which word is used\nmore on the Internet?\nMake your guess!",
+   "at": "game_rule_text:502"
+  },
+  {
+   "ja": "あるテーマを一番多く\nケンサクした地域や、\nみんなが一番多く\nケンサクした月を\n当てましょう!",
+   "en": "Guess the region that\nsearched a theme most,\nor the month when\neveryone searched\nfor it most!",
+   "at": "game_rule_text:503"
+  },
+  {
+   "ja": "ケンサク情報をヒントに\nクロスワードパズルを\n解きましょう！",
+   "en": "Use search info as\nhints to solve the\ncrossword puzzle!",
+   "at": "game_rule_text:504"
+  },
+  {
+   "ja": "カーソルの移動",
+   "en": "Move cursor",
+   "at": "game_jyuujikey_text:102"
+  },
+  {
+   "ja": "カーソル移動/アイテム使用",
+   "en": "Move cursor/Use item",
+   "at": "game_jyuujikey_text:201"
+  },
+  {
+   "ja": "つかいません",
+   "en": "Not used",
+   "at": "game_jyuujikey_text:309"
+  },
+  {
+   "ja": "コトバの決定\nアイテムの決定",
+   "en": "Choose word\nChoose item",
+   "at": "gamae_a_button_text:102"
+  },
+  {
+   "ja": "コトバの決定\nパネルの決定",
+   "en": "Choose word\nChoose panel",
+   "at": "gamae_a_button_text:103"
+  },
+  {
+   "ja": "いれかえるコトバの決定\n並びの決定",
+   "en": "Choose word to swap\nConfirm order",
+   "at": "gamae_a_button_text:107"
+  },
+  {
+   "ja": "コトバの決定",
+   "en": "Choose word",
+   "at": "gamae_a_button_text:201"
+  },
+  {
+   "ja": "弾をうつ",
+   "en": "Shoot",
+   "at": "gamae_a_button_text:309"
+  },
+  {
+   "ja": "解答ボタンの決定",
+   "en": "Choose answer button",
+   "at": "gamae_a_button_text:503"
+  },
+  {
+   "ja": "キーワードの決定\n文字の決定",
+   "en": "Choose keyword\nChoose letter",
+   "at": "gamae_a_button_text:504"
+  },
+  {
+   "ja": "コトバをえらびなおす\nパネルをみる",
+   "en": "Choose another word\nView panels",
+   "at": "gamae_b_button_text:103"
+  },
+  {
+   "ja": "いれかえをやめる",
+   "en": "Cancel Swap",
+   "at": "gamae_b_button_text:107"
+  },
+  {
+   "ja": "選択している​コトバをもどす",
+   "en": "Return the​ selected word",
+   "at": "gamae_b_button_text:109"
+  },
+  {
+   "ja": "アイテムを見る",
+   "en": "View items",
+   "at": "gamae_b_button_text:201"
+  },
+  {
+   "ja": "取るフタをえらびなおす",
+   "en": "Choose another lid",
+   "at": "gamae_b_button_text:303"
+  },
+  {
+   "ja": "コトバをえらびなおす",
+   "en": "Choose another word",
+   "at": "gamae_b_button_text:304"
+  },
+  {
+   "ja": "ヒントをみる",
+   "en": "See a Hint",
+   "at": "gamae_b_button_text:503"
+  },
+  {
+   "ja": "ヒント閲覧をやめる\nもどる",
+   "en": "Stop viewing hints\nBack",
+   "at": "gamae_b_button_text:504"
+  },
+  {
+   "ja": "コトバの一覧をみる",
+   "en": "View word list",
+   "at": "game_1_button_text:304"
+  },
+  {
+   "ja": "レースのスキップ",
+   "en": "Skip race",
+   "at": "game_1_button_text:503"
+  }
+ ]
+}

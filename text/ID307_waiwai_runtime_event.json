@@ -1,0 +1,37 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "エリアダウン",
+   "en": "Area Down",
+   "at": "307_WAIWAI_RUNTIME_EVENT_NAME:3001"
+  },
+  {
+   "ja": "エリアアップ",
+   "en": "Area Up",
+   "at": "307_WAIWAI_RUNTIME_EVENT_NAME:3002"
+  },
+  {
+   "ja": "ヒット数ダウン",
+   "en": "Hits Down",
+   "at": "307_WAIWAI_RUNTIME_EVENT_NAME:3005"
+  },
+  {
+   "ja": "クリアエリアが せまくなります",
+   "en": "The clear area gets narrower",
+   "at": "307_WAIWAI_RUNTIME_EVENT_EXP:3001"
+  },
+  {
+   "ja": "お助けイベント！\nクリアエリアが 広がります",
+   "en": "Helper event!\nThe clear area gets wider",
+   "at": "307_WAIWAI_RUNTIME_EVENT_EXP:3002"
+  },
+  {
+   "ja": "ヒット数が 減ります",
+   "en": "Hits go down",
+   "at": "307_WAIWAI_RUNTIME_EVENT_EXP:3005"
+  }
+ ]
+}

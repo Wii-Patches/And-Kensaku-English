@@ -1,0 +1,4558 @@
+{
+ "files": [
+  "src/310_panel9/310_panel9.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "まってました!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "きたぁぁー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "チャンスだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "これはラッキー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "運がめぐってきたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "チャンス到来だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "やったね!",
+   "en": "You did it!",
+   "at": "ID310_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "ここから勝負だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "さてどうなる",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "運命のルーレットだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "ドキドキする",
+   "en": "My heart's pounding.",
+   "at": "ID310_TELOP_TEXT_TEXT:11"
+  },
+  {
+   "ja": "あそこだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "この結果で大きく変わるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:13"
+  },
+  {
+   "ja": "あれに止まれ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:14"
+  },
+  {
+   "ja": "来い! 来い!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "そうだそこ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "もう少しズレてくれー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "それだー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:18"
+  },
+  {
+   "ja": "それはやめてくれー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "そこだけは勘弁してー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "よし、そこだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "それだけはやめて",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "日頃の行いの結果かな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "よくやった",
+   "en": "Well done!",
+   "at": "ID310_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "これはひどい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "えげつないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:26"
+  },
+  {
+   "ja": "ついてないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "運が悪かった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "どんまい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "これは得したね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "やったね",
+   "en": "Nice!",
+   "at": "ID310_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "どひゃー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:32"
+  },
+  {
+   "ja": "ピンチですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:33"
+  },
+  {
+   "ja": "いやな予感がするね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:34"
+  },
+  {
+   "ja": "これは危険です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "ゲェーッ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:36"
+  },
+  {
+   "ja": "これ、まずいんじゃない?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "ここで来るかぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "これはピンチですよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "これは厳しい展開だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "やめて、やめてぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:41"
+  },
+  {
+   "ja": "ヤツをねらえ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:42"
+  },
+  {
+   "ja": "やっちゃえ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:43"
+  },
+  {
+   "ja": "う、うろたえるな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:44"
+  },
+  {
+   "ja": "まあ、勝ち過ぎは面白くないしね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "来ると思ってた",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "面白い展開だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "追いつくチャンスだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "変化が生まれるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "風が吹いてきたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "おや、これはもしかして?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "あとで影響するかも",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "ターニングポイントかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "さあ、どうなる?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "はりきっていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "がんばっていきましょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:56"
+  },
+  {
+   "ja": "落ち着いていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "自分を信じて!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "「ｱ」パネルを狙うんだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:59"
+  },
+  {
+   "ja": "「ｱ」パネルが狙い目だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "「ｱ」だ「ｱ」",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "そうそう「ｱ」パネルだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:62"
+  },
+  {
+   "ja": "「ｲ」を置こうよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "「ｲ」の出番だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:64"
+  },
+  {
+   "ja": "「ｲ」を置くなら今",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "「ｱ」パネルがオススメ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "「ｱ」パネルは手堅いね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "「ｱ」がチャンスかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:68"
+  },
+  {
+   "ja": "教えるついでに・・・食事でも行かない？",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "はぁ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "せめて、お茶でも!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:71"
+  },
+  {
+   "ja": "ひとりで行けば?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:72"
+  },
+  {
+   "ja": "ごめん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:73"
+  },
+  {
+   "ja": "「ｱ」を狙うべきじゃない?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:74"
+  },
+  {
+   "ja": "「ｱ」だってば!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:75"
+  },
+  {
+   "ja": "ここは「ｲ」を置くべきかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "「ｱ」パネルはチャンスだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:77"
+  },
+  {
+   "ja": "今しかないよ「ｲ」を置くのは",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:78"
+  },
+  {
+   "ja": "「ｱ」パネルを取っておきたいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "「ｲ」で組み合わせるんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:80"
+  },
+  {
+   "ja": "そこ、「ｱ」パネルだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:81"
+  },
+  {
+   "ja": "ここで「ｲ」を置きたいところ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "「ｱ」パネルを取りにいきたいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:83"
+  },
+  {
+   "ja": "微妙じゃない?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:84"
+  },
+  {
+   "ja": "そのとおりだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:85"
+  },
+  {
+   "ja": "えー、そうかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:86"
+  },
+  {
+   "ja": "そう思うな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:87"
+  },
+  {
+   "ja": "同感だよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:88"
+  },
+  {
+   "ja": "ありえるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:89"
+  },
+  {
+   "ja": "可能性は、あると思うね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:90"
+  },
+  {
+   "ja": "なくはないですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:91"
+  },
+  {
+   "ja": "いい情報だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:92"
+  },
+  {
+   "ja": "いいヒントだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:93"
+  },
+  {
+   "ja": "ナイスヒント",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:94"
+  },
+  {
+   "ja": "その手があったか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:95"
+  },
+  {
+   "ja": "最後だぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:96"
+  },
+  {
+   "ja": "ここからが勝負やな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:97"
+  },
+  {
+   "ja": "逆転ホームランあるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:98"
+  },
+  {
+   "ja": "これは一発逆転の予感やね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:99"
+  },
+  {
+   "ja": "最後はすてみの作戦だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:100"
+  },
+  {
+   "ja": "大きい展開がくるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:101"
+  },
+  {
+   "ja": "逆転の芽があるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:102"
+  },
+  {
+   "ja": "実力を見せてもらおうか!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:103"
+  },
+  {
+   "ja": "まさかここで終わらないよね?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:104"
+  },
+  {
+   "ja": "諦めたら、おしまいだって!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:105"
+  },
+  {
+   "ja": "ツッコミすぎて疲れたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:106"
+  },
+  {
+   "ja": "ビンゴ狙っていけー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:107"
+  },
+  {
+   "ja": "あれを取ればビンゴだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:108"
+  },
+  {
+   "ja": "1列そろえばビンゴだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:109"
+  },
+  {
+   "ja": "1列そろえてボーナスだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:110"
+  },
+  {
+   "ja": "ここでビンゴを決めよう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:111"
+  },
+  {
+   "ja": "1列そろえるとボーナスだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:112"
+  },
+  {
+   "ja": "1列そろうとビンゴになるぞ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:113"
+  },
+  {
+   "ja": "ビンゴボーナスは重要だぞ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:114"
+  },
+  {
+   "ja": "ボーナス点数狙えるわよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:115"
+  },
+  {
+   "ja": "ボーナスで勝利に近づくわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:116"
+  },
+  {
+   "ja": "あのリーチを崩そう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:117"
+  },
+  {
+   "ja": "ここはブロックしないとね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:118"
+  },
+  {
+   "ja": "やすやすとビンゴさせたらアカン",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:119"
+  },
+  {
+   "ja": "させるな、いけー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:120"
+  },
+  {
+   "ja": "ここはビンゴを狙いたいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:121"
+  },
+  {
+   "ja": "言葉の相性を見極めよう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:122"
+  },
+  {
+   "ja": "今のうちに考えとこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:123"
+  },
+  {
+   "ja": "ここは戦略的に",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:124"
+  },
+  {
+   "ja": "感性で選ぶのも手だよね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:125"
+  },
+  {
+   "ja": "どれが正解かなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:126"
+  },
+  {
+   "ja": "逆にあっちかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:127"
+  },
+  {
+   "ja": "迷っている感じだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:128"
+  },
+  {
+   "ja": "あの言葉もありえるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:129"
+  },
+  {
+   "ja": "あれと、あっちかなー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:130"
+  },
+  {
+   "ja": "ここは冷静にいこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:131"
+  },
+  {
+   "ja": "着実に取っていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:132"
+  },
+  {
+   "ja": "点数狙いでいこうか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:133"
+  },
+  {
+   "ja": "迷うねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:134"
+  },
+  {
+   "ja": "考え中かな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:135"
+  },
+  {
+   "ja": "どうした?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:136"
+  },
+  {
+   "ja": "悩みどころだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:137"
+  },
+  {
+   "ja": "「ｱ」だと思うんだけどなー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:138"
+  },
+  {
+   "ja": "「ｱ」じゃないかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:139"
+  },
+  {
+   "ja": "思い切って「ｲ」を置こうか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:140"
+  },
+  {
+   "ja": "「ｲ」を置くなら今だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:141"
+  },
+  {
+   "ja": "集中集中",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:142"
+  },
+  {
+   "ja": "あれに賭けてみよう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:143"
+  },
+  {
+   "ja": "どちらもありえるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:144"
+  },
+  {
+   "ja": "人によるところがあるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:145"
+  },
+  {
+   "ja": "悩んで答えが出るのかい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:146"
+  },
+  {
+   "ja": "「ｱ」でいいんじゃない?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:147"
+  },
+  {
+   "ja": "「ｱ」、「ｱ」だぞ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:148"
+  },
+  {
+   "ja": "ここで「ｲ」を置きたいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:149"
+  },
+  {
+   "ja": "長考してるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:150"
+  },
+  {
+   "ja": "慌てずにいこうか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:151"
+  },
+  {
+   "ja": "組み合わせを冷静に見ていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:152"
+  },
+  {
+   "ja": "落ち着いてやればいけるよ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:153"
+  },
+  {
+   "ja": "言葉の繋がりが、あるはずだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:154"
+  },
+  {
+   "ja": "まだ諦めんな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:155"
+  },
+  {
+   "ja": "手が止まったかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:156"
+  },
+  {
+   "ja": "よく考えれば大丈夫",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:157"
+  },
+  {
+   "ja": "急いで選ぼう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:158"
+  },
+  {
+   "ja": "はやく選ぼう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:159"
+  },
+  {
+   "ja": "早く選ぶんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:160"
+  },
+  {
+   "ja": "時間だぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:161"
+  },
+  {
+   "ja": "急げ急げ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:162"
+  },
+  {
+   "ja": "直感がカギだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:163"
+  },
+  {
+   "ja": "あぶないあぶない",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:164"
+  },
+  {
+   "ja": "時間切れ目前!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:165"
+  },
+  {
+   "ja": "ヤバイよヤバイよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:166"
+  },
+  {
+   "ja": "早く選んで",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:167"
+  },
+  {
+   "ja": "時間切れになるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:168"
+  },
+  {
+   "ja": "時間切れだってば",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:169"
+  },
+  {
+   "ja": "マズイぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:170"
+  },
+  {
+   "ja": "急ぎなさいよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:171"
+  },
+  {
+   "ja": "慌てないで",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:172"
+  },
+  {
+   "ja": "タイムオーバーだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:173"
+  },
+  {
+   "ja": "ざーんねん無念",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:174"
+  },
+  {
+   "ja": "次があるよ。ドンマイ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:175"
+  },
+  {
+   "ja": "はやくしないから",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:176"
+  },
+  {
+   "ja": "あーらら",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:177"
+  },
+  {
+   "ja": "考えすぎだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:178"
+  },
+  {
+   "ja": "もっと直感で選ぼう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:179"
+  },
+  {
+   "ja": "なやむより行動!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:180"
+  },
+  {
+   "ja": "しかたないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:181"
+  },
+  {
+   "ja": "なにやってんの、もう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:182"
+  },
+  {
+   "ja": "ここで「ｳ」か",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:183"
+  },
+  {
+   "ja": "ここで「ｳ」とは・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:184"
+  },
+  {
+   "ja": "「ｳ」は、いけるでしょ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:185"
+  },
+  {
+   "ja": "ｺさんの趣味が出てますね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:186"
+  },
+  {
+   "ja": "「ｳ」が、気になる?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:187"
+  },
+  {
+   "ja": "「ｳ」とは、意味深だ・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:188"
+  },
+  {
+   "ja": "「ｳ」でくるとは",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:189"
+  },
+  {
+   "ja": "「ｳ」ってありなの?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:190"
+  },
+  {
+   "ja": "「ｳ」は、どうかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:191"
+  },
+  {
+   "ja": "「ｳ」は、ありえるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:192"
+  },
+  {
+   "ja": "ｺさんらしい選択ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:193"
+  },
+  {
+   "ja": "いい場所を狙いに行きました",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:194"
+  },
+  {
+   "ja": "ｺさんは、鋭いね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:195"
+  },
+  {
+   "ja": "ｺさんは、いい視点を持っているよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:196"
+  },
+  {
+   "ja": "あえて「ｳ」かな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:197"
+  },
+  {
+   "ja": "気になる組み合わせですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:198"
+  },
+  {
+   "ja": "ｺさんならではの組み合わせだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:199"
+  },
+  {
+   "ja": "「ｳ」は、深いよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:200"
+  },
+  {
+   "ja": "物好きな選択ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:201"
+  },
+  {
+   "ja": "「ｳ」とは新鮮です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:202"
+  },
+  {
+   "ja": "「ｳ」なんてありなの?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:203"
+  },
+  {
+   "ja": "なるほど、「ｳ」ね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:204"
+  },
+  {
+   "ja": "「ｳ」ねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:205"
+  },
+  {
+   "ja": "同感ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:206"
+  },
+  {
+   "ja": "同感だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:207"
+  },
+  {
+   "ja": "狙いにきたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:208"
+  },
+  {
+   "ja": "俺もそう思うね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:209"
+  },
+  {
+   "ja": "俺もそう思うよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:210"
+  },
+  {
+   "ja": "んー微妙かな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:211"
+  },
+  {
+   "ja": "うんうん",
+   "en": "Uh-huh.",
+   "at": "ID310_TELOP_TEXT_TEXT:212"
+  },
+  {
+   "ja": "うんそうだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:213"
+  },
+  {
+   "ja": "うーん、そうかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:214"
+  },
+  {
+   "ja": "いや、そうかも",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:215"
+  },
+  {
+   "ja": "うん、そうだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:216"
+  },
+  {
+   "ja": "えー、本当?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:217"
+  },
+  {
+   "ja": "本音はどうでしょう?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:218"
+  },
+  {
+   "ja": "マジで?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:219"
+  },
+  {
+   "ja": "かもしれないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:220"
+  },
+  {
+   "ja": "そういう考えもあるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:221"
+  },
+  {
+   "ja": "これはすごいの来るね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:222"
+  },
+  {
+   "ja": "いい組み合わせだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:223"
+  },
+  {
+   "ja": "いいセンスだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:224"
+  },
+  {
+   "ja": "ある意味才能を感じるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:225"
+  },
+  {
+   "ja": "ある意味面白いよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:226"
+  },
+  {
+   "ja": "いい意味ですごいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:227"
+  },
+  {
+   "ja": "いい意味で驚いたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:228"
+  },
+  {
+   "ja": "いい意味でビックリだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:229"
+  },
+  {
+   "ja": "さあどうだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:230"
+  },
+  {
+   "ja": "検索してみましょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:231"
+  },
+  {
+   "ja": "これは自信あるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:232"
+  },
+  {
+   "ja": "頼む。来てくれ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:233"
+  },
+  {
+   "ja": "取れると思うけど",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:234"
+  },
+  {
+   "ja": "厳しいだろうなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:235"
+  },
+  {
+   "ja": "結果が気になるな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:236"
+  },
+  {
+   "ja": "結果は見え見えだけどね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:237"
+  },
+  {
+   "ja": "どうかなぁ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:238"
+  },
+  {
+   "ja": "これはいけるんじゃないの?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:239"
+  },
+  {
+   "ja": "やられたー",
+   "en": "Got beat!",
+   "at": "ID310_TELOP_TEXT_TEXT:240"
+  },
+  {
+   "ja": "うそでしょー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:241"
+  },
+  {
+   "ja": "おいおい!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:242"
+  },
+  {
+   "ja": "なにっ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:243"
+  },
+  {
+   "ja": "ちょっと!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:244"
+  },
+  {
+   "ja": "わわっ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:245"
+  },
+  {
+   "ja": "フェイント?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:246"
+  },
+  {
+   "ja": "まさか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:247"
+  },
+  {
+   "ja": "ええっ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:248"
+  },
+  {
+   "ja": "うわッ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:249"
+  },
+  {
+   "ja": "なんだって?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:250"
+  },
+  {
+   "ja": "フェイクかよ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:251"
+  },
+  {
+   "ja": "行かないの?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:252"
+  },
+  {
+   "ja": "お、驚かないぜ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:253"
+  },
+  {
+   "ja": "まずまずですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:254"
+  },
+  {
+   "ja": "ぶっちゃけ、無難かな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:255"
+  },
+  {
+   "ja": "堅い。手堅いね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:256"
+  },
+  {
+   "ja": "よし! ナイスゲット!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:257"
+  },
+  {
+   "ja": "そりゃ、取れるわね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:258"
+  },
+  {
+   "ja": "こんなもんかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:259"
+  },
+  {
+   "ja": "狙い通りかい?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:260"
+  },
+  {
+   "ja": "冷静な判断です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:261"
+  },
+  {
+   "ja": "ある意味いい選択です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:262"
+  },
+  {
+   "ja": "早まったかも",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:263"
+  },
+  {
+   "ja": "もっと伸びてほしかったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:264"
+  },
+  {
+   "ja": "このヒット数は、不安だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:265"
+  },
+  {
+   "ja": "まだ油断できないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:266"
+  },
+  {
+   "ja": "取れる確率、100パーセント",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:267"
+  },
+  {
+   "ja": "もう取ってるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:268"
+  },
+  {
+   "ja": "当たり前だろ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:269"
+  },
+  {
+   "ja": "ナイスです",
+   "en": "Nice!",
+   "at": "ID310_TELOP_TEXT_TEXT:270"
+  },
+  {
+   "ja": "奪いましたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:271"
+  },
+  {
+   "ja": "お見事と言わざるを得ないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:272"
+  },
+  {
+   "ja": "華麗なパネルゲットだったよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:273"
+  },
+  {
+   "ja": "グッジョブ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:274"
+  },
+  {
+   "ja": "ナイスプレイ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:275"
+  },
+  {
+   "ja": "順調だね!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:276"
+  },
+  {
+   "ja": "ｺさんの実力だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:277"
+  },
+  {
+   "ja": "ファン1号にしてほしい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:278"
+  },
+  {
+   "ja": "ｺさんのサインがほしいです",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:279"
+  },
+  {
+   "ja": "この展開が見たかった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:281"
+  },
+  {
+   "ja": "しっかり決めてくれますね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:282"
+  },
+  {
+   "ja": "ｺさんのセンスの勝利",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:283"
+  },
+  {
+   "ja": "これは粘り勝ちやね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:284"
+  },
+  {
+   "ja": "作戦勝ちです",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:285"
+  },
+  {
+   "ja": "「ｳ」の底力やね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:286"
+  },
+  {
+   "ja": "「ｳ」のおかげさまやね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:287"
+  },
+  {
+   "ja": "「ｳ」のパワーが発揮されたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:288"
+  },
+  {
+   "ja": "「ｳ」のブームがくるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:289"
+  },
+  {
+   "ja": "「ｳ」の魅力が伝わったよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:290"
+  },
+  {
+   "ja": "最後にキメたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:291"
+  },
+  {
+   "ja": "ラストにやってくれました",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:292"
+  },
+  {
+   "ja": "これで勝負はいただいたぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:293"
+  },
+  {
+   "ja": "勝ちは目の前だー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:294"
+  },
+  {
+   "ja": "最後に狙いにいったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:295"
+  },
+  {
+   "ja": "最後にこれはすごい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:296"
+  },
+  {
+   "ja": "もう結果がわかりません",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:297"
+  },
+  {
+   "ja": "いいラストプレイだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:298"
+  },
+  {
+   "ja": "やってくれると思っていました",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:299"
+  },
+  {
+   "ja": "これで結果が大きく変わるぞ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:300"
+  },
+  {
+   "ja": "これはいける、いけるぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:301"
+  },
+  {
+   "ja": "勝利は、君のものだー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:302"
+  },
+  {
+   "ja": "このパネルで、このヒット数はすごい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:303"
+  },
+  {
+   "ja": "このパネルで、このヒット数が出せるのかー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:304"
+  },
+  {
+   "ja": "まさかこのパネルで、ここまでいくとは・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:305"
+  },
+  {
+   "ja": "このパネルで、この点数を出せるとは・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:306"
+  },
+  {
+   "ja": "このパネルで、よくやった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:307"
+  },
+  {
+   "ja": "大接戦です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:308"
+  },
+  {
+   "ja": "これは惜しい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:309"
+  },
+  {
+   "ja": "ギリギリの戦いですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:310"
+  },
+  {
+   "ja": "女神はキミにほほ笑んだようだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:311"
+  },
+  {
+   "ja": "結局、勝負なんて紙一重さ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:312"
+  },
+  {
+   "ja": "勝ちは勝ちだからねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:313"
+  },
+  {
+   "ja": "うまい勝ち方だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:314"
+  },
+  {
+   "ja": "風は今キミに吹いてるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:315"
+  },
+  {
+   "ja": "勝負師の戦い方だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:316"
+  },
+  {
+   "ja": "勝利の味をしめたかい?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:317"
+  },
+  {
+   "ja": "ｳでよく勝ったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:318"
+  },
+  {
+   "ja": "頭のヒキダシ多いね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:319"
+  },
+  {
+   "ja": "激しい戦いだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:320"
+  },
+  {
+   "ja": "火花が見えるようだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:321"
+  },
+  {
+   "ja": "競ってるなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:322"
+  },
+  {
+   "ja": "取り合ってるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:323"
+  },
+  {
+   "ja": "様子をみよう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:324"
+  },
+  {
+   "ja": "そうきたかー",
+   "en": "Didn't see that coming.",
+   "at": "ID310_TELOP_TEXT_TEXT:325"
+  },
+  {
+   "ja": "取り合いになりそう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:326"
+  },
+  {
+   "ja": "やられたぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:327"
+  },
+  {
+   "ja": "くそー、どんまいです",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:328"
+  },
+  {
+   "ja": "うそー",
+   "en": "No way!",
+   "at": "ID310_TELOP_TEXT_TEXT:329"
+  },
+  {
+   "ja": "マジですか？",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:330"
+  },
+  {
+   "ja": "油断した・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:331"
+  },
+  {
+   "ja": "くそぅ、やられた",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:332"
+  },
+  {
+   "ja": "くそ、奪われた",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:333"
+  },
+  {
+   "ja": "残念ですぅ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:334"
+  },
+  {
+   "ja": "このパネルを奪われるとは",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:335"
+  },
+  {
+   "ja": "マジかよー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:336"
+  },
+  {
+   "ja": "チクショォォォ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:337"
+  },
+  {
+   "ja": "あー取られた",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:338"
+  },
+  {
+   "ja": "後で取り返そう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:339"
+  },
+  {
+   "ja": "ここから増やしていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:340"
+  },
+  {
+   "ja": "取られるのも時間の問題やね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:341"
+  },
+  {
+   "ja": "玄人なポジショニングやね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:342"
+  },
+  {
+   "ja": "通好みの位置取りやね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:343"
+  },
+  {
+   "ja": "微妙な場所だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:344"
+  },
+  {
+   "ja": "いいパネル取ったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:345"
+  },
+  {
+   "ja": "この位置が大事やね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:346"
+  },
+  {
+   "ja": "このパネルは大事にしたいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:347"
+  },
+  {
+   "ja": "取られないように注意だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:348"
+  },
+  {
+   "ja": "きわどいとこ取るね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:349"
+  },
+  {
+   "ja": "ゲームのことが、わかってるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:350"
+  },
+  {
+   "ja": "狙いどころが、通ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:351"
+  },
+  {
+   "ja": "誰かに取られないといいけどね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:352"
+  },
+  {
+   "ja": "ナイスビンゴだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:353"
+  },
+  {
+   "ja": "芸術的なビンゴだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:354"
+  },
+  {
+   "ja": "おお、ビンゴ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:355"
+  },
+  {
+   "ja": "ビンゴだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:356"
+  },
+  {
+   "ja": "ビンゴだスゲー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:357"
+  },
+  {
+   "ja": "やってくれました",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:358"
+  },
+  {
+   "ja": "やると思っていたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:359"
+  },
+  {
+   "ja": "おおーすごい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:360"
+  },
+  {
+   "ja": "ボーナス点数ゲットだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:361"
+  },
+  {
+   "ja": "あとあと効いてくるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:362"
+  },
+  {
+   "ja": "お見事だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:363"
+  },
+  {
+   "ja": "勝ちはもらったかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:364"
+  },
+  {
+   "ja": "さすがｺさん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:365"
+  },
+  {
+   "ja": "ｺさんの実力を見た",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:366"
+  },
+  {
+   "ja": "土壇場にきたー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:367"
+  },
+  {
+   "ja": "最後にビンゴきたー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:368"
+  },
+  {
+   "ja": "このタイミングで、ビンゴはすごい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:369"
+  },
+  {
+   "ja": "このビンゴで、勝負は決まったかー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:370"
+  },
+  {
+   "ja": "ラストにこれをねらってたのかー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:371"
+  },
+  {
+   "ja": "トドメの一撃だー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:372"
+  },
+  {
+   "ja": "フィニッシュだー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:373"
+  },
+  {
+   "ja": "この実力は、嘘じゃない",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:374"
+  },
+  {
+   "ja": "スーパープレイだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:375"
+  },
+  {
+   "ja": "あなどれないやつだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:376"
+  },
+  {
+   "ja": "やり手ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:377"
+  },
+  {
+   "ja": "策略家ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:378"
+  },
+  {
+   "ja": "強さが証明されたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:379"
+  },
+  {
+   "ja": "今回のMVPは決定だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:380"
+  },
+  {
+   "ja": "リーチきたぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:381"
+  },
+  {
+   "ja": "ビンゴ狙え",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:382"
+  },
+  {
+   "ja": "いい作戦だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:383"
+  },
+  {
+   "ja": "次はあそこを狙うかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:384"
+  },
+  {
+   "ja": "あと1つあと1つ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:385"
+  },
+  {
+   "ja": "リーチだ、チャンスだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:386"
+  },
+  {
+   "ja": "ビンゴチャンスだー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:387"
+  },
+  {
+   "ja": "なかなかの策略家だよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:388"
+  },
+  {
+   "ja": "リーチリーチ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:389"
+  },
+  {
+   "ja": "順調ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:390"
+  },
+  {
+   "ja": "まだまだ油断できません",
+   "en": "Can't let your guard down yet.",
+   "at": "ID310_TELOP_TEXT_TEXT:391"
+  },
+  {
+   "ja": "まだわからないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:392"
+  },
+  {
+   "ja": "逆転ありそうなんだよねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:393"
+  },
+  {
+   "ja": "ふーむ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:394"
+  },
+  {
+   "ja": "みんなまだ本気じゃないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:395"
+  },
+  {
+   "ja": "順調な人ほど危ないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:396"
+  },
+  {
+   "ja": "みんなでトップを倒そうよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:397"
+  },
+  {
+   "ja": "何がおこるかわかりません",
+   "en": "Anything can happen.",
+   "at": "ID310_TELOP_TEXT_TEXT:398"
+  },
+  {
+   "ja": "「ｶ」パネルが効いてるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:399"
+  },
+  {
+   "ja": "「ｶ」パネルが強力だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:400"
+  },
+  {
+   "ja": "「ｶ」パネルがどうなるかが、カギだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:401"
+  },
+  {
+   "ja": "あの「ｶ」パネルを取れるやつはいないのか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:402"
+  },
+  {
+   "ja": "今にｵの本気が見れるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:403"
+  },
+  {
+   "ja": "次は、ｿさんに火がつくね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:404"
+  },
+  {
+   "ja": "ｿさんの実力はここからよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:405"
+  },
+  {
+   "ja": "ｿさんの動きに期待です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:406"
+  },
+  {
+   "ja": "ここは、ｿさんに期待よ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:407"
+  },
+  {
+   "ja": "今にｿさんの実力が見られるわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:408"
+  },
+  {
+   "ja": "次は、ｿさんに注目です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:409"
+  },
+  {
+   "ja": "次のラウンドはどうなる",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:410"
+  },
+  {
+   "ja": "近年稀に見る好勝負やね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:411"
+  },
+  {
+   "ja": "目が離せないね",
+   "en": "Can't look away.",
+   "at": "ID310_TELOP_TEXT_TEXT:412"
+  },
+  {
+   "ja": "さあこれからどうなるかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:413"
+  },
+  {
+   "ja": "スター誕生の予感がします",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:414"
+  },
+  {
+   "ja": "盛り上がってきたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:415"
+  },
+  {
+   "ja": "これからの展開が気になります",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:416"
+  },
+  {
+   "ja": "波乱の予感です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:417"
+  },
+  {
+   "ja": "逃げ切れるかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:418"
+  },
+  {
+   "ja": "何かあるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:419"
+  },
+  {
+   "ja": "ドンマイ",
+   "en": "Don't sweat it.",
+   "at": "ID310_TELOP_TEXT_TEXT:420"
+  },
+  {
+   "ja": "やっぱりねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:421"
+  },
+  {
+   "ja": "逆に負けて得るものもあるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:422"
+  },
+  {
+   "ja": "ですよねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:423"
+  },
+  {
+   "ja": "見方を変えれば勝ってたよー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:424"
+  },
+  {
+   "ja": "次は勝てるさ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:425"
+  },
+  {
+   "ja": "そうかぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:426"
+  },
+  {
+   "ja": "うーん、残念",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:427"
+  },
+  {
+   "ja": "あらら。残念",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:428"
+  },
+  {
+   "ja": "盛り上げる演出ってやつだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:429"
+  },
+  {
+   "ja": "「ｳ」では、強引過ぎたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:430"
+  },
+  {
+   "ja": "さすがに「ｳ」は、無理があったよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:431"
+  },
+  {
+   "ja": "さすがに「ｳ」じゃ、厳しいね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:432"
+  },
+  {
+   "ja": "見るからに「ｳ」は、マイナーだったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:433"
+  },
+  {
+   "ja": "「ｳ」は、キミだけの趣味かな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:434"
+  },
+  {
+   "ja": "たしかに「ｳ」は、あまり聞かないかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:435"
+  },
+  {
+   "ja": "「ｳ」は、あまり言わないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:436"
+  },
+  {
+   "ja": "「ｳ」は、少数派みたいですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:437"
+  },
+  {
+   "ja": "たしかに「ｳ」は、あまり使わないよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:438"
+  },
+  {
+   "ja": "「ｳ」は、今作った言葉かい?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:439"
+  },
+  {
+   "ja": "「ｳ」は、苦しかったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:440"
+  },
+  {
+   "ja": "やっぱり「ｳ」は、微妙かな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:441"
+  },
+  {
+   "ja": "「ｳ」のブームは、まだ先だったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:442"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "ID310_TELOP_TEXT_TEXT:443"
+  },
+  {
+   "ja": "あっ!",
+   "en": "Ah!",
+   "at": "ID310_TELOP_TEXT_TEXT:444"
+  },
+  {
+   "ja": "あー",
+   "en": "Aah.",
+   "at": "ID310_TELOP_TEXT_TEXT:445"
+  },
+  {
+   "ja": "ああー",
+   "en": "Aaah.",
+   "at": "ID310_TELOP_TEXT_TEXT:446"
+  },
+  {
+   "ja": "ああー!",
+   "en": "Aaah!",
+   "at": "ID310_TELOP_TEXT_TEXT:447"
+  },
+  {
+   "ja": "あは",
+   "en": "Aha.",
+   "at": "ID310_TELOP_TEXT_TEXT:448"
+  },
+  {
+   "ja": "あはは",
+   "en": "Ha ha!",
+   "at": "ID310_TELOP_TEXT_TEXT:449"
+  },
+  {
+   "ja": "あれ?",
+   "en": "Huh?",
+   "at": "ID310_TELOP_TEXT_TEXT:450"
+  },
+  {
+   "ja": "あら?",
+   "en": "Oh?",
+   "at": "ID310_TELOP_TEXT_TEXT:451"
+  },
+  {
+   "ja": "あらま",
+   "en": "Oh my.",
+   "at": "ID310_TELOP_TEXT_TEXT:452"
+  },
+  {
+   "ja": "いいね",
+   "en": "Nice.",
+   "at": "ID310_TELOP_TEXT_TEXT:453"
+  },
+  {
+   "ja": "いえーい",
+   "en": "Yeah!",
+   "at": "ID310_TELOP_TEXT_TEXT:454"
+  },
+  {
+   "ja": "いけー",
+   "en": "Go!",
+   "at": "ID310_TELOP_TEXT_TEXT:455"
+  },
+  {
+   "ja": "いいぞ",
+   "en": "All right!",
+   "at": "ID310_TELOP_TEXT_TEXT:456"
+  },
+  {
+   "ja": "うい",
+   "en": "Yup.",
+   "at": "ID310_TELOP_TEXT_TEXT:458"
+  },
+  {
+   "ja": "うう…",
+   "en": "Ugh...",
+   "at": "ID310_TELOP_TEXT_TEXT:459"
+  },
+  {
+   "ja": "うおっ",
+   "en": "Whoa.",
+   "at": "ID310_TELOP_TEXT_TEXT:460"
+  },
+  {
+   "ja": "うおー",
+   "en": "Whoaaa.",
+   "at": "ID310_TELOP_TEXT_TEXT:461"
+  },
+  {
+   "ja": "うはっ",
+   "en": "Whoa ho!",
+   "at": "ID310_TELOP_TEXT_TEXT:463"
+  },
+  {
+   "ja": "うわっ",
+   "en": "Whoa!",
+   "at": "ID310_TELOP_TEXT_TEXT:464"
+  },
+  {
+   "ja": "うっ",
+   "en": "Ugh.",
+   "at": "ID310_TELOP_TEXT_TEXT:466"
+  },
+  {
+   "ja": "えー!",
+   "en": "What!",
+   "at": "ID310_TELOP_TEXT_TEXT:467"
+  },
+  {
+   "ja": "えっ",
+   "en": "Eh?",
+   "at": "ID310_TELOP_TEXT_TEXT:468"
+  },
+  {
+   "ja": "おっ",
+   "en": "Oh.",
+   "at": "ID310_TELOP_TEXT_TEXT:469"
+  },
+  {
+   "ja": "おー",
+   "en": "Ooh.",
+   "at": "ID310_TELOP_TEXT_TEXT:470"
+  },
+  {
+   "ja": "おおっ!",
+   "en": "Ooh!",
+   "at": "ID310_TELOP_TEXT_TEXT:471"
+  },
+  {
+   "ja": "おいっ",
+   "en": "Hey!",
+   "at": "ID310_TELOP_TEXT_TEXT:472"
+  },
+  {
+   "ja": "おしい",
+   "en": "So close.",
+   "at": "ID310_TELOP_TEXT_TEXT:473"
+  },
+  {
+   "ja": "ガハハ",
+   "en": "Gahaha!",
+   "at": "ID310_TELOP_TEXT_TEXT:474"
+  },
+  {
+   "ja": "グッド!",
+   "en": "Good!",
+   "at": "ID310_TELOP_TEXT_TEXT:475"
+  },
+  {
+   "ja": "キャー",
+   "en": "Eek!",
+   "at": "ID310_TELOP_TEXT_TEXT:476"
+  },
+  {
+   "ja": "キャピッ",
+   "en": "Teehee!",
+   "at": "ID310_TELOP_TEXT_TEXT:477"
+  },
+  {
+   "ja": "ギャー",
+   "en": "Aaagh!",
+   "at": "ID310_TELOP_TEXT_TEXT:478"
+  },
+  {
+   "ja": "キュン",
+   "en": "Swoon.",
+   "at": "ID310_TELOP_TEXT_TEXT:479"
+  },
+  {
+   "ja": "くっ",
+   "en": "Ngh.",
+   "at": "ID310_TELOP_TEXT_TEXT:480"
+  },
+  {
+   "ja": "ステキ",
+   "en": "Lovely.",
+   "at": "ID310_TELOP_TEXT_TEXT:481"
+  },
+  {
+   "ja": "そうそう",
+   "en": "Yes, yes.",
+   "at": "ID310_TELOP_TEXT_TEXT:482"
+  },
+  {
+   "ja": "それ",
+   "en": "That!",
+   "at": "ID310_TELOP_TEXT_TEXT:483"
+  },
+  {
+   "ja": "そこ",
+   "en": "There!",
+   "at": "ID310_TELOP_TEXT_TEXT:484"
+  },
+  {
+   "ja": "なっ",
+   "en": "Wha—",
+   "at": "ID310_TELOP_TEXT_TEXT:485"
+  },
+  {
+   "ja": "はぁ",
+   "en": "Sigh.",
+   "at": "ID310_TELOP_TEXT_TEXT:486"
+  },
+  {
+   "ja": "はは",
+   "en": "Haha.",
+   "at": "ID310_TELOP_TEXT_TEXT:487"
+  },
+  {
+   "ja": "ひい",
+   "en": "Eep.",
+   "at": "ID310_TELOP_TEXT_TEXT:488"
+  },
+  {
+   "ja": "ふう",
+   "en": "Phew.",
+   "at": "ID310_TELOP_TEXT_TEXT:489"
+  },
+  {
+   "ja": "ふむふむ",
+   "en": "I see, I see.",
+   "at": "ID310_TELOP_TEXT_TEXT:490"
+  },
+  {
+   "ja": "へぇ",
+   "en": "Huh.",
+   "at": "ID310_TELOP_TEXT_TEXT:491"
+  },
+  {
+   "ja": "へー",
+   "en": "Oh yeah?",
+   "at": "ID310_TELOP_TEXT_TEXT:492"
+  },
+  {
+   "ja": "ほぉ",
+   "en": "Hoh.",
+   "at": "ID310_TELOP_TEXT_TEXT:493"
+  },
+  {
+   "ja": "ほー",
+   "en": "Ohh.",
+   "at": "ID310_TELOP_TEXT_TEXT:494"
+  },
+  {
+   "ja": "ほほぅ",
+   "en": "Oho.",
+   "at": "ID310_TELOP_TEXT_TEXT:495"
+  },
+  {
+   "ja": "むむ",
+   "en": "Hmm.",
+   "at": "ID310_TELOP_TEXT_TEXT:496"
+  },
+  {
+   "ja": "わっ",
+   "en": "Wah!",
+   "at": "ID310_TELOP_TEXT_TEXT:497"
+  },
+  {
+   "ja": "ん?",
+   "en": "Hm?",
+   "at": "ID310_TELOP_TEXT_TEXT:498"
+  },
+  {
+   "ja": "ダーッ",
+   "en": "Daaah!",
+   "at": "ID310_TELOP_TEXT_TEXT:499"
+  },
+  {
+   "ja": "シャーッ",
+   "en": "Yesss!",
+   "at": "ID310_TELOP_TEXT_TEXT:500"
+  },
+  {
+   "ja": "グー…",
+   "en": "Grr...",
+   "at": "ID310_TELOP_TEXT_TEXT:501"
+  },
+  {
+   "ja": "ポッ",
+   "en": "*blush*",
+   "at": "ID310_TELOP_TEXT_TEXT:502"
+  },
+  {
+   "ja": "ゴホッ",
+   "en": "*cough*",
+   "at": "ID310_TELOP_TEXT_TEXT:503"
+  },
+  {
+   "ja": "スピー…",
+   "en": "Zzz...",
+   "at": "ID310_TELOP_TEXT_TEXT:504"
+  },
+  {
+   "ja": "ブフッ",
+   "en": "Pfft!",
+   "at": "ID310_TELOP_TEXT_TEXT:505"
+  },
+  {
+   "ja": "プルル…",
+   "en": "Brrr...",
+   "at": "ID310_TELOP_TEXT_TEXT:506"
+  },
+  {
+   "ja": "チュッ♪",
+   "en": "Smooch♪",
+   "at": "ID310_TELOP_TEXT_TEXT:507"
+  },
+  {
+   "ja": "ブッ",
+   "en": "Bwah!",
+   "at": "ID310_TELOP_TEXT_TEXT:508"
+  },
+  {
+   "ja": "男前!",
+   "en": "So cool!",
+   "at": "ID310_TELOP_TEXT_TEXT:509"
+  },
+  {
+   "ja": "日本一!",
+   "en": "The best!",
+   "at": "ID310_TELOP_TEXT_TEXT:510"
+  },
+  {
+   "ja": "感動した",
+   "en": "I'm moved.",
+   "at": "ID310_TELOP_TEXT_TEXT:511"
+  },
+  {
+   "ja": "わー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:512"
+  },
+  {
+   "ja": "おおー!",
+   "en": "Ooh!",
+   "at": "ID310_TELOP_TEXT_TEXT:513"
+  },
+  {
+   "ja": "いえー!",
+   "en": "Yeah!",
+   "at": "ID310_TELOP_TEXT_TEXT:514"
+  },
+  {
+   "ja": "あぁー",
+   "en": "Aaah.",
+   "at": "ID310_TELOP_TEXT_TEXT:515"
+  },
+  {
+   "ja": "もしもし、ｺさん?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:516"
+  },
+  {
+   "ja": "どの言葉を置いても間違いなくビンゴできますよ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:517"
+  },
+  {
+   "ja": "「ｱ」か「ｲ」なら、きっといい結果が出ると思います。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:519"
+  },
+  {
+   "ja": "「ｲ」か「ｱ」なら、きっといい結果が出ると思います。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:520"
+  },
+  {
+   "ja": "繰り返します。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:521"
+  },
+  {
+   "ja": "「ｱ」か「ｲ」のどちらかで、ビンゴになります。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:522"
+  },
+  {
+   "ja": "「ｲ」か「ｱ」のどちらかで、ビンゴになります。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:523"
+  },
+  {
+   "ja": "引き続き頑張ってください。",
+   "en": "Please keep up the good work.",
+   "at": "ID310_TELOP_TEXT_TEXT:524"
+  },
+  {
+   "ja": "「ｲ」か、「ｳ」のどちらかで、ビンゴだと思うよ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:525"
+  },
+  {
+   "ja": "「ｳ」か、「ｲ」のどちらかで、ビンゴだと思うよ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:526"
+  },
+  {
+   "ja": "繰り返すね。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:527"
+  },
+  {
+   "ja": "引き続き頑張って。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:528"
+  },
+  {
+   "ja": "「ｲ」、「ｲ」を、どこかに置けば",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:529"
+  },
+  {
+   "ja": "良い結果が、出るかもしれません。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:530"
+  },
+  {
+   "ja": "ビンゴより、別の場所をねらいにいきましょう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:531"
+  },
+  {
+   "ja": "ビンゴなら、ｱパネルが、お勧めです。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:532"
+  },
+  {
+   "ja": "「ｳ」以外で、ｱパネルを狙いましょう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:534"
+  },
+  {
+   "ja": "頑張ってください。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:535"
+  },
+  {
+   "ja": "「ｲ」。「ｲ」をどこかに置けば",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:536"
+  },
+  {
+   "ja": "良い結果が、返ってくるかもしれません。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:537"
+  },
+  {
+   "ja": "ビンゴ狙いは、危険なので",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:538"
+  },
+  {
+   "ja": "違うパネルを狙いましょう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:539"
+  },
+  {
+   "ja": "ここは、ｳパネルを、「ｴ」で奪って",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:540"
+  },
+  {
+   "ja": "ビンゴを阻止しましょう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:541"
+  },
+  {
+   "ja": "「ｴ」以外で、ｲパネルを狙いましょう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:544"
+  },
+  {
+   "ja": "「ｴ」以外ならｲパネルを奪えるかもしれません。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:545"
+  },
+  {
+   "ja": "グッドラック。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:546"
+  },
+  {
+   "ja": "ｲパネルなら",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:548"
+  },
+  {
+   "ja": "「ｳ」か「ｴ」のどちらかでいけるかも。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:549"
+  },
+  {
+   "ja": "「ｴ」か「ｳ」のどちらかでいけるかも。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:550"
+  },
+  {
+   "ja": "繰り返しますね。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:551"
+  },
+  {
+   "ja": "「ｳ」か「ｴ」のどちらかで、",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:552"
+  },
+  {
+   "ja": "「ｴ」か「ｳ」のどちらかで、",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:553"
+  },
+  {
+   "ja": "ｲパネルを、狙えばいいんですよ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:554"
+  },
+  {
+   "ja": "「ｳ」、「ｳ」を、どこかに置けば、",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:555"
+  },
+  {
+   "ja": "逆転の可能性が、あるかもしれませんよ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:556"
+  },
+  {
+   "ja": "ｲパネル以外を狙いにいきましょう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:557"
+  },
+  {
+   "ja": "ｺよ、ｺ。",
+   "en": "ｺ, oh ｺ.",
+   "at": "ID310_TELOP_TEXT_TEXT:558"
+  },
+  {
+   "ja": "私は、占い師じゃ。",
+   "en": "I am a fortune-teller.",
+   "at": "ID310_TELOP_TEXT_TEXT:559"
+  },
+  {
+   "ja": "ｱと、相性のいい言葉を見つけてやろう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:560"
+  },
+  {
+   "ja": "ｱには、ｲパネル。いや、ｳパネルかもしれん。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:561"
+  },
+  {
+   "ja": "ｱには、ｳパネル。いや、ｲパネルかもしれん。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:562"
+  },
+  {
+   "ja": "どちらかなら、いい結果になるであろう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:563"
+  },
+  {
+   "ja": "もう一度言おう。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:564"
+  },
+  {
+   "ja": "ｱには、ｲパネルか、ｳパネルじゃ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:565"
+  },
+  {
+   "ja": "ｱには、ｳパネルか、ｲパネルじゃ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:566"
+  },
+  {
+   "ja": "信じるも信じないも、お主次第じゃ。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:567"
+  },
+  {
+   "ja": "これは大きいヒット数だぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:568"
+  },
+  {
+   "ja": "これは大ヒットだぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:569"
+  },
+  {
+   "ja": "大ヒットじゃないか、これは!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:570"
+  },
+  {
+   "ja": "これは、すごいヒット数です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:571"
+  },
+  {
+   "ja": "すごいヒットが出たぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:572"
+  },
+  {
+   "ja": "こんな大きいヒット数は、見たこと無い",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:573"
+  },
+  {
+   "ja": "イマイチ伸びなかったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:574"
+  },
+  {
+   "ja": "このヒット数は厳しいわよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:575"
+  },
+  {
+   "ja": "もっと伸びて欲しかった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:576"
+  },
+  {
+   "ja": "これでは、すぐ取られますわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:577"
+  },
+  {
+   "ja": "心配なヒット数です",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:578"
+  },
+  {
+   "ja": "微妙なヒット数だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:579"
+  },
+  {
+   "ja": "苦しいヒット数だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:580"
+  },
+  {
+   "ja": "狙い通りかい? ｺさん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:587"
+  },
+  {
+   "ja": "「ｲ」じゃ、「ｱ」には勝てなかったなー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:594"
+  },
+  {
+   "ja": "「ｱ」の真の実力が発揮されたわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:595"
+  },
+  {
+   "ja": "「ｱ」がここまで「ｲ」に差をつけるとは・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:596"
+  },
+  {
+   "ja": "すごいヒット数が出たね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:604"
+  },
+  {
+   "ja": "「ｱ」は、すごいヒットだった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:605"
+  },
+  {
+   "ja": "「ｱ」の時代の到来を感じるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:606"
+  },
+  {
+   "ja": "圧倒的だったよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:607"
+  },
+  {
+   "ja": "倍以上の差で奪ったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:608"
+  },
+  {
+   "ja": "まさか「ｱ」が、「ｲ」にギリギリで勝つとは",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:614"
+  },
+  {
+   "ja": "さっきの「ｱ」と「ｲ」は、かなり接戦だったわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:615"
+  },
+  {
+   "ja": "「ｱ」と「ｲ」の闘い、見ごたえあったわ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:616"
+  },
+  {
+   "ja": "きわどい勝負だね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:624"
+  },
+  {
+   "ja": "この勝負は後世に語り続けるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:625"
+  },
+  {
+   "ja": "今回の見所だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:626"
+  },
+  {
+   "ja": "「ｲ」に、「ｱ」は無謀すぎよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:634"
+  },
+  {
+   "ja": "「ｲ」の実力を思い知らされたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:635"
+  },
+  {
+   "ja": "「ｲ」恐るべし!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:636"
+  },
+  {
+   "ja": "一歩も譲らないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:644"
+  },
+  {
+   "ja": "これから座右の銘を「ｲ」にするよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:645"
+  },
+  {
+   "ja": "いつの日か「ｲ」という山を越えよう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:646"
+  },
+  {
+   "ja": "「ｱ」は「ｲ」に勝つと思ったんだけどなー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:654"
+  },
+  {
+   "ja": "「ｱ」と「ｲ」の実力はほぼ互角のはず!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:655"
+  },
+  {
+   "ja": "今日は「ｱ」のコンディションが悪かったわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:656"
+  },
+  {
+   "ja": "どんまいだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:664"
+  },
+  {
+   "ja": "勝負は時の運でもあるさ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:665"
+  },
+  {
+   "ja": "次は負けないようにガンバロー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:666"
+  },
+  {
+   "ja": "「ｶ」が今回のキーフレーズだったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:674"
+  },
+  {
+   "ja": "今回は、「ｶ」が勝負を決めたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:675"
+  },
+  {
+   "ja": "今日の勝負は後世に語り続けるよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:676"
+  },
+  {
+   "ja": "「ｶ」はいい言葉だったね。額に入れて飾ろうと思う",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:677"
+  },
+  {
+   "ja": "アイ・ラブ・「ｶ」",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:678"
+  },
+  {
+   "ja": "もしもし、ｺ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:685"
+  },
+  {
+   "ja": "もしもし、ｺさん？",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:686"
+  },
+  {
+   "ja": "も、もしもし?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:687"
+  },
+  {
+   "ja": "「ｶ」を制する人が、このゲームを制するね!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:690"
+  },
+  {
+   "ja": "「ｶ」はプロの仕業だ、気をつけた方がいいぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:691"
+  },
+  {
+   "ja": "まさに「ｶ」は芸術、ブログに書いておこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:692"
+  },
+  {
+   "ja": "どうか「ｶ」パネルが取れますように・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:693"
+  },
+  {
+   "ja": "ｴ先輩、マジ半端ねぇっす",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:694"
+  },
+  {
+   "ja": "今日の主役は、ｴさんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:695"
+  },
+  {
+   "ja": "まさに、やる気、元気、ｴだね!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:696"
+  },
+  {
+   "ja": "ｴ先生、大人げなさすぎでは?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:697"
+  },
+  {
+   "ja": "まだｿさんは、本気出してないだけなんだよ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:698"
+  },
+  {
+   "ja": "能あるｿは、爪を隠しているね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:699"
+  },
+  {
+   "ja": "ここだけの話、ｵ氏は、ｴを下剋上するって言ってたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:700"
+  },
+  {
+   "ja": "ｵは、ｴさんが好きだから、手を抜いているんだって",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:701"
+  },
+  {
+   "ja": "ｿさんに温かい声援をお願いします!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:702"
+  },
+  {
+   "ja": "ｲ",
+   "en": "ｲ",
+   "at": "ID310_TELOP_TEXT_TEXT:706"
+  },
+  {
+   "ja": "ｳ",
+   "en": "ｳ",
+   "at": "ID310_TELOP_TEXT_TEXT:707"
+  },
+  {
+   "ja": "今回の一番のヒット数が出たー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:708"
+  },
+  {
+   "ja": "今回の最大ヒット数きたー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:709"
+  },
+  {
+   "ja": "最大ヒット数更新だー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:710"
+  },
+  {
+   "ja": "今回最大のヒット数だー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:711"
+  },
+  {
+   "ja": "本日の一番の大ヒットだぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:712"
+  },
+  {
+   "ja": "ｳパネルを、「ｴ」で邪魔するのです。",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:715"
+  },
+  {
+   "ja": "「ｲ」を置くのをオススメするね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:716"
+  },
+  {
+   "ja": "迷っているなら「ｱ」だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:717"
+  },
+  {
+   "ja": "勢いで「ｲ」なんてのもいいじゃない?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:718"
+  },
+  {
+   "ja": "ｺ、ファイトだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:719"
+  },
+  {
+   "ja": "大丈夫ですか、ｺさん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:720"
+  },
+  {
+   "ja": "ｺ、ｺ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:721"
+  },
+  {
+   "ja": "冷静だ、ｺさん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:722"
+  },
+  {
+   "ja": "ｺさん、急いでー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:723"
+  },
+  {
+   "ja": "さて、結果はどうかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:724"
+  },
+  {
+   "ja": "誰が勝ったんだ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:727"
+  },
+  {
+   "ja": "気になるー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:728"
+  },
+  {
+   "ja": "逆転か?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:729"
+  },
+  {
+   "ja": "ｺさーん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:731"
+  },
+  {
+   "ja": "ファイトー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:732"
+  },
+  {
+   "ja": "ガンバレー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:733"
+  },
+  {
+   "ja": "がんばってー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:734"
+  },
+  {
+   "ja": "ここで手札交換をしよう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:735"
+  },
+  {
+   "ja": "最後は、手札交換にかけてみよう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:736"
+  },
+  {
+   "ja": "手札交換ボタンを押すんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:737"
+  },
+  {
+   "ja": "今だ、手札交換をするんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:738"
+  },
+  {
+   "ja": "最後こそ、手札交換を使え!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:739"
+  },
+  {
+   "ja": "強い手札がくるかも!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:740"
+  },
+  {
+   "ja": "手札交換を使うんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:741"
+  },
+  {
+   "ja": "奪える言葉がくるかも",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:742"
+  },
+  {
+   "ja": "いい言葉がくるはず!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:743"
+  },
+  {
+   "ja": "逆転の言葉がくるかも",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:744"
+  },
+  {
+   "ja": "まだまだいけるわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:745"
+  },
+  {
+   "ja": "まだまだこれからよね!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:746"
+  },
+  {
+   "ja": "まだ逆転できるわよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:747"
+  },
+  {
+   "ja": "ｿさんの追い上げに期待だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:748"
+  },
+  {
+   "ja": "強気でいくんだ、ｿさん!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:749"
+  },
+  {
+   "ja": "まだまだこれからだぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:750"
+  },
+  {
+   "ja": "フレー、フレー、ｿ !",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:751"
+  },
+  {
+   "ja": "ｴは、歴史に名を刻むね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:752"
+  },
+  {
+   "ja": "やっぱりｴは、つえー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:753"
+  },
+  {
+   "ja": "ｴさんの実力は本物よ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:754"
+  },
+  {
+   "ja": "L、O、V、E、ラブ、リー、ｴ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:755"
+  },
+  {
+   "ja": "強い、すごい、ｴ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:756"
+  },
+  {
+   "ja": "ｴさん油断してはだめですわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:757"
+  },
+  {
+   "ja": "列が揃うように狙っていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:758"
+  },
+  {
+   "ja": "一列並ぶとビンゴよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:759"
+  },
+  {
+   "ja": "列が揃うように取るとボーナスだぞ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:760"
+  },
+  {
+   "ja": "一列自分の色にしてビンゴだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:761"
+  },
+  {
+   "ja": "油断はできないけど、ひと安心できそうな数来たな!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:763"
+  },
+  {
+   "ja": "この数は勝負で有利に働くだろう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:764"
+  },
+  {
+   "ja": "へぇ、こんな数になるのか。面白いな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:765"
+  },
+  {
+   "ja": "ほう、なかなか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:766"
+  },
+  {
+   "ja": "やるねぇ!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:767"
+  },
+  {
+   "ja": "ｺのいきおいが止まらない! 止められない!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:768"
+  },
+  {
+   "ja": "圧倒的じゃないかー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:769"
+  },
+  {
+   "ja": "調子いいねぇ!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:770"
+  },
+  {
+   "ja": "こんだけ出たら、取られたくないね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:771"
+  },
+  {
+   "ja": "ビンゴ狙っていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:773"
+  },
+  {
+   "ja": "ビンゴ取る者、勝負を制す!! ・・・・・・かもよ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:774"
+  },
+  {
+   "ja": "次のターゲット、見誤らないようにね!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:775"
+  },
+  {
+   "ja": "ｺさんは、どこまで予測してるんだ!?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:776"
+  },
+  {
+   "ja": "そのままビンゴへゴーゴー!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:777"
+  },
+  {
+   "ja": "リーチパネル取られませんように!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:778"
+  },
+  {
+   "ja": "確実にビンゴ狙おうぜ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:779"
+  },
+  {
+   "ja": "ｺさんが勝ちそうな気がしてきたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:780"
+  },
+  {
+   "ja": "このままいけるいける、いけるって!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:781"
+  },
+  {
+   "ja": "次のラウンドにヤマが来る",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:782"
+  },
+  {
+   "ja": "この戦術は参考にさせてもらおう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:783"
+  },
+  {
+   "ja": "次もこう、うまくいくんだろうか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:784"
+  },
+  {
+   "ja": "そう来るかー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:785"
+  },
+  {
+   "ja": "そう来たかー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:786"
+  },
+  {
+   "ja": "やすやすとビンゴさせてくれそうにないよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:787"
+  },
+  {
+   "ja": "ノッてるねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:788"
+  },
+  {
+   "ja": "この勢い、消したくないよー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:789"
+  },
+  {
+   "ja": "次の順番までに、攻略方法考えよう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:790"
+  },
+  {
+   "ja": "リーチだからこそ油断しないでね!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:791"
+  },
+  {
+   "ja": "よっしゃー!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:792"
+  },
+  {
+   "ja": "ちょっと無謀だったかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:793"
+  },
+  {
+   "ja": "勇気と無謀は違うんだぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:794"
+  },
+  {
+   "ja": "アチャー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:795"
+  },
+  {
+   "ja": "若いねぇ・・・いや、幼いのかねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:796"
+  },
+  {
+   "ja": "まだまだだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:797"
+  },
+  {
+   "ja": "未熟者めが!! これしきのことで諦めてはイカン!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:798"
+  },
+  {
+   "ja": "うーん、これは早まったねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:799"
+  },
+  {
+   "ja": "急いては事を仕損じるとは言ったもんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:800"
+  },
+  {
+   "ja": "常に攻めに徹するその姿勢、嫌いじゃないぜ!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:801"
+  },
+  {
+   "ja": "今はまだ、そのときではなかったのかもしれないな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:802"
+  },
+  {
+   "ja": "なんのときさ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:803"
+  },
+  {
+   "ja": "ありゃ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:804"
+  },
+  {
+   "ja": "目の付けどころは良かったのだが・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:805"
+  },
+  {
+   "ja": "やっぱりゲットしに行くからには、奪い取りたいよなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:806"
+  },
+  {
+   "ja": "ｺさんでもそこは奪えなかったかぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:807"
+  },
+  {
+   "ja": "もう少し、視点を変えて考える必要があったかもね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:808"
+  },
+  {
+   "ja": "次の番で狙うも良し、別のパネルを狙うのもありだな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:809"
+  },
+  {
+   "ja": "すごく惜しいと思ったよ!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:810"
+  },
+  {
+   "ja": "理不尽だな!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:811"
+  },
+  {
+   "ja": "ここでそれはないよ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:812"
+  },
+  {
+   "ja": "なんてひどい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:813"
+  },
+  {
+   "ja": "これ、されるのすごくイヤッ!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:815"
+  },
+  {
+   "ja": "展開が読めなくなってきたぞ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:816"
+  },
+  {
+   "ja": "チャンスですね!!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:817"
+  },
+  {
+   "ja": "これはどんでん返しになる予感",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:818"
+  },
+  {
+   "ja": "欲しいところに来るか?!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:819"
+  },
+  {
+   "ja": "吉と出るか凶と出るか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:820"
+  },
+  {
+   "ja": "キレイに並んだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:821"
+  },
+  {
+   "ja": "そこを取ったのはすごく良い判断だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:822"
+  },
+  {
+   "ja": "これで勝負がわからなくなったよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:823"
+  },
+  {
+   "ja": "誰が勝ってもおかしくない",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:824"
+  },
+  {
+   "ja": "ビンゴだよ!ｺさんすごい!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:825"
+  },
+  {
+   "ja": "次はどういう手で攻めるのかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:826"
+  },
+  {
+   "ja": "このビンゴで新しい風が吹くな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:827"
+  },
+  {
+   "ja": "大事に大事に",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:828"
+  },
+  {
+   "ja": "慌てないでね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:829"
+  },
+  {
+   "ja": "焦りは禁物ですよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:830"
+  },
+  {
+   "ja": "気合いで押し切れ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:831"
+  },
+  {
+   "ja": "攻めていこうぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:832"
+  },
+  {
+   "ja": "最後まで油断するなよ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:833"
+  },
+  {
+   "ja": "ここでキメるぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:834"
+  },
+  {
+   "ja": "しまっていこう!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:835"
+  },
+  {
+   "ja": "最後の輝きを見せてくれ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:836"
+  },
+  {
+   "ja": "ビンゴは勝利のカギだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:837"
+  },
+  {
+   "ja": "さぁ押せ押せぇー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:838"
+  },
+  {
+   "ja": "ビンゴチャーンス!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:839"
+  },
+  {
+   "ja": "ここはビンゴ狙いでしょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:840"
+  },
+  {
+   "ja": "ビンゴにこだわりすぎるなよ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:841"
+  },
+  {
+   "ja": "相手の様子にも気をつけろ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:842"
+  },
+  {
+   "ja": "他のビンゴをブロックだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:843"
+  },
+  {
+   "ja": "自分を信じて",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:844"
+  },
+  {
+   "ja": "自分のペースでいきましょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:845"
+  },
+  {
+   "ja": "盛り上がってまいりました!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:846"
+  },
+  {
+   "ja": "おっと急いで",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:847"
+  },
+  {
+   "ja": "こういう時こそ冷静に",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:848"
+  },
+  {
+   "ja": "あきらめんなよ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:849"
+  },
+  {
+   "ja": "ねばれねばれ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:850"
+  },
+  {
+   "ja": "オーケー落ち着こう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:851"
+  },
+  {
+   "ja": "まぁまぁ、これからこれから",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:852"
+  },
+  {
+   "ja": "いざとなったらフィーリングだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:853"
+  },
+  {
+   "ja": "じっくり責めるのは悪くないぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:854"
+  },
+  {
+   "ja": "なぁに、これしきどうということはないさ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:855"
+  },
+  {
+   "ja": "時間にも注意しようね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:856"
+  },
+  {
+   "ja": "なるほど、そうくるか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:857"
+  },
+  {
+   "ja": "私もコレだと思う!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:858"
+  },
+  {
+   "ja": "その発想はなかった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:859"
+  },
+  {
+   "ja": "ｺさん的なチョイスだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:860"
+  },
+  {
+   "ja": "「ｳ」は意外にいきそうだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:861"
+  },
+  {
+   "ja": "さっぱり読めないな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:862"
+  },
+  {
+   "ja": "さぁ伸びろ伸びろぉー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:863"
+  },
+  {
+   "ja": "どうなんだろうなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:864"
+  },
+  {
+   "ja": "注目の一番ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:865"
+  },
+  {
+   "ja": "いけいけーっ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:866"
+  },
+  {
+   "ja": "おおおおっ?!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:867"
+  },
+  {
+   "ja": "なんだなんだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:868"
+  },
+  {
+   "ja": "ちょ・・・待てよ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:869"
+  },
+  {
+   "ja": "そんなのアリ?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:870"
+  },
+  {
+   "ja": "なにがなんだか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:871"
+  },
+  {
+   "ja": "一丁上がり!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:872"
+  },
+  {
+   "ja": "なかなかやるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:873"
+  },
+  {
+   "ja": "いい判断だったよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:874"
+  },
+  {
+   "ja": "うまいねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:875"
+  },
+  {
+   "ja": "いいとこ取ったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:876"
+  },
+  {
+   "ja": "さすがですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:877"
+  },
+  {
+   "ja": "しっかり決めてくるなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:878"
+  },
+  {
+   "ja": "余裕が感じられるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:879"
+  },
+  {
+   "ja": "よっしゃー! ナイス!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:880"
+  },
+  {
+   "ja": "素晴らしいチョイスでした",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:881"
+  },
+  {
+   "ja": "よし、やりきったな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:882"
+  },
+  {
+   "ja": "結果発表が楽しみだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:883"
+  },
+  {
+   "ja": "このパネルゲットが吉と出るか・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:884"
+  },
+  {
+   "ja": "攻めて正解だったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:885"
+  },
+  {
+   "ja": "ｺさんの底力を見せてもらいました",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:886"
+  },
+  {
+   "ja": "ふむふむ・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:887"
+  },
+  {
+   "ja": "この結果は参考になるかもね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:888"
+  },
+  {
+   "ja": "流れが変わってきたかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:889"
+  },
+  {
+   "ja": "こっちにも攻めて来るかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:890"
+  },
+  {
+   "ja": "なかなか積極的だなぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:891"
+  },
+  {
+   "ja": "まぁ、たまには勝たせてあげないとね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:892"
+  },
+  {
+   "ja": "なかなかやるじゃないか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:893"
+  },
+  {
+   "ja": "サービスタイムはここまでだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:894"
+  },
+  {
+   "ja": "なんてこったい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:895"
+  },
+  {
+   "ja": "あらららら・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:896"
+  },
+  {
+   "ja": "よーし、そろった!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:897"
+  },
+  {
+   "ja": "もらったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:898"
+  },
+  {
+   "ja": "勝利へまっしぐらだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:899"
+  },
+  {
+   "ja": "まだまだいけるね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:900"
+  },
+  {
+   "ja": "いいねいいねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:901"
+  },
+  {
+   "ja": "ここでビンゴは効くぞー?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:902"
+  },
+  {
+   "ja": "うおおぉぉ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:903"
+  },
+  {
+   "ja": "シビれるプレイですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:904"
+  },
+  {
+   "ja": "リーチきたね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:905"
+  },
+  {
+   "ja": "んー、楽しくなってきた!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:906"
+  },
+  {
+   "ja": "着実にそろえていこう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:907"
+  },
+  {
+   "ja": "安定してますねー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:908"
+  },
+  {
+   "ja": "勝負はまだこれからだ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:909"
+  },
+  {
+   "ja": "なるほどなるほど",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:910"
+  },
+  {
+   "ja": "これからの動きが楽しみだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:911"
+  },
+  {
+   "ja": "そろそろ本気を見せてもらおうか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:912"
+  },
+  {
+   "ja": "俺はあの人がキーだと思うね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:913"
+  },
+  {
+   "ja": "チャレンジは悪くなかった",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:914"
+  },
+  {
+   "ja": "私はアリだと思ったんだけどなー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:915"
+  },
+  {
+   "ja": "なかなか固いね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:916"
+  },
+  {
+   "ja": "ノープロブレム!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:917"
+  },
+  {
+   "ja": "気を取り直して次! 次!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:918"
+  },
+  {
+   "ja": "「ｳ」も面白いと思ったけどな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:919"
+  },
+  {
+   "ja": "うーん、「ｳ」はレアだったか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:920"
+  },
+  {
+   "ja": "「ｳ」って発想は新しすぎたのか・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:921"
+  },
+  {
+   "ja": "ドキドキしてきた・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:922"
+  },
+  {
+   "ja": "さあ、結果を見てみましょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:923"
+  },
+  {
+   "ja": "みんなナイスファイトだったぞ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:924"
+  },
+  {
+   "ja": "心の準備はいいかな?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:925"
+  },
+  {
+   "ja": "手に汗握ったね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:926"
+  },
+  {
+   "ja": "ここは、手札交換にかけるのもアリだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:927"
+  },
+  {
+   "ja": "手札交換でリフレッシュしてみよう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:928"
+  },
+  {
+   "ja": "俺なら手札交換してみるかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:929"
+  },
+  {
+   "ja": "そう言えば手札交換使ってる?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:930"
+  },
+  {
+   "ja": "ちょっと流れを変えてみようか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:931"
+  },
+  {
+   "ja": "序盤はこんなもんでしょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:932"
+  },
+  {
+   "ja": "まだ先はある、落ち着いて",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:933"
+  },
+  {
+   "ja": "ｿさんの本領はこれからだよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:934"
+  },
+  {
+   "ja": "さあ、ｿの逆転劇のはじまりだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:935"
+  },
+  {
+   "ja": "さーて、本番のはじまりだぜ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:936"
+  },
+  {
+   "ja": "俺はｴがトップだと信じてたよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:937"
+  },
+  {
+   "ja": "ｴさんをリスペクトせざるをえない",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:938"
+  },
+  {
+   "ja": "ｴさんなら当然ですね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:939"
+  },
+  {
+   "ja": "あなどれないな、ｴ・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:940"
+  },
+  {
+   "ja": "ｴさんの動向に注目しましょう",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:941"
+  },
+  {
+   "ja": "横取りに注意",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:942"
+  },
+  {
+   "ja": "とられそうだな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:943"
+  },
+  {
+   "ja": "安心できない",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:944"
+  },
+  {
+   "ja": "奪われるかも・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:945"
+  },
+  {
+   "ja": "すぐ取られそう・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:946"
+  },
+  {
+   "ja": "安心するなよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:947"
+  },
+  {
+   "ja": "余裕はないな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:948"
+  },
+  {
+   "ja": "心配なヒット数だ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:949"
+  },
+  {
+   "ja": "気は抜けないな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:950"
+  },
+  {
+   "ja": "しばらく安全かも",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:951"
+  },
+  {
+   "ja": "凄い!",
+   "en": "Amazing!",
+   "at": "ID310_TELOP_TEXT_TEXT:952"
+  },
+  {
+   "ja": "勝負がわからなくなったな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:953"
+  },
+  {
+   "ja": "よくあるイベントか!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:954"
+  },
+  {
+   "ja": "お決まりのアレだね",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:955"
+  },
+  {
+   "ja": "どう転ぶか見ものだな!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:956"
+  },
+  {
+   "ja": "吉と出るか、凶と出るか・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:957"
+  },
+  {
+   "ja": "これで勝てる!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:958"
+  },
+  {
+   "ja": "これからが本当の勝負だ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:959"
+  },
+  {
+   "ja": "おぉっ! これは!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:960"
+  },
+  {
+   "ja": "いっけー!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:961"
+  },
+  {
+   "ja": "もうちょいもうちょい",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:962"
+  },
+  {
+   "ja": "お願いします!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:963"
+  },
+  {
+   "ja": "どうなるどうなる?",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:964"
+  },
+  {
+   "ja": "来い来い来い来い!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:965"
+  },
+  {
+   "ja": "あそこを狙うんだ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:966"
+  },
+  {
+   "ja": "そんな時もあるって",
+   "en": "It happens sometimes.",
+   "at": "ID310_TELOP_TEXT_TEXT:967"
+  },
+  {
+   "ja": "しゃあないよ・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:968"
+  },
+  {
+   "ja": "神のいたずらか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:969"
+  },
+  {
+   "ja": "来たよーこれは!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:970"
+  },
+  {
+   "ja": "面白くなってきたな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:971"
+  },
+  {
+   "ja": "んー、まぁまぁかな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:972"
+  },
+  {
+   "ja": "そこ行きますか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:973"
+  },
+  {
+   "ja": "な、なんだってー!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:974"
+  },
+  {
+   "ja": "ぐわーっ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:975"
+  },
+  {
+   "ja": "オーマイガーッ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:976"
+  },
+  {
+   "ja": "ありゃりゃ・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:977"
+  },
+  {
+   "ja": "ツイてないねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:978"
+  },
+  {
+   "ja": "マジ? このタイミングでか",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:979"
+  },
+  {
+   "ja": "ここでとか無いわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:980"
+  },
+  {
+   "ja": "きっついイベントやな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:981"
+  },
+  {
+   "ja": "こりゃきついわ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:982"
+  },
+  {
+   "ja": "うわぁ、ついてない",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:983"
+  },
+  {
+   "ja": "こりゃあかんやろ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:984"
+  },
+  {
+   "ja": "こんなイベント聞いてへんわぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:985"
+  },
+  {
+   "ja": "なんで俺なん",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:986"
+  },
+  {
+   "ja": "ちゃう奴ねらってぇな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:987"
+  },
+  {
+   "ja": "誰の陰謀や!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:988"
+  },
+  {
+   "ja": "あそこに止まるとマズイな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:989"
+  },
+  {
+   "ja": "コワイコワイ・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:990"
+  },
+  {
+   "ja": "あそこはヤバイぞー",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:991"
+  },
+  {
+   "ja": "気合いで避けろ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:992"
+  },
+  {
+   "ja": "どうなっちゃうんだコレは",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:993"
+  },
+  {
+   "ja": "まだまだーっ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:994"
+  },
+  {
+   "ja": "これはキビシーッ!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:995"
+  },
+  {
+   "ja": "おっとっと・・・",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:996"
+  },
+  {
+   "ja": "シブいとこ来たねぇ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:997"
+  },
+  {
+   "ja": "ピンチはチャンス!",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:998"
+  },
+  {
+   "ja": "ちょっマジかよ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:999"
+  },
+  {
+   "ja": "やめてぇな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:1000"
+  },
+  {
+   "ja": "うわぁ",
+   "en": "Whoa.",
+   "at": "ID310_TELOP_TEXT_TEXT:1001"
+  },
+  {
+   "ja": "自分じゃなくて良かったぁ",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:1002"
+  },
+  {
+   "ja": "ここからが本番か",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:1003"
+  },
+  {
+   "ja": "勝負の時だな",
+   "en": "",
+   "at": "ID310_TELOP_TEXT_TEXT:1004"
+  }
+ ]
+}

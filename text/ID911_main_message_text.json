@@ -1,0 +1,233 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz",
+  "src/user_yui/user_yui.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "｢",
+   "en": "\"",
+   "at": "user_wii_message_from_text:100"
+  },
+  {
+   "ja": "安藤ケンサク",
+   "en": "And-Kensaku",
+   "at": "user_wii_message_from_text:200"
+  },
+  {
+   "ja": "野山ポチ",
+   "en": "Pochi Fields",
+   "at": "user_wii_message_from_text:1102"
+  },
+  {
+   "ja": "案内サグル",
+   "en": "Saguru Guide",
+   "at": "user_wii_message_from_text:1103"
+  },
+  {
+   "ja": "京野しらべ",
+   "en": "Shirabe Kyono",
+   "at": "user_wii_message_from_text:1107"
+  },
+  {
+   "ja": "土目院データ",
+   "en": "Data Domayne",
+   "at": "user_wii_message_from_text:1109"
+  },
+  {
+   "ja": "新着キラリ",
+   "en": "Kirari Fresh",
+   "at": "user_wii_message_from_text:1201"
+  },
+  {
+   "ja": "不思議ピヨコ",
+   "en": "Piyoko Mystery",
+   "at": "user_wii_message_from_text:1303"
+  },
+  {
+   "ja": "丹後ペコエモン",
+   "en": "Pekoemon Munch",
+   "at": "user_wii_message_from_text:1304"
+  },
+  {
+   "ja": "キーワード・F・コスモ",
+   "en": "Keyword F. Cosmo",
+   "at": "user_wii_message_from_text:1307"
+  },
+  {
+   "ja": "熱血ヒット",
+   "en": "Hotblood Hit",
+   "at": "user_wii_message_from_text:1309"
+  },
+  {
+   "ja": "言葉ウルル",
+   "en": "Ururu Wordsworth",
+   "at": "user_wii_message_from_text:1502"
+  },
+  {
+   "ja": "情報アソブ",
+   "en": "Asobu Info",
+   "at": "user_wii_message_from_text:1503"
+  },
+  {
+   "ja": "夏目ブンセキ",
+   "en": "Analysis Natsume",
+   "at": "user_wii_message_from_text:1504"
+  },
+  {
+   "ja": "◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆\n  称号獲得おめでとうございます！\n◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆\n　ｱさんへ\n\nおめでとうございます！\n\n今回、あなたは\n『ｲ』\nの 称号を 獲得しました。\n\n次の称号まで、\nあと ｳ の \nケンサク経験値が 必要です。\nがんばってください！\n\nそれでは \nゲームで またお会いしましょう。",
+   "en": "◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆\n Congrats on your new title!\n◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆\n Dear ｱ,\n\nCongratulations!\n\nThis time, you earned\nthe title\n\"ｲ\".\n\nYou need ｳ more\nSearch EXP\nfor the next title.\nKeep it up!\n\nSee you\nin the game!",
+   "at": "user_wii_message_text:100"
+  },
+  {
+   "ja": "★・・★・・★・・★・・★・・★\n   最高の称号を手に入れました！　\n★・・★・・★・・★・・★・・★\n　ｱさんへ\n\n最高の称号の、\n『ｲ』\nを 獲得しました！\n\n検索ロボ一同より、お祝いの\nメッセージが とどいています！\n\n・あわゎゎ…すばらしい功績です！\n・キミはボクのヒーローだ！\n・感動でお腹がペコペコだグー\n・称号ぜんぶとったっピ？\n・スナワチ、すばらしいデス\n・マジッスか。すごいッス！\n・感動で 目がウルウルです…！\n・やったな！おめでとう！！！\n・最高の称号だと思われます\n・とても素敵どす…！\n・ε=ε=(ノ≧∇≦）ノキャー\n・自分もうれしいですワン!\n・☆＃＆◆\\（訳：宇宙のミンナも\nよろこんでいます）\n\n本当に おめでとうございます！",
+   "en": "★・・★・・★・・★・・★・・★\n You got the highest title!\n★・・★・・★・・★・・★・・★\n Dear ｱ,\n\nYou earned the highest\ntitle,\n\"ｲ\"!\n\nAll the search robots\nhave sent you\ncongratulations!\n\n- Eek... A splendid feat!\n- You're my hero!\n- So moved I'm starving! Grr\n- You got every title-pi?\n- Thus: splendid.\n- For real? Awesome!\n- My eyes are all teary...!\n- You did it! Congrats!!!\n- It appears to be the\n  highest title.\n- How lovely, truly...!\n- ε=ε=(ノ≧∇≦）ノKyaa!\n- I'm happy too, woof!\n- ☆#&◆ (Translation: Everyone\n  in space is happy too)\n\nCongratulations, truly!",
+   "at": "user_wii_message_text:101"
+  },
+  {
+   "ja": "★・・★・・★・・★・・★・・★\n　　オールクリアおめでとう！　　\n★・・★・・★・・★・・★・・★\n　ｱさんへ\n\nこんにちは！ 安藤ケンサクです。\nオールクリア、本当におめでとうございました！\n\nじつはワタシ、ｱさんが途中で オールクリアを あきらめてしまったらどうしようと ドキドキしておりました…！\n\nたくさんあそんでくださって ありがとうございます！\n\nこれからも、\nすえながく 『ｬ』を \nおたのしみください！\n\n　　　　安藤ケンサク＆ロボ一同",
+   "en": "★・・★・・★・・★・・★・・★\n Congrats on All Clear!\n★・・★・・★・・★・・★・・★\n Dear ｱ,\n\nHello! It's Ando Kensaku.\nCongratulations on\nyour All Clear!\n\nTo tell the truth, I was nervous\nthat you might give up\non the All Clear partway...!\n\nThank you for playing\nso much!\n\nPlease keep enjoying\n\"ｬ\"\nfor a long time to come!\n\n Ando Kensaku & the Robots",
+   "at": "user_wii_message_text:200"
+  },
+  {
+   "ja": "｡ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nLv5クリア、おめでとうですワン！\nクリアするまで、なんどもハラハラしたですワン！\nポチもうれしいですワン！！\n\nオールクリアにも、トライしてほしいですワン！\n\n　　　　　　　　　　　野山ポチ",
+   "en": "｡ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nCongrats on clearing\nLv. 5, woof!\nI was on the edge of my\nseat till you cleared it, woof!\nPochi is happy too, woof!!\n\nPlease try for the\nAll Clear too, woof!\n\n Pochi Fields",
+   "at": "user_wii_message_text:1102"
+  },
+  {
+   "ja": "､ \n全問クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\n全問クリア、おめでとうッシタ！\nたくさんあったのに すごいッスね！\nｱさんのプレイ回数は、\nｴ回ッス！\n\nじつは…、裏ステージもご用意してあるッスよ。\nステージ選択画面で①ボタンを押すと、えらべるようになるッス。\nそっちも挑戦してみてほしいッス！\n\n次の目標はオールクリアッスね！\n\n　　　　　　　　　  案内サグル",
+   "en": "､ \nAll Questions Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nCongrats on clearing\nevery question!\nThere were so many,\nthat's awesome!\nYou've played\nｴ times!\n\nActually... there are\nReverse Stages too.\nPress the 1 Button on the\nstage select screen to\nchoose them.\nGive those a try too!\n\nNext goal: All Clear!\n\n Saguru Guide",
+   "at": "user_wii_message_text:1103"
+  },
+  {
+   "ja": "･ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱはんへ\n\nLv5クリア、おめでとうさんどす。\n\nｱはんのがんばる姿、素敵どしたなぁ。\nうち、感心してウットリしてしもたんえ。\n\nオールクリアもねらっておくれやす\n\n　　　　　　　　　　京野しらべ",
+   "en": "･ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ, my dear,\n\nCongratulations on\nclearing Lv. 5.\n\nYou looked so lovely\nworking so hard, ｱ.\nI was quite charmed,\nI must say.\n\nDo aim for the All Clear\ntoo, won't you?\n\n Shirabe Kyono",
+   "at": "user_wii_message_text:1107"
+  },
+  {
+   "ja": "㍉ \n全問クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nピピッ、全問クリア おめでとうゴザイマス。\nｱさんのプレイ回数は\nｴ回デス。\nツマリ、これはトテモすごいことなのデス。\n\nピピッ、ソレデハ\n次はオールクリアが目標デス。\n\n　　　　　　　　　　土目院データ",
+   "en": "㍉ \nAll Questions Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nBEEP. Congratulations on\nclearing every question.\nｱ's play count:\nｴ.\nTHUS, this is a VERY\nimpressive feat.\n\nBEEP. And so,\nthe next goal is\nAll Clear.\n\n Data Domayne",
+   "at": "user_wii_message_text:1109"
+  },
+  {
+   "ja": "ｨ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさ～ん♪ \n\nLv5クリアo(*^▽^*)oオメデトー☆\n\nバンザーイ∩（≧∇≦）∩ \n(*'∇')/ﾟ＊【祝】＊ﾟ＼('∇'*)\n\nアタシも(嬉0∀＜*)ウレシー!\n(>v<)スゴイネ☆スゴイネ★\n\nつぎは(*З*).....？\n★オールクリアー★だー！！\nv(*・ω・*)ィェィ♪ \n\n　　新着キラリ　ヾ(  > vσ)⌒☆",
+   "en": "ｨ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ～♪\n\nLv. 5 Clear o(*^▽^*)o\nCONGRATS☆\n\nHOORAY∩（≧∇≦）∩\n(*'∇')/ﾟ＊[YAY]＊ﾟ＼('∇'*)\n\nI'm (嬉0∀＜*) SO HAPPY!\n(>v<)AMAZING☆AMAZING★\n\nNext is (*З*).....?\n★ALL CLEAR★!!\nv(*・ω・*)YAY♪\n\n Kirari Fresh ヾ(  > vσ)⌒☆",
+   "at": "user_wii_message_text:1201"
+  },
+  {
+   "ja": "ｩ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nLv5クリア おめでとうございます！\n\nいつバクハツして しまうのか、\nハラハラドキドキでした…！\n本当に、おめでとうございます！\n\nそれでは…\n次は ぜひ、オールクリアにも \nご挑戦ください！\n　　　　　　　　　　安藤ケンサク",
+   "en": "ｩ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nCongratulations on\nclearing Lv. 5!\n\nI was on pins and needles\nwondering when it\nwould explode...!\nCongratulations, truly!\n\nNow then...\nnext, please do try\nfor the All Clear!\n Ando Kensaku",
+   "at": "user_wii_message_text:1302"
+  },
+  {
+   "ja": "ｪ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさん\n\nピヨコ お手紙かいてみましたピヨ。\nちゃんと届いているッピ？あと、何かけばいいのかわからないピヨ。\nじゃあ、またこんどピヨ～！\n\n　　　　　　　　　　不思議ピヨコ\n\nついしん：\nそういえば、ｪのLv5をクリアしたッピ？\nピヨコ、びっくりピヨ！\n次はオールクリアッピ？まってるピヨ～！",
+   "en": "ｪ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ\n\nPiyoko tried writing\na letter, peep.\nDid it arrive okay-pi?\nAlso, I don't know what\nelse to write, peep.\nWell, see you, peep!\n\n Piyoko Mystery\n\nP.S.\nOh yeah, did you clear\nLv. 5 of ｪ-pi?\nPiyoko's surprised, peep!\nAll Clear next-pi?\nI'll be waiting, peep!",
+   "at": "user_wii_message_text:1303"
+  },
+  {
+   "ja": "ｫ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nLv5クリア、おめでとうだグー。\n\nｱさんのつくったビンゴが、お団子みたいに3つそろってておいしそうだったのはヒミツグー。\nおめでとうといえばお祝い、お祝いといえばごちそうだグー！ごちそうがでるときは、ぼくもよんでほしいグー。\n\nごちそうのあとのデザートみたいにオールクリアもたのしんでほしいグー。\n　　　　　　　　　丹後ペコエモン",
+   "en": "ｫ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nCongrats on clearing\nLv. 5, grr.\n\nIt's a secret that your\nbingos lined up 3 in a\nrow like dumplings and\nlooked tasty, grr.\nCongrats means a party,\nand a party means a feast,\ngrr! When there's a feast,\ninvite me too, grr.\n\nEnjoy the All Clear like\ndessert after a feast, grr.\n Pekoemon Munch",
+   "at": "user_wii_message_text:1304"
+  },
+  {
+   "ja": "ｭ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱ＆♪◆\n（訳：ｱさんへ）\n\n％＊？＠＃＆”｝＝■★＠！\n（訳：Lv5クリア、おめでとうございます。）\n\n＄”＆＆ë■＃★●＃＊＜\\\n（訳：ワレワレも宇宙のナカマとして大変うれしいです。）\n\n＝■”＆●＃＊＄＋＠！＞｛？\n（訳：次は、オールクリアに挑戦してみてはいかがでしょうか？）\n\n　　　　　　　　ë＠＋＝■□？％\n　（訳：キーワード・F・コスモ）",
+   "en": "ｭ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ＆♪◆\n(Translation: Dear ｱ)\n\n％＊？＠＃＆”｝＝■★＠！\n(Translation: Congratulations\non clearing Lv. 5.)\n\n＄”＆＆ë■＃★●＃＊＜\\\n(Translation: We, as your\nfriends in space, are\nvery happy.)\n\n＝■”＆●＃＊＄＋＠！＞｛？\n(Translation: Next, why not\ntry for the All Clear?)\n\n ë＠＋＝■□？％\n (Translation: Keyword F. Cosmo)",
+   "at": "user_wii_message_text:1307"
+  },
+  {
+   "ja": "ｯ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nLv5クリア、おめでとう！！！\n\nすばらしい成績だ！\nキミの努力で、世界平和に\nまた一歩近づいたよ！！\n本当にありがとう！\n\nこのいきおいで、オールクリアにも挑戦だ！\n\n　　　　　　　　　　　熱血ヒット",
+   "en": "ｯ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nCongrats on clearing\nLv. 5!!!\n\nA splendid record!\nThanks to your hard work,\nworld peace is one step\ncloser!!\nThank you, truly!\n\nKeep the momentum and\ntake on the All Clear!\n\n Hotblood Hit",
+   "at": "user_wii_message_text:1309"
+  },
+  {
+   "ja": "㌘ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nLv5クリア おめでとうございます！\n\nすばらしい 結果ですね…！\nパネルが うばわれた時は、どうなることかと 心配しました…！\n本当に、すごいです！\n\nそれでは…\n次は ぜひ、オールクリアにも \nご挑戦ください！\n　　　　　　　　　　安藤ケンサク",
+   "en": "㌘ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nCongratulations on\nclearing Lv. 5!\n\nWhat a splendid result...!\nWhen your panels got\nstolen, I was so worried\nabout what would happen...!\nTruly amazing!\n\nNow then...\nnext, please do try\nfor the All Clear!\n Ando Kensaku",
+   "at": "user_wii_message_text:1310"
+  },
+  {
+   "ja": "㌔ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nこんにちは。\nこのたびは、Lv5クリア おめでとうございます！\n心よりお祝いもうしあげます。\n\nつぎの目標はオールクリアですね！\nとても大変でしょうが、応援しております。\n\nそれでは、お体を大切になさってくださいね。\nよい便りをお待ちしております！\n\n　　　　　　　　　　  かしこ\n　　　　　　　　　　  言葉ウルル",
+   "en": "㌔ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nHello.\nCongratulations on\nclearing Lv. 5!\nMy heartfelt\ncongratulations.\n\nYour next goal is the\nAll Clear! It will be very\nhard, but I'm cheering\nfor you.\n\nPlease take good care\nof yourself.\nI look forward to\ngood news!\n\n Yours sincerely,\n Ururu Wordsworth",
+   "at": "user_wii_message_text:1502"
+  },
+  {
+   "ja": "㌢ \nLv5クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　おーい、ｱさん！\n\nやったな！！Lv5クリアだって？\nホントすごいぜ！おめでとう！！！\n\n俺、すごくテンションあがってきた！！！\nうぉー！！俺もがんばるぜ！\n\nここまできたら、オールクリアも \n狙おうぜ！\nこっちは、そう簡単にはクリアできないらしいけど、きっとキミならできる！\nがんばってくれよな！！\n\n　　　　　　　　　　　情報アソブ",
+   "en": "㌢ \nLv. 5 Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Hey, ｱ!\n\nYou did it!! Lv. 5 clear?\nThat's seriously awesome!\nCongrats!!!\n\nI'm totally fired up now!!!\nWoo!! I'll do my best too!\n\nNow that you're this far,\ngo for the All Clear!\nThey say it's not easy,\nbut I know you can do it!\nGive it your all!!\n\n Asobu Info",
+   "at": "user_wii_message_text:1503"
+  },
+  {
+   "ja": "㍍ \n全問クリア！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさま\n\nいつもお世話になっております。\n夏目ブンセキです。\n\nさて、このたびは、全問クリア達成おめでとうございます。\n\nｱさまのプレイ回数は、\nｴ回のようですね。\nこれはワタシのブンセキによりますと、なかなかの好記録のようです。\n\nこのつぎはぜひ、オールクリアへの挑戦をご検討くださいませ。\n\nそれでは、とりいそぎ失礼します。\n　　　　　　　　　　夏目ブンセキ",
+   "en": "㍍ \nAll Questions Clear!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nThank you for your\ncontinued support.\nThis is Analysis Natsume.\n\nCongratulations on\nclearing every question.\n\nIt appears your play\ncount is ｴ.\nBy my analysis, that is\nquite a fine record.\n\nNext, please do consider\ntaking on the All Clear.\n\nWith best regards,\n Analysis Natsume",
+   "at": "user_wii_message_text:1504"
+  },
+  {
+   "ja": "｡ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\n｡ を\nｴ回もあそんだワン！\nとってもキリのいい数字ですワン！\nラッキーですワン！！\n\nこれからも \nたくさんあそんでほしいワン！\n\n　　　　　　　　　　　野山ポチ",
+   "en": "｡ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nYou've played ｡\nｴ times, woof!\nWhat a nice round number,\nwoof! Lucky, woof!!\n\nPlease keep playing\nlots more, woof!\n\n Pochi Fields",
+   "at": "user_wii_message_text:2102"
+  },
+  {
+   "ja": "､ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nおつかれさまッス！\n､ を、\nｴ回プレイしたらしいッスよ。\nキリ番ってやつッスね。\nなんか、いいことあるかもしれないッス！\n\nじゃあ、失礼ッシター！\n\n　　　　　　　　　  案内サグル",
+   "en": "､ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nGood work!\nLooks like you've played\n､ ｴ times.\nThat's a milestone number!\nMaybe something good\nwill happen!\n\nWell, see ya!\n\n Saguru Guide",
+   "at": "user_wii_message_text:2103"
+  },
+  {
+   "ja": "･ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱはんへ\n\n･を\nｴ回もあそんだんどすな。\nキリのええことどすなぁ。\nぎょうさんあそんでくれはって、\nおおきにどした。\nうち、うれしおす。\n\nほな、ごめんやす。\n\n　　　　　　　　　　京野しらべ",
+   "en": "･ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ, my dear,\n\nSo you've played ･\nｴ times.\nWhat a nice round number.\nThank you kindly for\nplaying so much.\nIt makes me so happy.\n\nWell then, farewell.\n\n Shirabe Kyono",
+   "at": "user_wii_message_text:2107"
+  },
+  {
+   "ja": "㍉ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nピピピッ、\n㍉ を\nｴ回プレイしマシタ。\nイワユル、キリ番デスね。\nおめでとうゴザイマス！\n\nピピッ、ソレデハ 失礼しマス。\n\n　　　　　　　　　　土目院データ",
+   "en": "㍉ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nBEEP-BEEP.\nYou have played ㍉\nｴ times.\nA so-called milestone\nnumber. Congratulations!\n\nBEEP. Now signing off.\n\n Data Domayne",
+   "at": "user_wii_message_text:2109"
+  },
+  {
+   "ja": "ｨ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさ～ん♪\n\nなんと！∑（0д0）\nｨを\n★ｴ回★も！！！\nあそんだよー☆・°・。・°\n\nやったー♪ヾ(≧ー≦)ゞイェーイ♪\nいいコトある(ﾟ∇^*)！かも？？\n\nじゃ！~~~ヾ(*'▽'*)o マタネー♪\n\n　　新着キラリ　ヾ(  > vσ)⌒☆",
+   "en": "ｨ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ～♪\n\nWHOA! ∑（0д0）\nYou played ｨ\n★ｴ times★!!!\n☆・°・。・°\n\nYAY♪ヾ(≧ー≦)ゞWOOHOO♪\nSomething good (ﾟ∇^*)!\nmight happen??\n\nBye! ~~~ヾ(*'▽'*)o SEE YA♪\n\n Kirari Fresh ヾ(  > vσ)⌒☆",
+   "at": "user_wii_message_text:2201"
+  },
+  {
+   "ja": "ｩ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nｩを \nｴ回プレイしました！\nキリのいい 数字ですね。\n\nこれからも がんばってください！\nかげながら 応援しております！\n\n　　　　　　　　　　安藤ケンサク",
+   "en": "ｩ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nYou've played ｩ\nｴ times!\nWhat a nice round number.\n\nPlease keep doing your best!\nI'm cheering for you\nfrom the sidelines!\n\n Ando Kensaku",
+   "at": "user_wii_message_text:2302"
+  },
+  {
+   "ja": "ｪ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさん\n\nピヨコ、きょうは公園にいってきたピヨ。\nおひさまポカポカで、とてもあたたかかったピヨ。\nｱさんは公園はよくいくッピ？おひるねきもちいいッピ！\n\nじゃあ、またこんどピヨ～。\n\n　　　　　　　　　　不思議ピヨコ\n\nついしん：\nそういえば、\nｪをｴ回\nあそんだらしいッピヨ。\nたくさんあそんでくれて、ピヨコうれしいピヨ！",
+   "en": "ｪ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ\n\nPiyoko went to the park\ntoday, peep.\nThe sun was so warm and\ncozy, peep.\nDo you go to the park a\nlot-pi? Naps are so nice-pi!\n\nWell, see you, peep.\n\n Piyoko Mystery\n\nP.S.\nOh yeah, looks like you\nplayed ｪ\nｴ times-pi.\nThanks for playing so much,\nPiyoko's happy, peep!",
+   "at": "user_wii_message_text:2303"
+  },
+  {
+   "ja": "ｫ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nｫを、\nｴ回もあそんだグー。\nワンコインのお弁当みたいに、とってもキリがいいグー。\n\nお弁当といえば、\nｱさんはいつも\nどんなお弁当を食べているんだグ？\nきらいなおかずがあるときは、いつでもぼくをよんでほしいグー。\n\n　　　　　　　　　丹後ペコエモン",
+   "en": "ｫ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nYou've played ｫ\nｴ times, grr.\nA nice round number, like a\none-coin lunch box, grr.\n\nSpeaking of lunch boxes,\nwhat kind of lunch do\nyou usually eat, ｱ?\nIf there's food you don't\nlike, call me anytime, grr.\n\n Pekoemon Munch",
+   "at": "user_wii_message_text:2304"
+  },
+  {
+   "ja": "ｭ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱ＆♪◆\n（訳：ｱさんへ）\n\n？＠＃＃＊＜♪◆＆\n（訳：ｭ を\nｴ回プレイしました。）\n\n＆●＃＄”□？％■★\n（訳：ｴという数字には宇宙の神秘を感じますね…。）\n\n｝＝ë■＊＄＋＃★＠＊？\\◇\n（訳：ワレワレはいつもアナタの味方です。これからもがんばってください。）\n\n　　　　　　　　ë＠＋＝■□？％\n　（訳：キーワード・F・コスモ）",
+   "en": "ｭ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ＆♪◆\n(Translation: Dear ｱ)\n\n？＠＃＃＊＜♪◆＆\n(Translation: You played ｭ\nｴ times.)\n\n＆●＃＄”□？％■★\n(Translation: We sense the\nmysteries of the universe\nin the number ｴ...)\n\n｝＝ë■＊＄＋＃★＠＊？\\◇\n(Translation: We are always\non your side. Please keep\ndoing your best.)\n\n ë＠＋＝■□？％\n (Translation: Keyword F. Cosmo)",
+   "at": "user_wii_message_text:2307"
+  },
+  {
+   "ja": "ｯ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nｯを\nｴ回プレイしたぞ！\n\nこの数字は、キミの努力の成果だ！\n世界は着実に平和になっているぞ！\n\nさあ、世界平和にむかって、\nボクとあくしゅ！！\n\n　　　　　　　　　　　熱血ヒット",
+   "en": "ｯ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nYou've played ｯ\nｴ times!\n\nThis number is the fruit\nof your hard work!\nThe world is steadily\ngetting more peaceful!\n\nNow, toward world peace,\nshake my hand!!\n\n Hotblood Hit",
+   "at": "user_wii_message_text:2309"
+  },
+  {
+   "ja": "㌘ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\n㌘を \nｴ回プレイしました！\nキリのいい 数字ですね！\n\nたくさんあそんでくださって \nありがとうございます！\n\n　　　　　　　　　　安藤ケンサク",
+   "en": "㌘ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nYou've played ㌘\nｴ times!\nWhat a nice round number!\n\nThank you for playing\nso much!\n\n Ando Kensaku",
+   "at": "user_wii_message_text:2310"
+  },
+  {
+   "ja": "㌔ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさんへ\n\nこんにちは。\n㌔を\nｴ回あそばれたそうですね。\nこれもｱさんが、\nコツコツと努力されてきた成果ですね。\nすごいです！\n本当に、おめでとうございます！\n\nカゼなどをひかないよう、お気をつけくださいませ。\nそれでは失礼いたします。\n\n　　　　　　　　　　  かしこ\n　　　　　　　　　　  言葉ウルル",
+   "en": "㌔ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nHello.\nI hear you've played ㌔\nｴ times.\nThis too is the fruit of\nyour steady effort, ｱ.\nAmazing!\nCongratulations, truly!\n\nPlease take care not to\ncatch a cold.\nWith that, I take my leave.\n\n Yours sincerely,\n Ururu Wordsworth",
+   "at": "user_wii_message_text:2502"
+  },
+  {
+   "ja": "㌢ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさん！\n\n㌢を\nｴ回プレイしてるぜー！！！\n\nすげーな！ｴ回ってことは、ｴ回もあそんだってことだぜ？\nｱさんって\n努力家なんだな！\n俺、尊敬するぜー！\n\nじゃあな！\n　　　　　　　　　　　情報アソブ",
+   "en": "㌢ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n ｱ!\n\nYou've played ㌢\nｴ times!!!\n\nAwesome! ｴ times means\nyou played it ｴ times,\nyou know?\nYou're a real hard worker,\nｱ! I respect that!\n\nLater!\n Asobu Info",
+   "at": "user_wii_message_text:2503"
+  },
+  {
+   "ja": "㍍ \nｴ回プレイ！\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n　ｱさま\n\nいつもお世話になっております。\n夏目ブンセキです。\n\nさて、㍍ を\nｴ回あそばれましたこと、ここにご報告させていただきます。\n\nワタシのブンセキによりますと、\n人間の皆さんは このような数字を\n「キリが良い」としているとか。\n\nそれでは、以後ひきつづきよろしくお願いもうしあげます。\n\n　　　　　　　　　　夏目ブンセキ",
+   "en": "㍍ \nPlayed ｴ Times!\n＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊\n Dear ｱ,\n\nThank you for your\ncontinued support.\nThis is Analysis Natsume.\n\nI hereby report that you\nhave played ㍍\nｴ times.\n\nAccording to my analysis,\nyou humans consider\nnumbers like this\n\"nice and round.\"\n\nI look forward to your\ncontinued support.\n\n Analysis Natsume",
+   "at": "user_wii_message_text:2504"
+  }
+ ]
+}

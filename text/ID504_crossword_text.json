@@ -1,0 +1,38 @@
+{
+ "files": [
+  "src/504_crossword/504_crossword.res.rz",
+  "src/user_y_matsumoto/user_y_matsumoto.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "おたすけヒントをみますか？",
+   "en": "View a helper hint?",
+   "at": "504_CROSSWORD_TEXT:1"
+  },
+  {
+   "ja": "ゲームをやめますか？",
+   "en": "Quit the game?",
+   "at": "504_CROSSWORD_TEXT:2"
+  },
+  {
+   "ja": "中断する",
+   "en": "Suspend",
+   "at": "504_CROSSWORD_TEXT:3"
+  },
+  {
+   "ja": "カギを閉じる",
+   "en": "Close Key",
+   "at": "504_CROSSWORD_TEXT:4"
+  },
+  {
+   "ja": "このステージの中断データは\n削除されますがよろしいですか？",
+   "en": "This stage's suspended data\nwill be deleted. Is that OK?",
+   "at": "504_CROSSWORD_TEXT:5"
+  },
+  {
+   "ja": "ジャンル、ｱ",
+   "en": "Genre: ｱ",
+   "at": "504_CROSSWORD_TEXT:6"
+  }
+ ]
+}

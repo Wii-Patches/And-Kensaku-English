@@ -1,0 +1,67 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "天才的な発想力の持ち主です",
+   "en": "You have a genius imagination.",
+   "at": "ID000_share_result_grade_str_array:102"
+  },
+  {
+   "ja": "ボキャブラリーが豊富ですね",
+   "en": "You have a rich vocabulary.",
+   "at": "ID000_share_result_grade_str_array:102"
+  },
+  {
+   "ja": "そこそこのひらめきですね",
+   "en": "Decent inspiration.",
+   "at": "ID000_share_result_grade_str_array:102"
+  },
+  {
+   "ja": "一般的な発想力です",
+   "en": "Average imagination.",
+   "at": "ID000_share_result_grade_str_array:102"
+  },
+  {
+   "ja": "図書館相当の見事な知識です",
+   "en": "Knowledge worthy of a library.",
+   "at": "ID000_share_result_grade_str_array:107"
+  },
+  {
+   "ja": "歩く辞書と言われるでしょう",
+   "en": "They'll call you a walking dictionary.",
+   "at": "ID000_share_result_grade_str_array:107"
+  },
+  {
+   "ja": "そこそこの常識人です",
+   "en": "You have decent common sense.",
+   "at": "ID000_share_result_grade_str_array:107"
+  },
+  {
+   "ja": "一般的な常識の持ち主です",
+   "en": "You have average common sense.",
+   "at": "ID000_share_result_grade_str_array:107"
+  },
+  {
+   "ja": "世の中を知り尽くしてますね",
+   "en": "You know everything about the world.",
+   "at": "ID000_share_result_grade_str_array:502"
+  },
+  {
+   "ja": "世の中をわかっていますね",
+   "en": "You understand the world well.",
+   "at": "ID000_share_result_grade_str_array:502"
+  },
+  {
+   "ja": "少し世間とズレてます",
+   "en": "You're a little out of touch.",
+   "at": "ID000_share_result_grade_str_array:502"
+  },
+  {
+   "ja": "感心させる深い知識です",
+   "en": "Impressively deep knowledge.",
+   "at": "ID000_share_result_grade_str_array:503"
+  }
+ ]
+}

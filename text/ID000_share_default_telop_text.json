@@ -1,0 +1,77 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "他人プレイ中、十字ボタンの上↑をおしたとき",
+   "en": "When pressing Up on the +Control Pad during someone else's turn",
+   "at": "ID000_share_default_telop_cond_text:1"
+  },
+  {
+   "ja": "他人プレイ中、十字ボタンの右→をおしたとき",
+   "en": "When pressing Right on the +Control Pad during someone else's turn",
+   "at": "ID000_share_default_telop_cond_text:2"
+  },
+  {
+   "ja": "他人プレイ中、十字ボタンの下↓をおしたとき",
+   "en": "When pressing Down on the +Control Pad during someone else's turn",
+   "at": "ID000_share_default_telop_cond_text:3"
+  },
+  {
+   "ja": "他人プレイ中、十字ボタンの左←をおしたとき",
+   "en": "When pressing Left on the +Control Pad during someone else's turn",
+   "at": "ID000_share_default_telop_cond_text:4"
+  },
+  {
+   "ja": "いい結果のとき",
+   "en": "After a good result",
+   "at": "ID000_share_default_telop_cond_text:10"
+  },
+  {
+   "ja": "問題解答・選択肢を選んだあと",
+   "en": "After answering or choosing an option",
+   "at": "ID000_share_default_telop_cond_text:20"
+  },
+  {
+   "ja": "そこそこな結果のとき",
+   "en": "After a so-so result",
+   "at": "ID000_share_default_telop_cond_text:30"
+  },
+  {
+   "ja": "わーい",
+   "en": "Yay!",
+   "at": "ID000_share_default_telop_text:1"
+  },
+  {
+   "ja": "えー",
+   "en": "Huh?",
+   "at": "ID000_share_default_telop_text:2"
+  },
+  {
+   "ja": "そんなぁ",
+   "en": "No way...",
+   "at": "ID000_share_default_telop_text:3"
+  },
+  {
+   "ja": "あはは",
+   "en": "Ha ha!",
+   "at": "ID000_share_default_telop_text:4"
+  },
+  {
+   "ja": "やったね!",
+   "en": "You did it!",
+   "at": "ID000_share_default_telop_text:10"
+  },
+  {
+   "ja": "それでいいの?",
+   "en": "You sure about that?",
+   "at": "ID000_share_default_telop_text:20"
+  },
+  {
+   "ja": "なるほどね",
+   "en": "I see.",
+   "at": "ID000_share_default_telop_text:30"
+  }
+ ]
+}

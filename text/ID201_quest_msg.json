@@ -1,0 +1,172 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｱさんは「ｲ」を使った!",
+   "en": "ｱ used \"ｲ\"!",
+   "at": "201_QUESTMSG_TEXT:6001"
+  },
+  {
+   "ja": "しかし 「ｱ」は 発動しなかった……",
+   "en": "But \"ｱ\" didn't activate...",
+   "at": "201_QUESTMSG_TEXT:6002"
+  },
+  {
+   "ja": "しかし ｱさんは 防御している……",
+   "en": "But ｱ is defending...",
+   "at": "201_QUESTMSG_TEXT:6003"
+  },
+  {
+   "ja": "しかし ｱさんは 攻撃している……",
+   "en": "But ｱ is attacking...",
+   "at": "201_QUESTMSG_TEXT:6004"
+  },
+  {
+   "ja": "しかし ｱさんは 致命傷を負っていない……",
+   "en": "But ｱ isn't badly hurt...",
+   "at": "201_QUESTMSG_TEXT:6005"
+  },
+  {
+   "ja": "しかし 相手は 勝てる属性を持っていなかった…",
+   "en": "But the foe had no winning element...",
+   "at": "201_QUESTMSG_TEXT:6006"
+  },
+  {
+   "ja": "しかし ｱさんは 「ｲ」を　使った！",
+   "en": "But ｱ used \"ｲ\"!",
+   "at": "201_QUESTMSG_TEXT:6007"
+  },
+  {
+   "ja": "ｱさんは アイテムを 発動できない！",
+   "en": "ｱ can't activate items!",
+   "at": "201_QUESTMSG_TEXT:6008"
+  },
+  {
+   "ja": "ｱさんは アイテムを 使わなかった……",
+   "en": "ｱ didn't use an item...",
+   "at": "201_QUESTMSG_TEXT:6009"
+  },
+  {
+   "ja": "このアイテム運用はまだ実装されておりません（※デバックメッセージ）",
+   "en": "This item behavior isn't implemented yet (debug message)",
+   "at": "201_QUESTMSG_TEXT:6010"
+  },
+  {
+   "ja": "ｱさんの 攻撃！",
+   "en": "ｱ attacks!",
+   "at": "201_QUESTMSG_TEXT:6011"
+  },
+  {
+   "ja": "ｱさんに ｲの ダメージ！！",
+   "en": "ｲ damage to ｱ!!",
+   "at": "201_QUESTMSG_TEXT:6012"
+  },
+  {
+   "ja": "「ｲ属性」 で「ｴ属性」の",
+   "en": "\"ｲ element\" vs. \"ｴ element\":",
+   "at": "201_QUESTMSG_TEXT:6013"
+  },
+  {
+   "ja": "与えるダメージが ｱ％になった！",
+   "en": "Damage dealt became ｱ%!",
+   "at": "201_QUESTMSG_TEXT:6014"
+  },
+  {
+   "ja": "与えるダメージは 変わらなかった……",
+   "en": "Damage dealt didn't change...",
+   "at": "201_QUESTMSG_TEXT:6015"
+  },
+  {
+   "ja": "新しいアイテムが 出現した！",
+   "en": "A new item appeared!",
+   "at": "201_QUESTMSG_TEXT:6016"
+  },
+  {
+   "ja": "ｱさんは きぜつした……",
+   "en": "ｱ fainted...",
+   "at": "201_QUESTMSG_TEXT:6017"
+  },
+  {
+   "ja": "しかし ｱさんは アイテムを使う体力がなかった……",
+   "en": "But ｱ had no strength left to use an item...",
+   "at": "201_QUESTMSG_TEXT:6018"
+  },
+  {
+   "ja": "しかし ｱさんは 発動に失敗してしまった……",
+   "en": "But ｱ failed to activate it...",
+   "at": "201_QUESTMSG_TEXT:6019"
+  },
+  {
+   "ja": "やった！ｱさんは 必殺アイテムを 手に入れた！！",
+   "en": "Yes! ｱ got a special item!!",
+   "at": "201_QUESTMSG_TEXT:6020"
+  },
+  {
+   "ja": "２人は 必殺アイテムを 手に入れた！！",
+   "en": "Both got a special item!!",
+   "at": "201_QUESTMSG_TEXT:6021"
+  },
+  {
+   "ja": "しかし 既に相手は きぜつしている……",
+   "en": "But the foe has already fainted...",
+   "at": "201_QUESTMSG_TEXT:6022"
+  },
+  {
+   "ja": "しかし 相手はアイテムを持っていなかった……",
+   "en": "But the foe had no items...",
+   "at": "201_QUESTMSG_TEXT:6023"
+  },
+  {
+   "ja": "アイテムの効果はないようだ……",
+   "en": "The item had no effect...",
+   "at": "201_QUESTMSG_TEXT:6024"
+  },
+  {
+   "ja": "ｱさんの タイプは 「ｲ」になった！",
+   "en": "ｱ's type became \"ｲ\"!",
+   "at": "201_QUESTMSG_TEXT:6025"
+  },
+  {
+   "ja": "しかし ｱさんは 手持ちのアイテムが いっぱいだったので戻した……",
+   "en": "But ｱ's hand was full, so it was returned...",
+   "at": "201_QUESTMSG_TEXT:6026"
+  },
+  {
+   "ja": "アイテムは 手元にもどった……",
+   "en": "The item returned to your hand...",
+   "at": "201_QUESTMSG_TEXT:6027"
+  },
+  {
+   "ja": "アイテムは 捨てられてしまった……",
+   "en": "The item was thrown away...",
+   "at": "201_QUESTMSG_TEXT:6028"
+  },
+  {
+   "ja": "ｱさんは アイテムを手に入れた！",
+   "en": "ｱ got an item!",
+   "at": "201_QUESTMSG_TEXT:6029"
+  },
+  {
+   "ja": "相手のアイテムは 「ｱ」 だった！",
+   "en": "The foe's item was \"ｱ\"!",
+   "at": "201_QUESTMSG_TEXT:6030"
+  },
+  {
+   "ja": "相手はアイテムを選んでいなかった…",
+   "en": "The foe didn't choose an item...",
+   "at": "201_QUESTMSG_TEXT:6031"
+  },
+  {
+   "ja": "同じ属性だったため",
+   "en": "Since they were the same element,",
+   "at": "201_QUESTMSG_TEXT:6032"
+  },
+  {
+   "ja": "変化するアイテムを持っていなかった……",
+   "en": "there was no item to change...",
+   "at": "201_QUESTMSG_TEXT:6033"
+  }
+ ]
+}

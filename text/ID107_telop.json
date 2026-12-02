@@ -1,0 +1,452 @@
+{
+ "files": [
+  "src/107_narabekae/107_narabekae.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "おーい、ｺか？",
+   "en": "Hey, is that ｺ?",
+   "at": "ID107_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "あのさ、前に気になるって言ってた",
+   "en": "So, that thing you said you were curious about,",
+   "at": "ID107_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "あれは少なくないみたいだぞ？",
+   "en": "looks like it's not small, huh?",
+   "at": "ID107_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "まぁ役にたったか分からないが",
+   "en": "Well, dunno if that helped,",
+   "at": "ID107_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "頑張れよ、じゃあなぁ",
+   "en": "but hang in there. Later!",
+   "at": "ID107_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "もしもし吉田さん？あれｺさんですか",
+   "en": "Hello, Mr. Yoshida? Oh, is this ｺ?",
+   "at": "ID107_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "・・・あっ、間違えました!ｺさんか",
+   "en": "...Oh, wrong number! It's ｺ.",
+   "at": "ID107_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "ひさしぶりですよね、最近どうですか、",
+   "en": "Long time no see. How've you been?",
+   "at": "ID107_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "天気もいいですよね、え？ 今はそれ所じゃない？",
+   "en": "Nice weather, huh? What? Not the time for that?",
+   "at": "ID107_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "へー、問題ですかー少し教えてくださいよ",
+   "en": "Oh, a question? Tell me a little about it.",
+   "at": "ID107_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "それならｳは多くなさそうじゃないですか",
+   "en": "In that case, ｳ doesn't seem like much, does it?",
+   "at": "ID107_TELOP_TEXT_TEXT:11"
+  },
+  {
+   "ja": "邪魔そうなので、失礼しますね",
+   "en": "Looks like I'm in the way, so I'll go now.",
+   "at": "ID107_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "はいはぁい、私の事呼んだ？",
+   "en": "Yes, yes! Did you call me?",
+   "at": "ID107_TELOP_TEXT_TEXT:13"
+  },
+  {
+   "ja": "あれ？ｺに",
+   "en": "Huh? To ｺ...",
+   "at": "ID107_TELOP_TEXT_TEXT:14"
+  },
+  {
+   "ja": "まぁそんな事どうでもいっかぁ、",
+   "en": "Oh well, never mind that.",
+   "at": "ID107_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "なんかねぇ、誰かの声が聞こえるの、",
+   "en": "You know, I hear someone's voice,",
+   "at": "ID107_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "それがねー、ｱは多いぞーって",
+   "en": "and it says, \"ｱ is a lot!\"",
+   "at": "ID107_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "それがねー、ｲは少ないぞーって",
+   "en": "and it says, \"ｲ is a little!\"",
+   "at": "ID107_TELOP_TEXT_TEXT:18"
+  },
+  {
+   "ja": "気持ち悪くない、まぁそれだけぇ、",
+   "en": "Isn't that creepy? Well, that's all.",
+   "at": "ID107_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "それじゃぁねぇ",
+   "en": "Bye-bye.",
+   "at": "ID107_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "もしもし、ｺ様でございますか？",
+   "en": "Hello, is this ｺ?",
+   "at": "ID107_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "この度は弊社の商品をお使いいただき",
+   "en": "Thank you very much for",
+   "at": "ID107_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "誠にありがとうございます。",
+   "en": "using our company's products.",
+   "at": "ID107_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "つきましては、未来を予知するサービスも始めました。",
+   "en": "We have also launched a future-prediction service.",
+   "at": "ID107_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "その結果、ｳは一番上では無いようです。",
+   "en": "The result: ｳ does not appear to be at the top.",
+   "at": "ID107_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "もう一度、 ｳは一番上では無いようです。",
+   "en": "Once more: ｳ does not appear to be at the top.",
+   "at": "ID107_TELOP_TEXT_TEXT:26"
+  },
+  {
+   "ja": "これからも弊社のサービスのご利用宜しくお願いいたします。",
+   "en": "We look forward to your continued use of our services.",
+   "at": "ID107_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "ちょっと、 あんな時間に連絡しないでよ!",
+   "en": "Hey, don't call me at a time like that!",
+   "at": "ID107_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "、 え？ 聞きたい事がある？",
+   "en": "...What? You have something to ask?",
+   "at": "ID107_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "何よ？ 早くいいなさいよ!",
+   "en": "What is it? Hurry up and say it!",
+   "at": "ID107_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "そんなの、ｱは多くて当たり前でしょ!",
+   "en": "Obviously ｱ is a lot!",
+   "at": "ID107_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "聞こえたの？ ｱは多くて当たり前なのよ!",
+   "en": "Did you hear me? Of course ｱ is a lot!",
+   "at": "ID107_TELOP_TEXT_TEXT:32"
+  },
+  {
+   "ja": "いちいちそんな事で連絡しないでよね、",
+   "en": "Don't call me over every little thing,",
+   "at": "ID107_TELOP_TEXT_TEXT:33"
+  },
+  {
+   "ja": "もう電話してこないでよ!",
+   "en": "and don't call me again!",
+   "at": "ID107_TELOP_TEXT_TEXT:34"
+  },
+  {
+   "ja": "あの・・・、ｺ先輩・・・",
+   "en": "Um... ｺ, senpai...",
+   "at": "ID107_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "私、先輩の後輩の希ですぅ",
+   "en": "It's Nozomi, your junior...",
+   "at": "ID107_TELOP_TEXT_TEXT:36"
+  },
+  {
+   "ja": "せ、先輩に伝えたい事が・・・",
+   "en": "Th-there's something I want to tell you...",
+   "at": "ID107_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "私!ｱは多いと思います!",
+   "en": "I... I think ｱ is a lot!",
+   "at": "ID107_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "私!ｲは少ないと思います!",
+   "en": "I... I think ｲ is a little!",
+   "at": "ID107_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "今まで伝えられなくてごめんなさい・・・",
+   "en": "I'm sorry I couldn't tell you until now...",
+   "at": "ID107_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "私・・・先輩の役に立ちたかったんです!",
+   "en": "I... I wanted to be useful to you!",
+   "at": "ID107_TELOP_TEXT_TEXT:41"
+  },
+  {
+   "ja": "それでは・・・失礼します・・・さ、さようなら!",
+   "en": "W-well then... good-bye!",
+   "at": "ID107_TELOP_TEXT_TEXT:42"
+  },
+  {
+   "ja": "もしもし、 もしもし、 電波悪いみたい、",
+   "en": "Hello? Hello? Bad signal, I think.",
+   "at": "ID107_TELOP_TEXT_TEXT:43"
+  },
+  {
+   "ja": "聞こえてる？ こっちは聞こえてるよ？",
+   "en": "Can you hear me? I can hear you, you know?",
+   "at": "ID107_TELOP_TEXT_TEXT:44"
+  },
+  {
+   "ja": "うーん、聞こえてるのかなー",
+   "en": "Hmm, can you hear me?",
+   "at": "ID107_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "まぁいっか、 あのね？",
+   "en": "Oh well. So, listen?",
+   "at": "ID107_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "前に聞いてた、ｱとｳなんだけどね、",
+   "en": "About that ｱ and ｳ you asked about,",
+   "at": "ID107_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "前に聞いてた、ｲとｳなんだけどね、",
+   "en": "About that ｲ and ｳ you asked about,",
+   "at": "ID107_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "ｳは、ｱより少ないみたいだよ",
+   "en": "ｳ seems to be less than ｱ.",
+   "at": "ID107_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "ｳは、ｲより多いみたいだよ",
+   "en": "ｳ seems to be more than ｲ.",
+   "at": "ID107_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "聞こえてたのかな？ まぁいっか、 私は、 関係ないし",
+   "en": "Did you hear that? Oh well, it's not my problem.",
+   "at": "ID107_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "それじゃあねぇ",
+   "en": "Bye now.",
+   "at": "ID107_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "ｺ？、俺だけど。",
+   "en": "ｺ? It's me.",
+   "at": "ID107_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "俺と一緒に、星でも見に行こうぜ",
+   "en": "Let's go look at the stars together.",
+   "at": "ID107_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "え？何？聞こえない？行くよな？",
+   "en": "What? You can't hear? You're coming, right?",
+   "at": "ID107_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "それが終わらないといけない？",
+   "en": "You've gotta finish that first?",
+   "at": "ID107_TELOP_TEXT_TEXT:56"
+  },
+  {
+   "ja": "しゃあねぇな、 俺に最初から頼れよ、",
+   "en": "Fine. Should've relied on me from the start.",
+   "at": "ID107_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "一度しか言わないから間違えんなよ？",
+   "en": "I'm only saying it once, so get it right.",
+   "at": "ID107_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "ｱは、ｲより多いな",
+   "en": "ｱ is more than ｲ.",
+   "at": "ID107_TELOP_TEXT_TEXT:59"
+  },
+  {
+   "ja": "もう一度っ、ｱは、ｲより多いな、",
+   "en": "Once more: ｱ is more than ｲ.",
+   "at": "ID107_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "二度も言ってしまったじゃないか、",
+   "en": "Now you made me say it twice.",
+   "at": "ID107_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "それだけお前の事を思ってるんだよ",
+   "en": "That's how much I care about you.",
+   "at": "ID107_TELOP_TEXT_TEXT:62"
+  },
+  {
+   "ja": "終わったら俺に連絡くれよ、 じゃあな",
+   "en": "Call me when you're done. Later.",
+   "at": "ID107_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "こちら、検索サポートセンターです。",
+   "en": "This is the Search Support Center.",
+   "at": "ID107_TELOP_TEXT_TEXT:64"
+  },
+  {
+   "ja": "何か、おなやみのようですね？",
+   "en": "It sounds like you have a problem?",
+   "at": "ID107_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "そのような、おなやみは、",
+   "en": "For a problem like that,",
+   "at": "ID107_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "多く耳にしております。",
+   "en": "we hear about it often.",
+   "at": "ID107_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "準備はよろしいですか？では、",
+   "en": "Are you ready? Then,",
+   "at": "ID107_TELOP_TEXT_TEXT:68"
+  },
+  {
+   "ja": "ｱは、 ｲより、多いです。",
+   "en": "ｱ is more than ｲ.",
+   "at": "ID107_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "また、ｱは、 ｳより、多いです。",
+   "en": "Also, ｱ is more than ｳ.",
+   "at": "ID107_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "ｲは、 ｱより、少ないです。",
+   "en": "ｲ is less than ｱ.",
+   "at": "ID107_TELOP_TEXT_TEXT:71"
+  },
+  {
+   "ja": "また、 ｲ、 はｳより、少ないです。",
+   "en": "Also, ｲ is less than ｳ.",
+   "at": "ID107_TELOP_TEXT_TEXT:72"
+  },
+  {
+   "ja": "お役に立てたでしょうか？",
+   "en": "Was that helpful?",
+   "at": "ID107_TELOP_TEXT_TEXT:73"
+  },
+  {
+   "ja": "それでは失礼いたします。",
+   "en": "We'll take our leave now.",
+   "at": "ID107_TELOP_TEXT_TEXT:74"
+  },
+  {
+   "ja": "もしもぉし、ｺさんはいてますかー？",
+   "en": "Hellooo, is ｺ in there?",
+   "at": "ID107_TELOP_TEXT_TEXT:75"
+  },
+  {
+   "ja": "ｺさーん、いてるんですよねー？",
+   "en": "ｺ, you're in there, ain't ya?",
+   "at": "ID107_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "ええかげんにしてくださいよ？ ｺさーん？",
+   "en": "Knock it off, will ya? ｺ?",
+   "at": "ID107_TELOP_TEXT_TEXT:77"
+  },
+  {
+   "ja": "やっと出てきてくれましたか、",
+   "en": "Finally came out, huh?",
+   "at": "ID107_TELOP_TEXT_TEXT:78"
+  },
+  {
+   "ja": "逃げるつもりやないんか、心配してたんですわ？",
+   "en": "I was worried you were gonna run off, see?",
+   "at": "ID107_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "おい、今、何を隠した？",
+   "en": "Hey, what'd you just hide?",
+   "at": "ID107_TELOP_TEXT_TEXT:80"
+  },
+  {
+   "ja": "ださんかい、なんや、その問題わ？",
+   "en": "Hand it over. What's this question?",
+   "at": "ID107_TELOP_TEXT_TEXT:81"
+  },
+  {
+   "ja": "この問題が分からない？",
+   "en": "You can't figure this one out?",
+   "at": "ID107_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "俺、こういうの好きなんや、まかせとけ、",
+   "en": "I love this stuff. Leave it to me.",
+   "at": "ID107_TELOP_TEXT_TEXT:83"
+  },
+  {
+   "ja": "ｳは、ｲより、おおいやろ、",
+   "en": "ｳ's more than ｲ, right?",
+   "at": "ID107_TELOP_TEXT_TEXT:84"
+  },
+  {
+   "ja": "ｱは、ｳより、おおいやろ、",
+   "en": "ｱ's more than ｳ, right?",
+   "at": "ID107_TELOP_TEXT_TEXT:85"
+  },
+  {
+   "ja": "これで分かったか？ あ？ わからんて!",
+   "en": "Get it now? Huh? You don't?!",
+   "at": "ID107_TELOP_TEXT_TEXT:86"
+  },
+  {
+   "ja": "楽しかったわ、また今度な",
+   "en": "That was fun. See ya next time.",
+   "at": "ID107_TELOP_TEXT_TEXT:89"
+  },
+  {
+   "ja": "ｱだけどさ？",
+   "en": "About ｱ, though?",
+   "at": "ID107_TELOP_TEXT_TEXT:90"
+  },
+  {
+   "ja": "呼ばれた気がしたんだけどなぁ、",
+   "en": "I thought somebody called me...",
+   "at": "ID107_TELOP_TEXT_TEXT:91"
+  }
+ ]
+}

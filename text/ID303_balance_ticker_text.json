@@ -1,0 +1,22 @@
+{
+ "files": [
+  "src/303_balance/303_balance.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌫コトバﾀを取る㌫巣箱ﾀをえらんでください。",
+   "en": "Choose a ㌫birdhouseﾀ to take a ㌫wordﾀ from.",
+   "at": "ticker_balance:100"
+  },
+  {
+   "ja": "えらんだコトバの㌫ヒット数ﾀで ㌫重さﾀと㌫得点ﾀがわかります。",
+   "en": "The chosen word's ㌫hitsﾀ show its ㌫weightﾀ and ㌫pointsﾀ.",
+   "at": "ticker_balance:101"
+  },
+  {
+   "ja": "もう一度㌫同じ側ﾀから㌫コトバﾀをえらんで、バランスを調整できます。",
+   "en": "Choose another ㌫wordﾀ from the ㌫same sideﾀ to adjust the balance.",
+   "at": "ticker_balance:102"
+  }
+ ]
+}

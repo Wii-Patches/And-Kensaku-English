@@ -1,0 +1,47 @@
+{
+ "files": [
+  "src/107_narabekae/107_narabekae.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんにちは！",
+   "en": "Hello!",
+   "at": "scene_normal_game_start:100"
+  },
+  {
+   "ja": "コトバをヒット数のじゅんにならべかえましょう！",
+   "en": "Let's sort the words by hits!",
+   "at": "scene_normal_game_start:101"
+  },
+  {
+   "ja": "ワーイ！",
+   "en": "Yay!",
+   "at": "scene_normal_stage_clear:100"
+  },
+  {
+   "ja": "おっと！",
+   "en": "Oops!",
+   "at": "scene_normal_stage_failed:100"
+  },
+  {
+   "ja": "ただしくならべかえできたようですね！",
+   "en": "Looks like you sorted them correctly!",
+   "at": "scene_normal_next_stage:100"
+  },
+  {
+   "ja": "このちょうしです！",
+   "en": "Keep it up!",
+   "at": "scene_normal_next_stage:101"
+  },
+  {
+   "ja": "もうすこしでクリアです！",
+   "en": "You're almost there!",
+   "at": "scene_normal_next_stage_last:100"
+  },
+  {
+   "ja": "がんばってください！",
+   "en": "Do your best!",
+   "at": "scene_normal_next_stage_last:101"
+  }
+ ]
+}

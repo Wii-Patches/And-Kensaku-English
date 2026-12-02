@@ -1,0 +1,12 @@
+{
+ "files": [
+  "src/302_wall/302_wall.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌫ヒット数ﾀがいちばん㌫少ないコトバﾀをえらぶとばくだんがバクハツします。",
+   "en": "Choose the word with the ㌫fewest hitsﾀ and the bomb explodes.",
+   "at": "ticker_step:100"
+  }
+ ]
+}

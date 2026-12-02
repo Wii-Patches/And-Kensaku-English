@@ -1,0 +1,102 @@
+{
+ "files": [
+  "src/310_panel9/310_panel9.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ビンゴ！",
+   "en": "Bingo!",
+   "at": "scene_bingo_cheer:100"
+  },
+  {
+   "ja": "Bボタンで コトバを もどせます",
+   "en": "Press the B Button to take back a word.",
+   "at": "scene_b_back:100"
+  },
+  {
+   "ja": "おしいです",
+   "en": "So close.",
+   "at": "scene_dissapoint_cheer:100"
+  },
+  {
+   "ja": "エクセレント！",
+   "en": "Excellent!",
+   "at": "scene_excellent_cheer:100"
+  },
+  {
+   "ja": "ざんねん！",
+   "en": "Too bad!",
+   "at": "scene_failed_cheer:100"
+  },
+  {
+   "ja": "スタート！",
+   "en": "Start!",
+   "at": "scene_gamestart:100"
+  },
+  {
+   "ja": "すごいです！",
+   "en": "Amazing!",
+   "at": "scene_good_cheer:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_great_cheer:100"
+  },
+  {
+   "ja": "さいごのターンです",
+   "en": "This is the final turn.",
+   "at": "scene_lastturn_start:100"
+  },
+  {
+   "ja": "じゅんばんをシャッフルします",
+   "en": "Shuffling the order.",
+   "at": "scene_playershuffle:100"
+  },
+  {
+   "ja": "じぶんの パネルは\nよこどり できません…",
+   "en": "You can't steal\nyour own panel...",
+   "at": "scene_bingo_event_nointerception:100"
+  },
+  {
+   "ja": "とりかえたいパネルを\n1枚 えらんでください",
+   "en": "Choose 1 panel\nyou want to swap.",
+   "at": "scene_bingo_event_change1st:100"
+  },
+  {
+   "ja": "とりかえる先の パネルを\nえらんでください",
+   "en": "Choose the panel\nto swap it with.",
+   "at": "scene_bingo_event_change2nd:100"
+  },
+  {
+   "ja": "㌘へ\nようこそ！",
+   "en": "Welcome to\n㌘!",
+   "at": "scene_bingo_start:100"
+  },
+  {
+   "ja": "パネルを あつめて\n1位を 目指しましょう！",
+   "en": "Collect panels\nand aim for 1st place!",
+   "at": "scene_bingo_start:101"
+  },
+  {
+   "ja": "がんばっているｺさんに、逆転チャンスです！",
+   "en": "A comeback chance for the hard-working ｺ!",
+   "at": "scene_bingo_plus_event:100"
+  },
+  {
+   "ja": "ｺさん、まだまだ逆転のチャンスはありますよ！",
+   "en": "ｺ, there's still plenty of chance for a comeback!",
+   "at": "scene_bingo_very_plus_event:100"
+  },
+  {
+   "ja": "おっと！順調なｺさんにあやしい影が…？",
+   "en": "Uh-oh! A shadow looms over ｺ, who's doing so well...?",
+   "at": "scene_bingo_minus_event:100"
+  },
+  {
+   "ja": "あわわわ、絶好調のｺさんに最大のピンチが…！",
+   "en": "Eek! The biggest crisis yet for ｺ, who's on a roll...!",
+   "at": "scene_bingo_very_minus_event:100"
+  }
+ ]
+}

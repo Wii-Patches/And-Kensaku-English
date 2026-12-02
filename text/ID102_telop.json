@@ -1,0 +1,898 @@
+{
+ "files": [
+  "src/102_step/102_step.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "何段いくかな？",
+   "en": "How many steps will you go?",
+   "at": "ID102_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "ヒット数で階段を増やしていこう",
+   "en": "Add stairs with your hits.",
+   "at": "ID102_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "検索すると階段が伸びますよ",
+   "en": "Searching makes the stairs grow.",
+   "at": "ID102_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "ｺさん、落ち着いて",
+   "en": "Calm down, ｺ.",
+   "at": "ID102_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "階段をのばそう!",
+   "en": "Build up those stairs!",
+   "at": "ID102_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "挽回していこう!",
+   "en": "Let's make a comeback!",
+   "at": "ID102_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "ドンマイ",
+   "en": "Don't sweat it.",
+   "at": "ID102_TELOP_TEXT_TEXT:11"
+  },
+  {
+   "ja": "落ち着いて選ぶんだ",
+   "en": "Choose calmly.",
+   "at": "ID102_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "落ち着いて選んでいこう",
+   "en": "Let's choose calmly.",
+   "at": "ID102_TELOP_TEXT_TEXT:13"
+  },
+  {
+   "ja": "あきらめるな",
+   "en": "Don't give up!",
+   "at": "ID102_TELOP_TEXT_TEXT:14"
+  },
+  {
+   "ja": "ちょっと遅かったね",
+   "en": "A little too slow.",
+   "at": "ID102_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "焦らずいこう",
+   "en": "No need to rush.",
+   "at": "ID102_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "大丈夫、落ち着いて",
+   "en": "It's OK, stay calm.",
+   "at": "ID102_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "「ｳ」でアイテムが取れるよ",
+   "en": "\"ｳ\" gets you an item.",
+   "at": "ID102_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "「ｳ」でアイテムが手に入るぞ",
+   "en": "\"ｳ\" will get you an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "「ｳ」、「ｳ」!",
+   "en": "\"ｳ\", \"ｳ\"!",
+   "at": "ID102_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "「ｳ」でアイテムゲットだ",
+   "en": "\"ｳ\" gets an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "「ｳ」を選ぶんだ",
+   "en": "Choose \"ｳ\"!",
+   "at": "ID102_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "「ｳ」でアイテムをゲットだ",
+   "en": "Get an item with \"ｳ\"!",
+   "at": "ID102_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "「ｳ」を狙おう!",
+   "en": "Go for \"ｳ\"!",
+   "at": "ID102_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "「ｳ」だよ! 「ｳ」!",
+   "en": "It's \"ｳ\"! \"ｳ\"!",
+   "at": "ID102_TELOP_TEXT_TEXT:26"
+  },
+  {
+   "ja": "アイテムの使いどきだよ",
+   "en": "Time to use an item.",
+   "at": "ID102_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "アイテムだ! アイテム!",
+   "en": "Items! Use an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "アイテムを使おう!",
+   "en": "Let's use an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "ガンガンアイテムを使おう!",
+   "en": "Use items like crazy!",
+   "at": "ID102_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "ピンチから脱出しよう!",
+   "en": "Let's escape this pinch!",
+   "at": "ID102_TELOP_TEXT_TEXT:32"
+  },
+  {
+   "ja": "アイテムを使わないか",
+   "en": "Why not use an item?",
+   "at": "ID102_TELOP_TEXT_TEXT:33"
+  },
+  {
+   "ja": "アイテムで時間をとめよう!",
+   "en": "Stop time with an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "アイテムでしのごう",
+   "en": "Get by with an item.",
+   "at": "ID102_TELOP_TEXT_TEXT:36"
+  },
+  {
+   "ja": "アイテムで時間をとめれるよ",
+   "en": "You can stop time with an item.",
+   "at": "ID102_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "アイテムを今使わないと!",
+   "en": "Use an item now!",
+   "at": "ID102_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "ここがアイテムの使いどきだぞ",
+   "en": "This is the time to use an item.",
+   "at": "ID102_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "ピンチだよアイテム使おう!",
+   "en": "You're in a pinch, use an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "早くアイテムを使おう!",
+   "en": "Use an item, quick!",
+   "at": "ID102_TELOP_TEXT_TEXT:42"
+  },
+  {
+   "ja": "ガンガンアイテムつかっちゃえ",
+   "en": "Use items like crazy!",
+   "at": "ID102_TELOP_TEXT_TEXT:43"
+  },
+  {
+   "ja": "アイテムを忘れていない？",
+   "en": "Did you forget your items?",
+   "at": "ID102_TELOP_TEXT_TEXT:44"
+  },
+  {
+   "ja": "ピンチだ、アイテム使わなきゃ",
+   "en": "It's a pinch, use an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "早く早くアイテム使おう!",
+   "en": "Hurry, hurry, use an item!",
+   "at": "ID102_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "アイテムでピンチを脱出できるかもしれないよ",
+   "en": "An item might get you out of this pinch.",
+   "at": "ID102_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "「ｱ ｲ」は気になるね",
+   "en": "\"ｱ ｲ\" is intriguing.",
+   "at": "ID102_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "「ｱ ｲ」はいい響きね",
+   "en": "\"ｱ ｲ\" has a nice ring.",
+   "at": "ID102_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」はありかも",
+   "en": "\"ｲ\" with \"ｱ\" might work.",
+   "at": "ID102_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "「ｱ ｲ」なら間違いないよ",
+   "en": "\"ｱ ｲ\" can't go wrong.",
+   "at": "ID102_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "「ｱ ｲ」とは独創的です",
+   "en": "\"ｱ ｲ\" is creative.",
+   "at": "ID102_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」だ",
+   "en": "\"ｱ\" with \"ｲ\"!",
+   "at": "ID102_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "「ｱ ｲ」とは興味深い",
+   "en": "\"ｱ ｲ\" is interesting.",
+   "at": "ID102_TELOP_TEXT_TEXT:56"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」で大丈夫?",
+   "en": "\"ｱ\" with \"ｲ\", is that OK?",
+   "at": "ID102_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」でいいの？",
+   "en": "\"ｱ\" with \"ｲ\", are you sure?",
+   "at": "ID102_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」かぁ",
+   "en": "\"ｱ\" with \"ｲ\", huh...",
+   "at": "ID102_TELOP_TEXT_TEXT:59"
+  },
+  {
+   "ja": "難しい選択だったね",
+   "en": "That was a tough choice.",
+   "at": "ID102_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "ちょっと無理があったね",
+   "en": "That was a bit of a stretch.",
+   "at": "ID102_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "お題が難しかったよ",
+   "en": "The Topic was hard.",
+   "at": "ID102_TELOP_TEXT_TEXT:62"
+  },
+  {
+   "ja": "よくない組み合わせだった",
+   "en": "That combo wasn't great.",
+   "at": "ID102_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "難しい時もあるよ",
+   "en": "It's hard sometimes.",
+   "at": "ID102_TELOP_TEXT_TEXT:64"
+  },
+  {
+   "ja": "この組み合わせはダメですか",
+   "en": "This combo's no good?",
+   "at": "ID102_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "ちょっと少なかった",
+   "en": "A little low.",
+   "at": "ID102_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "難しいお題だったね",
+   "en": "That was a hard Topic.",
+   "at": "ID102_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "少しでも伸びたね!",
+   "en": "It grew at least a little!",
+   "at": "ID102_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "思ったより少なかった・・・",
+   "en": "Lower than I thought...",
+   "at": "ID102_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "微妙なとこです",
+   "en": "That's borderline.",
+   "at": "ID102_TELOP_TEXT_TEXT:71"
+  },
+  {
+   "ja": "微妙なヒット数です",
+   "en": "A so-so number of hits.",
+   "at": "ID102_TELOP_TEXT_TEXT:72"
+  },
+  {
+   "ja": "意外と少ないな",
+   "en": "Surprisingly low.",
+   "at": "ID102_TELOP_TEXT_TEXT:73"
+  },
+  {
+   "ja": "微妙な数だ",
+   "en": "A so-so number.",
+   "at": "ID102_TELOP_TEXT_TEXT:74"
+  },
+  {
+   "ja": "うん、いいね!",
+   "en": "Yeah, nice!",
+   "at": "ID102_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "そこそこ行ったね",
+   "en": "Got a decent amount.",
+   "at": "ID102_TELOP_TEXT_TEXT:77"
+  },
+  {
+   "ja": "なかなかのヒット数だ",
+   "en": "Pretty good hits.",
+   "at": "ID102_TELOP_TEXT_TEXT:78"
+  },
+  {
+   "ja": "いいペースですね",
+   "en": "Good pace.",
+   "at": "ID102_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "好調だね",
+   "en": "Doing well!",
+   "at": "ID102_TELOP_TEXT_TEXT:80"
+  },
+  {
+   "ja": "いい感じだよ",
+   "en": "Looking good!",
+   "at": "ID102_TELOP_TEXT_TEXT:81"
+  },
+  {
+   "ja": "どんどん行こう!",
+   "en": "Keep it coming!",
+   "at": "ID102_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "手ごたえのあるヒット数ですね",
+   "en": "A solid number of hits.",
+   "at": "ID102_TELOP_TEXT_TEXT:83"
+  },
+  {
+   "ja": "いいヒット数がでました",
+   "en": "Got some good hits.",
+   "at": "ID102_TELOP_TEXT_TEXT:84"
+  },
+  {
+   "ja": "すごいぞ!",
+   "en": "Amazing!",
+   "at": "ID102_TELOP_TEXT_TEXT:86"
+  },
+  {
+   "ja": "いい選択したな!",
+   "en": "Good choice!",
+   "at": "ID102_TELOP_TEXT_TEXT:87"
+  },
+  {
+   "ja": "一気に増えるぞ",
+   "en": "That'll jump way up!",
+   "at": "ID102_TELOP_TEXT_TEXT:88"
+  },
+  {
+   "ja": "よし、やったぞ!",
+   "en": "All right, you did it!",
+   "at": "ID102_TELOP_TEXT_TEXT:89"
+  },
+  {
+   "ja": "こんなにヒットするとは驚いた",
+   "en": "Wow, I'm surprised it got so many hits.",
+   "at": "ID102_TELOP_TEXT_TEXT:90"
+  },
+  {
+   "ja": "すばらしい選択だ",
+   "en": "A splendid choice.",
+   "at": "ID102_TELOP_TEXT_TEXT:91"
+  },
+  {
+   "ja": "いっきに伸びたな!",
+   "en": "It shot right up!",
+   "at": "ID102_TELOP_TEXT_TEXT:92"
+  },
+  {
+   "ja": "いい引きだな!",
+   "en": "Nice draw!",
+   "at": "ID102_TELOP_TEXT_TEXT:93"
+  },
+  {
+   "ja": "これはすごい!",
+   "en": "This is amazing!",
+   "at": "ID102_TELOP_TEXT_TEXT:94"
+  },
+  {
+   "ja": "このヒット数にはビックリしました!",
+   "en": "These hits surprised me!",
+   "at": "ID102_TELOP_TEXT_TEXT:95"
+  },
+  {
+   "ja": "チャンス到来？",
+   "en": "Here comes a chance?",
+   "at": "ID102_TELOP_TEXT_TEXT:96"
+  },
+  {
+   "ja": "増える段数が倍になるアイテムよ",
+   "en": "This item doubles the steps you add.",
+   "at": "ID102_TELOP_TEXT_TEXT:97"
+  },
+  {
+   "ja": "使うタイミングが難しいね",
+   "en": "Timing is tricky with this one.",
+   "at": "ID102_TELOP_TEXT_TEXT:98"
+  },
+  {
+   "ja": "ピンチの時に使おう",
+   "en": "Use it in a pinch.",
+   "at": "ID102_TELOP_TEXT_TEXT:99"
+  },
+  {
+   "ja": "いいアイテムが手に入ったね",
+   "en": "You got a good item.",
+   "at": "ID102_TELOP_TEXT_TEXT:100"
+  },
+  {
+   "ja": "たくさん階段が伸びるようになるよ",
+   "en": "Lots more stairs will grow.",
+   "at": "ID102_TELOP_TEXT_TEXT:101"
+  },
+  {
+   "ja": "手札を交換できるアイテムね",
+   "en": "This item swaps your hand.",
+   "at": "ID102_TELOP_TEXT_TEXT:103"
+  },
+  {
+   "ja": "手札に困ったら使おう",
+   "en": "Use it when your hand is bad.",
+   "at": "ID102_TELOP_TEXT_TEXT:104"
+  },
+  {
+   "ja": "手札に自信がないときに使えるね",
+   "en": "Use it when you're unsure of your hand.",
+   "at": "ID102_TELOP_TEXT_TEXT:105"
+  },
+  {
+   "ja": "引きが悪い時に使ってみたら",
+   "en": "Try it when your draws are bad.",
+   "at": "ID102_TELOP_TEXT_TEXT:106"
+  },
+  {
+   "ja": "お題と合わない時に使えるね",
+   "en": "Use it when your words don't fit the Topic.",
+   "at": "ID102_TELOP_TEXT_TEXT:107"
+  },
+  {
+   "ja": "お題を変えれるアイテムよ",
+   "en": "This item can change the Topic.",
+   "at": "ID102_TELOP_TEXT_TEXT:110"
+  },
+  {
+   "ja": "手札と合わない時に使えるね",
+   "en": "Use it when the Topic doesn't fit your hand.",
+   "at": "ID102_TELOP_TEXT_TEXT:111"
+  },
+  {
+   "ja": "お題も変えれるのね",
+   "en": "You can change the Topic too.",
+   "at": "ID102_TELOP_TEXT_TEXT:112"
+  },
+  {
+   "ja": "お題がダメなときに使ってみたら",
+   "en": "Try it when the Topic is no good.",
+   "at": "ID102_TELOP_TEXT_TEXT:113"
+  },
+  {
+   "ja": "階段の落下を止めるアイテムよ",
+   "en": "This item stops the stairs from falling.",
+   "at": "ID102_TELOP_TEXT_TEXT:116"
+  },
+  {
+   "ja": "ピンチのときに使おう",
+   "en": "Use it in a pinch.",
+   "at": "ID102_TELOP_TEXT_TEXT:117"
+  },
+  {
+   "ja": "崩れるのを止められるアイテムみたい",
+   "en": "Looks like an item that stops the collapse.",
+   "at": "ID102_TELOP_TEXT_TEXT:118"
+  },
+  {
+   "ja": "落下を止められるアイテムね",
+   "en": "An item that stops the fall.",
+   "at": "ID102_TELOP_TEXT_TEXT:119"
+  },
+  {
+   "ja": "雨のときに使うのがいいね",
+   "en": "Best used when it rains.",
+   "at": "ID102_TELOP_TEXT_TEXT:120"
+  },
+  {
+   "ja": "このアイテムは何が起こるのかわからないのね",
+   "en": "You never know what this item will do.",
+   "at": "ID102_TELOP_TEXT_TEXT:122"
+  },
+  {
+   "ja": "何かいいことが起きるアイテムだよ",
+   "en": "An item that makes something good happen.",
+   "at": "ID102_TELOP_TEXT_TEXT:123"
+  },
+  {
+   "ja": "使ってからのお楽しみのアイテムよ",
+   "en": "An item that's a surprise until you use it.",
+   "at": "ID102_TELOP_TEXT_TEXT:124"
+  },
+  {
+   "ja": "迫ってきてるよ!",
+   "en": "It's closing in!",
+   "at": "ID102_TELOP_TEXT_TEXT:127"
+  },
+  {
+   "ja": "ヤバイ雰囲気が・・・",
+   "en": "Things are looking bad...",
+   "at": "ID102_TELOP_TEXT_TEXT:128"
+  },
+  {
+   "ja": "急いで階段を伸ばそう",
+   "en": "Hurry and build the stairs!",
+   "at": "ID102_TELOP_TEXT_TEXT:129"
+  },
+  {
+   "ja": "まずいぞ",
+   "en": "Uh-oh.",
+   "at": "ID102_TELOP_TEXT_TEXT:130"
+  },
+  {
+   "ja": "これはピンチだ",
+   "en": "This is a pinch.",
+   "at": "ID102_TELOP_TEXT_TEXT:131"
+  },
+  {
+   "ja": "ピンチを脱出だ",
+   "en": "Escaped the pinch!",
+   "at": "ID102_TELOP_TEXT_TEXT:134"
+  },
+  {
+   "ja": "持ち直したぞ!",
+   "en": "Recovered!",
+   "at": "ID102_TELOP_TEXT_TEXT:135"
+  },
+  {
+   "ja": "立て直した!",
+   "en": "Back on track!",
+   "at": "ID102_TELOP_TEXT_TEXT:136"
+  },
+  {
+   "ja": "峠を越えたね",
+   "en": "Over the hump.",
+   "at": "ID102_TELOP_TEXT_TEXT:137"
+  },
+  {
+   "ja": "これはなかなかの高さだ",
+   "en": "That's pretty high.",
+   "at": "ID102_TELOP_TEXT_TEXT:141"
+  },
+  {
+   "ja": "いい高さです",
+   "en": "A good height.",
+   "at": "ID102_TELOP_TEXT_TEXT:142"
+  },
+  {
+   "ja": "どんどん上を目指そう",
+   "en": "Keep aiming higher.",
+   "at": "ID102_TELOP_TEXT_TEXT:143"
+  },
+  {
+   "ja": "いい高さまできたね",
+   "en": "You've reached a good height.",
+   "at": "ID102_TELOP_TEXT_TEXT:144"
+  },
+  {
+   "ja": "いい高さまできた",
+   "en": "Reached a good height.",
+   "at": "ID102_TELOP_TEXT_TEXT:145"
+  },
+  {
+   "ja": "これで半分だ",
+   "en": "That's halfway.",
+   "at": "ID102_TELOP_TEXT_TEXT:148"
+  },
+  {
+   "ja": "折り返し地点だ!",
+   "en": "The halfway point!",
+   "at": "ID102_TELOP_TEXT_TEXT:149"
+  },
+  {
+   "ja": "あと半分でクリアだ",
+   "en": "Halfway to the clear.",
+   "at": "ID102_TELOP_TEXT_TEXT:150"
+  },
+  {
+   "ja": "クリアの半分まできました",
+   "en": "Halfway to clearing.",
+   "at": "ID102_TELOP_TEXT_TEXT:151"
+  },
+  {
+   "ja": "あと半分だ!",
+   "en": "Halfway there!",
+   "at": "ID102_TELOP_TEXT_TEXT:152"
+  },
+  {
+   "ja": "よし、半分まできたぞ",
+   "en": "All right, halfway there.",
+   "at": "ID102_TELOP_TEXT_TEXT:153"
+  },
+  {
+   "ja": "あと半分です",
+   "en": "Halfway to go.",
+   "at": "ID102_TELOP_TEXT_TEXT:154"
+  },
+  {
+   "ja": "あっ!",
+   "en": "Ah!",
+   "at": "ID102_TELOP_TEXT_TEXT:157"
+  },
+  {
+   "ja": "いいっ!",
+   "en": "Yes!",
+   "at": "ID102_TELOP_TEXT_TEXT:158"
+  },
+  {
+   "ja": "うおっ",
+   "en": "Whoa.",
+   "at": "ID102_TELOP_TEXT_TEXT:159"
+  },
+  {
+   "ja": "うおー",
+   "en": "Whoaaa.",
+   "at": "ID102_TELOP_TEXT_TEXT:160"
+  },
+  {
+   "ja": "おっ",
+   "en": "Oh.",
+   "at": "ID102_TELOP_TEXT_TEXT:161"
+  },
+  {
+   "ja": "おおっ",
+   "en": "Ooh.",
+   "at": "ID102_TELOP_TEXT_TEXT:162"
+  },
+  {
+   "ja": "キャー!",
+   "en": "Eek!",
+   "at": "ID102_TELOP_TEXT_TEXT:163"
+  },
+  {
+   "ja": "わー!",
+   "en": "Waah!",
+   "at": "ID102_TELOP_TEXT_TEXT:164"
+  },
+  {
+   "ja": "あっ",
+   "en": "Ah.",
+   "at": "ID102_TELOP_TEXT_TEXT:167"
+  },
+  {
+   "ja": "あー",
+   "en": "Aah.",
+   "at": "ID102_TELOP_TEXT_TEXT:168"
+  },
+  {
+   "ja": "ああー",
+   "en": "Aaah.",
+   "at": "ID102_TELOP_TEXT_TEXT:169"
+  },
+  {
+   "ja": "あれ",
+   "en": "Huh.",
+   "at": "ID102_TELOP_TEXT_TEXT:170"
+  },
+  {
+   "ja": "あれれ",
+   "en": "Huh?",
+   "at": "ID102_TELOP_TEXT_TEXT:171"
+  },
+  {
+   "ja": "あら",
+   "en": "Oh my.",
+   "at": "ID102_TELOP_TEXT_TEXT:172"
+  },
+  {
+   "ja": "あらら",
+   "en": "Oh dear.",
+   "at": "ID102_TELOP_TEXT_TEXT:173"
+  },
+  {
+   "ja": "うう…",
+   "en": "Ugh...",
+   "at": "ID102_TELOP_TEXT_TEXT:174"
+  },
+  {
+   "ja": "うそー",
+   "en": "No way!",
+   "at": "ID102_TELOP_TEXT_TEXT:175"
+  },
+  {
+   "ja": "うわぁ",
+   "en": "Whoa.",
+   "at": "ID102_TELOP_TEXT_TEXT:176"
+  },
+  {
+   "ja": "えっ",
+   "en": "Eh?",
+   "at": "ID102_TELOP_TEXT_TEXT:177"
+  },
+  {
+   "ja": "えー",
+   "en": "Huh?",
+   "at": "ID102_TELOP_TEXT_TEXT:178"
+  },
+  {
+   "ja": "おしい",
+   "en": "So close.",
+   "at": "ID102_TELOP_TEXT_TEXT:179"
+  },
+  {
+   "ja": "なっ",
+   "en": "Wha—",
+   "at": "ID102_TELOP_TEXT_TEXT:180"
+  },
+  {
+   "ja": "ひいぃぃー!",
+   "en": "Eeeek!",
+   "at": "ID102_TELOP_TEXT_TEXT:182"
+  },
+  {
+   "ja": "スタートダッシュを決めてやれ!",
+   "en": "Get off to a dash!",
+   "at": "ID102_TELOP_TEXT_TEXT:183"
+  },
+  {
+   "ja": "怖い階段だなあ・・・",
+   "en": "Scary stairs...",
+   "at": "ID102_TELOP_TEXT_TEXT:184"
+  },
+  {
+   "ja": "どこまで上れるかな",
+   "en": "How far can you climb?",
+   "at": "ID102_TELOP_TEXT_TEXT:185"
+  },
+  {
+   "ja": "何段のぼれるかな",
+   "en": "How many steps can you climb?",
+   "at": "ID102_TELOP_TEXT_TEXT:186"
+  },
+  {
+   "ja": "ひええ、大変だ",
+   "en": "Yikes, this is bad.",
+   "at": "ID102_TELOP_TEXT_TEXT:187"
+  },
+  {
+   "ja": "嵐がくるぞー",
+   "en": "A storm's coming!",
+   "at": "ID102_TELOP_TEXT_TEXT:188"
+  },
+  {
+   "ja": "急げ! 急げ!",
+   "en": "Hurry! Hurry!",
+   "at": "ID102_TELOP_TEXT_TEXT:189"
+  },
+  {
+   "ja": "苦しい状況・・・",
+   "en": "A tough spot...",
+   "at": "ID102_TELOP_TEXT_TEXT:190"
+  },
+  {
+   "ja": "ピンチだ! 急げ!",
+   "en": "A pinch! Hurry!",
+   "at": "ID102_TELOP_TEXT_TEXT:191"
+  },
+  {
+   "ja": "ふぅ、怖かった",
+   "en": "Phew, that was scary.",
+   "at": "ID102_TELOP_TEXT_TEXT:192"
+  },
+  {
+   "ja": "ヒヤヒヤした",
+   "en": "That was nerve-racking.",
+   "at": "ID102_TELOP_TEXT_TEXT:193"
+  },
+  {
+   "ja": "一時はどうなるかと",
+   "en": "I didn't know what would happen.",
+   "at": "ID102_TELOP_TEXT_TEXT:194"
+  },
+  {
+   "ja": "まだ気は抜けない",
+   "en": "Can't let your guard down yet.",
+   "at": "ID102_TELOP_TEXT_TEXT:195"
+  },
+  {
+   "ja": "よし! 乗り切った!",
+   "en": "All right! Made it through!",
+   "at": "ID102_TELOP_TEXT_TEXT:196"
+  },
+  {
+   "ja": "クリアするまで気は抜くなよ",
+   "en": "Don't relax until you clear it.",
+   "at": "ID102_TELOP_TEXT_TEXT:197"
+  },
+  {
+   "ja": "助かった・・・のか?",
+   "en": "Are we... safe?",
+   "at": "ID102_TELOP_TEXT_TEXT:198"
+  },
+  {
+   "ja": "ふうー、ひと安心",
+   "en": "Phew, what a relief.",
+   "at": "ID102_TELOP_TEXT_TEXT:199"
+  },
+  {
+   "ja": "気持ちを切り替えていこうぜ!",
+   "en": "Let's shake it off!",
+   "at": "ID102_TELOP_TEXT_TEXT:200"
+  },
+  {
+   "ja": "とりあえず選択するのも手だ",
+   "en": "Just picking something is an option too.",
+   "at": "ID102_TELOP_TEXT_TEXT:201"
+  },
+  {
+   "ja": "あと半分だ、気合いれてけ!",
+   "en": "Halfway there, give it your all!",
+   "at": "ID102_TELOP_TEXT_TEXT:202"
+  },
+  {
+   "ja": "あと半分だってよ! ｺならチョロいぜ",
+   "en": "Halfway there! Easy for ｺ!",
+   "at": "ID102_TELOP_TEXT_TEXT:203"
+  },
+  {
+   "ja": "だいぶのぼったな",
+   "en": "You've climbed a lot.",
+   "at": "ID102_TELOP_TEXT_TEXT:204"
+  },
+  {
+   "ja": "かなりの高さだ",
+   "en": "That's quite high.",
+   "at": "ID102_TELOP_TEXT_TEXT:205"
+  },
+  {
+   "ja": "まだのぼれる",
+   "en": "You can still climb.",
+   "at": "ID102_TELOP_TEXT_TEXT:206"
+  },
+  {
+   "ja": "オーケー、ここまでは順調だな!",
+   "en": "OK, so far so good!",
+   "at": "ID102_TELOP_TEXT_TEXT:207"
+  },
+  {
+   "ja": "うん! いい感じだよ!",
+   "en": "Yeah! Looking good!",
+   "at": "ID102_TELOP_TEXT_TEXT:208"
+  },
+  {
+   "ja": "お前には、アイテムがあるだろ!",
+   "en": "You've got items, don't you!",
+   "at": "ID102_TELOP_TEXT_TEXT:209"
+  },
+  {
+   "ja": "む? アイテムは使わないで行くのかい？",
+   "en": "Hm? Going without items?",
+   "at": "ID102_TELOP_TEXT_TEXT:210"
+  },
+  {
+   "ja": "まあまあかな・・・",
+   "en": "So-so, I guess...",
+   "at": "ID102_TELOP_TEXT_TEXT:211"
+  }
+ ]
+}

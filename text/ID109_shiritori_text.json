@@ -1,0 +1,22 @@
+{
+ "files": [
+  "src/109_shiritori/109_shiritori.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "お助けヒントをみますか？",
+   "en": "View a helper hint?",
+   "at": "109_SHIRITORI_TEXT:1"
+  },
+  {
+   "ja": "はい",
+   "en": "Yes",
+   "at": "109_SHIRITORI_TEXT:2"
+  },
+  {
+   "ja": "いいえ",
+   "en": "No",
+   "at": "109_SHIRITORI_TEXT:3"
+  }
+ ]
+}

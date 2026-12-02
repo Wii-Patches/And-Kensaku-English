@@ -1,0 +1,232 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "左上の「お題」と合う「コトバ」をえらんで「アンドケンサク」します。\n\nケンサクしたコトバは次のお題となります。\n「リスト」の中の組み合わせを先読みして効率よく階段をふやしていきましょう!",
+   "en": "Choose a \"word\" that goes with the \"Topic\" in the upper left and do an \"AND Search.\"\n\nThe word you searched becomes the next Topic.\nThink ahead about the combinations in the \"List\" to add steps efficiently!",
+   "at": "102_step_text:1"
+  },
+  {
+   "ja": "アンドケンサクの「ヒット数」によって階段をふやして階段を上っていきます。\n\nヒット数が多ければ多いほど、一度にふえる段数もふえます。\n\nつづけてアンドケンサクするとコンボになります。",
+   "en": "Your \"hits\" from the AND Search add steps to the stairs as you climb.\n\nThe more hits you get, the more steps are added at once.\n\nKeep AND Searching in a row for a combo.",
+   "at": "102_step_text:2"
+  },
+  {
+   "ja": "階段は 後ろから崩れていきます。階段から落ちてしまうと「ゲームオーバー」です。\nアイテムありルールの時は、アイテムをうまく使うことが上達のコツです。",
+   "en": "The stairs crumble from behind. If you fall off the stairs, it's \"Game Over.\"\nWith the Items rule, using items well is the key to getting better.",
+   "at": "102_step_text:3"
+  },
+  {
+   "ja": "「コトバ」を「空きパネル」に置いてとなり合うパネル同士で「アンドケンサク」します。\n\n\n　",
+   "en": "Place \"words\" on \"empty panels\" and do an \"AND Search\" between neighboring panels.\n\n\n",
+   "at": "103_kakunou_text:1"
+  },
+  {
+   "ja": "全てのパネルが うまったときに 「合計ヒット数」が 「目標ヒット数」を こえると「ステージクリア」です。\n\nヒット数の多いパネルを見つけて最適なコトバを置きましょう。",
+   "en": "When all the panels are filled, if the \"total hits\" beat the \"target hits,\" you \"clear the stage.\"\n\nFind the panels with lots of hits and place the best words.",
+   "at": "103_kakunou_text:2"
+  },
+  {
+   "ja": "全てのステージで\nクリアを目指しましょう!",
+   "en": "Try to clear\nevery stage!",
+   "at": "103_kakunou_text:3"
+  },
+  {
+   "ja": "2つの「コトバ」をえらんで位置をいれかえます。\n\nこれでよいと思ったら、「検索」ボタンで「ケンサク」を開始します。",
+   "en": "Choose two \"words\" to swap their positions.\n\nWhen you're happy with the order, press the \"Search\" button to start the \"search.\"",
+   "at": "107_narabekae_text:1"
+  },
+  {
+   "ja": "上から「ヒット数」が多い順番に並べられると「ステージクリア」です。\n\n並びを間違えても位置が正しいコトバは、そのまま固定されます。これをヒントに全ステージクリアを目指しましょう。",
+   "en": "Line them up from the most \"hits\" at the top to \"clear the stage.\"\n\nIf the order is wrong, words in the right spot stay locked in place. Use that as a hint to clear every stage.",
+   "at": "107_narabekae_text:2"
+  },
+  {
+   "ja": "並びを間違えると「ハート」が1つ減ります。\n\nハートが全部なくなると「ゲームオーバー」です。",
+   "en": "If the order is wrong, you lose one \"heart.\"\n\nLose all your hearts and it's \"Game Over.\"",
+   "at": "107_narabekae_text:3"
+  },
+  {
+   "ja": "「コトバ」を「空きパネル」に置いてできる文章で「フレーズケンサク」します。",
+   "en": "Place \"words\" on \"empty panels\" and do a \"Phrase Search\" with the sentence you make.",
+   "at": "109_shiritori_text:1"
+  },
+  {
+   "ja": "全てのパネルが うまったときに 「合計ヒット数」が 「クリア枠」にはいると「ステージクリア」です。\n\nちょうどよいヒット数の文章ができるようにコトバを繋げていきましょう。",
+   "en": "When all the panels are filled, if the \"total hits\" land in the \"clear box,\" you \"clear the stage.\"\n\nLink the words to make a sentence with just the right number of hits.",
+   "at": "109_shiritori_text:2"
+  },
+  {
+   "ja": "「お題」と合う「コトバ」を選び、そのアンドケンサクの「ヒット数」が多いプレイヤーが ヒット数の差で相手の「HP」に「ダメージ」を与えられます。\n\n先に相手のHPを0にしたプレイヤーが勝ちです。",
+   "en": "Choose a \"word\" that goes with the \"Topic.\" The player whose AND Search gets more \"hits\" deals \"damage\" to the opponent's \"HP\" equal to the difference.\n\nThe first player to bring the opponent's HP to 0 wins.",
+   "at": "201_quest_text:1"
+  },
+  {
+   "ja": "「中級ルール」では 「タイプ」を選ぶことができます。タイプによって使用する「アイテム」が変化します。\n\nアイテムは「 1ターンに1つまで」使用することができます。",
+   "en": "With \"Intermediate Rules,\" you can choose a \"type.\" The \"items\" you can use depend on your type.\n\nYou can use \"up to 1 item per turn.\"",
+   "at": "201_quest_text:2"
+  },
+  {
+   "ja": "「上級ルール」ではコトバのカードに「属性」がつきます。\n\n出したカードの属性の相性によって ダメージが変化します。",
+   "en": "With \"Expert Rules,\" word cards have \"types.\"\n\nDamage changes depending on how the types of the cards played match up.",
+   "at": "201_quest_text:3"
+  },
+  {
+   "ja": "リストから「コトバ」を選び「ケンサク」します。",
+   "en": "Choose a \"word\" from the list and \"search\" it.",
+   "at": "302_wall_text:1"
+  },
+  {
+   "ja": "リストの中で 「一番少ないヒット数」のコトバを選ぶと 爆弾がバクハツし 「失敗」となります。",
+   "en": "If you choose the word with \"the fewest hits\" in the list, the bomb explodes and you \"fail.\"",
+   "at": "302_wall_text:2"
+  },
+  {
+   "ja": "全ラウンド合計で、もっとも失敗の少ないプレイヤーが1位です。",
+   "en": "The player with the fewest fails over all rounds wins.",
+   "at": "302_wall_text:3"
+  },
+  {
+   "ja": "バランスを調節したい方向を左右から選んで、「コトバ」の書かれた巣箱を選び「ケンサク」します。",
+   "en": "Choose left or right to adjust the balance, then pick a birdhouse with a \"word\" on it and \"search.\"",
+   "at": "303_balance_text:1"
+  },
+  {
+   "ja": "「ヒット数」に応じて鳥がとびだし、バランスが変わります。とびだした鳥の数がきろくになります。\n\n先にきろくが「目標」に到達した人の勝ちです。",
+   "en": "Birds fly out depending on the \"hits,\" and the balance changes. The number of birds that flew out is your record.\n\nThe first player whose record reaches the \"goal\" wins.",
+   "at": "303_balance_text:2"
+  },
+  {
+   "ja": "バランス取りに成功すると「同じ方向」からもう一度とることができます。\n\nバランスを崩してしまうと失敗となり、きろくがゼロにもどされます。",
+   "en": "If you keep your balance, you can take from \"the same side\" again.\n\nIf you upset the balance, you fail and your record goes back to zero.",
+   "at": "303_balance_text:3"
+  },
+  {
+   "ja": "順番に 「パネル」と合う「コトバ」をリストから選んで「アンドケンサク」してパネルを集めます。\n\nヒット数が上回ればパネルのヒット数を更新できます。\n相手のパネルなら自分のパネルにすることができます。",
+   "en": "Take turns choosing a \"word\" from the list that goes with a \"panel\" and do an \"AND Search\" to collect panels.\n\nIf you get more hits, you update the panel's hits.\nYou can even take your opponent's panels.",
+   "at": "304_bingo_text:1"
+  },
+  {
+   "ja": "すべてのラウンドを終了した時点で、各自の「ゲットパネル合計ヒット数」×「ゲットしたパネル数」で点数を計算し、点数の大小で順位を競います。",
+   "en": "After all rounds, each player's score is \"total hits of panels won\" × \"number of panels won,\" and the rankings go by score.",
+   "at": "304_bingo_text:2"
+  },
+  {
+   "ja": "「ノーマルルール」では、タテ ヨコ ナナメのいずれか1列をそろえると「ビンゴボーナス」をゲットできます。\n\n「ビンゴボーナス数」は、「ゲットしたパネル数」に加えて得点計算をします。",
+   "en": "With \"Normal Rules,\" line up a row across, down or diagonally to get a \"Bingo Bonus.\"\n\nYour \"Bingo Bonuses\" are added to your \"panels won\" when calculating your score.",
+   "at": "304_bingo_text:3"
+  },
+  {
+   "ja": "順番に「お題」と合う「コトバ」をえらびます。",
+   "en": "Take turns choosing a \"word\" that goes with the \"Topic.\"",
+   "at": "306_kachinuke_text:1"
+  },
+  {
+   "ja": "一斉にお題と選んだコトバで「アンドケンサク」します。\n\nライバルとの「ヒット数」の「順位」に応じて「点数」がもらえます。",
+   "en": "Everyone does an \"AND Search\" at once with the Topic and the word they chose.\n\nYou get \"points\" based on your \"hits\" \"ranking\" against your rivals.",
+   "at": "306_kachinuke_text:2"
+  },
+  {
+   "ja": "全ラウンド終了時に点数が一番高い人が勝ちです。\n\n途中に、もらえる点数が高い「ボーナスラウンド」があります。逆転を目指して頑張りましょう!",
+   "en": "The player with the most points after all rounds wins.\n\nAlong the way there are \"Bonus Rounds\" worth more points. Go for the comeback!",
+   "at": "306_kachinuke_text:3"
+  },
+  {
+   "ja": "順番に 「お題」と合う「コトバ」をえらんで「アンドケンサク」します。\n\n「ヒット数」を足していきヒット数の合計が「クリアエリア」の中に入れば「ステージクリア」です。",
+   "en": "Take turns choosing a \"word\" that goes with the \"Topic\" and do an \"AND Search.\"\n\nAdd up the \"hits.\" If the total lands in the \"clear area,\" you \"clear the stage.\"",
+   "at": "307_waiwai_text:1"
+  },
+  {
+   "ja": "クリアエリアに入らないと失敗となり「ゲームオーバー」です。\n\n全てのステージをクリアすると「ゲームクリア」です。",
+   "en": "If you miss the clear area, you fail and it's \"Game Over.\"\n\nClear every stage to \"beat the game.\"",
+   "at": "307_waiwai_text:2"
+  },
+  {
+   "ja": "様々なエリアに入ることでイベントが起こります。\n\n赤のエリアは良いイベント、青のエリアは悪いイベントです。",
+   "en": "Entering different areas causes events.\n\nRed areas are good events, and blue areas are bad events.",
+   "at": "307_waiwai_text:3"
+  },
+  {
+   "ja": "ルーレットでコマの移動する移動数をきめます。\n\nとまった先のマスの種類によってさまざまなイベントがおきます。",
+   "en": "Spin the roulette to decide how many spaces your piece moves.\n\nAll sorts of events happen depending on the space you land on.",
+   "at": "308_travel_text:1"
+  },
+  {
+   "ja": "「ちいきマス」では「アンドケンサク」してちいきマスをゲットすることができます。\n\n集めたヒット数の順位で、ボーナス点数がもらえます。",
+   "en": "On \"region spaces,\" you can do an \"AND Search\" to win the region space.\n\nYou get bonus points based on your ranking in hits collected.",
+   "at": "308_travel_text:2"
+  },
+  {
+   "ja": "またちいきマスをゲットすると「コマ」をレベルアップすることができます。\n\nレベルアップするとルーレットの最大値が大きくなり進みやすくなります。",
+   "en": "Winning region spaces also lets you level up your \"piece.\"\n\nWhen it levels up, the roulette's maximum goes up so you can move farther.",
+   "at": "308_travel_text:3"
+  },
+  {
+   "ja": "「ポインター」で 「お題」と合う「マト」をうちましょう。\n\nマトの動く先を予測して素早くうちぬきましょう!",
+   "en": "Use the \"pointer\" to shoot a \"target\" that goes with the \"Topic.\"\n\nPredict where the targets will move and shoot them quickly!",
+   "at": "309_shooting_text:1"
+  },
+  {
+   "ja": "一斉に「お題」とうったマトで「フレーズケンサク」します。\n\nマトを うちのがした人はケンサクできません。",
+   "en": "Everyone does a \"Phrase Search\" at once with the \"Topic\" and the target they shot.\n\nIf you miss your target, you can't search.",
+   "at": "309_shooting_text:2"
+  },
+  {
+   "ja": "他の人とくらべて「ヒット数」の多い順に「順位」を決定し、その「順位」に応じて「点数」がもらえます。\n\n全ラウンド終了時に点数が一番高い人が勝ちです。",
+   "en": "Players are \"ranked\" by who got the most \"hits,\" and you get \"points\" based on your \"ranking.\"\n\nThe player with the most points after all rounds wins.",
+   "at": "309_shooting_text:3"
+  },
+  {
+   "ja": "順番に 「パネル」と合う「コトバ」をリストから選んで「フレーズケンサク」してパネルを集めます。\n\nヒット数が上回ればパネルのヒット数を更新できます。\n相手のパネルなら自分のパネルにすることができます。",
+   "en": "Take turns choosing a \"word\" from the list that goes with a \"panel\" and do a \"Phrase Search\" to collect panels.\n\nIf you get more hits, you update the panel's hits.\nYou can even take your opponent's panels.",
+   "at": "310_panel9_text:1"
+  },
+  {
+   "ja": "どっちがヒット数が多いかを当てる、2択クイズです。\nヒット数が多いと思うコトバを選びましょう。",
+   "en": "A two-choice quiz where you guess which gets more hits.\nChoose the word you think has more hits.",
+   "at": "502_dotch_text:1"
+  },
+  {
+   "ja": "同じテーマでは、似たようなコトバでも文字を加えたり、変化させることでヒット数は変化するため、よく考えて答える必要があります。",
+   "en": "Within the same theme, adding or changing letters in similar words changes their hits, so think carefully before you answer.",
+   "at": "502_dotch_text:2"
+  },
+  {
+   "ja": "問題ごとに詳しい解説をみることができます。\n問題結果の理由が見えてくるでしょう。",
+   "en": "You can see a detailed explanation for each question.\nIt will show you why the results turned out that way.",
+   "at": "502_dotch_text:3"
+  },
+  {
+   "ja": "お題に対して検索された数が多い選択肢を選びましょう。\n選んだ選択肢の順位によって、点数がもらえます。",
+   "en": "Choose the option that was searched the most for the Topic.\nYou get points based on the ranking of the option you chose.",
+   "at": "503_blog_text:1"
+  },
+  {
+   "ja": "入力が終わると、ケンサク君の仲間たちがレースをします。\n自分が選択した仲間を応援しましょう。",
+   "en": "When everyone has answered, Kensaku's friends run a race.\nCheer on the friend you chose!",
+   "at": "503_blog_text:2"
+  },
+  {
+   "ja": "問題ごとに詳しい解説をみることができます。\n折れ線グラフで、結果の差が詳しくわかります。",
+   "en": "You can see a detailed explanation for each question.\nThe line graph shows the difference in the results in detail.",
+   "at": "503_blog_text:3"
+  },
+  {
+   "ja": "「共に調べられるコトバ」は、そのキーワードのコトバと同時によくケンサクされるコトバのリストです。",
+   "en": "\"Words Searched Together\" is a list of words that are often searched at the same time as the keyword.",
+   "at": "504_crossword_text:1"
+  },
+  {
+   "ja": "キーワードによっては、複数のヒントが設定されているものがあります。",
+   "en": "Some keywords have more than one hint.",
+   "at": "504_crossword_text:2"
+  },
+  {
+   "ja": "「ケンサク回数のグラフ」は、キーワードのコトバがケンサクされた数のグラフです。\n「ケンサクされる地域」は、キーワードのコトバがよくケンサクされる地域のTOP5です。",
+   "en": "The \"Search Count Graph\" shows how often the keyword was searched.\n\"Regions Where It's Searched\" shows the top 5 regions where the keyword is searched most.",
+   "at": "504_crossword_text:3"
+  }
+ ]
+}

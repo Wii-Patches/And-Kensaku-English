@@ -1,0 +1,1673 @@
+{
+ "files": [
+  "src/503_blog/503_blog.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "ボーナスきた!",
+   "en": "Bonus time!",
+   "at": "ID503_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "逆転だ!",
+   "en": "A comeback!",
+   "at": "ID503_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "チャンスですね",
+   "en": "Here's a chance.",
+   "at": "ID503_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "幸運の女神が舞い降りた",
+   "en": "Lady Luck has arrived.",
+   "at": "ID503_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "最後に笑うのは誰でしょうか",
+   "en": "Who will have the last laugh?",
+   "at": "ID503_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "これは波乱の予感",
+   "en": "I sense a twist coming.",
+   "at": "ID503_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "盛り上がってきました",
+   "en": "Things are heating up.",
+   "at": "ID503_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "点数を稼ぐチャンスだ",
+   "en": "A chance to rack up points!",
+   "at": "ID503_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "これは外したくないね",
+   "en": "Don't want to miss this one.",
+   "at": "ID503_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "どうだったかなぁ",
+   "en": "How did it go?",
+   "at": "ID503_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "これは難しいです",
+   "en": "This is a hard one.",
+   "at": "ID503_TELOP_TEXT_TEXT:13"
+  },
+  {
+   "ja": "絶好の問題きたね!",
+   "en": "A perfect question!",
+   "at": "ID503_TELOP_TEXT_TEXT:14"
+  },
+  {
+   "ja": "悩ましいテーマだね",
+   "en": "A tricky theme.",
+   "at": "ID503_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "これはやりがいがあるなぁ",
+   "en": "This one's worth the challenge.",
+   "at": "ID503_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "サービス問題やね",
+   "en": "A freebie question.",
+   "at": "ID503_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "これは簡単ですね",
+   "en": "This one's easy.",
+   "at": "ID503_TELOP_TEXT_TEXT:18"
+  },
+  {
+   "ja": "挑戦的な問題だね",
+   "en": "A challenging question.",
+   "at": "ID503_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "これは直感問題だね",
+   "en": "This one's all intuition.",
+   "at": "ID503_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "きわどい問題だねー",
+   "en": "A close call of a question.",
+   "at": "ID503_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "いい意味できわどいね",
+   "en": "Close in a good way.",
+   "at": "ID503_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "これには裏があるね",
+   "en": "There's a catch to this one.",
+   "at": "ID503_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "これが正解できたらスゴイよ!",
+   "en": "Get this right and you're amazing!",
+   "at": "ID503_TELOP_TEXT_TEXT:26"
+  },
+  {
+   "ja": "そうきたかー",
+   "en": "Didn't see that coming.",
+   "at": "ID503_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "全く想像もつかないね",
+   "en": "I can't even imagine.",
+   "at": "ID503_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "興味あるテーマだね",
+   "en": "An interesting theme.",
+   "at": "ID503_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "キミの得意分野きたね!",
+   "en": "Your specialty is up!",
+   "at": "ID503_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "ひっかけきたね",
+   "en": "Here comes a trick question.",
+   "at": "ID503_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "これは即答問題だね",
+   "en": "An instant-answer question.",
+   "at": "ID503_TELOP_TEXT_TEXT:32"
+  },
+  {
+   "ja": "そうでもないよ",
+   "en": "Not really.",
+   "at": "ID503_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "んー微妙やな",
+   "en": "Hmm, hard to say.",
+   "at": "ID503_TELOP_TEXT_TEXT:36"
+  },
+  {
+   "ja": "確かにそのとおりかな",
+   "en": "That might be right.",
+   "at": "ID503_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "私もそう思う",
+   "en": "I think so too.",
+   "at": "ID503_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "同感ですわ",
+   "en": "I agree.",
+   "at": "ID503_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "俺もそう思うよ!",
+   "en": "I think so too!",
+   "at": "ID503_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "逆にそう思うね",
+   "en": "I think the opposite.",
+   "at": "ID503_TELOP_TEXT_TEXT:41"
+  },
+  {
+   "ja": "これは外しようがないだろ",
+   "en": "You can't miss with this one.",
+   "at": "ID503_TELOP_TEXT_TEXT:43"
+  },
+  {
+   "ja": "あれが怪しい",
+   "en": "That one's suspicious.",
+   "at": "ID503_TELOP_TEXT_TEXT:44"
+  },
+  {
+   "ja": "自分ならあれを選ぶな",
+   "en": "I'd pick that one.",
+   "at": "ID503_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "これは答えがバレバレやね",
+   "en": "The answer's obvious.",
+   "at": "ID503_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "検索した人の気持ちになりきるんだ",
+   "en": "Put yourself in the searchers' shoes.",
+   "at": "ID503_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "発想を転換させるんだ",
+   "en": "Change your way of thinking.",
+   "at": "ID503_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "グローバルな視点で考えて",
+   "en": "Think from a global view.",
+   "at": "ID503_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "多面的にモノを考えて",
+   "en": "Think about it from many angles.",
+   "at": "ID503_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "どう解釈するかだね",
+   "en": "It depends how you read it.",
+   "at": "ID503_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "あえてあれやね",
+   "en": "I'd deliberately go with that.",
+   "at": "ID503_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "自分を信じよう",
+   "en": "Believe in yourself.",
+   "at": "ID503_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "あそこに何か感じるね",
+   "en": "I sense something over there.",
+   "at": "ID503_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "何か引き寄せられるね",
+   "en": "I feel drawn to something.",
+   "at": "ID503_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "悩ましいですね",
+   "en": "What a dilemma.",
+   "at": "ID503_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "頭を整理してみよう",
+   "en": "Let's sort out our thoughts.",
+   "at": "ID503_TELOP_TEXT_TEXT:59"
+  },
+  {
+   "ja": "裏の裏が真実だね",
+   "en": "The opposite of the opposite is the truth.",
+   "at": "ID503_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "あえて逆かな",
+   "en": "Maybe deliberately the opposite.",
+   "at": "ID503_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "ある意味引っ掛けだね",
+   "en": "In a way, it's a trick.",
+   "at": "ID503_TELOP_TEXT_TEXT:62"
+  },
+  {
+   "ja": "いい意味で悩むね",
+   "en": "A good kind of dilemma.",
+   "at": "ID503_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "ある意味簡単やね",
+   "en": "In a way, it's easy.",
+   "at": "ID503_TELOP_TEXT_TEXT:64"
+  },
+  {
+   "ja": "これまでの経験が重要",
+   "en": "Past experience is key.",
+   "at": "ID503_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "ヒントを思い出そう",
+   "en": "Remember the hints.",
+   "at": "ID503_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "直感が大事だね",
+   "en": "Intuition is important.",
+   "at": "ID503_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "バシッと決めちゃいましょ",
+   "en": "Make a snap decision!",
+   "at": "ID503_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "ビシッと選んで!",
+   "en": "Choose decisively!",
+   "at": "ID503_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "優柔不断じゃモテないゾ",
+   "en": "Indecisiveness isn't attractive!",
+   "at": "ID503_TELOP_TEXT_TEXT:73"
+  },
+  {
+   "ja": "気を引き締めて",
+   "en": "Stay focused.",
+   "at": "ID503_TELOP_TEXT_TEXT:74"
+  },
+  {
+   "ja": "みんな悩んで成長するんだ",
+   "en": "Everyone grows by struggling.",
+   "at": "ID503_TELOP_TEXT_TEXT:75"
+  },
+  {
+   "ja": "悩むことはいいことです",
+   "en": "Pondering is a good thing.",
+   "at": "ID503_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "悩んだ分賢くなるね",
+   "en": "You get wiser the more you think.",
+   "at": "ID503_TELOP_TEXT_TEXT:77"
+  },
+  {
+   "ja": "心躍るね",
+   "en": "How thrilling.",
+   "at": "ID503_TELOP_TEXT_TEXT:78"
+  },
+  {
+   "ja": "結果に裏があるね",
+   "en": "There's a catch in the results.",
+   "at": "ID503_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "信じてます、ｺさん",
+   "en": "I believe in you, ｺ.",
+   "at": "ID503_TELOP_TEXT_TEXT:81"
+  },
+  {
+   "ja": "ｺさんなら、答えバッチリですよね",
+   "en": "ｺ will nail the answer, right?",
+   "at": "ID503_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "ｺさんなら、楽勝ですね",
+   "en": "This is a breeze for ｺ.",
+   "at": "ID503_TELOP_TEXT_TEXT:83"
+  },
+  {
+   "ja": "ｺさんなら、朝飯前ですよね",
+   "en": "This is a piece of cake for ｺ.",
+   "at": "ID503_TELOP_TEXT_TEXT:84"
+  },
+  {
+   "ja": "ｺさんなら、チョチョイのチョイです",
+   "en": "For ｺ, it's easy-peasy.",
+   "at": "ID503_TELOP_TEXT_TEXT:85"
+  },
+  {
+   "ja": "ｺさんだったら、ボケてくれるはず",
+   "en": "ｺ will surely make a funny guess.",
+   "at": "ID503_TELOP_TEXT_TEXT:86"
+  },
+  {
+   "ja": "ｺさんなら、間違えるはずがない",
+   "en": "ｺ can't possibly get it wrong.",
+   "at": "ID503_TELOP_TEXT_TEXT:87"
+  },
+  {
+   "ja": "ｺさんが、外すことはないでしょう",
+   "en": "ｺ won't miss.",
+   "at": "ID503_TELOP_TEXT_TEXT:88"
+  },
+  {
+   "ja": "ｺさん、モチロンわかってますよね？",
+   "en": "ｺ, of course you know, right?",
+   "at": "ID503_TELOP_TEXT_TEXT:89"
+  },
+  {
+   "ja": "ｺさんなら、モチロンあれですよね",
+   "en": "ｺ will pick that one, of course.",
+   "at": "ID503_TELOP_TEXT_TEXT:90"
+  },
+  {
+   "ja": "ｺさんならば、目をつぶっていても正解だね",
+   "en": "ｺ could get it right with eyes closed.",
+   "at": "ID503_TELOP_TEXT_TEXT:91"
+  },
+  {
+   "ja": "「ｱ」って、過去と関係あるのかな？",
+   "en": "Is \"ｱ\" related to the past?",
+   "at": "ID503_TELOP_TEXT_TEXT:94"
+  },
+  {
+   "ja": "「ｱ」の年かー、どうだっけか",
+   "en": "The year of \"ｱ\"... what was it?",
+   "at": "ID503_TELOP_TEXT_TEXT:95"
+  },
+  {
+   "ja": "これは懐かしい問題ですね",
+   "en": "This is a nostalgic question.",
+   "at": "ID503_TELOP_TEXT_TEXT:96"
+  },
+  {
+   "ja": "あの年に何かあったな",
+   "en": "Something happened that year.",
+   "at": "ID503_TELOP_TEXT_TEXT:97"
+  },
+  {
+   "ja": "私もよく検索したよ",
+   "en": "I searched it a lot too.",
+   "at": "ID503_TELOP_TEXT_TEXT:98"
+  },
+  {
+   "ja": "大昔のように感じるね",
+   "en": "Feels like ages ago.",
+   "at": "ID503_TELOP_TEXT_TEXT:99"
+  },
+  {
+   "ja": "時代を感じるね",
+   "en": "Feels like a different era.",
+   "at": "ID503_TELOP_TEXT_TEXT:100"
+  },
+  {
+   "ja": "昔の出来事を思い出してみよう",
+   "en": "Try to remember past events.",
+   "at": "ID503_TELOP_TEXT_TEXT:101"
+  },
+  {
+   "ja": "時代も変わるね",
+   "en": "Times change.",
+   "at": "ID503_TELOP_TEXT_TEXT:103"
+  },
+  {
+   "ja": "あの年だったよ、たしか",
+   "en": "It was that year, I'm sure.",
+   "at": "ID503_TELOP_TEXT_TEXT:104"
+  },
+  {
+   "ja": "「ｱ」の季節って、なんだっけ？",
+   "en": "What's the season for \"ｱ\"?",
+   "at": "ID503_TELOP_TEXT_TEXT:106"
+  },
+  {
+   "ja": "強く求める人が多いことだね",
+   "en": "Lots of people really want it.",
+   "at": "ID503_TELOP_TEXT_TEXT:107"
+  },
+  {
+   "ja": "関係性を考えてみよう",
+   "en": "Think about how they're related.",
+   "at": "ID503_TELOP_TEXT_TEXT:108"
+  },
+  {
+   "ja": "日本に四季があって良かったー",
+   "en": "I'm glad there are four seasons!",
+   "at": "ID503_TELOP_TEXT_TEXT:109"
+  },
+  {
+   "ja": "あの季節ならピッタリだね",
+   "en": "That season would be perfect.",
+   "at": "ID503_TELOP_TEXT_TEXT:110"
+  },
+  {
+   "ja": "四季ならでは、って感じ",
+   "en": "Very four-seasons.",
+   "at": "ID503_TELOP_TEXT_TEXT:111"
+  },
+  {
+   "ja": "あの季節に合うねー",
+   "en": "Goes well with that season.",
+   "at": "ID503_TELOP_TEXT_TEXT:112"
+  },
+  {
+   "ja": "季節の特徴を考えればわかるかな？",
+   "en": "Think about each season's features?",
+   "at": "ID503_TELOP_TEXT_TEXT:113"
+  },
+  {
+   "ja": "「ｱ」って、あの月だったよなー",
+   "en": "\"ｱ\" was that month, right?",
+   "at": "ID503_TELOP_TEXT_TEXT:114"
+  },
+  {
+   "ja": "あの月になるとみんなそうだよね",
+   "en": "Everyone does that when that month comes.",
+   "at": "ID503_TELOP_TEXT_TEXT:115"
+  },
+  {
+   "ja": "出来事を連想してみよう",
+   "en": "Try to think of related events.",
+   "at": "ID503_TELOP_TEXT_TEXT:116"
+  },
+  {
+   "ja": "毎年この月になると気になるね",
+   "en": "Every year this month, it's on my mind.",
+   "at": "ID503_TELOP_TEXT_TEXT:117"
+  },
+  {
+   "ja": "月ごとに何かあるよね",
+   "en": "Each month has something going on.",
+   "at": "ID503_TELOP_TEXT_TEXT:118"
+  },
+  {
+   "ja": "休みの日が関係するのかな",
+   "en": "Maybe it's related to holidays.",
+   "at": "ID503_TELOP_TEXT_TEXT:119"
+  },
+  {
+   "ja": "あの出来事が関係してるのかな",
+   "en": "Maybe that event is related.",
+   "at": "ID503_TELOP_TEXT_TEXT:120"
+  },
+  {
+   "ja": "この月は特に増えるかも",
+   "en": "It might go up especially this month.",
+   "at": "ID503_TELOP_TEXT_TEXT:122"
+  },
+  {
+   "ja": "ちょっと考えちゃう月だね",
+   "en": "A month that makes you think.",
+   "at": "ID503_TELOP_TEXT_TEXT:123"
+  },
+  {
+   "ja": "上旬と下旬で何かあるね",
+   "en": "Something's up early or late in the month.",
+   "at": "ID503_TELOP_TEXT_TEXT:125"
+  },
+  {
+   "ja": "記念日があるのかな",
+   "en": "Is there an anniversary?",
+   "at": "ID503_TELOP_TEXT_TEXT:126"
+  },
+  {
+   "ja": "あーあの週にはあれがあるね",
+   "en": "Oh, that week has that thing.",
+   "at": "ID503_TELOP_TEXT_TEXT:127"
+  },
+  {
+   "ja": "あの週に何かあったかなー",
+   "en": "Did something happen that week?",
+   "at": "ID503_TELOP_TEXT_TEXT:128"
+  },
+  {
+   "ja": "あの週に集中すると思うよ",
+   "en": "I think it's concentrated in that week.",
+   "at": "ID503_TELOP_TEXT_TEXT:129"
+  },
+  {
+   "ja": "「ｱ」は、いつのことだろう？",
+   "en": "When would \"ｱ\" be?",
+   "at": "ID503_TELOP_TEXT_TEXT:130"
+  },
+  {
+   "ja": "週による違いがあるのかな？",
+   "en": "Does it vary by week?",
+   "at": "ID503_TELOP_TEXT_TEXT:131"
+  },
+  {
+   "ja": "前後の月に関係したりしないかな？",
+   "en": "Could it relate to the months around it?",
+   "at": "ID503_TELOP_TEXT_TEXT:132"
+  },
+  {
+   "ja": "休日と関係があるのかな？",
+   "en": "Is it related to holidays?",
+   "at": "ID503_TELOP_TEXT_TEXT:133"
+  },
+  {
+   "ja": "「ｱ」で有名なのは、あそこだね",
+   "en": "That place is famous for \"ｱ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:134"
+  },
+  {
+   "ja": "昔住んでたなぁ",
+   "en": "I used to live there.",
+   "at": "ID503_TELOP_TEXT_TEXT:135"
+  },
+  {
+   "ja": "あの地域に決まってるよ",
+   "en": "It's gotta be that region.",
+   "at": "ID503_TELOP_TEXT_TEXT:136"
+  },
+  {
+   "ja": "県民性ってやつかな",
+   "en": "Local character, I guess.",
+   "at": "ID503_TELOP_TEXT_TEXT:137"
+  },
+  {
+   "ja": "自分の地元はどうだろう",
+   "en": "What about my hometown?",
+   "at": "ID503_TELOP_TEXT_TEXT:138"
+  },
+  {
+   "ja": "地域の特色が見えるよ",
+   "en": "You can see regional traits.",
+   "at": "ID503_TELOP_TEXT_TEXT:139"
+  },
+  {
+   "ja": "あの地域は間違いないね",
+   "en": "It's definitely that region.",
+   "at": "ID503_TELOP_TEXT_TEXT:140"
+  },
+  {
+   "ja": "地域の特色を考えればわかるかな？",
+   "en": "Think about each region's traits?",
+   "at": "ID503_TELOP_TEXT_TEXT:141"
+  },
+  {
+   "ja": "がんばれー",
+   "en": "Go for it!",
+   "at": "ID503_TELOP_TEXT_TEXT:144"
+  },
+  {
+   "ja": "負けるなよー",
+   "en": "Don't lose!",
+   "at": "ID503_TELOP_TEXT_TEXT:145"
+  },
+  {
+   "ja": "ドキドキする",
+   "en": "My heart's pounding.",
+   "at": "ID503_TELOP_TEXT_TEXT:146"
+  },
+  {
+   "ja": "これは負けたくない",
+   "en": "I don't want to lose this one.",
+   "at": "ID503_TELOP_TEXT_TEXT:147"
+  },
+  {
+   "ja": "抜けたもん勝ちだ!",
+   "en": "Whoever pulls ahead wins!",
+   "at": "ID503_TELOP_TEXT_TEXT:148"
+  },
+  {
+   "ja": "最初が大事やね",
+   "en": "The start is important.",
+   "at": "ID503_TELOP_TEXT_TEXT:149"
+  },
+  {
+   "ja": "スタートで勝負が決まるぞ",
+   "en": "The start decides the match!",
+   "at": "ID503_TELOP_TEXT_TEXT:150"
+  },
+  {
+   "ja": "スタートで一気に差をつけてやれ",
+   "en": "Pull way ahead at the start!",
+   "at": "ID503_TELOP_TEXT_TEXT:151"
+  },
+  {
+   "ja": "スタートダッシュをきめろ",
+   "en": "Nail the starting dash!",
+   "at": "ID503_TELOP_TEXT_TEXT:152"
+  },
+  {
+   "ja": "逃げるが勝ち",
+   "en": "Run and win!",
+   "at": "ID503_TELOP_TEXT_TEXT:153"
+  },
+  {
+   "ja": "1位はもらったよ",
+   "en": "1st place is mine.",
+   "at": "ID503_TELOP_TEXT_TEXT:154"
+  },
+  {
+   "ja": "くそー",
+   "en": "Darn it!",
+   "at": "ID503_TELOP_TEXT_TEXT:157"
+  },
+  {
+   "ja": "ビリかよー",
+   "en": "Last place?!",
+   "at": "ID503_TELOP_TEXT_TEXT:158"
+  },
+  {
+   "ja": "最下位決定ですね",
+   "en": "Last place is decided.",
+   "at": "ID503_TELOP_TEXT_TEXT:159"
+  },
+  {
+   "ja": "もう脱落よ",
+   "en": "I'm out already.",
+   "at": "ID503_TELOP_TEXT_TEXT:160"
+  },
+  {
+   "ja": "もう脱落かよー",
+   "en": "Out already?!",
+   "at": "ID503_TELOP_TEXT_TEXT:161"
+  },
+  {
+   "ja": "ビリは決まったわ",
+   "en": "Last place is decided.",
+   "at": "ID503_TELOP_TEXT_TEXT:162"
+  },
+  {
+   "ja": "走り続けるんだ",
+   "en": "Keep running!",
+   "at": "ID503_TELOP_TEXT_TEXT:163"
+  },
+  {
+   "ja": "しつこくついていけ!",
+   "en": "Stick right on their tail!",
+   "at": "ID503_TELOP_TEXT_TEXT:164"
+  },
+  {
+   "ja": "俺はこれに人生をかけている",
+   "en": "I've bet my life on this.",
+   "at": "ID503_TELOP_TEXT_TEXT:165"
+  },
+  {
+   "ja": "あきらめたらそこで終わりだ",
+   "en": "If you give up, it's over.",
+   "at": "ID503_TELOP_TEXT_TEXT:166"
+  },
+  {
+   "ja": "秘密のエンジンを使え!",
+   "en": "Use the secret engine!",
+   "at": "ID503_TELOP_TEXT_TEXT:167"
+  },
+  {
+   "ja": "実力のあるロボだけが生き残れる",
+   "en": "Only the strongest robots survive.",
+   "at": "ID503_TELOP_TEXT_TEXT:168"
+  },
+  {
+   "ja": "あのロボ、ズルしたぞ!",
+   "en": "That robot cheated!",
+   "at": "ID503_TELOP_TEXT_TEXT:169"
+  },
+  {
+   "ja": "そこで追い抜け!",
+   "en": "Pass them there!",
+   "at": "ID503_TELOP_TEXT_TEXT:170"
+  },
+  {
+   "ja": "ゴールは目の前!",
+   "en": "The goal is right ahead!",
+   "at": "ID503_TELOP_TEXT_TEXT:171"
+  },
+  {
+   "ja": "こうなったらやけくそだ!",
+   "en": "Now it's all or nothing!",
+   "at": "ID503_TELOP_TEXT_TEXT:172"
+  },
+  {
+   "ja": "落ちたー",
+   "en": "Fell off!",
+   "at": "ID503_TELOP_TEXT_TEXT:173"
+  },
+  {
+   "ja": "諦めるなよ",
+   "en": "Don't give up!",
+   "at": "ID503_TELOP_TEXT_TEXT:174"
+  },
+  {
+   "ja": "どっちが正解だ",
+   "en": "Which one is right?",
+   "at": "ID503_TELOP_TEXT_TEXT:175"
+  },
+  {
+   "ja": "正解だー",
+   "en": "Correct!",
+   "at": "ID503_TELOP_TEXT_TEXT:178"
+  },
+  {
+   "ja": "お見事!正解です",
+   "en": "Well done! Correct!",
+   "at": "ID503_TELOP_TEXT_TEXT:179"
+  },
+  {
+   "ja": "1位だ、正解だぞー",
+   "en": "1st place, that's correct!",
+   "at": "ID503_TELOP_TEXT_TEXT:180"
+  },
+  {
+   "ja": "大当たりだ!",
+   "en": "A big hit!",
+   "at": "ID503_TELOP_TEXT_TEXT:181"
+  },
+  {
+   "ja": "すごい、大正解!",
+   "en": "Amazing, totally correct!",
+   "at": "ID503_TELOP_TEXT_TEXT:182"
+  },
+  {
+   "ja": "大正解ですね",
+   "en": "Totally correct.",
+   "at": "ID503_TELOP_TEXT_TEXT:183"
+  },
+  {
+   "ja": "これは大当たりです",
+   "en": "This is a big hit.",
+   "at": "ID503_TELOP_TEXT_TEXT:184"
+  },
+  {
+   "ja": "この問題を正解するとは、すごいなぁ",
+   "en": "Amazing that you got this one right.",
+   "at": "ID503_TELOP_TEXT_TEXT:186"
+  },
+  {
+   "ja": "ｵさんの実力が発揮されたね",
+   "en": "ｵ showed their skill.",
+   "at": "ID503_TELOP_TEXT_TEXT:187"
+  },
+  {
+   "ja": "ｵ さんは、やり手ですね",
+   "en": "ｵ is a real pro.",
+   "at": "ID503_TELOP_TEXT_TEXT:188"
+  },
+  {
+   "ja": "ｵ伝説の始まりだね",
+   "en": "The legend of ｵ begins.",
+   "at": "ID503_TELOP_TEXT_TEXT:189"
+  },
+  {
+   "ja": "ｵさんが、その気になってきたね",
+   "en": "ｵ is getting into it.",
+   "at": "ID503_TELOP_TEXT_TEXT:190"
+  },
+  {
+   "ja": "ｵさんの本気が恐ろしいね",
+   "en": "ｵ is scary when serious.",
+   "at": "ID503_TELOP_TEXT_TEXT:191"
+  },
+  {
+   "ja": "頼もしいです、ｵさん",
+   "en": "You're reliable, ｵ.",
+   "at": "ID503_TELOP_TEXT_TEXT:192"
+  },
+  {
+   "ja": "ｵ さんは、将来有望だね",
+   "en": "ｵ has a bright future.",
+   "at": "ID503_TELOP_TEXT_TEXT:193"
+  },
+  {
+   "ja": "ｵさんの行動には、刺激されるよ",
+   "en": "ｵ's moves are inspiring.",
+   "at": "ID503_TELOP_TEXT_TEXT:194"
+  },
+  {
+   "ja": "ｵさんの集中力は、並じゃないね",
+   "en": "ｵ's focus is something else.",
+   "at": "ID503_TELOP_TEXT_TEXT:195"
+  },
+  {
+   "ja": "ｵ さんは、もはや誰にも止められません",
+   "en": "Nobody can stop ｵ now.",
+   "at": "ID503_TELOP_TEXT_TEXT:196"
+  },
+  {
+   "ja": "これがｵさんの実力でしたか",
+   "en": "So this is ｵ's true skill.",
+   "at": "ID503_TELOP_TEXT_TEXT:197"
+  },
+  {
+   "ja": "ｵ さんは、世の中を捉えているね",
+   "en": "ｵ really gets the world.",
+   "at": "ID503_TELOP_TEXT_TEXT:198"
+  },
+  {
+   "ja": "不正解かぁ",
+   "en": "Incorrect, huh.",
+   "at": "ID503_TELOP_TEXT_TEXT:200"
+  },
+  {
+   "ja": "惜しかった",
+   "en": "So close.",
+   "at": "ID503_TELOP_TEXT_TEXT:201"
+  },
+  {
+   "ja": "くそー、外れたか",
+   "en": "Darn, missed it.",
+   "at": "ID503_TELOP_TEXT_TEXT:202"
+  },
+  {
+   "ja": "間違いだったかー",
+   "en": "Wrong, huh.",
+   "at": "ID503_TELOP_TEXT_TEXT:203"
+  },
+  {
+   "ja": "そっちが1位だったかー",
+   "en": "So that one was 1st.",
+   "at": "ID503_TELOP_TEXT_TEXT:204"
+  },
+  {
+   "ja": "傾向が見れるね",
+   "en": "You can see a trend.",
+   "at": "ID503_TELOP_TEXT_TEXT:207"
+  },
+  {
+   "ja": "興味深いデータだ",
+   "en": "Interesting data.",
+   "at": "ID503_TELOP_TEXT_TEXT:208"
+  },
+  {
+   "ja": "こうやって見ると偏りがわかるね",
+   "en": "Seen like this, the bias is clear.",
+   "at": "ID503_TELOP_TEXT_TEXT:209"
+  },
+  {
+   "ja": "伸びている場所との差がわかるね",
+   "en": "You can see the gap with growing areas.",
+   "at": "ID503_TELOP_TEXT_TEXT:210"
+  },
+  {
+   "ja": "この差は興味深いね",
+   "en": "This gap is interesting.",
+   "at": "ID503_TELOP_TEXT_TEXT:211"
+  },
+  {
+   "ja": "わかりやすい結果だね",
+   "en": "An easy-to-read result.",
+   "at": "ID503_TELOP_TEXT_TEXT:212"
+  },
+  {
+   "ja": "このグラフは傾向が出てるね",
+   "en": "This graph shows a trend.",
+   "at": "ID503_TELOP_TEXT_TEXT:213"
+  },
+  {
+   "ja": "「ｱ」は、こういうことか",
+   "en": "So that's what \"ｱ\" is like.",
+   "at": "ID503_TELOP_TEXT_TEXT:214"
+  },
+  {
+   "ja": "「ｱ」ならではの結果かも",
+   "en": "A result unique to \"ｱ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:215"
+  },
+  {
+   "ja": "「ｱ」のデータは、山ができるね",
+   "en": "\"ｱ\"'s data has a peak.",
+   "at": "ID503_TELOP_TEXT_TEXT:216"
+  },
+  {
+   "ja": "そんなことがあったね",
+   "en": "That did happen.",
+   "at": "ID503_TELOP_TEXT_TEXT:218"
+  },
+  {
+   "ja": "あの年は盛り上がったなぁ",
+   "en": "That year was exciting.",
+   "at": "ID503_TELOP_TEXT_TEXT:219"
+  },
+  {
+   "ja": "たしかにそんな季節だね",
+   "en": "It's definitely that season.",
+   "at": "ID503_TELOP_TEXT_TEXT:222"
+  },
+  {
+   "ja": "毎年感じますね",
+   "en": "I feel it every year.",
+   "at": "ID503_TELOP_TEXT_TEXT:223"
+  },
+  {
+   "ja": "その月に決まってるよね",
+   "en": "It's gotta be that month.",
+   "at": "ID503_TELOP_TEXT_TEXT:227"
+  },
+  {
+   "ja": "月の傾向が出ているね",
+   "en": "The monthly trend shows.",
+   "at": "ID503_TELOP_TEXT_TEXT:228"
+  },
+  {
+   "ja": "理由があったのね",
+   "en": "There was a reason.",
+   "at": "ID503_TELOP_TEXT_TEXT:232"
+  },
+  {
+   "ja": "その地域に興味が出たよ",
+   "en": "Now I'm curious about that region.",
+   "at": "ID503_TELOP_TEXT_TEXT:235"
+  },
+  {
+   "ja": "地域の特色が出てるね",
+   "en": "Regional traits are showing.",
+   "at": "ID503_TELOP_TEXT_TEXT:236"
+  },
+  {
+   "ja": "地域性が見えるね",
+   "en": "You can see the local flavor.",
+   "at": "ID503_TELOP_TEXT_TEXT:237"
+  },
+  {
+   "ja": "順調だね",
+   "en": "Going smoothly.",
+   "at": "ID503_TELOP_TEXT_TEXT:240"
+  },
+  {
+   "ja": "この勢いで、次も正解だ",
+   "en": "Keep it up and get the next one right!",
+   "at": "ID503_TELOP_TEXT_TEXT:241"
+  },
+  {
+   "ja": "この調子でいきましょう",
+   "en": "Let's keep this pace.",
+   "at": "ID503_TELOP_TEXT_TEXT:242"
+  },
+  {
+   "ja": "大事な点数です",
+   "en": "Important points.",
+   "at": "ID503_TELOP_TEXT_TEXT:243"
+  },
+  {
+   "ja": "この得点が、今後大事になります",
+   "en": "These points will matter later.",
+   "at": "ID503_TELOP_TEXT_TEXT:244"
+  },
+  {
+   "ja": "絶好調ですね!",
+   "en": "On a roll!",
+   "at": "ID503_TELOP_TEXT_TEXT:245"
+  },
+  {
+   "ja": "次は正解したい",
+   "en": "I want the next one right.",
+   "at": "ID503_TELOP_TEXT_TEXT:250"
+  },
+  {
+   "ja": "次は正解しよう",
+   "en": "Let's get the next one right.",
+   "at": "ID503_TELOP_TEXT_TEXT:251"
+  },
+  {
+   "ja": "次で盛り返せば大丈夫",
+   "en": "Bounce back on the next one and you're fine.",
+   "at": "ID503_TELOP_TEXT_TEXT:252"
+  },
+  {
+   "ja": "ｺさんの本気を見せてくれ",
+   "en": "Show us what you've got, ｺ.",
+   "at": "ID503_TELOP_TEXT_TEXT:253"
+  },
+  {
+   "ja": "ｺさんの実力は、こんなもんじゃない",
+   "en": "ｺ's skill is better than this.",
+   "at": "ID503_TELOP_TEXT_TEXT:254"
+  },
+  {
+   "ja": "次は正解しておきたいね",
+   "en": "Want to get the next one right.",
+   "at": "ID503_TELOP_TEXT_TEXT:255"
+  },
+  {
+   "ja": "差が出てきました",
+   "en": "A gap is forming.",
+   "at": "ID503_TELOP_TEXT_TEXT:258"
+  },
+  {
+   "ja": "トップが抜けてきました",
+   "en": "The leader is pulling ahead.",
+   "at": "ID503_TELOP_TEXT_TEXT:259"
+  },
+  {
+   "ja": "差が広がってますね",
+   "en": "The gap is widening.",
+   "at": "ID503_TELOP_TEXT_TEXT:260"
+  },
+  {
+   "ja": "この差をどう縮めていくか",
+   "en": "How to close this gap?",
+   "at": "ID503_TELOP_TEXT_TEXT:261"
+  },
+  {
+   "ja": "ｱさんの勢いは止まらないね",
+   "en": "ｱ is unstoppable.",
+   "at": "ID503_TELOP_TEXT_TEXT:264"
+  },
+  {
+   "ja": "ｱさんの評判も上々です",
+   "en": "ｱ's reputation is soaring.",
+   "at": "ID503_TELOP_TEXT_TEXT:265"
+  },
+  {
+   "ja": "ｱさんのファンが押し寄せてますよ",
+   "en": "ｱ's fans are flocking in.",
+   "at": "ID503_TELOP_TEXT_TEXT:266"
+  },
+  {
+   "ja": "ｲさんも、まだまだ諦めないでください",
+   "en": "ｲ, don't give up yet.",
+   "at": "ID503_TELOP_TEXT_TEXT:267"
+  },
+  {
+   "ja": "ｲさんなら逆転できます",
+   "en": "ｲ can make a comeback.",
+   "at": "ID503_TELOP_TEXT_TEXT:268"
+  },
+  {
+   "ja": "フレー、フレー、ｲさーん",
+   "en": "Go, go, ｲ!",
+   "at": "ID503_TELOP_TEXT_TEXT:269"
+  },
+  {
+   "ja": "まだまだ油断できません",
+   "en": "Can't let your guard down yet.",
+   "at": "ID503_TELOP_TEXT_TEXT:272"
+  },
+  {
+   "ja": "何がおこるかわかりません",
+   "en": "Anything can happen.",
+   "at": "ID503_TELOP_TEXT_TEXT:273"
+  },
+  {
+   "ja": "ここからが大事やね",
+   "en": "This is where it counts.",
+   "at": "ID503_TELOP_TEXT_TEXT:274"
+  },
+  {
+   "ja": "ここから気になるね",
+   "en": "Things get interesting from here.",
+   "at": "ID503_TELOP_TEXT_TEXT:275"
+  },
+  {
+   "ja": "次はどうなる",
+   "en": "What happens next?",
+   "at": "ID503_TELOP_TEXT_TEXT:276"
+  },
+  {
+   "ja": "目が離せないね",
+   "en": "Can't look away.",
+   "at": "ID503_TELOP_TEXT_TEXT:277"
+  },
+  {
+   "ja": "団子状態ですね",
+   "en": "Neck and neck.",
+   "at": "ID503_TELOP_TEXT_TEXT:278"
+  },
+  {
+   "ja": "大きな差はついてません",
+   "en": "No big gap yet.",
+   "at": "ID503_TELOP_TEXT_TEXT:279"
+  },
+  {
+   "ja": "まだ、差はひらきません",
+   "en": "The gap isn't widening yet.",
+   "at": "ID503_TELOP_TEXT_TEXT:280"
+  },
+  {
+   "ja": "次で差を広げたいね",
+   "en": "Want to widen the gap next.",
+   "at": "ID503_TELOP_TEXT_TEXT:281"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "ID503_TELOP_TEXT_TEXT:285"
+  },
+  {
+   "ja": "ｲ",
+   "en": "ｲ",
+   "at": "ID503_TELOP_TEXT_TEXT:286"
+  },
+  {
+   "ja": "ｳ",
+   "en": "ｳ",
+   "at": "ID503_TELOP_TEXT_TEXT:287"
+  },
+  {
+   "ja": "ｴ",
+   "en": "ｴ",
+   "at": "ID503_TELOP_TEXT_TEXT:288"
+  },
+  {
+   "ja": "あっ!",
+   "en": "Ah!",
+   "at": "ID503_TELOP_TEXT_TEXT:344"
+  },
+  {
+   "ja": "あー",
+   "en": "Aah.",
+   "at": "ID503_TELOP_TEXT_TEXT:345"
+  },
+  {
+   "ja": "ああー",
+   "en": "Aaah.",
+   "at": "ID503_TELOP_TEXT_TEXT:346"
+  },
+  {
+   "ja": "ああー!",
+   "en": "Aaah!",
+   "at": "ID503_TELOP_TEXT_TEXT:347"
+  },
+  {
+   "ja": "あは",
+   "en": "Aha.",
+   "at": "ID503_TELOP_TEXT_TEXT:348"
+  },
+  {
+   "ja": "あはは",
+   "en": "Ha ha!",
+   "at": "ID503_TELOP_TEXT_TEXT:349"
+  },
+  {
+   "ja": "あれ?",
+   "en": "Huh?",
+   "at": "ID503_TELOP_TEXT_TEXT:350"
+  },
+  {
+   "ja": "あら?",
+   "en": "Oh?",
+   "at": "ID503_TELOP_TEXT_TEXT:351"
+  },
+  {
+   "ja": "あらま",
+   "en": "Oh my.",
+   "at": "ID503_TELOP_TEXT_TEXT:352"
+  },
+  {
+   "ja": "いいね",
+   "en": "Nice.",
+   "at": "ID503_TELOP_TEXT_TEXT:353"
+  },
+  {
+   "ja": "いえーい",
+   "en": "Yeah!",
+   "at": "ID503_TELOP_TEXT_TEXT:354"
+  },
+  {
+   "ja": "いけー",
+   "en": "Go!",
+   "at": "ID503_TELOP_TEXT_TEXT:355"
+  },
+  {
+   "ja": "いいぞ",
+   "en": "All right!",
+   "at": "ID503_TELOP_TEXT_TEXT:356"
+  },
+  {
+   "ja": "うい",
+   "en": "Yup.",
+   "at": "ID503_TELOP_TEXT_TEXT:358"
+  },
+  {
+   "ja": "うう…",
+   "en": "Ugh...",
+   "at": "ID503_TELOP_TEXT_TEXT:359"
+  },
+  {
+   "ja": "うおっ",
+   "en": "Whoa.",
+   "at": "ID503_TELOP_TEXT_TEXT:360"
+  },
+  {
+   "ja": "うおー",
+   "en": "Whoaaa.",
+   "at": "ID503_TELOP_TEXT_TEXT:361"
+  },
+  {
+   "ja": "うそー",
+   "en": "No way!",
+   "at": "ID503_TELOP_TEXT_TEXT:362"
+  },
+  {
+   "ja": "うはっ",
+   "en": "Whoa ho!",
+   "at": "ID503_TELOP_TEXT_TEXT:363"
+  },
+  {
+   "ja": "うわっ",
+   "en": "Whoa!",
+   "at": "ID503_TELOP_TEXT_TEXT:364"
+  },
+  {
+   "ja": "うんうん",
+   "en": "Uh-huh.",
+   "at": "ID503_TELOP_TEXT_TEXT:365"
+  },
+  {
+   "ja": "うっ",
+   "en": "Ugh.",
+   "at": "ID503_TELOP_TEXT_TEXT:366"
+  },
+  {
+   "ja": "えー!",
+   "en": "What!",
+   "at": "ID503_TELOP_TEXT_TEXT:367"
+  },
+  {
+   "ja": "えっ",
+   "en": "Eh?",
+   "at": "ID503_TELOP_TEXT_TEXT:368"
+  },
+  {
+   "ja": "おっ",
+   "en": "Oh.",
+   "at": "ID503_TELOP_TEXT_TEXT:369"
+  },
+  {
+   "ja": "おー",
+   "en": "Ooh.",
+   "at": "ID503_TELOP_TEXT_TEXT:370"
+  },
+  {
+   "ja": "おおっ!",
+   "en": "Ooh!",
+   "at": "ID503_TELOP_TEXT_TEXT:371"
+  },
+  {
+   "ja": "おいっ",
+   "en": "Hey!",
+   "at": "ID503_TELOP_TEXT_TEXT:372"
+  },
+  {
+   "ja": "おしい",
+   "en": "So close.",
+   "at": "ID503_TELOP_TEXT_TEXT:373"
+  },
+  {
+   "ja": "ガハハ",
+   "en": "Gahaha!",
+   "at": "ID503_TELOP_TEXT_TEXT:374"
+  },
+  {
+   "ja": "グッド!",
+   "en": "Good!",
+   "at": "ID503_TELOP_TEXT_TEXT:375"
+  },
+  {
+   "ja": "キャー",
+   "en": "Eek!",
+   "at": "ID503_TELOP_TEXT_TEXT:376"
+  },
+  {
+   "ja": "キャピッ",
+   "en": "Teehee!",
+   "at": "ID503_TELOP_TEXT_TEXT:377"
+  },
+  {
+   "ja": "ギャー",
+   "en": "Aaagh!",
+   "at": "ID503_TELOP_TEXT_TEXT:378"
+  },
+  {
+   "ja": "キュン",
+   "en": "Swoon.",
+   "at": "ID503_TELOP_TEXT_TEXT:379"
+  },
+  {
+   "ja": "くっ",
+   "en": "Ngh.",
+   "at": "ID503_TELOP_TEXT_TEXT:380"
+  },
+  {
+   "ja": "ステキ",
+   "en": "Lovely.",
+   "at": "ID503_TELOP_TEXT_TEXT:381"
+  },
+  {
+   "ja": "そうそう",
+   "en": "Yes, yes.",
+   "at": "ID503_TELOP_TEXT_TEXT:382"
+  },
+  {
+   "ja": "それ",
+   "en": "That!",
+   "at": "ID503_TELOP_TEXT_TEXT:383"
+  },
+  {
+   "ja": "そこ",
+   "en": "There!",
+   "at": "ID503_TELOP_TEXT_TEXT:384"
+  },
+  {
+   "ja": "なっ",
+   "en": "Wha—",
+   "at": "ID503_TELOP_TEXT_TEXT:385"
+  },
+  {
+   "ja": "はぁ",
+   "en": "Sigh.",
+   "at": "ID503_TELOP_TEXT_TEXT:386"
+  },
+  {
+   "ja": "はは",
+   "en": "Haha.",
+   "at": "ID503_TELOP_TEXT_TEXT:387"
+  },
+  {
+   "ja": "ひい",
+   "en": "Eep.",
+   "at": "ID503_TELOP_TEXT_TEXT:388"
+  },
+  {
+   "ja": "ふう",
+   "en": "Phew.",
+   "at": "ID503_TELOP_TEXT_TEXT:389"
+  },
+  {
+   "ja": "ふむふむ",
+   "en": "I see, I see.",
+   "at": "ID503_TELOP_TEXT_TEXT:390"
+  },
+  {
+   "ja": "へぇ",
+   "en": "Huh.",
+   "at": "ID503_TELOP_TEXT_TEXT:391"
+  },
+  {
+   "ja": "へー",
+   "en": "Oh yeah?",
+   "at": "ID503_TELOP_TEXT_TEXT:392"
+  },
+  {
+   "ja": "ほぉ",
+   "en": "Hoh.",
+   "at": "ID503_TELOP_TEXT_TEXT:393"
+  },
+  {
+   "ja": "ほー",
+   "en": "Ohh.",
+   "at": "ID503_TELOP_TEXT_TEXT:394"
+  },
+  {
+   "ja": "ほほぅ",
+   "en": "Oho.",
+   "at": "ID503_TELOP_TEXT_TEXT:395"
+  },
+  {
+   "ja": "むむ",
+   "en": "Hmm.",
+   "at": "ID503_TELOP_TEXT_TEXT:396"
+  },
+  {
+   "ja": "わっ",
+   "en": "Wah!",
+   "at": "ID503_TELOP_TEXT_TEXT:397"
+  },
+  {
+   "ja": "ん?",
+   "en": "Hm?",
+   "at": "ID503_TELOP_TEXT_TEXT:398"
+  },
+  {
+   "ja": "ダーッ",
+   "en": "Daaah!",
+   "at": "ID503_TELOP_TEXT_TEXT:399"
+  },
+  {
+   "ja": "シャーッ",
+   "en": "Yesss!",
+   "at": "ID503_TELOP_TEXT_TEXT:400"
+  },
+  {
+   "ja": "グー…",
+   "en": "Grr...",
+   "at": "ID503_TELOP_TEXT_TEXT:401"
+  },
+  {
+   "ja": "ポッ",
+   "en": "*blush*",
+   "at": "ID503_TELOP_TEXT_TEXT:402"
+  },
+  {
+   "ja": "ゴホッ",
+   "en": "*cough*",
+   "at": "ID503_TELOP_TEXT_TEXT:403"
+  },
+  {
+   "ja": "スピー…",
+   "en": "Zzz...",
+   "at": "ID503_TELOP_TEXT_TEXT:404"
+  },
+  {
+   "ja": "ブフッ",
+   "en": "Pfft!",
+   "at": "ID503_TELOP_TEXT_TEXT:405"
+  },
+  {
+   "ja": "プルル…",
+   "en": "Brrr...",
+   "at": "ID503_TELOP_TEXT_TEXT:406"
+  },
+  {
+   "ja": "チュッ♪",
+   "en": "Smooch♪",
+   "at": "ID503_TELOP_TEXT_TEXT:407"
+  },
+  {
+   "ja": "ブッ",
+   "en": "Bwah!",
+   "at": "ID503_TELOP_TEXT_TEXT:408"
+  },
+  {
+   "ja": "男前!",
+   "en": "So cool!",
+   "at": "ID503_TELOP_TEXT_TEXT:409"
+  },
+  {
+   "ja": "日本一!",
+   "en": "The best!",
+   "at": "ID503_TELOP_TEXT_TEXT:410"
+  },
+  {
+   "ja": "感動した",
+   "en": "I'm moved.",
+   "at": "ID503_TELOP_TEXT_TEXT:411"
+  },
+  {
+   "ja": "おおー!",
+   "en": "Ooh!",
+   "at": "ID503_TELOP_TEXT_TEXT:412"
+  },
+  {
+   "ja": "わー!",
+   "en": "Waah!",
+   "at": "ID503_TELOP_TEXT_TEXT:413"
+  },
+  {
+   "ja": "いえー!",
+   "en": "Yeah!",
+   "at": "ID503_TELOP_TEXT_TEXT:414"
+  },
+  {
+   "ja": "あぁー",
+   "en": "Aaah.",
+   "at": "ID503_TELOP_TEXT_TEXT:415"
+  },
+  {
+   "ja": "もしもし、ｺさんですか？",
+   "en": "Hello, is this ｺ?",
+   "at": "ID503_TELOP_TEXT_TEXT:422"
+  },
+  {
+   "ja": "ヒントをあげましょう。",
+   "en": "Let me give you a hint.",
+   "at": "ID503_TELOP_TEXT_TEXT:423"
+  },
+  {
+   "ja": "「ｶ」は間違いです。",
+   "en": "\"ｶ\" is wrong.",
+   "at": "ID503_TELOP_TEXT_TEXT:424"
+  },
+  {
+   "ja": "念のためもう一度。",
+   "en": "Once more, just in case.",
+   "at": "ID503_TELOP_TEXT_TEXT:425"
+  },
+  {
+   "ja": "引き続き頑張ってくださいね。",
+   "en": "Please keep up the good work.",
+   "at": "ID503_TELOP_TEXT_TEXT:426"
+  },
+  {
+   "ja": "もしもし、こちら検索事務局です。",
+   "en": "Hello, this is the Search Office.",
+   "at": "ID503_TELOP_TEXT_TEXT:455"
+  },
+  {
+   "ja": "ｺさんに大ヒントをあげます。",
+   "en": "Here's a big hint for ｺ.",
+   "at": "ID503_TELOP_TEXT_TEXT:456"
+  },
+  {
+   "ja": "答えは、",
+   "en": "The answer is",
+   "at": "ID503_TELOP_TEXT_TEXT:457"
+  },
+  {
+   "ja": "「ｱ」か、「ｲ」のどちらかです。",
+   "en": "either \"ｱ\" or \"ｲ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:458"
+  },
+  {
+   "ja": "答えは「ｲ」か「ｱ」のどちらかです。",
+   "en": "The answer is either \"ｲ\" or \"ｱ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:459"
+  },
+  {
+   "ja": "ｺよ、ｺ。",
+   "en": "ｺ, oh ｺ.",
+   "at": "ID503_TELOP_TEXT_TEXT:469"
+  },
+  {
+   "ja": "私は、占い師じゃ。",
+   "en": "I am a fortune-teller.",
+   "at": "ID503_TELOP_TEXT_TEXT:470"
+  },
+  {
+   "ja": "ｳ問題の答えを当てて見せよう。",
+   "en": "I shall divine the answer to question ｳ.",
+   "at": "ID503_TELOP_TEXT_TEXT:471"
+  },
+  {
+   "ja": "むむむむむ、ズバリ、ｱ。いや、ｲかもしれん。",
+   "en": "Hmmmmm, it is ｱ. No, perhaps ｲ.",
+   "at": "ID503_TELOP_TEXT_TEXT:472"
+  },
+  {
+   "ja": "もう一度、むむむむむ、ｲ。あ、いや、ｱかもしれん。",
+   "en": "Once more, hmmmmm, ｲ. Ah, no, perhaps ｱ.",
+   "at": "ID503_TELOP_TEXT_TEXT:473"
+  },
+  {
+   "ja": "もう一回だけ言おう。",
+   "en": "I shall say it once more.",
+   "at": "ID503_TELOP_TEXT_TEXT:474"
+  },
+  {
+   "ja": "ｱか、ｲじゃ。",
+   "en": "ｱ or ｲ.",
+   "at": "ID503_TELOP_TEXT_TEXT:476"
+  },
+  {
+   "ja": "ｲか、ｱじゃ。",
+   "en": "ｲ or ｱ.",
+   "at": "ID503_TELOP_TEXT_TEXT:477"
+  },
+  {
+   "ja": "信じるも信じないも、おぬし次第じゃ。",
+   "en": "Whether you believe it is up to you.",
+   "at": "ID503_TELOP_TEXT_TEXT:478"
+  },
+  {
+   "ja": "「ｱ」か、「ｲ」か、「ｶ」のどれかです。",
+   "en": "It's either \"ｱ\", \"ｲ\" or \"ｶ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:485"
+  },
+  {
+   "ja": "答えは「ｲ」か、「ｶ」か、「ｱ」のどれかです。",
+   "en": "The answer is either \"ｲ\", \"ｶ\" or \"ｱ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:486"
+  },
+  {
+   "ja": "答えは「ｶ」か、「ｱ」か、「ｲ」のどれかです。",
+   "en": "The answer is either \"ｶ\", \"ｱ\" or \"ｲ\".",
+   "at": "ID503_TELOP_TEXT_TEXT:487"
+  },
+  {
+   "ja": "むむむむむ、ズバリ、ｱ。いや、ｲか、ｶかもしれん。",
+   "en": "Hmmmmm, it is ｱ. No, perhaps ｲ or ｶ.",
+   "at": "ID503_TELOP_TEXT_TEXT:495"
+  },
+  {
+   "ja": "もう一度、むむむむむ、ｲ。あ、いや、ｶか、ｱかもしれん。",
+   "en": "Once more, hmmmmm, ｲ. Ah, no, perhaps ｶ or ｱ.",
+   "at": "ID503_TELOP_TEXT_TEXT:496"
+  },
+  {
+   "ja": "もう一度、むむむむむ、ｶ。いや、ｱか、ｲかもしれん。",
+   "en": "Once more, hmmmmm, ｶ. No, perhaps ｱ or ｲ.",
+   "at": "ID503_TELOP_TEXT_TEXT:497"
+  },
+  {
+   "ja": "ｱか、ｲか、ｶじゃ。",
+   "en": "ｱ, ｲ or ｶ.",
+   "at": "ID503_TELOP_TEXT_TEXT:500"
+  },
+  {
+   "ja": "ｲか、ｶか、ｱじゃ。",
+   "en": "ｲ, ｶ or ｱ.",
+   "at": "ID503_TELOP_TEXT_TEXT:501"
+  },
+  {
+   "ja": "ｶか、ｱか、ｲじゃ。",
+   "en": "ｶ, ｱ or ｲ.",
+   "at": "ID503_TELOP_TEXT_TEXT:502"
+  },
+  {
+   "ja": "おーう",
+   "en": "Ohhh.",
+   "at": "ID503_TELOP_TEXT_TEXT:508"
+  }
+ ]
+}

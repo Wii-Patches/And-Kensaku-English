@@ -1,0 +1,82 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "コンピューターの操作中などにAボタンを押しっぱなしにすることで、ゲームの進行を早送りできます。",
+   "en": "Hold the A Button during the CPU's turn and at other times to fast-forward the game.",
+   "at": "403_teacher_gametips_text:100"
+  },
+  {
+   "ja": "②ボタンを押しっぱなしにすることで、むずかしいコトバの「よみがな」を表示できます。\n※ケンサク演出中はできません",
+   "en": "Hold the 2 Button to show the \"reading\" of difficult words.\n*Not available during search animations.",
+   "at": "403_teacher_gametips_text:200"
+  },
+  {
+   "ja": "ゲームのプレイ中に＋ボタンを押すと、ポーズできます。\nポーズ中は、そのゲームモードのマニュアルもみることができます。",
+   "en": "Press the + Button during a game to pause.\nWhile paused, you can also read that game mode's manual.",
+   "at": "403_teacher_gametips_text:300"
+  },
+  {
+   "ja": "なるべく早く選択すると、即答ボーナスがケンサク経験値にプラスされます。\n\n沢山ケンサク経験値をゲットしたいときに、ねらってみましょう。",
+   "en": "Choose as fast as you can to get an instant-answer bonus added to your Search EXP.\n\nGo for it when you want to earn lots of Search EXP.",
+   "at": "403_teacher_gametips_text:400"
+  },
+  {
+   "ja": "結果発表の「今回の経過」グラフが表示されている時に、上下ボタンを押すとハイライトされたグラフを自由に切り替えられます。",
+   "en": "When the \"This Game's Progress\" graph is shown in the results, press Up or Down to switch the highlighted graph.",
+   "at": "403_teacher_gametips_text:500"
+  },
+  {
+   "ja": "「㌃」の「ケンサク経験値」の画面で、​十字ボタンの下を押すと、これまでに取った称号も​見られます。",
+   "en": "On the \"Search EXP\" screen in \"㌃\", press Down on the +Control Pad​ to see the titles you've earned so far.",
+   "at": "403_teacher_gametips_text:600"
+  },
+  {
+   "ja": "「みんなであそぶ」では、同じプレイヤー同士で遊び続けると、メニューやリザルトに通算対戦成績が表示されます。\n\n「ひとりであそぶ」を選んだり、違うMiiに変えたりすると記録は消えてしまいますので注意。",
+   "en": "In \"Play Together,\" if the same players keep playing, your overall match record is shown in the menu and results.\n\nChoosing \"Play Alone\" or changing Miis erases the record, so be careful.",
+   "at": "403_teacher_gametips_text:700"
+  },
+  {
+   "ja": "ゲーム中に早送り",
+   "en": "Fast-forward the game",
+   "at": "403_teacher_gametips_title_text:100"
+  },
+  {
+   "ja": "コトバのよみがなを表示",
+   "en": "Show word readings",
+   "at": "403_teacher_gametips_title_text:200"
+  },
+  {
+   "ja": "+ボタンでポーズ",
+   "en": "Pause with the + Button",
+   "at": "403_teacher_gametips_title_text:300"
+  },
+  {
+   "ja": "早くえらぶとボーナス",
+   "en": "Choose fast for a bonus",
+   "at": "403_teacher_gametips_title_text:400"
+  },
+  {
+   "ja": "「今回の経過」グラフ切替",
+   "en": "Switch \"Progress\" graphs",
+   "at": "403_teacher_gametips_title_text:500"
+  },
+  {
+   "ja": "過去のケンサク経験値",
+   "en": "Past Search EXP",
+   "at": "403_teacher_gametips_title_text:600"
+  },
+  {
+   "ja": "通算対戦成績",
+   "en": "Overall match record",
+   "at": "403_teacher_gametips_title_text:700"
+  },
+  {
+   "ja": "ゲームのまめちしき",
+   "en": "Game Trivia",
+   "at": "403_teacher_gametips_title_text:800"
+  }
+ ]
+}

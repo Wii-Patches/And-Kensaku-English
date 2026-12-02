@@ -1,0 +1,27 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "プレイヤーのMiiを変更できます。Wiiリモコンが人数分ある場合は、直接自分のMiiを選択してAボタンを押すことで自分のMiiをかえることができます。",
+   "en": "You can change each player's Mii. If there's a Wii Remote for each player, choose your own Mii and press the A Button to change it.",
+   "at": "921_player_ticker_text:100"
+  },
+  {
+   "ja": "ゲームに参加する人数を えらんでください。",
+   "en": "Choose how many people will play.",
+   "at": "921_player_ticker_text:101"
+  },
+  {
+   "ja": "ひとり一本ずつWiiリモコンをつかいたい場合は、人数分のWiiリモコンを追加してください。",
+   "en": "If each person wants their own Wii Remote, add a Wii Remote for each player.",
+   "at": "921_player_ticker_text:102"
+  },
+  {
+   "ja": "フリーモードでは、コンピュータのMiiのつよさの設定（3段階）をかえることができます。",
+   "en": "In Free Mode, you can change the CPU Miis' strength (3 levels).",
+   "at": "921_player_ticker_text:201"
+  }
+ ]
+}

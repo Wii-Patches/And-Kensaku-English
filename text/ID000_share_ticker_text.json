@@ -1,0 +1,22 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "Ａボタンで㌫ステージﾀを決定します",
+   "en": "Press the A Button to choose a ㌫stageﾀ.",
+   "at": "ID000_SHARE_TICKER_TEXT:100"
+  },
+  {
+   "ja": "Ａボタンで㌫問題セットﾀを決定します",
+   "en": "Press the A Button to choose a ㌫question setﾀ.",
+   "at": "ID000_SHARE_TICKER_TEXT:101"
+  },
+  {
+   "ja": "Ａボタンで㌫問題ﾀを決定します",
+   "en": "Press the A Button to choose a ㌫questionﾀ.",
+   "at": "ID000_SHARE_TICKER_TEXT:102"
+  }
+ ]
+}

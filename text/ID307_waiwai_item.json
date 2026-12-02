@@ -1,0 +1,192 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ヒット数アップ",
+   "en": "Hits Up",
+   "at": "307_WAIWAI_ITEM_NAME:4001"
+  },
+  {
+   "ja": "ヒット数ダウン",
+   "en": "Hits Down",
+   "at": "307_WAIWAI_ITEM_NAME:4002"
+  },
+  {
+   "ja": "リトライチャンス",
+   "en": "Retry Chance",
+   "at": "307_WAIWAI_ITEM_NAME:4003"
+  },
+  {
+   "ja": "マックスサーチ",
+   "en": "Max Search",
+   "at": "307_WAIWAI_ITEM_NAME:4004"
+  },
+  {
+   "ja": "ミニマムサーチ",
+   "en": "Min Search",
+   "at": "307_WAIWAI_ITEM_NAME:4005"
+  },
+  {
+   "ja": "エリアアップ",
+   "en": "Area Up",
+   "at": "307_WAIWAI_ITEM_NAME:4006"
+  },
+  {
+   "ja": "テレポエリア",
+   "en": "Teleport Area",
+   "at": "307_WAIWAI_ITEM_NAME:4007"
+  },
+  {
+   "ja": "青エリアガード",
+   "en": "Blue Area Guard",
+   "at": "307_WAIWAI_ITEM_NAME:4008"
+  },
+  {
+   "ja": "青エリアバイバイ",
+   "en": "Bye-Bye Blue Area",
+   "at": "307_WAIWAI_ITEM_NAME:4009"
+  },
+  {
+   "ja": "赤エリアチェンジ",
+   "en": "Red Area Change",
+   "at": "307_WAIWAI_ITEM_NAME:4010"
+  },
+  {
+   "ja": "もう1回",
+   "en": "Once More",
+   "at": "307_WAIWAI_ITEM_MININAME:4003"
+  },
+  {
+   "ja": "多",
+   "en": "Most",
+   "at": "307_WAIWAI_ITEM_MININAME:4004"
+  },
+  {
+   "ja": "少",
+   "en": "Fewest",
+   "at": "307_WAIWAI_ITEM_MININAME:4005"
+  },
+  {
+   "ja": "拡大",
+   "en": "Expand",
+   "at": "307_WAIWAI_ITEM_MININAME:4006"
+  },
+  {
+   "ja": "位置変更",
+   "en": "Move",
+   "at": "307_WAIWAI_ITEM_MININAME:4007"
+  },
+  {
+   "ja": "1回",
+   "en": "Once",
+   "at": "307_WAIWAI_ITEM_MININAME:4008"
+  },
+  {
+   "ja": "ぜんぶ",
+   "en": "All",
+   "at": "307_WAIWAI_ITEM_MININAME:4009"
+  },
+  {
+   "ja": "このターンのヒット数をアップ",
+   "en": "Raise hits this turn",
+   "at": "307_WAIWAI_ITEM_EXP:4001"
+  },
+  {
+   "ja": "このターンのヒット数をダウン",
+   "en": "Lower hits this turn",
+   "at": "307_WAIWAI_ITEM_EXP:4002"
+  },
+  {
+   "ja": "このターンで失敗してもやりなおせる",
+   "en": "Retry even if you fail this turn",
+   "at": "307_WAIWAI_ITEM_EXP:4003"
+  },
+  {
+   "ja": "ヒット数が一番多いコトバが分かる",
+   "en": "Shows the word with the most hits",
+   "at": "307_WAIWAI_ITEM_EXP:4004"
+  },
+  {
+   "ja": "ヒット数が一番少ないコトバが分かる",
+   "en": "Shows the word with the fewest hits",
+   "at": "307_WAIWAI_ITEM_EXP:4005"
+  },
+  {
+   "ja": "クリアエリアの大きさを動かす",
+   "en": "Changes the clear area's size",
+   "at": "307_WAIWAI_ITEM_EXP:4006"
+  },
+  {
+   "ja": "クリアエリアの位置を動かす",
+   "en": "Moves the clear area",
+   "at": "307_WAIWAI_ITEM_EXP:4007"
+  },
+  {
+   "ja": "1回だけ悪いイベントが発動しなくなる",
+   "en": "Blocks a bad event just once",
+   "at": "307_WAIWAI_ITEM_EXP:4008"
+  },
+  {
+   "ja": "悪いイベントをすべて消す",
+   "en": "Erases all bad events",
+   "at": "307_WAIWAI_ITEM_EXP:4009"
+  },
+  {
+   "ja": "悪いイベントが良いイベントになる",
+   "en": "Turns bad events into good ones",
+   "at": "307_WAIWAI_ITEM_EXP:4010"
+  },
+  {
+   "ja": "アイテム効果で\nヒット数がアップします！",
+   "en": "Item effect:\nhits go up!",
+   "at": "307_WAIWAI_ITEM_ROBO:4001"
+  },
+  {
+   "ja": "アイテム効果で\nヒット数がダウンします！",
+   "en": "Item effect:\nhits go down!",
+   "at": "307_WAIWAI_ITEM_ROBO:4002"
+  },
+  {
+   "ja": "失敗したけど\nアイテム効果で やりなおせます！",
+   "en": "You failed, but\nthe item lets you retry!",
+   "at": "307_WAIWAI_ITEM_ROBO:4003"
+  },
+  {
+   "ja": "今回の中で\n一番ヒット数が多いのは…これです！",
+   "en": "Of these,\nthe one with the most hits is... this!",
+   "at": "307_WAIWAI_ITEM_ROBO:4004"
+  },
+  {
+   "ja": "今回の中で\n一番ヒット数が少ないのは…これです！",
+   "en": "Of these,\nthe one with the fewest hits is... this!",
+   "at": "307_WAIWAI_ITEM_ROBO:4005"
+  },
+  {
+   "ja": "クリアエリアが\n広がったり縮んだりします！\nタイミングよく止めてください！",
+   "en": "The clear area\ngrows and shrinks!\nStop it at the right moment!",
+   "at": "307_WAIWAI_ITEM_ROBO:4006"
+  },
+  {
+   "ja": "クリアエリアが動きます！\nタイミングよく止めてください！",
+   "en": "The clear area moves!\nStop it at the right moment!",
+   "at": "307_WAIWAI_ITEM_ROBO:4007"
+  },
+  {
+   "ja": "悪いイベント 防ぎます！",
+   "en": "Blocking a bad event!",
+   "at": "307_WAIWAI_ITEM_ROBO:4008"
+  },
+  {
+   "ja": "悪いイベント 全部消しちゃいます！",
+   "en": "Erasing all bad events!",
+   "at": "307_WAIWAI_ITEM_ROBO:4009"
+  },
+  {
+   "ja": "悪いイベントを良いイベントに変更します！",
+   "en": "Turning bad events into good ones!",
+   "at": "307_WAIWAI_ITEM_ROBO:4010"
+  }
+ ]
+}

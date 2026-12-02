@@ -1,0 +1,12 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌫お題ﾀとアンドケンサクする㌫コトバﾀをえらんで下さい。ヒット数でロケットの㌫移動距離ﾀが決まります。",
+   "en": "Choose a ㌫wordﾀ to AND Search with the ㌫Topicﾀ. Its hits decide how far your rocket ㌫movesﾀ.",
+   "at": "ticker_waiwai:100"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "さくっとコース",
+   "en": "Quick Course",
+   "at": "COURSE_CONF_A:1"
+  },
+  {
+   "ja": "ノーマルコース",
+   "en": "Normal Course",
+   "at": "COURSE_CONF_B:1"
+  },
+  {
+   "ja": "じっくりコース",
+   "en": "Long Course",
+   "at": "COURSE_CONF_C:1"
+  }
+ ]
+}

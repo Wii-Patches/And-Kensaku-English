@@ -1,0 +1,57 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ゲームコンフィグメニュー",
+   "en": "Game Config Menu",
+   "at": "GAME_CONF_UTF16:1"
+  },
+  {
+   "ja": "ジャンルを変える：現在「ｱ」",
+   "en": "Change Genre: Now \"ｱ\"",
+   "at": "GAME_CONF_UTF16:2"
+  },
+  {
+   "ja": "ルール１を変える：現在「ｱ」",
+   "en": "Change Rule 1: Now \"ｱ\"",
+   "at": "GAME_CONF_UTF16:3"
+  },
+  {
+   "ja": "ルール２を変える：現在「ｱ」",
+   "en": "Change Rule 2: Now \"ｱ\"",
+   "at": "GAME_CONF_UTF16:4"
+  },
+  {
+   "ja": "ゲームスタート",
+   "en": "Start Game",
+   "at": "GAME_CONF_UTF16:5"
+  },
+  {
+   "ja": "説明の表示",
+   "en": "Show Explanations",
+   "at": "GAME_CONF_UTF16:100"
+  },
+  {
+   "ja": "あり",
+   "en": "On",
+   "at": "GAME_CONF_UTF16:101"
+  },
+  {
+   "ja": "説明を表示",
+   "en": "Show Explanations",
+   "at": "GAME_CONF_UTF16:102"
+  },
+  {
+   "ja": "なし",
+   "en": "Off",
+   "at": "GAME_CONF_UTF16:103"
+  },
+  {
+   "ja": "説明を非表示",
+   "en": "Hide Explanations",
+   "at": "GAME_CONF_UTF16:104"
+  }
+ ]
+}

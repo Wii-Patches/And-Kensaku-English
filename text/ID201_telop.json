@@ -1,0 +1,1963 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "難しいお題ですね",
+   "en": "A hard Topic.",
+   "at": "ID201_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "最初から悩むお題ね",
+   "en": "A puzzling Topic right off the bat.",
+   "at": "ID201_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "「ｱ」が最初のお題よ",
+   "en": "\"ｱ\" is the first Topic.",
+   "at": "ID201_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "お題は「ｱ」ね",
+   "en": "The Topic is \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "最初のお題は、「ｱ」かぁ",
+   "en": "The first Topic is \"ｱ\", huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "お題は「ｱ」だよ",
+   "en": "The Topic is \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "「ｱ」と合う言葉を考えるのよ",
+   "en": "Think of a word that goes with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "次のお題は「ｱ」かぁ",
+   "en": "The next Topic is \"ｱ\", huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "「ｱ」に合うものを選ぼう",
+   "en": "Let's choose one that goes with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "「ｱ」か、難しいね",
+   "en": "\"ｱ\"? That's hard.",
+   "at": "ID201_TELOP_TEXT_TEXT:18"
+  },
+  {
+   "ja": "「ｱ」ね、悩むお題だね",
+   "en": "\"ｱ\"... a puzzling Topic.",
+   "at": "ID201_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "「ｱ」とくればあれかな",
+   "en": "When it comes to \"ｱ\", maybe that one.",
+   "at": "ID201_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "「ｱ」と合う言葉はどれかな",
+   "en": "Which word goes with \"ｱ\"?",
+   "at": "ID201_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "お題の「ｱ」に合う言葉だよ",
+   "en": "A word that goes with the Topic \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "「ｱ」かぁ、悩んじゃうわ",
+   "en": "\"ｱ\", huh? I'm stumped.",
+   "at": "ID201_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "いけるぞ!",
+   "en": "You can do it!",
+   "at": "ID201_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "相手のHPは残り少ないぞ",
+   "en": "The foe's HP is low!",
+   "at": "ID201_TELOP_TEXT_TEXT:26"
+  },
+  {
+   "ja": "相手は残り少ないぞ!",
+   "en": "The foe's almost done!",
+   "at": "ID201_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "このまま決めてしまおう",
+   "en": "Let's finish this!",
+   "at": "ID201_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "ガンガンいけ!",
+   "en": "Go all out!",
+   "at": "ID201_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "ｺさん、勝てるぞっ!",
+   "en": "ｺ, you can win!",
+   "at": "ID201_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "いい調子だ!",
+   "en": "Looking good!",
+   "at": "ID201_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "こちらが優勢だ",
+   "en": "We have the upper hand.",
+   "at": "ID201_TELOP_TEXT_TEXT:36"
+  },
+  {
+   "ja": "順調だね",
+   "en": "Going smoothly.",
+   "at": "ID201_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "この調子で攻めよう",
+   "en": "Keep attacking like this.",
+   "at": "ID201_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "いい調子ですね",
+   "en": "Going well.",
+   "at": "ID201_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "このまま優勢を保つんだ",
+   "en": "Keep the upper hand.",
+   "at": "ID201_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "相手もピンチだ、頑張れ",
+   "en": "The foe's in a pinch too, hang in there.",
+   "at": "ID201_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "どちらもきつい状態だね",
+   "en": "Both sides are struggling.",
+   "at": "ID201_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "ｺさん、諦めるなよ!",
+   "en": "ｺ, don't give up!",
+   "at": "ID201_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "まだ分からないぞ!",
+   "en": "It's not over yet!",
+   "at": "ID201_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "ｺさんなら勝てます!",
+   "en": "ｺ can win!",
+   "at": "ID201_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "面白い展開になったな!",
+   "en": "This is getting interesting!",
+   "at": "ID201_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "どっちも粘るね",
+   "en": "Both are hanging on.",
+   "at": "ID201_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "「ｱ」とくればあれか？",
+   "en": "When it comes to \"ｱ\", that one?",
+   "at": "ID201_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "ここは負けられません",
+   "en": "Can't lose this one.",
+   "at": "ID201_TELOP_TEXT_TEXT:56"
+  },
+  {
+   "ja": "油断は禁物だ",
+   "en": "Don't get careless.",
+   "at": "ID201_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "ｺさん、頑張れ!",
+   "en": "Go, ｺ!",
+   "at": "ID201_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "冷静に選んでいこう",
+   "en": "Choose calmly.",
+   "at": "ID201_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "いける!",
+   "en": "You can do it!",
+   "at": "ID201_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "敵のHPは残り少ないです",
+   "en": "The foe's HP is low.",
+   "at": "ID201_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "相手は残りｳだ!",
+   "en": "The foe has ｳ left!",
+   "at": "ID201_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "このまま決めちゃおう",
+   "en": "Let's finish this.",
+   "at": "ID201_TELOP_TEXT_TEXT:68"
+  },
+  {
+   "ja": "ｺさんなら勝てる!",
+   "en": "ｺ can win!",
+   "at": "ID201_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "アイテムで一気にきめよう!",
+   "en": "Finish it with an item!",
+   "at": "ID201_TELOP_TEXT_TEXT:71"
+  },
+  {
+   "ja": "もう相手は弱っているぞ",
+   "en": "The foe's already weak.",
+   "at": "ID201_TELOP_TEXT_TEXT:72"
+  },
+  {
+   "ja": "「ｱ」と合うのをえらぼう",
+   "en": "Choose one that goes with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "この調子でいくんだ",
+   "en": "Keep it up.",
+   "at": "ID201_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "油断しないようにね",
+   "en": "Don't get careless.",
+   "at": "ID201_TELOP_TEXT_TEXT:80"
+  },
+  {
+   "ja": "アイテムで突き放そう",
+   "en": "Pull ahead with an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:81"
+  },
+  {
+   "ja": "アイテムを使ってみよう",
+   "en": "Try using an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "どちらもきつい状態だ",
+   "en": "Both sides are struggling.",
+   "at": "ID201_TELOP_TEXT_TEXT:86"
+  },
+  {
+   "ja": "ここがアイテムの使いどき!",
+   "en": "Now's the time for an item!",
+   "at": "ID201_TELOP_TEXT_TEXT:92"
+  },
+  {
+   "ja": "アイテムの出番でしょ!",
+   "en": "Time for an item!",
+   "at": "ID201_TELOP_TEXT_TEXT:93"
+  },
+  {
+   "ja": "落ち着いて選んでいこう",
+   "en": "Let's choose calmly.",
+   "at": "ID201_TELOP_TEXT_TEXT:95"
+  },
+  {
+   "ja": "油断できないぞ",
+   "en": "Can't let your guard down.",
+   "at": "ID201_TELOP_TEXT_TEXT:97"
+  },
+  {
+   "ja": "お題との相性を考えよう",
+   "en": "Think about how it fits the Topic.",
+   "at": "ID201_TELOP_TEXT_TEXT:101"
+  },
+  {
+   "ja": "「ｱ」と合うのを選びましょう",
+   "en": "Choose one that goes with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:102"
+  },
+  {
+   "ja": "HPには余裕があるね",
+   "en": "Plenty of HP to spare.",
+   "at": "ID201_TELOP_TEXT_TEXT:105"
+  },
+  {
+   "ja": "HPは大丈夫だよ",
+   "en": "Your HP is fine.",
+   "at": "ID201_TELOP_TEXT_TEXT:106"
+  },
+  {
+   "ja": "かなりピンチだ",
+   "en": "A real pinch.",
+   "at": "ID201_TELOP_TEXT_TEXT:115"
+  },
+  {
+   "ja": "追い詰められてるぞ",
+   "en": "You're cornered.",
+   "at": "ID201_TELOP_TEXT_TEXT:116"
+  },
+  {
+   "ja": "相当厳しいね",
+   "en": "Pretty rough.",
+   "at": "ID201_TELOP_TEXT_TEXT:117"
+  },
+  {
+   "ja": "苦しい状況だ",
+   "en": "A tough situation.",
+   "at": "ID201_TELOP_TEXT_TEXT:118"
+  },
+  {
+   "ja": "「アイテムクリア」で敵のアイテムを消せるね",
+   "en": "\"Item Clear\" can erase the foe's items.",
+   "at": "ID201_TELOP_TEXT_TEXT:125"
+  },
+  {
+   "ja": "「しきりなおし」で互いのHPを平均化だ",
+   "en": "\"Start Over\" averages both sides' HP.",
+   "at": "ID201_TELOP_TEXT_TEXT:135"
+  },
+  {
+   "ja": "「カウンターバリア」は攻撃を跳ね返せるぞ",
+   "en": "\"Counter Barrier\" reflects attacks.",
+   "at": "ID201_TELOP_TEXT_TEXT:145"
+  },
+  {
+   "ja": "「ハーフアタック」はHPを半分にするぞ",
+   "en": "\"Half Attack\" halves HP.",
+   "at": "ID201_TELOP_TEXT_TEXT:155"
+  },
+  {
+   "ja": "「ふっかつの薬」ならやられても復活できるわ",
+   "en": "\"Revive Potion\" lets you revive if you fall.",
+   "at": "ID201_TELOP_TEXT_TEXT:165"
+  },
+  {
+   "ja": "「バーサクヒート」でダメージ3倍だ!",
+   "en": "\"Berserk Heat\" triples damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:175"
+  },
+  {
+   "ja": "「超かいふくの薬」でHP回復だ",
+   "en": "\"Super Potion\" restores HP.",
+   "at": "ID201_TELOP_TEXT_TEXT:185"
+  },
+  {
+   "ja": "「キュアドレイン」でダメージ分回復だ",
+   "en": "\"Cure Drain\" heals by the damage dealt.",
+   "at": "ID201_TELOP_TEXT_TEXT:195"
+  },
+  {
+   "ja": "「最強カードキラー」で敵のコトバを消せるぞ",
+   "en": "\"Top Card Killer\" erases a foe's word.",
+   "at": "ID201_TELOP_TEXT_TEXT:205"
+  },
+  {
+   "ja": "「弱点封じ」で敵のコトバを消せるぞ",
+   "en": "\"Weakness Seal\" erases the foe's words.",
+   "at": "ID201_TELOP_TEXT_TEXT:215"
+  },
+  {
+   "ja": "「イカサマの眼」で強いコトバがわかるぞ",
+   "en": "\"Cheater's Eye\" reveals a strong word.",
+   "at": "ID201_TELOP_TEXT_TEXT:225"
+  },
+  {
+   "ja": "「アイテムキラー」で敵のアイテムをどれか消せるわ",
+   "en": "\"Item Killer\" erases one of the foe's items.",
+   "at": "ID201_TELOP_TEXT_TEXT:235"
+  },
+  {
+   "ja": "「超パワーアップ」でダメージ2倍だ!",
+   "en": "\"Super Power Up\" doubles damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:245"
+  },
+  {
+   "ja": "「たえる」で、やられてもHPが1残るわ",
+   "en": "\"Endure\" leaves you with 1 HP if you fall.",
+   "at": "ID201_TELOP_TEXT_TEXT:255"
+  },
+  {
+   "ja": "「アイテムチェンジ」でアイテムを全て変更だ",
+   "en": "\"Item Change\" changes all your items.",
+   "at": "ID201_TELOP_TEXT_TEXT:265"
+  },
+  {
+   "ja": "「アイテム封じ」で敵のアイテムを防げるぞ",
+   "en": "\"Item Seal\" blocks the foe's items.",
+   "at": "ID201_TELOP_TEXT_TEXT:275"
+  },
+  {
+   "ja": "「コトバチェンジ」で手札を引きなおせるよ",
+   "en": "\"Word Change\" redraws your hand.",
+   "at": "ID201_TELOP_TEXT_TEXT:285"
+  },
+  {
+   "ja": "お題は「ｱ」だ",
+   "en": "The Topic is \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:286"
+  },
+  {
+   "ja": "「バーサクアップ」でダメージ2倍だ!",
+   "en": "\"Berserk Up\" doubles damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:295"
+  },
+  {
+   "ja": "「超ガード」で受けるダメージを半分だぞ",
+   "en": "\"Super Guard\" halves damage taken.",
+   "at": "ID201_TELOP_TEXT_TEXT:305"
+  },
+  {
+   "ja": "「パワーアップ」でダメージ1.5倍だ",
+   "en": "\"Power Up\" deals 1.5× damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:315"
+  },
+  {
+   "ja": "「きまぐれアップ」でダメージがランダムに決まるぞ",
+   "en": "\"Fickle Up\" makes damage random.",
+   "at": "ID201_TELOP_TEXT_TEXT:325"
+  },
+  {
+   "ja": "「ガード」で受けるダメージを30%減らすぞ",
+   "en": "\"Guard\" cuts damage taken by 30%.",
+   "at": "ID201_TELOP_TEXT_TEXT:335"
+  },
+  {
+   "ja": "「かいふくの薬」でHP回復だ",
+   "en": "\"Potion\" restores HP.",
+   "at": "ID201_TELOP_TEXT_TEXT:345"
+  },
+  {
+   "ja": "「属性封じ」で属性判定を無効にするぞ",
+   "en": "\"Element Seal\" cancels element checks.",
+   "at": "ID201_TELOP_TEXT_TEXT:355"
+  },
+  {
+   "ja": "「属性チェンジ」で属性が変わるぞ",
+   "en": "\"Element Change\" changes your element.",
+   "at": "ID201_TELOP_TEXT_TEXT:365"
+  },
+  {
+   "ja": "アイテム発動!",
+   "en": "Item activated!",
+   "at": "ID201_TELOP_TEXT_TEXT:375"
+  },
+  {
+   "ja": "ナイスな選択よ",
+   "en": "Nice choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:376"
+  },
+  {
+   "ja": "ここでアイテム! ?",
+   "en": "An item now!?",
+   "at": "ID201_TELOP_TEXT_TEXT:377"
+  },
+  {
+   "ja": "アイテムを使ったのね",
+   "en": "You used an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:378"
+  },
+  {
+   "ja": "おっ、アイテム",
+   "en": "Oh, an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:379"
+  },
+  {
+   "ja": "勝負に出たねぇ",
+   "en": "Going for broke!",
+   "at": "ID201_TELOP_TEXT_TEXT:380"
+  },
+  {
+   "ja": "やられたっ! アイテムを使われた",
+   "en": "Gah! They used an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:385"
+  },
+  {
+   "ja": "アイテムを使われちゃったね",
+   "en": "They used an item on us.",
+   "at": "ID201_TELOP_TEXT_TEXT:386"
+  },
+  {
+   "ja": "うわっアイテム!",
+   "en": "Whoa, an item!",
+   "at": "ID201_TELOP_TEXT_TEXT:387"
+  },
+  {
+   "ja": "アイテムを使われた! ?",
+   "en": "They used an item!?",
+   "at": "ID201_TELOP_TEXT_TEXT:388"
+  },
+  {
+   "ja": "これはきついかも",
+   "en": "This could be rough.",
+   "at": "ID201_TELOP_TEXT_TEXT:389"
+  },
+  {
+   "ja": "ここでアイテムなんて!",
+   "en": "An item, now of all times!",
+   "at": "ID201_TELOP_TEXT_TEXT:390"
+  },
+  {
+   "ja": "「ｵ ｱ」ってあるかな?",
+   "en": "Is \"ｵ ｱ\" a thing?",
+   "at": "ID201_TELOP_TEXT_TEXT:405"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」?",
+   "en": "\"ｴ\" with \"ｱ\"?",
+   "at": "ID201_TELOP_TEXT_TEXT:406"
+  },
+  {
+   "ja": "「ｴ」対「ｵ」の勝負ですね",
+   "en": "A match of \"ｴ\" vs. \"ｵ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:407"
+  },
+  {
+   "ja": "「ｴ ｱ」なんてあり？",
+   "en": "\"ｴ ｱ\"? Is that a thing?",
+   "at": "ID201_TELOP_TEXT_TEXT:408"
+  },
+  {
+   "ja": "「ｱ」に「ｵ」だとどれぐらいかな",
+   "en": "How much would \"ｵ\" with \"ｱ\" get?",
+   "at": "ID201_TELOP_TEXT_TEXT:409"
+  },
+  {
+   "ja": "「ｴ」対「ｵ」かぁ、わからないなぁ",
+   "en": "\"ｴ\" vs. \"ｵ\"... I can't tell.",
+   "at": "ID201_TELOP_TEXT_TEXT:410"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」ってあるかな?",
+   "en": "Is \"ｴ\" with \"ｱ\" a thing?",
+   "at": "ID201_TELOP_TEXT_TEXT:411"
+  },
+  {
+   "ja": "「ｱ」に「ｵ」だね",
+   "en": "\"ｵ\" with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:412"
+  },
+  {
+   "ja": "「ｴ ｱ」の響きはいいね!",
+   "en": "\"ｴ ｱ\" has a nice ring!",
+   "at": "ID201_TELOP_TEXT_TEXT:413"
+  },
+  {
+   "ja": "「ｱ ｴ」かぁ",
+   "en": "\"ｱ ｴ\", huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:414"
+  },
+  {
+   "ja": "止まったかっ!",
+   "en": "It stopped!",
+   "at": "ID201_TELOP_TEXT_TEXT:415"
+  },
+  {
+   "ja": "これは!",
+   "en": "What's this!",
+   "at": "ID201_TELOP_TEXT_TEXT:416"
+  },
+  {
+   "ja": "ヤバイか",
+   "en": "Uh-oh?",
+   "at": "ID201_TELOP_TEXT_TEXT:417"
+  },
+  {
+   "ja": "まさか!",
+   "en": "No way!",
+   "at": "ID201_TELOP_TEXT_TEXT:418"
+  },
+  {
+   "ja": "なんと!",
+   "en": "What!",
+   "at": "ID201_TELOP_TEXT_TEXT:419"
+  },
+  {
+   "ja": "ここで止まるかー",
+   "en": "It stopped there?",
+   "at": "ID201_TELOP_TEXT_TEXT:420"
+  },
+  {
+   "ja": "この差はどうだ？",
+   "en": "How's this gap?",
+   "at": "ID201_TELOP_TEXT_TEXT:421"
+  },
+  {
+   "ja": "ダメージは小さい",
+   "en": "Small damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:425"
+  },
+  {
+   "ja": "差は少しだったか",
+   "en": "Only a small gap.",
+   "at": "ID201_TELOP_TEXT_TEXT:426"
+  },
+  {
+   "ja": "思ったより与えられないね",
+   "en": "Didn't deal as much as I thought.",
+   "at": "ID201_TELOP_TEXT_TEXT:427"
+  },
+  {
+   "ja": "次はガツンと攻撃しよう!",
+   "en": "Hit 'em hard next time!",
+   "at": "ID201_TELOP_TEXT_TEXT:428"
+  },
+  {
+   "ja": "ダメージは少ないな!",
+   "en": "Not much damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:429"
+  },
+  {
+   "ja": "微妙なダメージだ",
+   "en": "So-so damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:430"
+  },
+  {
+   "ja": "ちょっと弱かったかな",
+   "en": "A little weak.",
+   "at": "ID201_TELOP_TEXT_TEXT:431"
+  },
+  {
+   "ja": "少しずつでも与えていけばいいよ",
+   "en": "Chipping away is fine too.",
+   "at": "ID201_TELOP_TEXT_TEXT:432"
+  },
+  {
+   "ja": "効いてないぞ",
+   "en": "It's not working!",
+   "at": "ID201_TELOP_TEXT_TEXT:433"
+  },
+  {
+   "ja": "これぐらい大した事無いよ",
+   "en": "This is nothing.",
+   "at": "ID201_TELOP_TEXT_TEXT:435"
+  },
+  {
+   "ja": "蚊にさされた程度だ",
+   "en": "Like a mosquito bite.",
+   "at": "ID201_TELOP_TEXT_TEXT:436"
+  },
+  {
+   "ja": "ダメージは少ないです",
+   "en": "Not much damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:437"
+  },
+  {
+   "ja": "これぐらいなら大丈夫だな",
+   "en": "This much is fine.",
+   "at": "ID201_TELOP_TEXT_TEXT:438"
+  },
+  {
+   "ja": "まだ大丈夫そう?",
+   "en": "Still OK?",
+   "at": "ID201_TELOP_TEXT_TEXT:439"
+  },
+  {
+   "ja": "少しぐらい平気じゃないかな",
+   "en": "A little is no big deal.",
+   "at": "ID201_TELOP_TEXT_TEXT:440"
+  },
+  {
+   "ja": "まだまだ平気だよ!",
+   "en": "Still totally fine!",
+   "at": "ID201_TELOP_TEXT_TEXT:441"
+  },
+  {
+   "ja": "この程度、大丈夫",
+   "en": "This much is fine.",
+   "at": "ID201_TELOP_TEXT_TEXT:442"
+  },
+  {
+   "ja": "いい感じだ",
+   "en": "Looking good!",
+   "at": "ID201_TELOP_TEXT_TEXT:445"
+  },
+  {
+   "ja": "ナイスな選択だ!",
+   "en": "Nice choice!",
+   "at": "ID201_TELOP_TEXT_TEXT:446"
+  },
+  {
+   "ja": "順調順調!",
+   "en": "Smooth sailing!",
+   "at": "ID201_TELOP_TEXT_TEXT:447"
+  },
+  {
+   "ja": "いい選択だったね!",
+   "en": "That was a good choice!",
+   "at": "ID201_TELOP_TEXT_TEXT:448"
+  },
+  {
+   "ja": "この調子で行こう!",
+   "en": "Keep it up!",
+   "at": "ID201_TELOP_TEXT_TEXT:449"
+  },
+  {
+   "ja": "効いてるぞ!",
+   "en": "It's working!",
+   "at": "ID201_TELOP_TEXT_TEXT:450"
+  },
+  {
+   "ja": "いい言葉を選んだね",
+   "en": "You chose a good word.",
+   "at": "ID201_TELOP_TEXT_TEXT:451"
+  },
+  {
+   "ja": "あの選択は素晴らしい!",
+   "en": "That choice was wonderful!",
+   "at": "ID201_TELOP_TEXT_TEXT:452"
+  },
+  {
+   "ja": "なかなかのダメージだよ!",
+   "en": "Pretty good damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:453"
+  },
+  {
+   "ja": "いい組み合わせだった!",
+   "en": "That was a good combo!",
+   "at": "ID201_TELOP_TEXT_TEXT:454"
+  },
+  {
+   "ja": "やられたかぁ",
+   "en": "Got hit, huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:455"
+  },
+  {
+   "ja": "これはちょっと痛いかも",
+   "en": "That might hurt a bit.",
+   "at": "ID201_TELOP_TEXT_TEXT:456"
+  },
+  {
+   "ja": "なかなかのダメージだ",
+   "en": "Pretty good damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:457"
+  },
+  {
+   "ja": "これは効いたね",
+   "en": "That one landed.",
+   "at": "ID201_TELOP_TEXT_TEXT:458"
+  },
+  {
+   "ja": "手痛いダメージだ",
+   "en": "Painful damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:459"
+  },
+  {
+   "ja": "ちょっと危険ですね",
+   "en": "Getting a little dangerous.",
+   "at": "ID201_TELOP_TEXT_TEXT:460"
+  },
+  {
+   "ja": "大ダメージきたっ!",
+   "en": "Big damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:465"
+  },
+  {
+   "ja": "このダメージはでかい!",
+   "en": "That's huge damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:466"
+  },
+  {
+   "ja": "一撃必殺だ!",
+   "en": "A one-hit KO!",
+   "at": "ID201_TELOP_TEXT_TEXT:467"
+  },
+  {
+   "ja": "これはすごいダメージだ!",
+   "en": "That's amazing damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:468"
+  },
+  {
+   "ja": "すごい、大ダメージだぞ",
+   "en": "Wow, big damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:469"
+  },
+  {
+   "ja": "これは強烈な一撃!",
+   "en": "A brutal blow!",
+   "at": "ID201_TELOP_TEXT_TEXT:470"
+  },
+  {
+   "ja": "超絶大ダメージ!!",
+   "en": "Super-mega damage!!",
+   "at": "ID201_TELOP_TEXT_TEXT:471"
+  },
+  {
+   "ja": "クリティカルヒット!",
+   "en": "Critical hit!",
+   "at": "ID201_TELOP_TEXT_TEXT:472"
+  },
+  {
+   "ja": "素晴らしい選択です",
+   "en": "A wonderful choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:473"
+  },
+  {
+   "ja": "これは決まったか! ?",
+   "en": "Is that the finisher!?",
+   "at": "ID201_TELOP_TEXT_TEXT:474"
+  },
+  {
+   "ja": "これは厳しいです",
+   "en": "This is tough.",
+   "at": "ID201_TELOP_TEXT_TEXT:475"
+  },
+  {
+   "ja": "これはキツイ一撃!",
+   "en": "A painful blow!",
+   "at": "ID201_TELOP_TEXT_TEXT:476"
+  },
+  {
+   "ja": "この一撃は強烈!",
+   "en": "What a brutal hit!",
+   "at": "ID201_TELOP_TEXT_TEXT:477"
+  },
+  {
+   "ja": "容赦ない攻撃だ!",
+   "en": "A merciless attack!",
+   "at": "ID201_TELOP_TEXT_TEXT:478"
+  },
+  {
+   "ja": "この一撃は重いな!",
+   "en": "That hit was heavy!",
+   "at": "ID201_TELOP_TEXT_TEXT:479"
+  },
+  {
+   "ja": "大ダメージが出たぞ!",
+   "en": "Big damage!",
+   "at": "ID201_TELOP_TEXT_TEXT:480"
+  },
+  {
+   "ja": "大ダメージに耐えれるか!",
+   "en": "Can it withstand big damage!?",
+   "at": "ID201_TELOP_TEXT_TEXT:481"
+  },
+  {
+   "ja": "これはキツイぞー!",
+   "en": "That's rough!",
+   "at": "ID201_TELOP_TEXT_TEXT:482"
+  },
+  {
+   "ja": "おーっ",
+   "en": "Ooh!",
+   "at": "ID201_TELOP_TEXT_TEXT:485"
+  },
+  {
+   "ja": "よくやった!",
+   "en": "Well done!",
+   "at": "ID201_TELOP_TEXT_TEXT:486"
+  },
+  {
+   "ja": "とっておきよ!",
+   "en": "My trump card!",
+   "at": "ID201_TELOP_TEXT_TEXT:487"
+  },
+  {
+   "ja": "ナイス!",
+   "en": "Nice!",
+   "at": "ID201_TELOP_TEXT_TEXT:488"
+  },
+  {
+   "ja": "それか!",
+   "en": "That one!",
+   "at": "ID201_TELOP_TEXT_TEXT:489"
+  },
+  {
+   "ja": "アイテム!",
+   "en": "An item!",
+   "at": "ID201_TELOP_TEXT_TEXT:490"
+  },
+  {
+   "ja": "それは!",
+   "en": "That's...!",
+   "at": "ID201_TELOP_TEXT_TEXT:491"
+  },
+  {
+   "ja": "げ!",
+   "en": "Yikes!",
+   "at": "ID201_TELOP_TEXT_TEXT:495"
+  },
+  {
+   "ja": "なんと",
+   "en": "What!",
+   "at": "ID201_TELOP_TEXT_TEXT:496"
+  },
+  {
+   "ja": "「ｴ」か",
+   "en": "\"ｴ\", huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:497"
+  },
+  {
+   "ja": "「ｴ」かぁ",
+   "en": "\"ｴ\", huh...",
+   "at": "ID201_TELOP_TEXT_TEXT:499"
+  },
+  {
+   "ja": "ここで!",
+   "en": "Now!",
+   "at": "ID201_TELOP_TEXT_TEXT:500"
+  },
+  {
+   "ja": "とっておきを発動か!",
+   "en": "Using the trump card!",
+   "at": "ID201_TELOP_TEXT_TEXT:505"
+  },
+  {
+   "ja": "狙ってるね",
+   "en": "You're aiming for it.",
+   "at": "ID201_TELOP_TEXT_TEXT:506"
+  },
+  {
+   "ja": "通なタイミングだ",
+   "en": "Expert timing.",
+   "at": "ID201_TELOP_TEXT_TEXT:507"
+  },
+  {
+   "ja": "やられたっ!",
+   "en": "Got us!",
+   "at": "ID201_TELOP_TEXT_TEXT:512"
+  },
+  {
+   "ja": "「ｴ」アイテムか",
+   "en": "The \"ｴ\" item, huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:513"
+  },
+  {
+   "ja": "アイテムだ!",
+   "en": "An item!",
+   "at": "ID201_TELOP_TEXT_TEXT:514"
+  },
+  {
+   "ja": "わっ!",
+   "en": "Whoa!",
+   "at": "ID201_TELOP_TEXT_TEXT:516"
+  },
+  {
+   "ja": "アイテムが来たね!",
+   "en": "An item came!",
+   "at": "ID201_TELOP_TEXT_TEXT:521"
+  },
+  {
+   "ja": "新しいアイテムがきた!",
+   "en": "A new item came!",
+   "at": "ID201_TELOP_TEXT_TEXT:522"
+  },
+  {
+   "ja": "アイテムをゲット!",
+   "en": "Got an item!",
+   "at": "ID201_TELOP_TEXT_TEXT:523"
+  },
+  {
+   "ja": "アイテムが手に入ったよ",
+   "en": "You got an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:524"
+  },
+  {
+   "ja": "新しいアイテムだよ",
+   "en": "A new item.",
+   "at": "ID201_TELOP_TEXT_TEXT:525"
+  },
+  {
+   "ja": "アイテムは慎重に使おう",
+   "en": "Use items carefully.",
+   "at": "ID201_TELOP_TEXT_TEXT:526"
+  },
+  {
+   "ja": "アイテムが貰えたね",
+   "en": "You got an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:527"
+  },
+  {
+   "ja": "いいアイテムが手に入ったね",
+   "en": "You got a good item.",
+   "at": "ID201_TELOP_TEXT_TEXT:528"
+  },
+  {
+   "ja": "アイテムは使いどきが重要だよ",
+   "en": "Timing is key with items.",
+   "at": "ID201_TELOP_TEXT_TEXT:529"
+  },
+  {
+   "ja": "一発逆転アイテムだ",
+   "en": "A comeback item!",
+   "at": "ID201_TELOP_TEXT_TEXT:531"
+  },
+  {
+   "ja": "これは強力なアイテムだぞ",
+   "en": "This is a powerful item.",
+   "at": "ID201_TELOP_TEXT_TEXT:532"
+  },
+  {
+   "ja": "もうHPは残り少ないですよ!",
+   "en": "Your HP is getting low!",
+   "at": "ID201_TELOP_TEXT_TEXT:541"
+  },
+  {
+   "ja": "体力は少ないけど諦めるな!",
+   "en": "Low on HP, but don't give up!",
+   "at": "ID201_TELOP_TEXT_TEXT:542"
+  },
+  {
+   "ja": "ここで諦めてはダメですよ!",
+   "en": "Don't give up now!",
+   "at": "ID201_TELOP_TEXT_TEXT:543"
+  },
+  {
+   "ja": "まだ残された体力で頑張れ!",
+   "en": "Fight on with what HP you have!",
+   "at": "ID201_TELOP_TEXT_TEXT:544"
+  },
+  {
+   "ja": "残った体力を大切に!",
+   "en": "Treasure your remaining HP!",
+   "at": "ID201_TELOP_TEXT_TEXT:545"
+  },
+  {
+   "ja": "ここからが正念場だ!",
+   "en": "This is the moment of truth!",
+   "at": "ID201_TELOP_TEXT_TEXT:546"
+  },
+  {
+   "ja": "しぶといね、あきらめないなぁ",
+   "en": "Stubborn, they won't give up.",
+   "at": "ID201_TELOP_TEXT_TEXT:551"
+  },
+  {
+   "ja": "もうHPは残り少ないよ",
+   "en": "Your HP is getting low.",
+   "at": "ID201_TELOP_TEXT_TEXT:552"
+  },
+  {
+   "ja": "あと一息だ",
+   "en": "Just a little more.",
+   "at": "ID201_TELOP_TEXT_TEXT:553"
+  },
+  {
+   "ja": "あと少しだ! 次できめちゃおう!",
+   "en": "Almost there! Finish it next time!",
+   "at": "ID201_TELOP_TEXT_TEXT:554"
+  },
+  {
+   "ja": "負けてしまいましたね・・・",
+   "en": "We lost...",
+   "at": "ID201_TELOP_TEXT_TEXT:561"
+  },
+  {
+   "ja": "これは負けたー",
+   "en": "We lost this one.",
+   "at": "ID201_TELOP_TEXT_TEXT:562"
+  },
+  {
+   "ja": "くそー負けた",
+   "en": "Darn, we lost.",
+   "at": "ID201_TELOP_TEXT_TEXT:563"
+  },
+  {
+   "ja": "やられたー",
+   "en": "Got beat!",
+   "at": "ID201_TELOP_TEXT_TEXT:564"
+  },
+  {
+   "ja": "ぐはー、負けたー",
+   "en": "Gwah, we lost!",
+   "at": "ID201_TELOP_TEXT_TEXT:565"
+  },
+  {
+   "ja": "力つきましたね・・・",
+   "en": "Out of strength...",
+   "at": "ID201_TELOP_TEXT_TEXT:566"
+  },
+  {
+   "ja": "勝ったぞｿさん!",
+   "en": "You won, ｿ!",
+   "at": "ID201_TELOP_TEXT_TEXT:571"
+  },
+  {
+   "ja": "よくやった! ｿさん!",
+   "en": "Well done, ｿ!",
+   "at": "ID201_TELOP_TEXT_TEXT:572"
+  },
+  {
+   "ja": "ｿさんの勝利!",
+   "en": "ｿ wins!",
+   "at": "ID201_TELOP_TEXT_TEXT:573"
+  },
+  {
+   "ja": "勝利をゲットだ!",
+   "en": "Victory is yours!",
+   "at": "ID201_TELOP_TEXT_TEXT:574"
+  },
+  {
+   "ja": "大勝利です!",
+   "en": "A big win!",
+   "at": "ID201_TELOP_TEXT_TEXT:575"
+  },
+  {
+   "ja": "ｿさんにはまいりました",
+   "en": "ｿ beat me.",
+   "at": "ID201_TELOP_TEXT_TEXT:576"
+  },
+  {
+   "ja": "選択に悩んでますねぇ",
+   "en": "Torn on the choice, huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:581"
+  },
+  {
+   "ja": "「ｱ」で悩むのもわかります",
+   "en": "I get why \"ｱ\" is puzzling.",
+   "at": "ID201_TELOP_TEXT_TEXT:582"
+  },
+  {
+   "ja": "「ｱ」と合うのが分からないね",
+   "en": "Can't tell what goes with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:583"
+  },
+  {
+   "ja": "悩むなぁ、「ｱ」だとどれだ？",
+   "en": "Tough one. Which for \"ｱ\"?",
+   "at": "ID201_TELOP_TEXT_TEXT:584"
+  },
+  {
+   "ja": "ベストな言葉を選ぼう",
+   "en": "Let's choose the best word.",
+   "at": "ID201_TELOP_TEXT_TEXT:585"
+  },
+  {
+   "ja": "慎重に選んでいますね",
+   "en": "Choosing carefully.",
+   "at": "ID201_TELOP_TEXT_TEXT:586"
+  },
+  {
+   "ja": "あせらないでいいよ",
+   "en": "No need to rush.",
+   "at": "ID201_TELOP_TEXT_TEXT:591"
+  },
+  {
+   "ja": "制限時間は無いから落ち着いて",
+   "en": "There's no time limit, so relax.",
+   "at": "ID201_TELOP_TEXT_TEXT:592"
+  },
+  {
+   "ja": "悩むのも分かります",
+   "en": "I get why you're torn.",
+   "at": "ID201_TELOP_TEXT_TEXT:593"
+  },
+  {
+   "ja": "「ｱ」と合う言葉ねぇ",
+   "en": "A word that goes with \"ｱ\", huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:594"
+  },
+  {
+   "ja": "応援してますわ",
+   "en": "I'm rooting for you.",
+   "at": "ID201_TELOP_TEXT_TEXT:595"
+  },
+  {
+   "ja": "しっかり考えてるんだよね",
+   "en": "You're really thinking hard.",
+   "at": "ID201_TELOP_TEXT_TEXT:596"
+  },
+  {
+   "ja": "そろそろ答えがでたかな?",
+   "en": "Got an answer yet?",
+   "at": "ID201_TELOP_TEXT_TEXT:597"
+  },
+  {
+   "ja": "タイプによってアイテムが違うよ",
+   "en": "Items differ by type.",
+   "at": "ID201_TELOP_TEXT_TEXT:601"
+  },
+  {
+   "ja": "タイプには相性がありそうだな",
+   "en": "Types seem to have matchups.",
+   "at": "ID201_TELOP_TEXT_TEXT:602"
+  },
+  {
+   "ja": "戦士は万能タイプです",
+   "en": "Warrior is the all-round type.",
+   "at": "ID201_TELOP_TEXT_TEXT:603"
+  },
+  {
+   "ja": "バーサーカーは攻撃重視か",
+   "en": "Berserker focuses on attack.",
+   "at": "ID201_TELOP_TEXT_TEXT:604"
+  },
+  {
+   "ja": "聖騎士は防御重視です",
+   "en": "Paladin focuses on defense.",
+   "at": "ID201_TELOP_TEXT_TEXT:605"
+  },
+  {
+   "ja": "ギャンブラーは運要素が高いのか",
+   "en": "Gambler relies a lot on luck.",
+   "at": "ID201_TELOP_TEXT_TEXT:606"
+  },
+  {
+   "ja": "錬金術師は回復アイテムが豊富です",
+   "en": "Alchemist has lots of healing items.",
+   "at": "ID201_TELOP_TEXT_TEXT:607"
+  },
+  {
+   "ja": "魔法使いは妨害で相手を揺さぶります",
+   "en": "Mage shakes up foes with disruption.",
+   "at": "ID201_TELOP_TEXT_TEXT:608"
+  },
+  {
+   "ja": "手に入るアイテムがタイプごとに違うぞ",
+   "en": "The items you get depend on your type.",
+   "at": "ID201_TELOP_TEXT_TEXT:609"
+  },
+  {
+   "ja": "いいのを選んだね",
+   "en": "You picked a good one.",
+   "at": "ID201_TELOP_TEXT_TEXT:611"
+  },
+  {
+   "ja": "それはいい選択ね",
+   "en": "That's a good choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:612"
+  },
+  {
+   "ja": "通好みな選択ね",
+   "en": "A choice for connoisseurs.",
+   "at": "ID201_TELOP_TEXT_TEXT:613"
+  },
+  {
+   "ja": "これは手強いね",
+   "en": "This one's tough.",
+   "at": "ID201_TELOP_TEXT_TEXT:621"
+  },
+  {
+   "ja": "同じ属性か、通常のダメージだね",
+   "en": "Same element, so normal damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:631"
+  },
+  {
+   "ja": "同じ属性だとそのままのダメージだよ",
+   "en": "Same element means normal damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:632"
+  },
+  {
+   "ja": "ダメージはそのままね・・・",
+   "en": "Damage stays the same...",
+   "at": "ID201_TELOP_TEXT_TEXT:633"
+  },
+  {
+   "ja": "ダメージは変わらず",
+   "en": "No change in damage.",
+   "at": "ID201_TELOP_TEXT_TEXT:634"
+  },
+  {
+   "ja": "ナイス選択です!",
+   "en": "Nice choice!",
+   "at": "ID201_TELOP_TEXT_TEXT:641"
+  },
+  {
+   "ja": "いいぞー優勢だ",
+   "en": "All right, we have the edge!",
+   "at": "ID201_TELOP_TEXT_TEXT:642"
+  },
+  {
+   "ja": "属性は優勢ね",
+   "en": "The element has the edge.",
+   "at": "ID201_TELOP_TEXT_TEXT:643"
+  },
+  {
+   "ja": "隙を突かれた!",
+   "en": "Caught off guard!",
+   "at": "ID201_TELOP_TEXT_TEXT:651"
+  },
+  {
+   "ja": "その属性だったかー",
+   "en": "So it was that element.",
+   "at": "ID201_TELOP_TEXT_TEXT:652"
+  },
+  {
+   "ja": "相手の属性の方が強いわ",
+   "en": "The foe's element is stronger.",
+   "at": "ID201_TELOP_TEXT_TEXT:653"
+  },
+  {
+   "ja": "裏を突いた属性かー",
+   "en": "A sneaky element choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:654"
+  },
+  {
+   "ja": "そうだね",
+   "en": "Right.",
+   "at": "ID201_TELOP_TEXT_TEXT:661"
+  },
+  {
+   "ja": "同意だ",
+   "en": "Agreed.",
+   "at": "ID201_TELOP_TEXT_TEXT:662"
+  },
+  {
+   "ja": "そうそう",
+   "en": "Yes, yes.",
+   "at": "ID201_TELOP_TEXT_TEXT:663"
+  },
+  {
+   "ja": "たしかに",
+   "en": "True.",
+   "at": "ID201_TELOP_TEXT_TEXT:664"
+  },
+  {
+   "ja": "わからなくもないね",
+   "en": "I kind of get it.",
+   "at": "ID201_TELOP_TEXT_TEXT:665"
+  },
+  {
+   "ja": "その通りだ",
+   "en": "Exactly.",
+   "at": "ID201_TELOP_TEXT_TEXT:666"
+  },
+  {
+   "ja": "いいね!",
+   "en": "Nice!",
+   "at": "ID201_TELOP_TEXT_TEXT:671"
+  },
+  {
+   "ja": "いいよー!",
+   "en": "Good!",
+   "at": "ID201_TELOP_TEXT_TEXT:672"
+  },
+  {
+   "ja": "イエス!",
+   "en": "Yes!",
+   "at": "ID201_TELOP_TEXT_TEXT:673"
+  },
+  {
+   "ja": "うおお!",
+   "en": "Whoaaa!",
+   "at": "ID201_TELOP_TEXT_TEXT:674"
+  },
+  {
+   "ja": "うおー",
+   "en": "Whoaaa.",
+   "at": "ID201_TELOP_TEXT_TEXT:675"
+  },
+  {
+   "ja": "うわー!",
+   "en": "Waaah!",
+   "at": "ID201_TELOP_TEXT_TEXT:676"
+  },
+  {
+   "ja": "おー!",
+   "en": "Ooh!",
+   "at": "ID201_TELOP_TEXT_TEXT:677"
+  },
+  {
+   "ja": "おおっ!",
+   "en": "Ooh!",
+   "at": "ID201_TELOP_TEXT_TEXT:678"
+  },
+  {
+   "ja": "スゲェ!",
+   "en": "Awesome!",
+   "at": "ID201_TELOP_TEXT_TEXT:679"
+  },
+  {
+   "ja": "ヒューヒュー",
+   "en": "Woo-hoo!",
+   "at": "ID201_TELOP_TEXT_TEXT:680"
+  },
+  {
+   "ja": "わー!",
+   "en": "Waah!",
+   "at": "ID201_TELOP_TEXT_TEXT:681"
+  },
+  {
+   "ja": "キャー!",
+   "en": "Eek!",
+   "at": "ID201_TELOP_TEXT_TEXT:682"
+  },
+  {
+   "ja": "ヒャー!",
+   "en": "Yikes!",
+   "at": "ID201_TELOP_TEXT_TEXT:683"
+  },
+  {
+   "ja": "あっ",
+   "en": "Ah.",
+   "at": "ID201_TELOP_TEXT_TEXT:686"
+  },
+  {
+   "ja": "いいっ!",
+   "en": "Yes!",
+   "at": "ID201_TELOP_TEXT_TEXT:687"
+  },
+  {
+   "ja": "えっ",
+   "en": "Eh?",
+   "at": "ID201_TELOP_TEXT_TEXT:688"
+  },
+  {
+   "ja": "うおっ",
+   "en": "Whoa.",
+   "at": "ID201_TELOP_TEXT_TEXT:689"
+  },
+  {
+   "ja": "おっ",
+   "en": "Oh.",
+   "at": "ID201_TELOP_TEXT_TEXT:690"
+  },
+  {
+   "ja": "おおっ",
+   "en": "Ooh.",
+   "at": "ID201_TELOP_TEXT_TEXT:691"
+  },
+  {
+   "ja": "へー",
+   "en": "Oh yeah?",
+   "at": "ID201_TELOP_TEXT_TEXT:692"
+  },
+  {
+   "ja": "フムフム",
+   "en": "Hmm, hmm.",
+   "at": "ID201_TELOP_TEXT_TEXT:693"
+  },
+  {
+   "ja": "うんうん",
+   "en": "Uh-huh.",
+   "at": "ID201_TELOP_TEXT_TEXT:694"
+  },
+  {
+   "ja": "あー",
+   "en": "Aah.",
+   "at": "ID201_TELOP_TEXT_TEXT:702"
+  },
+  {
+   "ja": "ああー",
+   "en": "Aaah.",
+   "at": "ID201_TELOP_TEXT_TEXT:703"
+  },
+  {
+   "ja": "あれ",
+   "en": "Huh.",
+   "at": "ID201_TELOP_TEXT_TEXT:704"
+  },
+  {
+   "ja": "あれれ",
+   "en": "Huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:705"
+  },
+  {
+   "ja": "あら",
+   "en": "Oh my.",
+   "at": "ID201_TELOP_TEXT_TEXT:706"
+  },
+  {
+   "ja": "あらら",
+   "en": "Oh dear.",
+   "at": "ID201_TELOP_TEXT_TEXT:707"
+  },
+  {
+   "ja": "うう…",
+   "en": "Ugh...",
+   "at": "ID201_TELOP_TEXT_TEXT:708"
+  },
+  {
+   "ja": "うそー",
+   "en": "No way!",
+   "at": "ID201_TELOP_TEXT_TEXT:709"
+  },
+  {
+   "ja": "うわぁ",
+   "en": "Whoa.",
+   "at": "ID201_TELOP_TEXT_TEXT:710"
+  },
+  {
+   "ja": "うそっ",
+   "en": "No way!",
+   "at": "ID201_TELOP_TEXT_TEXT:711"
+  },
+  {
+   "ja": "えー",
+   "en": "Huh?",
+   "at": "ID201_TELOP_TEXT_TEXT:712"
+  },
+  {
+   "ja": "マジ",
+   "en": "Seriously?",
+   "at": "ID201_TELOP_TEXT_TEXT:713"
+  },
+  {
+   "ja": "なんで",
+   "en": "Why?",
+   "at": "ID201_TELOP_TEXT_TEXT:714"
+  },
+  {
+   "ja": "悩むなぁ",
+   "en": "Tough choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:716"
+  },
+  {
+   "ja": "どれにする?",
+   "en": "Which one?",
+   "at": "ID201_TELOP_TEXT_TEXT:717"
+  },
+  {
+   "ja": "ふーん",
+   "en": "Hmm.",
+   "at": "ID201_TELOP_TEXT_TEXT:718"
+  },
+  {
+   "ja": "そうなんだ",
+   "en": "I see.",
+   "at": "ID201_TELOP_TEXT_TEXT:719"
+  },
+  {
+   "ja": "詳しいね",
+   "en": "You know a lot.",
+   "at": "ID201_TELOP_TEXT_TEXT:721"
+  },
+  {
+   "ja": "悩んでるな",
+   "en": "You're torn.",
+   "at": "ID201_TELOP_TEXT_TEXT:726"
+  },
+  {
+   "ja": "悩むのも分かるよ",
+   "en": "I get why you're torn.",
+   "at": "ID201_TELOP_TEXT_TEXT:727"
+  },
+  {
+   "ja": "どれがいいかな",
+   "en": "Which one is good?",
+   "at": "ID201_TELOP_TEXT_TEXT:728"
+  },
+  {
+   "ja": "タイプは大事だぜ",
+   "en": "Type matters.",
+   "at": "ID201_TELOP_TEXT_TEXT:729"
+  },
+  {
+   "ja": "ゆっくり決めたらいいよ",
+   "en": "Take your time deciding.",
+   "at": "ID201_TELOP_TEXT_TEXT:730"
+  },
+  {
+   "ja": "好きなのを選べよ",
+   "en": "Pick whichever you like.",
+   "at": "ID201_TELOP_TEXT_TEXT:731"
+  },
+  {
+   "ja": "「ｱｴ」では微妙ね",
+   "en": "\"ｱ ｴ\" is so-so.",
+   "at": "ID201_TELOP_TEXT_TEXT:736"
+  },
+  {
+   "ja": "「ｱｴ」ではだめか",
+   "en": "\"ｱ ｴ\" is no good?",
+   "at": "ID201_TELOP_TEXT_TEXT:737"
+  },
+  {
+   "ja": "これが「ｱｴ」の威力ね",
+   "en": "So this is the power of \"ｱ ｴ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:738"
+  },
+  {
+   "ja": "「ｱｴ」は効かないね",
+   "en": "\"ｱ ｴ\" isn't working.",
+   "at": "ID201_TELOP_TEXT_TEXT:746"
+  },
+  {
+   "ja": "「ｱｴ」はいまいちよ",
+   "en": "\"ｱ ｴ\" is meh.",
+   "at": "ID201_TELOP_TEXT_TEXT:747"
+  },
+  {
+   "ja": "「ｱｴ」は甘かったかしら",
+   "en": "Was \"ｱ ｴ\" too naive?",
+   "at": "ID201_TELOP_TEXT_TEXT:748"
+  },
+  {
+   "ja": "さすがに「ｱｴ」では厳しいわ",
+   "en": "\"ｱ ｴ\" is a tough sell.",
+   "at": "ID201_TELOP_TEXT_TEXT:749"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」はいい選択だった",
+   "en": "\"ｴ\" with \"ｱ\" was a good choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:756"
+  },
+  {
+   "ja": "「ｱｴ」の組み合わせはいい感じ",
+   "en": "The \"ｱ ｴ\" combo feels good.",
+   "at": "ID201_TELOP_TEXT_TEXT:757"
+  },
+  {
+   "ja": "「ｱｴ」の実力だー",
+   "en": "The power of \"ｱ ｴ\"!",
+   "at": "ID201_TELOP_TEXT_TEXT:758"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」はナイスだ!",
+   "en": "\"ｴ\" with \"ｱ\" is nice!",
+   "at": "ID201_TELOP_TEXT_TEXT:759"
+  },
+  {
+   "ja": "「ｱ」には「ｴ」で決まってるね",
+   "en": "For \"ｱ\", \"ｴ\" is a given.",
+   "at": "ID201_TELOP_TEXT_TEXT:760"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」は厳しい",
+   "en": "\"ｴ\" with \"ｱ\" is rough.",
+   "at": "ID201_TELOP_TEXT_TEXT:766"
+  },
+  {
+   "ja": "「ｴｱ」は油断できない",
+   "en": "Can't take \"ｴ ｱ\" lightly.",
+   "at": "ID201_TELOP_TEXT_TEXT:767"
+  },
+  {
+   "ja": "「ｴｱ」は効きますね",
+   "en": "\"ｴ ｱ\" really works.",
+   "at": "ID201_TELOP_TEXT_TEXT:768"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」は油断した",
+   "en": "Let our guard down to \"ｴ\" with \"ｱ\".",
+   "at": "ID201_TELOP_TEXT_TEXT:769"
+  },
+  {
+   "ja": "「ｴｱ」の底力だー",
+   "en": "The hidden power of \"ｴ ｱ\"!",
+   "at": "ID201_TELOP_TEXT_TEXT:776"
+  },
+  {
+   "ja": "「ｴｱ」は素晴らしい選択ね",
+   "en": "\"ｴ ｱ\" is a wonderful choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:777"
+  },
+  {
+   "ja": "「ｱ」に「ｴ」はベストチョイスね",
+   "en": "\"ｴ\" with \"ｱ\" is the best choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:778"
+  },
+  {
+   "ja": "うわぁ危険そう",
+   "en": "Whoa, that looks dangerous.",
+   "at": "ID201_TELOP_TEXT_TEXT:786"
+  },
+  {
+   "ja": "ピンチじゃない",
+   "en": "Isn't this a pinch?",
+   "at": "ID201_TELOP_TEXT_TEXT:787"
+  },
+  {
+   "ja": "大丈夫?",
+   "en": "You OK?",
+   "at": "ID201_TELOP_TEXT_TEXT:788"
+  },
+  {
+   "ja": "「ｴｱ」はヤバイ",
+   "en": "\"ｴ ｱ\" is bad news.",
+   "at": "ID201_TELOP_TEXT_TEXT:795"
+  },
+  {
+   "ja": "「ｴｱ」とは裏を突かれた",
+   "en": "\"ｴ ｱ\" caught us off guard.",
+   "at": "ID201_TELOP_TEXT_TEXT:796"
+  },
+  {
+   "ja": "この「ｴｱ」はキツイ",
+   "en": "This \"ｴ ｱ\" hurts.",
+   "at": "ID201_TELOP_TEXT_TEXT:797"
+  },
+  {
+   "ja": "ヤバイぞ",
+   "en": "Uh-oh!",
+   "at": "ID201_TELOP_TEXT_TEXT:805"
+  },
+  {
+   "ja": "やったか!?",
+   "en": "Did we get 'em!?",
+   "at": "ID201_TELOP_TEXT_TEXT:806"
+  },
+  {
+   "ja": "アチョー!",
+   "en": "Hi-yaaah!",
+   "at": "ID201_TELOP_TEXT_TEXT:815"
+  },
+  {
+   "ja": "これで! どうだ!",
+   "en": "Take this!",
+   "at": "ID201_TELOP_TEXT_TEXT:816"
+  },
+  {
+   "ja": "これは効いただろ!",
+   "en": "That must have worked!",
+   "at": "ID201_TELOP_TEXT_TEXT:817"
+  },
+  {
+   "ja": "これでトドメだ!",
+   "en": "This finishes it!",
+   "at": "ID201_TELOP_TEXT_TEXT:818"
+  },
+  {
+   "ja": "この攻撃で決めてやる!",
+   "en": "This attack ends it!",
+   "at": "ID201_TELOP_TEXT_TEXT:819"
+  },
+  {
+   "ja": "気合の割りに食らってないわよ",
+   "en": "All that spirit, and barely a scratch.",
+   "at": "ID201_TELOP_TEXT_TEXT:825"
+  },
+  {
+   "ja": "そんなにダメージはないから・・・",
+   "en": "There's not that much damage, so...",
+   "at": "ID201_TELOP_TEXT_TEXT:826"
+  },
+  {
+   "ja": "ダメージは少ないし・・・",
+   "en": "The damage is small, so...",
+   "at": "ID201_TELOP_TEXT_TEXT:827"
+  },
+  {
+   "ja": "痛い!",
+   "en": "Ouch!",
+   "at": "ID201_TELOP_TEXT_TEXT:835"
+  },
+  {
+   "ja": "見せてやれ! 君の攻撃を!",
+   "en": "Show them! Show them your attack!",
+   "at": "ID201_TELOP_TEXT_TEXT:836"
+  },
+  {
+   "ja": "いい勘だな",
+   "en": "Good instincts.",
+   "at": "ID201_TELOP_TEXT_TEXT:837"
+  },
+  {
+   "ja": "君は痛くないでしょ",
+   "en": "It doesn't hurt you, though.",
+   "at": "ID201_TELOP_TEXT_TEXT:845"
+  },
+  {
+   "ja": "本気はこんなもんじゃないわよ",
+   "en": "That's not my full power.",
+   "at": "ID201_TELOP_TEXT_TEXT:846"
+  },
+  {
+   "ja": "どうやって?",
+   "en": "How?",
+   "at": "ID201_TELOP_TEXT_TEXT:847"
+  },
+  {
+   "ja": "そんなゲームじゃないから・・・",
+   "en": "It's not that kind of game...",
+   "at": "ID201_TELOP_TEXT_TEXT:848"
+  },
+  {
+   "ja": "勘じゃないわ、実力よ",
+   "en": "Not instinct, skill.",
+   "at": "ID201_TELOP_TEXT_TEXT:849"
+  },
+  {
+   "ja": "運も実力よ",
+   "en": "Luck is a skill too.",
+   "at": "ID201_TELOP_TEXT_TEXT:850"
+  },
+  {
+   "ja": "ぬぬっ、おぬし、できるな!",
+   "en": "Hmm, you are skilled!",
+   "at": "ID201_TELOP_TEXT_TEXT:855"
+  },
+  {
+   "ja": "よいものを見せてもらった",
+   "en": "You've shown me something good.",
+   "at": "ID201_TELOP_TEXT_TEXT:856"
+  },
+  {
+   "ja": "アチョー! アイヤー!",
+   "en": "Hi-yaaah! Aiyaaa!",
+   "at": "ID201_TELOP_TEXT_TEXT:857"
+  },
+  {
+   "ja": "見せてやる俺の必殺技!",
+   "en": "Behold my special move!",
+   "at": "ID201_TELOP_TEXT_TEXT:858"
+  },
+  {
+   "ja": "君こそ勇者だ!",
+   "en": "You are the true hero!",
+   "at": "ID201_TELOP_TEXT_TEXT:859"
+  },
+  {
+   "ja": "アナタは誰ですか?",
+   "en": "Who are you?",
+   "at": "ID201_TELOP_TEXT_TEXT:865"
+  },
+  {
+   "ja": "なにキャラ?",
+   "en": "What character is that?",
+   "at": "ID201_TELOP_TEXT_TEXT:866"
+  },
+  {
+   "ja": "いやいや関係ないから",
+   "en": "No, no, that's irrelevant.",
+   "at": "ID201_TELOP_TEXT_TEXT:867"
+  },
+  {
+   "ja": "ほんと子どもね・・・",
+   "en": "Such a child...",
+   "at": "ID201_TELOP_TEXT_TEXT:868"
+  },
+  {
+   "ja": "勝つなら何でもいいわ",
+   "en": "As long as we win, whatever.",
+   "at": "ID201_TELOP_TEXT_TEXT:869"
+  },
+  {
+   "ja": "勇者のバーゲンセールよ",
+   "en": "It's a clearance sale on heroes.",
+   "at": "ID201_TELOP_TEXT_TEXT:870"
+  },
+  {
+   "ja": "それにしたんだ",
+   "en": "So you picked that.",
+   "at": "ID201_TELOP_TEXT_TEXT:876"
+  },
+  {
+   "ja": "そのタイプはいいよ",
+   "en": "That type is good.",
+   "at": "ID201_TELOP_TEXT_TEXT:877"
+  },
+  {
+   "ja": "君にあったタイプだ",
+   "en": "A type that suits you.",
+   "at": "ID201_TELOP_TEXT_TEXT:878"
+  },
+  {
+   "ja": "面白い選択だね",
+   "en": "An interesting choice.",
+   "at": "ID201_TELOP_TEXT_TEXT:879"
+  },
+  {
+   "ja": "それなら勝てる",
+   "en": "We can win with that.",
+   "at": "ID201_TELOP_TEXT_TEXT:880"
+  },
+  {
+   "ja": "これなら勝てる",
+   "en": "We can win with this.",
+   "at": "ID201_TELOP_TEXT_TEXT:881"
+  },
+  {
+   "ja": "健闘を祈ってます",
+   "en": "Wishing you luck.",
+   "at": "ID201_TELOP_TEXT_TEXT:882"
+  },
+  {
+   "ja": "勝利を祈ってます",
+   "en": "Praying for your victory.",
+   "at": "ID201_TELOP_TEXT_TEXT:883"
+  },
+  {
+   "ja": "タイミングを考えて",
+   "en": "Think about timing.",
+   "at": "ID201_TELOP_TEXT_TEXT:884"
+  },
+  {
+   "ja": "早速使おう!",
+   "en": "Let's use it right away!",
+   "at": "ID201_TELOP_TEXT_TEXT:885"
+  },
+  {
+   "ja": "いいアイテム",
+   "en": "A good item.",
+   "at": "ID201_TELOP_TEXT_TEXT:886"
+  },
+  {
+   "ja": "ここぞという時に!",
+   "en": "At the crucial moment!",
+   "at": "ID201_TELOP_TEXT_TEXT:887"
+  },
+  {
+   "ja": "フェイクにも使えるよ",
+   "en": "You can use it as a bluff too.",
+   "at": "ID201_TELOP_TEXT_TEXT:888"
+  },
+  {
+   "ja": "効果抜群のアイテムだ!",
+   "en": "A super-effective item!",
+   "at": "ID201_TELOP_TEXT_TEXT:889"
+  },
+  {
+   "ja": "これで先が分からない・・・",
+   "en": "Now it's anyone's game...",
+   "at": "ID201_TELOP_TEXT_TEXT:890"
+  },
+  {
+   "ja": "とっておきなアイテムだ",
+   "en": "A trump-card item.",
+   "at": "ID201_TELOP_TEXT_TEXT:891"
+  },
+  {
+   "ja": "最強のアイテムか!",
+   "en": "The strongest item!",
+   "at": "ID201_TELOP_TEXT_TEXT:892"
+  },
+  {
+   "ja": "大事に使おう!",
+   "en": "Use it wisely!",
+   "at": "ID201_TELOP_TEXT_TEXT:893"
+  },
+  {
+   "ja": "慎重にな",
+   "en": "Carefully.",
+   "at": "ID201_TELOP_TEXT_TEXT:894"
+  },
+  {
+   "ja": "ここぞで使おう!",
+   "en": "Use it when it counts!",
+   "at": "ID201_TELOP_TEXT_TEXT:895"
+  },
+  {
+   "ja": "ピンチの時に使おう!",
+   "en": "Use it in a pinch!",
+   "at": "ID201_TELOP_TEXT_TEXT:896"
+  },
+  {
+   "ja": "最強の武器だ!",
+   "en": "The ultimate weapon!",
+   "at": "ID201_TELOP_TEXT_TEXT:897"
+  },
+  {
+   "ja": "いや、アイテムだから",
+   "en": "No, it's an item.",
+   "at": "ID201_TELOP_TEXT_TEXT:898"
+  },
+  {
+   "ja": "武器じゃないし・・・",
+   "en": "It's not a weapon...",
+   "at": "ID201_TELOP_TEXT_TEXT:899"
+  },
+  {
+   "ja": "油断した?",
+   "en": "Got careless?",
+   "at": "ID201_TELOP_TEXT_TEXT:900"
+  }
+ ]
+}

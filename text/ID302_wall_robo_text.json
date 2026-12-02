@@ -1,0 +1,122 @@
+{
+ "files": [
+  "src/302_wall/302_wall.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "たいへんです！\n爆弾が バクハツしそうです！",
+   "en": "Oh no!\nThe bomb's about to explode!",
+   "at": "scene_wall_intro:100"
+  },
+  {
+   "ja": "ヒット数が いちばん少ないコトバを えらぶと バクハツです！",
+   "en": "Choose the word with the fewest hits and it explodes!",
+   "at": "scene_wall_intro:101"
+  },
+  {
+   "ja": "けっちゃくが つかないので\nもう一試合！",
+   "en": "No winner yet,\nso one more match!",
+   "at": "scene_wall_playoff_intro:100"
+  },
+  {
+   "ja": "いままでより 難しくなってます！\nきを つけてください！",
+   "en": "It's harder than before!\nPlease be careful!",
+   "at": "scene_wall_playoff_intro:101"
+  },
+  {
+   "ja": "それでは スタート！",
+   "en": "Ready, start!",
+   "at": "scene_wall_round_1st_start:100"
+  },
+  {
+   "ja": "ｺさん、\nコトバを えらんでください",
+   "en": "ｺ,\nplease choose a word.",
+   "at": "scene_wall_playerturn:100"
+  },
+  {
+   "ja": "あぶなかったですね…！",
+   "en": "That was close...!",
+   "at": "scene_wall_next_playerturn:100"
+  },
+  {
+   "ja": "つぎのかたは どうでしょうか…？",
+   "en": "How will the next person do...?",
+   "at": "scene_wall_next_playerturn:101"
+  },
+  {
+   "ja": "まだまだ よゆう ですね…",
+   "en": "Still plenty of room...",
+   "at": "scene_wall_after_select123_1:100"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_wall_after_select123_2:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_wall_after_select78_1:100"
+  },
+  {
+   "ja": "つぎのかたも がんばってください！",
+   "en": "Next person, do your best!",
+   "at": "scene_wall_next_playe_1:100"
+  },
+  {
+   "ja": "つぎのかたで 当たりそうですね…",
+   "en": "Looks like the next person might hit it...",
+   "at": "scene_wall_next_playe_4:100"
+  },
+  {
+   "ja": "結果発表～",
+   "en": "And the results are...",
+   "at": "scene_gameend:100"
+  },
+  {
+   "ja": "順番をシャッフルします！",
+   "en": "Shuffling the order!",
+   "at": "scene_wall_playershuffle:100"
+  },
+  {
+   "ja": "順番をもう一度 シャッフル！",
+   "en": "Shuffling the order once more!",
+   "at": "scene_wall_playershuffle_second:100"
+  },
+  {
+   "ja": "一回りしたので 順番をかえます",
+   "en": "We've gone around, so the order changes.",
+   "at": "scene_wall_playerorder_change:100"
+  },
+  {
+   "ja": "前に えらんだヒット数が\nおおきい人から どうぞ！",
+   "en": "Whoever chose the most hits\nlast time goes first!",
+   "at": "scene_wall_playerorder_change:101"
+  },
+  {
+   "ja": "おや、残りは ２つだけ ですね…",
+   "en": "Oh, only 2 left...",
+   "at": "scene_wall_last2_1:100"
+  },
+  {
+   "ja": "どちらか 選ぶと バクハツです!",
+   "en": "Choose either one and it explodes!",
+   "at": "scene_wall_last2_1:101"
+  },
+  {
+   "ja": "気をつけてください!",
+   "en": "Be careful!",
+   "at": "scene_wall_last2_2:101"
+  },
+  {
+   "ja": "バクハツしなかったので 引き分けです…",
+   "en": "No explosion, so it's a draw...",
+   "at": "scene_wall_round_draw:100"
+  },
+  {
+   "ja": "次に進みましょう!",
+   "en": "Let's move on!",
+   "at": "scene_wall_round_draw:101"
+  }
+ ]
+}

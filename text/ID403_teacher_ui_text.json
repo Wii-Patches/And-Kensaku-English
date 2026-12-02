@@ -1,0 +1,17 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "コトバA",
+   "en": "Word A",
+   "at": "ID403_teacher_ui_text:100"
+  },
+  {
+   "ja": "コトバB",
+   "en": "Word B",
+   "at": "ID403_teacher_ui_text:101"
+  }
+ ]
+}

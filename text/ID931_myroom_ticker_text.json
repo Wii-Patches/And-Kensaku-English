@@ -1,0 +1,18 @@
+{
+ "files": [
+  "src/931_myroom/931_myroom.res.rz",
+  "src/user_sakadume/user_sakadume.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌫ケンサク指数ﾀとは、㌫最後にプレイしてゲットしたケンサク経験値ﾀを㌫コトバをえらぶはやさﾀでわった値です。複数のゲームをプレイした場合は、全ゲームの値の平均値となります。よい順位をなんどもとったり、すばやく正確にコトバをえらんだりすると、上がっていきます。※「連想!検索クロスワード」ではケンサク指数はありません。",
+   "en": "Your ㌫Search Indexﾀ is the ㌫Search EXP from your last gameﾀ divided by ㌫how fast you chose wordsﾀ. If you played several games, it's the average of all of them. Rank high often and choose words quickly and accurately to raise it. *Associate! Search Crossword has no Search Index.",
+   "at": "931_ticker_text:10"
+  },
+  {
+   "ja": "【オミット予定のモジュールです】",
+   "en": "[Module scheduled for removal]",
+   "at": "931_ticker_text:20"
+  }
+ ]
+}

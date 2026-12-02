@@ -1,0 +1,3942 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "アニメ用テキスト",
+   "en": "Animation Text",
+   "at": "000_SHARE_TEXT:1"
+  },
+  {
+   "ja": "SDK:ｱ",
+   "en": "SDK:ｱ",
+   "at": "000_SHARE_TEXT:2"
+  },
+  {
+   "ja": "RevoEX:ｱ",
+   "en": "RevoEX:ｱ",
+   "at": "000_SHARE_TEXT:3"
+  },
+  {
+   "ja": "DWC:ｱ",
+   "en": "DWC:ｱ",
+   "at": "000_SHARE_TEXT:4"
+  },
+  {
+   "ja": "万",
+   "en": "万",
+   "at": "000_SHARE_TEXT:11"
+  },
+  {
+   "ja": "億",
+   "en": "億",
+   "at": "000_SHARE_TEXT:12"
+  },
+  {
+   "ja": "兆",
+   "en": "兆",
+   "at": "000_SHARE_TEXT:13"
+  },
+  {
+   "ja": "京",
+   "en": "京",
+   "at": "000_SHARE_TEXT:14"
+  },
+  {
+   "ja": "垓",
+   "en": "垓",
+   "at": "000_SHARE_TEXT:15"
+  },
+  {
+   "ja": "ｺ",
+   "en": "ｺ",
+   "at": "000_SHARE_TEXT:20"
+  },
+  {
+   "ja": "ｻ",
+   "en": "ｻ",
+   "at": "000_SHARE_TEXT:21"
+  },
+  {
+   "ja": "ｼ",
+   "en": "ｼ",
+   "at": "000_SHARE_TEXT:22"
+  },
+  {
+   "ja": "ｽ",
+   "en": "ｽ",
+   "at": "000_SHARE_TEXT:23"
+  },
+  {
+   "ja": "ｾ",
+   "en": "ｾ",
+   "at": "000_SHARE_TEXT:24"
+  },
+  {
+   "ja": "コンピュータ",
+   "en": "CPU",
+   "at": "000_SHARE_TEXT:29"
+  },
+  {
+   "ja": "さん",
+   "en": "<empty>",
+   "at": "000_SHARE_TEXT:30"
+  },
+  {
+   "ja": "点",
+   "en": "pts.",
+   "at": "000_SHARE_TEXT:31"
+  },
+  {
+   "ja": "ｺ さん ﾃのきろく",
+   "en": "ｺ ﾃ's Records",
+   "at": "000_SHARE_TEXT:32"
+  },
+  {
+   "ja": "段",
+   "en": "steps",
+   "at": "000_SHARE_TEXT:33"
+  },
+  {
+   "ja": "目標",
+   "en": "Goal",
+   "at": "000_SHARE_TEXT:34"
+  },
+  {
+   "ja": "残り　　　段",
+   "en": "Left:        steps",
+   "at": "000_SHARE_TEXT:35"
+  },
+  {
+   "ja": "回",
+   "en": "times",
+   "at": "000_SHARE_TEXT:40"
+  },
+  {
+   "ja": "羽",
+   "en": "birds",
+   "at": "000_SHARE_TEXT:41"
+  },
+  {
+   "ja": "枚+ビンゴ",
+   "en": "cards + Bingo",
+   "at": "000_SHARE_TEXT:42"
+  },
+  {
+   "ja": "シャッフル中！",
+   "en": "Shuffling!",
+   "at": "000_SHARE_TEXT:45"
+  },
+  {
+   "ja": "問題セット選択にもどる",
+   "en": "Back to Question Sets",
+   "at": "000_SHARE_TEXT:48"
+  },
+  {
+   "ja": "問題選択にもどる",
+   "en": "Back to Questions",
+   "at": "000_SHARE_TEXT:49"
+  },
+  {
+   "ja": "ガヤ・テロップ表示",
+   "en": "Show Chatter & Captions",
+   "at": "000_SHARE_TEXT:50"
+  },
+  {
+   "ja": "マリオ",
+   "en": "Mario",
+   "at": "000_SHARE_TEXT:51"
+  },
+  {
+   "ja": "ルイージ",
+   "en": "Luigi",
+   "at": "000_SHARE_TEXT:52"
+  },
+  {
+   "ja": "ピーチ",
+   "en": "Peach",
+   "at": "000_SHARE_TEXT:53"
+  },
+  {
+   "ja": "ドンキー",
+   "en": "Donkey Kong",
+   "at": "000_SHARE_TEXT:54"
+  },
+  {
+   "ja": "セーブ中",
+   "en": "Saving",
+   "at": "000_SHARE_TEXT:55"
+  },
+  {
+   "ja": "データ更新通知の設定",
+   "en": "Update Notification Settings",
+   "at": "000_SHARE_TEXT:56"
+  },
+  {
+   "ja": "※ネットワークに接続していないと通知されません。",
+   "en": "* You will not be notified unless you are connected to the Internet.",
+   "at": "000_SHARE_TEXT:57"
+  },
+  {
+   "ja": "セーブデータを作成しました。",
+   "en": "Save data created.",
+   "at": "000_SHARE_TEXT:58"
+  },
+  {
+   "ja": "データ更新設定",
+   "en": "Data Update Settings",
+   "at": "000_SHARE_TEXT:59"
+  },
+  {
+   "ja": "ケンサクデータの更新を確認する",
+   "en": "Check for Search Data Updates",
+   "at": "000_SHARE_TEXT:60"
+  },
+  {
+   "ja": "スタッフロール",
+   "en": "Staff Credits",
+   "at": "000_SHARE_TEXT:61"
+  },
+  {
+   "ja": "見る",
+   "en": "Watch",
+   "at": "000_SHARE_TEXT:62"
+  },
+  {
+   "ja": "月",
+   "en": "/",
+   "at": "000_SHARE_TEXT:63"
+  },
+  {
+   "ja": "日",
+   "en": "<empty>",
+   "at": "000_SHARE_TEXT:64"
+  },
+  {
+   "ja": "一覧\nメニュー",
+   "en": "List\nMenu",
+   "at": "000_SHARE_TEXT:65"
+  },
+  {
+   "ja": "コース\nメニュー",
+   "en": "Course\nMenu",
+   "at": "000_SHARE_TEXT:66"
+  },
+  {
+   "ja": "これで決定する",
+   "en": "Confirm",
+   "at": "000_SHARE_TEXT:67"
+  },
+  {
+   "ja": "変更する項目を選択してください",
+   "en": "Choose the setting to change.",
+   "at": "000_SHARE_TEXT:68"
+  },
+  {
+   "ja": "ルール選択",
+   "en": "Rule Select",
+   "at": "000_SHARE_TEXT:69"
+  },
+  {
+   "ja": "これ以上セーブすることができません",
+   "en": "No more records can be saved.",
+   "at": "000_SHARE_TEXT:70"
+  },
+  {
+   "ja": "誰かのきろくを消してください",
+   "en": "Please erase someone's records.",
+   "at": "000_SHARE_TEXT:71"
+  },
+  {
+   "ja": "コンピュータのMiiを選んでください",
+   "en": "Choose a Mii for the CPU.",
+   "at": "000_SHARE_TEXT:72"
+  },
+  {
+   "ja": "ゲームモード設定",
+   "en": "Game Mode Settings",
+   "at": "000_SHARE_TEXT:73"
+  },
+  {
+   "ja": "このMiiでよろしいですか？",
+   "en": "Use this Mii?",
+   "at": "000_SHARE_TEXT:74"
+  },
+  {
+   "ja": "ｱ 人",
+   "en": "ｱ Players",
+   "at": "000_SHARE_TEXT:75"
+  },
+  {
+   "ja": "参加人数",
+   "en": "Players",
+   "at": "000_SHARE_TEXT:76"
+  },
+  {
+   "ja": "この設定でよろしいですか？",
+   "en": "Use these settings?",
+   "at": "000_SHARE_TEXT:77"
+  },
+  {
+   "ja": "Wiiリモコンのつかいかた",
+   "en": "How to Hold the Wii Remote",
+   "at": "000_SHARE_TEXT:78"
+  },
+  {
+   "ja": "Wiiリモコンの追加",
+   "en": "Add Wii Remotes",
+   "at": "000_SHARE_TEXT:79"
+  },
+  {
+   "ja": "追加したいWiiリモコンの\n１ボタンと２ボタンを\n同時に押してください。",
+   "en": "Press the 1 and 2 Buttons\nat the same time on the\nWii Remote you want to add.",
+   "at": "000_SHARE_TEXT:80"
+  },
+  {
+   "ja": "みんなで１本",
+   "en": "Share One\nRemote",
+   "at": "000_SHARE_TEXT:81"
+  },
+  {
+   "ja": "ひとり\n１本ずつ",
+   "en": "One Remote\nEach",
+   "at": "000_SHARE_TEXT:82"
+  },
+  {
+   "ja": "参加人数を選んでください",
+   "en": "Choose the number of players.",
+   "at": "000_SHARE_TEXT:83"
+  },
+  {
+   "ja": "1PさんのMiiを選んでください",
+   "en": "Choose P1's Mii.",
+   "at": "000_SHARE_TEXT:84"
+  },
+  {
+   "ja": "2PさんのMiiを選んでください",
+   "en": "Choose P2's Mii.",
+   "at": "000_SHARE_TEXT:85"
+  },
+  {
+   "ja": "3PさんのMiiを選んでください",
+   "en": "Choose P3's Mii.",
+   "at": "000_SHARE_TEXT:86"
+  },
+  {
+   "ja": "4PさんのMiiを選んでください",
+   "en": "Choose P4's Mii.",
+   "at": "000_SHARE_TEXT:87"
+  },
+  {
+   "ja": "ｱ/ｲ",
+   "en": "ｱ/ｲ",
+   "at": "000_SHARE_TEXT:88"
+  },
+  {
+   "ja": "きょうの検索リスト",
+   "en": "Today's Search List",
+   "at": "000_SHARE_TEXT:89"
+  },
+  {
+   "ja": "表示・フキダシボイス\n・おたすけ電話設定",
+   "en": "Display, Speech Bubble Voices\n& Help Line Settings",
+   "at": "000_SHARE_TEXT:90"
+  },
+  {
+   "ja": "ステージ",
+   "en": "Stage",
+   "at": "000_SHARE_TEXT:92"
+  },
+  {
+   "ja": "メニューにもどる",
+   "en": "Back to Menu",
+   "at": "000_SHARE_TEXT:93"
+  },
+  {
+   "ja": "はじめから",
+   "en": "Start Over",
+   "at": "000_SHARE_TEXT:94"
+  },
+  {
+   "ja": "あそびかたをみる",
+   "en": "How to Play",
+   "at": "000_SHARE_TEXT:95"
+  },
+  {
+   "ja": "ゲームにもどる",
+   "en": "Back to Game",
+   "at": "000_SHARE_TEXT:96"
+  },
+  {
+   "ja": "オプション",
+   "en": "Options",
+   "at": "000_SHARE_TEXT:97"
+  },
+  {
+   "ja": "オススメのゲーム",
+   "en": "Recommended Games",
+   "at": "000_SHARE_TEXT:99"
+  },
+  {
+   "ja": "一覧メニュー",
+   "en": "List Menu",
+   "at": "000_SHARE_TEXT:100"
+  },
+  {
+   "ja": "･",
+   "en": "･",
+   "at": "000_SHARE_TEXT:101"
+  },
+  {
+   "ja": "｡",
+   "en": "｡",
+   "at": "000_SHARE_TEXT:102"
+  },
+  {
+   "ja": "､",
+   "en": "､",
+   "at": "000_SHARE_TEXT:105"
+  },
+  {
+   "ja": "ｧ",
+   "en": "ｧ",
+   "at": "000_SHARE_TEXT:108"
+  },
+  {
+   "ja": "ｨ",
+   "en": "ｨ",
+   "at": "000_SHARE_TEXT:201"
+  },
+  {
+   "ja": "ｬ",
+   "en": "ｬ",
+   "at": "000_SHARE_TEXT:301"
+  },
+  {
+   "ja": "ｩ",
+   "en": "ｩ",
+   "at": "000_SHARE_TEXT:302"
+  },
+  {
+   "ja": "ｪ",
+   "en": "ｪ",
+   "at": "000_SHARE_TEXT:303"
+  },
+  {
+   "ja": "ｫ",
+   "en": "ｫ",
+   "at": "000_SHARE_TEXT:304"
+  },
+  {
+   "ja": "ｮ",
+   "en": "ｮ",
+   "at": "000_SHARE_TEXT:305"
+  },
+  {
+   "ja": "ｭ",
+   "en": "ｭ",
+   "at": "000_SHARE_TEXT:307"
+  },
+  {
+   "ja": "ｯ",
+   "en": "ｯ",
+   "at": "000_SHARE_TEXT:309"
+  },
+  {
+   "ja": "Mii変更",
+   "en": "Change Mii",
+   "at": "000_SHARE_TEXT:350"
+  },
+  {
+   "ja": "変更\nできません",
+   "en": "Cannot\nChange",
+   "at": "000_SHARE_TEXT:351"
+  },
+  {
+   "ja": "Miiの設定を変更できます",
+   "en": "You can change your Mii settings.",
+   "at": "000_SHARE_TEXT:352"
+  },
+  {
+   "ja": "参加",
+   "en": "Join",
+   "at": "000_SHARE_TEXT:353"
+  },
+  {
+   "ja": "弱い",
+   "en": "Weak",
+   "at": "000_SHARE_TEXT:354"
+  },
+  {
+   "ja": "普通",
+   "en": "Normal",
+   "at": "000_SHARE_TEXT:355"
+  },
+  {
+   "ja": "強い",
+   "en": "Strong",
+   "at": "000_SHARE_TEXT:356"
+  },
+  {
+   "ja": "不参加",
+   "en": "Sit Out",
+   "at": "000_SHARE_TEXT:357"
+  },
+  {
+   "ja": "Miiのセーブデータをけす",
+   "en": "Erase Mii Save Data",
+   "at": "000_SHARE_TEXT:380"
+  },
+  {
+   "ja": "アナタの引き出しのバランスチェック",
+   "en": "Your Drawer Balance Check",
+   "at": "000_SHARE_TEXT:400"
+  },
+  {
+   "ja": "成長の記録",
+   "en": "Growth Record",
+   "at": "000_SHARE_TEXT:401"
+  },
+  {
+   "ja": "「きょうの検索」履歴",
+   "en": "\"Today's Search\" History",
+   "at": "000_SHARE_TEXT:402"
+  },
+  {
+   "ja": "表彰された賞",
+   "en": "Awards Received",
+   "at": "000_SHARE_TEXT:403"
+  },
+  {
+   "ja": "ケンサク経験値",
+   "en": "Search EXP",
+   "at": "000_SHARE_TEXT:404"
+  },
+  {
+   "ja": "ケンサクバブル",
+   "en": "Search Bubble",
+   "at": "000_SHARE_TEXT:405"
+  },
+  {
+   "ja": "ケンサク指数のきろく",
+   "en": "Search Index Records",
+   "at": "000_SHARE_TEXT:406"
+  },
+  {
+   "ja": "ゲームモードの傾向",
+   "en": "Game Mode Trends",
+   "at": "000_SHARE_TEXT:407"
+  },
+  {
+   "ja": "コトバジャンルのバランス",
+   "en": "Word Genre Balance",
+   "at": "000_SHARE_TEXT:408"
+  },
+  {
+   "ja": "頭の整頓率の記録",
+   "en": "Mental Tidiness Records",
+   "at": "000_SHARE_TEXT:409"
+  },
+  {
+   "ja": "プロ級",
+   "en": "Pro Level",
+   "at": "000_SHARE_TEXT:410"
+  },
+  {
+   "ja": "得意のジャンルトップ5",
+   "en": "Top 5 Best Genres",
+   "at": "000_SHARE_TEXT:411"
+  },
+  {
+   "ja": "得意ゲームモードトップ5",
+   "en": "Top 5 Best Game Modes",
+   "at": "000_SHARE_TEXT:413"
+  },
+  {
+   "ja": "おてがる",
+   "en": "Quick",
+   "at": "000_SHARE_TEXT:414"
+  },
+  {
+   "ja": "ノーマルコース",
+   "en": "Normal Course",
+   "at": "000_SHARE_TEXT:415"
+  },
+  {
+   "ja": "さくっとコース",
+   "en": "Quick Course",
+   "at": "000_SHARE_TEXT:416"
+  },
+  {
+   "ja": "じっくりコース",
+   "en": "Long Course",
+   "at": "000_SHARE_TEXT:417"
+  },
+  {
+   "ja": "コース",
+   "en": "Course",
+   "at": "000_SHARE_TEXT:418"
+  },
+  {
+   "ja": "今回",
+   "en": "This Time",
+   "at": "000_SHARE_TEXT:419"
+  },
+  {
+   "ja": "累計",
+   "en": "Total",
+   "at": "000_SHARE_TEXT:420"
+  },
+  {
+   "ja": "メートル換算",
+   "en": "In Meters",
+   "at": "000_SHARE_TEXT:421"
+  },
+  {
+   "ja": "3段=1m換算",
+   "en": "3 steps = 1 m",
+   "at": "000_SHARE_TEXT:422"
+  },
+  {
+   "ja": "ｍ",
+   "en": "m",
+   "at": "000_SHARE_TEXT:424"
+  },
+  {
+   "ja": "マイスコア",
+   "en": "My Score",
+   "at": "000_SHARE_TEXT:425"
+  },
+  {
+   "ja": "シンプル",
+   "en": "Simple",
+   "at": "000_SHARE_TEXT:426"
+  },
+  {
+   "ja": "コースをやめる",
+   "en": "Quit Course",
+   "at": "000_SHARE_TEXT:427"
+  },
+  {
+   "ja": "このゲームモードの説明をうけた数",
+   "en": "Times this game mode was explained",
+   "at": "000_SHARE_TEXT:430"
+  },
+  {
+   "ja": "１００",
+   "en": "100",
+   "at": "000_SHARE_TEXT:450"
+  },
+  {
+   "ja": "５０",
+   "en": "50",
+   "at": "000_SHARE_TEXT:451"
+  },
+  {
+   "ja": "０",
+   "en": "0",
+   "at": "000_SHARE_TEXT:452"
+  },
+  {
+   "ja": "１００％",
+   "en": "100%",
+   "at": "000_SHARE_TEXT:453"
+  },
+  {
+   "ja": "５０％",
+   "en": "50%",
+   "at": "000_SHARE_TEXT:454"
+  },
+  {
+   "ja": "０％",
+   "en": "0%",
+   "at": "000_SHARE_TEXT:455"
+  },
+  {
+   "ja": "ジャンル名1",
+   "en": "Genre 1",
+   "at": "000_SHARE_TEXT:460"
+  },
+  {
+   "ja": "ジャンル名2",
+   "en": "Genre 2",
+   "at": "000_SHARE_TEXT:461"
+  },
+  {
+   "ja": "ジャンル名3",
+   "en": "Genre 3",
+   "at": "000_SHARE_TEXT:462"
+  },
+  {
+   "ja": "ジャンル名4",
+   "en": "Genre 4",
+   "at": "000_SHARE_TEXT:463"
+  },
+  {
+   "ja": "ジャンル名5",
+   "en": "Genre 5",
+   "at": "000_SHARE_TEXT:464"
+  },
+  {
+   "ja": "東京タワー",
+   "en": "Tokyo Tower",
+   "at": "000_SHARE_TEXT:470"
+  },
+  {
+   "ja": "エッフェル塔",
+   "en": "Eiffel Tower",
+   "at": "000_SHARE_TEXT:471"
+  },
+  {
+   "ja": "ピラミッド",
+   "en": "Pyramid",
+   "at": "000_SHARE_TEXT:472"
+  },
+  {
+   "ja": "モアイ",
+   "en": "Moai",
+   "at": "000_SHARE_TEXT:473"
+  },
+  {
+   "ja": "スフィンクス",
+   "en": "Sphinx",
+   "at": "000_SHARE_TEXT:474"
+  },
+  {
+   "ja": "電柱",
+   "en": "Utility Pole",
+   "at": "000_SHARE_TEXT:475"
+  },
+  {
+   "ja": "キリン",
+   "en": "Giraffe",
+   "at": "000_SHARE_TEXT:476"
+  },
+  {
+   "ja": "ｱ 級",
+   "en": "Rank ｱ",
+   "at": "000_SHARE_TEXT:480"
+  },
+  {
+   "ja": "ｱ ﾊ級",
+   "en": "ｱ ﾊ Rank",
+   "at": "000_SHARE_TEXT:481"
+  },
+  {
+   "ja": "称号：ｱ ﾊ",
+   "en": "Title: ｱ ﾊ",
+   "at": "000_SHARE_TEXT:482"
+  },
+  {
+   "ja": "オススメ",
+   "en": "Recommended",
+   "at": "000_SHARE_TEXT:490"
+  },
+  {
+   "ja": "ケンサク君がオススメの\nゲームを教えてくれるよ！",
+   "en": "Kensaku will recommend\na game for you!",
+   "at": "000_SHARE_TEXT:491"
+  },
+  {
+   "ja": "はじめての方にオススメ",
+   "en": "Recommended for Beginners",
+   "at": "000_SHARE_TEXT:495"
+  },
+  {
+   "ja": "つぎはコチラへどうぞ",
+   "en": "Try This Next",
+   "at": "000_SHARE_TEXT:496"
+  },
+  {
+   "ja": "切る",
+   "en": "Cut",
+   "at": "000_SHARE_TEXT:497"
+  },
+  {
+   "ja": "クリア率",
+   "en": "Clear Rate",
+   "at": "000_SHARE_TEXT:506"
+  },
+  {
+   "ja": "ｱ 分 ｲ 秒",
+   "en": "ｱ min. ｲ sec.",
+   "at": "000_SHARE_TEXT:507"
+  },
+  {
+   "ja": "ｱ ％",
+   "en": "ｱ%",
+   "at": "000_SHARE_TEXT:508"
+  },
+  {
+   "ja": "Lv.1クリア条件",
+   "en": "Lv. 1 Goal",
+   "at": "000_SHARE_TEXT:511"
+  },
+  {
+   "ja": "Lv.2クリア条件",
+   "en": "Lv. 2 Goal",
+   "at": "000_SHARE_TEXT:512"
+  },
+  {
+   "ja": "Lv.3クリア条件",
+   "en": "Lv. 3 Goal",
+   "at": "000_SHARE_TEXT:513"
+  },
+  {
+   "ja": "Lv.4クリア条件",
+   "en": "Lv. 4 Goal",
+   "at": "000_SHARE_TEXT:514"
+  },
+  {
+   "ja": "Lv.5クリア条件",
+   "en": "Lv. 5 Goal",
+   "at": "000_SHARE_TEXT:515"
+  },
+  {
+   "ja": "クリア！",
+   "en": "Clear!",
+   "at": "000_SHARE_TEXT:516"
+  },
+  {
+   "ja": "失敗！",
+   "en": "Failed!",
+   "at": "000_SHARE_TEXT:517"
+  },
+  {
+   "ja": "レベル選択",
+   "en": "Level Select",
+   "at": "000_SHARE_TEXT:520"
+  },
+  {
+   "ja": "レベル",
+   "en": "Level",
+   "at": "000_SHARE_TEXT:521"
+  },
+  {
+   "ja": "決まった設定で\nあそぶ",
+   "en": "Play with\nPreset Rules",
+   "at": "000_SHARE_TEXT:522"
+  },
+  {
+   "ja": "フリーモード",
+   "en": "Free Mode",
+   "at": "000_SHARE_TEXT:525"
+  },
+  {
+   "ja": "お好みの設定で\nあそぶ",
+   "en": "Play with\nYour Own Rules",
+   "at": "000_SHARE_TEXT:526"
+  },
+  {
+   "ja": "プレイモード選択",
+   "en": "Play Mode Select",
+   "at": "000_SHARE_TEXT:530"
+  },
+  {
+   "ja": "ひとりであそぶ",
+   "en": "Play Solo",
+   "at": "000_SHARE_TEXT:610"
+  },
+  {
+   "ja": "ひとりであそぶメニュー",
+   "en": "Solo Menu",
+   "at": "000_SHARE_TEXT:615"
+  },
+  {
+   "ja": "みんなであそぶ",
+   "en": "Play Together",
+   "at": "000_SHARE_TEXT:620"
+  },
+  {
+   "ja": "みんなであそぶメニュー",
+   "en": "Group Menu",
+   "at": "000_SHARE_TEXT:625"
+  },
+  {
+   "ja": "ヒントをみる",
+   "en": "See a Hint",
+   "at": "000_SHARE_TEXT:660"
+  },
+  {
+   "ja": "おたすけ電話",
+   "en": "Help Line",
+   "at": "000_SHARE_TEXT:661"
+  },
+  {
+   "ja": "よびだし中",
+   "en": "Calling...",
+   "at": "000_SHARE_TEXT:662"
+  },
+  {
+   "ja": "おたすけ電話再生",
+   "en": "Play Help Line",
+   "at": "000_SHARE_TEXT:663"
+  },
+  {
+   "ja": "リモコン",
+   "en": "Remote",
+   "at": "000_SHARE_TEXT:664"
+  },
+  {
+   "ja": "テレビ",
+   "en": "TV",
+   "at": "000_SHARE_TEXT:665"
+  },
+  {
+   "ja": "おたすけ電話：リモコン",
+   "en": "Help Line: Remote",
+   "at": "000_SHARE_TEXT:666"
+  },
+  {
+   "ja": "おたすけ電話：テレビ",
+   "en": "Help Line: TV",
+   "at": "000_SHARE_TEXT:667"
+  },
+  {
+   "ja": "ジャンル種類テスト名",
+   "en": "Genre Type Test Name",
+   "at": "000_SHARE_TEXT:900"
+  },
+  {
+   "ja": "ぜんぶ",
+   "en": "All",
+   "at": "000_SHARE_TEXT:901"
+  },
+  {
+   "ja": "地名",
+   "en": "Places",
+   "at": "000_SHARE_TEXT:902"
+  },
+  {
+   "ja": "エンタメ",
+   "en": "Entertainment",
+   "at": "000_SHARE_TEXT:903"
+  },
+  {
+   "ja": "生活",
+   "en": "Daily Life",
+   "at": "000_SHARE_TEXT:904"
+  },
+  {
+   "ja": "その他",
+   "en": "Other",
+   "at": "000_SHARE_TEXT:905"
+  },
+  {
+   "ja": "アカデミック ",
+   "en": "Academic",
+   "at": "000_SHARE_TEXT:906"
+  },
+  {
+   "ja": "雑学",
+   "en": "Trivia",
+   "at": "000_SHARE_TEXT:907"
+  },
+  {
+   "ja": "おもしろ",
+   "en": "Funny",
+   "at": "000_SHARE_TEXT:908"
+  },
+  {
+   "ja": "たべもの",
+   "en": "Food",
+   "at": "000_SHARE_TEXT:909"
+  },
+  {
+   "ja": "こどもよう",
+   "en": "For Kids",
+   "at": "000_SHARE_TEXT:910"
+  },
+  {
+   "ja": "これを選択",
+   "en": "Choose This",
+   "at": "000_SHARE_TEXT:911"
+  },
+  {
+   "ja": "中間発表",
+   "en": "Midway Results",
+   "at": "000_SHARE_TEXT:912"
+  },
+  {
+   "ja": "ただいまの順位",
+   "en": "Current Standings",
+   "at": "000_SHARE_TEXT:913"
+  },
+  {
+   "ja": "獲得パネル枚数",
+   "en": "Panels Won",
+   "at": "000_SHARE_TEXT:914"
+  },
+  {
+   "ja": "ヨコ",
+   "en": "Across",
+   "at": "000_SHARE_TEXT:915"
+  },
+  {
+   "ja": "タテ",
+   "en": "Down",
+   "at": "000_SHARE_TEXT:916"
+  },
+  {
+   "ja": "ただいまの成績",
+   "en": "Current Results",
+   "at": "000_SHARE_TEXT:917"
+  },
+  {
+   "ja": "ベスト",
+   "en": "Best",
+   "at": "000_SHARE_TEXT:918"
+  },
+  {
+   "ja": "ワースト",
+   "en": "Worst",
+   "at": "000_SHARE_TEXT:919"
+  },
+  {
+   "ja": "現在の戦績",
+   "en": "Current Record",
+   "at": "000_SHARE_TEXT:920"
+  },
+  {
+   "ja": "ｱ敗 / ｲ戦",
+   "en": "ｱ L / ｲ games",
+   "at": "000_SHARE_TEXT:921"
+  },
+  {
+   "ja": "ｱ勝 / ｲ戦",
+   "en": "ｱ W / ｲ games",
+   "at": "000_SHARE_TEXT:922"
+  },
+  {
+   "ja": "今回の戦績",
+   "en": "This Game's Record",
+   "at": "000_SHARE_TEXT:923"
+  },
+  {
+   "ja": "バクハツさせた回数",
+   "en": "Explosions Caused",
+   "at": "000_SHARE_TEXT:924"
+  },
+  {
+   "ja": "ｱ回 / ｲラウンド",
+   "en": "ｱ times / ｲ rounds",
+   "at": "000_SHARE_TEXT:925"
+  },
+  {
+   "ja": "勝",
+   "en": "W",
+   "at": "000_SHARE_TEXT:926"
+  },
+  {
+   "ja": "級",
+   "en": "Rank",
+   "at": "000_SHARE_TEXT:931"
+  },
+  {
+   "ja": "称号アップ！",
+   "en": "Title Up!",
+   "at": "000_SHARE_TEXT:932"
+  },
+  {
+   "ja": "の高さ",
+   "en": "Height",
+   "at": "000_SHARE_TEXT:933"
+  },
+  {
+   "ja": "今回のきろく",
+   "en": "This Game's Record",
+   "at": "000_SHARE_TEXT:950"
+  },
+  {
+   "ja": "ヒントオープン率",
+   "en": "Hints Opened",
+   "at": "000_SHARE_TEXT:951"
+  },
+  {
+   "ja": "おたすけ電話回数",
+   "en": "Help Line Calls",
+   "at": "000_SHARE_TEXT:952"
+  },
+  {
+   "ja": "評価",
+   "en": "Rating",
+   "at": "000_SHARE_TEXT:953"
+  },
+  {
+   "ja": "アタリ！",
+   "en": "Correct!",
+   "at": "000_SHARE_TEXT:957"
+  },
+  {
+   "ja": "ハズレ！",
+   "en": "Wrong!",
+   "at": "000_SHARE_TEXT:958"
+  },
+  {
+   "ja": "正解",
+   "en": "Correct",
+   "at": "000_SHARE_TEXT:959"
+  },
+  {
+   "ja": "ニアピン",
+   "en": "Close Call",
+   "at": "000_SHARE_TEXT:960"
+  },
+  {
+   "ja": "1位:2点  2位:1点",
+   "en": "1st: 2 pts.  2nd: 1 pt.",
+   "at": "000_SHARE_TEXT:961"
+  },
+  {
+   "ja": "1位:4点  2位:2点",
+   "en": "1st: 4 pts.  2nd: 2 pts.",
+   "at": "000_SHARE_TEXT:962"
+  },
+  {
+   "ja": "ハズレ",
+   "en": "Miss",
+   "at": "000_SHARE_TEXT:963"
+  },
+  {
+   "ja": "大ハズレ",
+   "en": "Big Miss",
+   "at": "000_SHARE_TEXT:964"
+  },
+  {
+   "ja": "Lv.ｱクリア条件",
+   "en": "Lv. ｱ Goal",
+   "at": "000_SHARE_TEXT:970"
+  },
+  {
+   "ja": "あとｱ点でクリア",
+   "en": "ｱ more pts. to clear",
+   "at": "000_SHARE_TEXT:971"
+  },
+  {
+   "ja": "スキップ",
+   "en": "Skip",
+   "at": "000_SHARE_TEXT:980"
+  },
+  {
+   "ja": "レースを\nスキップ",
+   "en": "Skip\nRace",
+   "at": "000_SHARE_TEXT:981"
+  },
+  {
+   "ja": "レースを\nみる",
+   "en": "Watch\nRace",
+   "at": "000_SHARE_TEXT:982"
+  },
+  {
+   "ja": "レースシーン",
+   "en": "Race Scene",
+   "at": "000_SHARE_TEXT:983"
+  },
+  {
+   "ja": "きろくをみるMiiを選んでください",
+   "en": "Choose a Mii whose records you want to see.",
+   "at": "000_SHARE_TEXT:1000"
+  },
+  {
+   "ja": "多い",
+   "en": "More",
+   "at": "000_SHARE_TEXT:1001"
+  },
+  {
+   "ja": "少ない",
+   "en": "Fewer",
+   "at": "000_SHARE_TEXT:1002"
+  },
+  {
+   "ja": "ゲームスタート",
+   "en": "Start Game",
+   "at": "000_SHARE_TEXT:1003"
+  },
+  {
+   "ja": "ジャンル名",
+   "en": "Genre",
+   "at": "000_SHARE_TEXT:1004"
+  },
+  {
+   "ja": "むずかしさ",
+   "en": "Difficulty",
+   "at": "000_SHARE_TEXT:1005"
+  },
+  {
+   "ja": "かんたん",
+   "en": "Easy",
+   "at": "000_SHARE_TEXT:1006"
+  },
+  {
+   "ja": "手強い",
+   "en": "Tough",
+   "at": "000_SHARE_TEXT:1007"
+  },
+  {
+   "ja": "本気",
+   "en": "Serious",
+   "at": "000_SHARE_TEXT:1008"
+  },
+  {
+   "ja": "対戦・協力",
+   "en": "Versus / Co-op",
+   "at": "000_SHARE_TEXT:1009"
+  },
+  {
+   "ja": "協力",
+   "en": "Co-op",
+   "at": "000_SHARE_TEXT:1010"
+  },
+  {
+   "ja": "対戦",
+   "en": "Versus",
+   "at": "000_SHARE_TEXT:1011"
+  },
+  {
+   "ja": "変更",
+   "en": "Change",
+   "at": "000_SHARE_TEXT:1012"
+  },
+  {
+   "ja": "もどる",
+   "en": "Back",
+   "at": "000_SHARE_TEXT:1014"
+  },
+  {
+   "ja": "ジャンル選択",
+   "en": "Genre Select",
+   "at": "000_SHARE_TEXT:1015"
+  },
+  {
+   "ja": "のこり ｱ 手",
+   "en": "ｱ moves left",
+   "at": "000_SHARE_TEXT:1016"
+  },
+  {
+   "ja": "Wiiほんたい",
+   "en": "Wii Console",
+   "at": "000_SHARE_TEXT:1018"
+  },
+  {
+   "ja": "ゲスト",
+   "en": "Guest",
+   "at": "000_SHARE_TEXT:1019"
+  },
+  {
+   "ja": "Wiiリモコン",
+   "en": "Wii Remote",
+   "at": "000_SHARE_TEXT:1020"
+  },
+  {
+   "ja": "ポーズ",
+   "en": "Pause",
+   "at": "000_SHARE_TEXT:1021"
+  },
+  {
+   "ja": "変える",
+   "en": "Change",
+   "at": "000_SHARE_TEXT:1022"
+  },
+  {
+   "ja": "ジャンル",
+   "en": "Genre",
+   "at": "000_SHARE_TEXT:1023"
+  },
+  {
+   "ja": "ジャンルセットから選ぶ",
+   "en": "Choose from Genre Sets",
+   "at": "000_SHARE_TEXT:1024"
+  },
+  {
+   "ja": "ジャンルを自分で選ぶ",
+   "en": "Choose Genres Yourself",
+   "at": "000_SHARE_TEXT:1025"
+  },
+  {
+   "ja": "ポーズメニュー",
+   "en": "Pause Menu",
+   "at": "000_SHARE_TEXT:1027"
+  },
+  {
+   "ja": "ひとりよう",
+   "en": "Solo",
+   "at": "000_SHARE_TEXT:1050"
+  },
+  {
+   "ja": "ノーマル",
+   "en": "Normal",
+   "at": "000_SHARE_TEXT:1052"
+  },
+  {
+   "ja": "Miiの設定にすすむ",
+   "en": "Go to Mii Settings",
+   "at": "000_SHARE_TEXT:1060"
+  },
+  {
+   "ja": "人数選択へ",
+   "en": "To Player Select",
+   "at": "000_SHARE_TEXT:1065"
+  },
+  {
+   "ja": "説明にもどる",
+   "en": "Back to Explanation",
+   "at": "000_SHARE_TEXT:1070"
+  },
+  {
+   "ja": "新しいMiiを選んでください",
+   "en": "Choose a new Mii.",
+   "at": "000_SHARE_TEXT:1080"
+  },
+  {
+   "ja": "はい",
+   "en": "Yes",
+   "at": "000_SHARE_TEXT:1100"
+  },
+  {
+   "ja": "いいえ",
+   "en": "No",
+   "at": "000_SHARE_TEXT:1101"
+  },
+  {
+   "ja": "１人",
+   "en": "1 Player",
+   "at": "000_SHARE_TEXT:1103"
+  },
+  {
+   "ja": "２人",
+   "en": "2 Players",
+   "at": "000_SHARE_TEXT:1104"
+  },
+  {
+   "ja": "３人",
+   "en": "3 Players",
+   "at": "000_SHARE_TEXT:1105"
+  },
+  {
+   "ja": "４人",
+   "en": "4 Players",
+   "at": "000_SHARE_TEXT:1106"
+  },
+  {
+   "ja": "なんでもいいから\nすぐあそびたい",
+   "en": "Anything! I Want\nto Play Now",
+   "at": "000_SHARE_TEXT:1107"
+  },
+  {
+   "ja": "じっくり\nえらんでほしい",
+   "en": "Help Me\nChoose Carefully",
+   "at": "000_SHARE_TEXT:1108"
+  },
+  {
+   "ja": "｢が\nはじめて",
+   "en": "First Time\nPlaying ｢",
+   "at": "000_SHARE_TEXT:1109"
+  },
+  {
+   "ja": "オススメを\n紹介して",
+   "en": "Show Me Your\nRecommendations",
+   "at": "000_SHARE_TEXT:1110"
+  },
+  {
+   "ja": "真剣勝負",
+   "en": "Serious Match",
+   "at": "000_SHARE_TEXT:1113"
+  },
+  {
+   "ja": "なかよく",
+   "en": "Friendly",
+   "at": "000_SHARE_TEXT:1114"
+  },
+  {
+   "ja": "コツコツ",
+   "en": "Steady",
+   "at": "000_SHARE_TEXT:1115"
+  },
+  {
+   "ja": "この並びで\n決定する",
+   "en": "Confirm\nThis Order",
+   "at": "000_SHARE_TEXT:1116"
+  },
+  {
+   "ja": "のこり",
+   "en": "Left",
+   "at": "000_SHARE_TEXT:1117"
+  },
+  {
+   "ja": "ステージクリア一覧",
+   "en": "Stages Cleared",
+   "at": "000_SHARE_TEXT:1118"
+  },
+  {
+   "ja": "オールクリア！",
+   "en": "All Clear!",
+   "at": "000_SHARE_TEXT:1119"
+  },
+  {
+   "ja": "リトライ回数",
+   "en": "Retries",
+   "at": "000_SHARE_TEXT:1120"
+  },
+  {
+   "ja": "ｱ 回",
+   "en": "ｱ times",
+   "at": "000_SHARE_TEXT:1121"
+  },
+  {
+   "ja": "結果発表",
+   "en": "Results",
+   "at": "000_SHARE_TEXT:1122"
+  },
+  {
+   "ja": "ポインター",
+   "en": "Pointer",
+   "at": "000_SHARE_TEXT:1123"
+  },
+  {
+   "ja": "Aボタン",
+   "en": "A Button",
+   "at": "000_SHARE_TEXT:1124"
+  },
+  {
+   "ja": "Bボタン",
+   "en": "B Button",
+   "at": "000_SHARE_TEXT:1125"
+  },
+  {
+   "ja": "十字ボタン",
+   "en": "+Control Pad",
+   "at": "000_SHARE_TEXT:1126"
+  },
+  {
+   "ja": "コトバやボタンを\nえらぶ",
+   "en": "Choose words\nand buttons",
+   "at": "000_SHARE_TEXT:1127"
+  },
+  {
+   "ja": "すすめる、OK",
+   "en": "Next, OK",
+   "at": "000_SHARE_TEXT:1128"
+  },
+  {
+   "ja": "やめる、もどる",
+   "en": "Quit, Back",
+   "at": "000_SHARE_TEXT:1129"
+  },
+  {
+   "ja": "クリア手数",
+   "en": "Moves to Clear",
+   "at": "000_SHARE_TEXT:1130"
+  },
+  {
+   "ja": "ベストクリア手数",
+   "en": "Best Moves to Clear",
+   "at": "000_SHARE_TEXT:1131"
+  },
+  {
+   "ja": "ｱ 手",
+   "en": "ｱ moves",
+   "at": "000_SHARE_TEXT:1132"
+  },
+  {
+   "ja": "到達段数",
+   "en": "Steps Reached",
+   "at": "000_SHARE_TEXT:1133"
+  },
+  {
+   "ja": "最高記録",
+   "en": "Best Record",
+   "at": "000_SHARE_TEXT:1134"
+  },
+  {
+   "ja": "ｱ 段",
+   "en": "ｱ steps",
+   "at": "000_SHARE_TEXT:1135"
+  },
+  {
+   "ja": "手札にもどす",
+   "en": "Return to Hand",
+   "at": "000_SHARE_TEXT:1136"
+  },
+  {
+   "ja": "1手もどる",
+   "en": "Undo 1 Move",
+   "at": "000_SHARE_TEXT:1137"
+  },
+  {
+   "ja": "ビンゴボーナス",
+   "en": "Bingo Bonus",
+   "at": "000_SHARE_TEXT:1138"
+  },
+  {
+   "ja": "今回のコンボ数",
+   "en": "Combos This Time",
+   "at": "000_SHARE_TEXT:1139"
+  },
+  {
+   "ja": "最高コンボ数",
+   "en": "Best Combo",
+   "at": "000_SHARE_TEXT:1140"
+  },
+  {
+   "ja": "ｱ コンボ",
+   "en": "ｱ combo",
+   "at": "000_SHARE_TEXT:1141"
+  },
+  {
+   "ja": "ビンゴ",
+   "en": "Bingo",
+   "at": "000_SHARE_TEXT:1142"
+  },
+  {
+   "ja": "パネル",
+   "en": "Panels",
+   "at": "000_SHARE_TEXT:1143"
+  },
+  {
+   "ja": "クリアタイム",
+   "en": "Clear Time",
+   "at": "000_SHARE_TEXT:1144"
+  },
+  {
+   "ja": "ベストクリアタイム",
+   "en": "Best Clear Time",
+   "at": "000_SHARE_TEXT:1145"
+  },
+  {
+   "ja": "ｱ 秒",
+   "en": "ｱ sec.",
+   "at": "000_SHARE_TEXT:1147"
+  },
+  {
+   "ja": "いれかえをやめる",
+   "en": "Cancel Swap",
+   "at": "000_SHARE_TEXT:1150"
+  },
+  {
+   "ja": "する",
+   "en": "On",
+   "at": "000_SHARE_TEXT:1160"
+  },
+  {
+   "ja": "しない",
+   "en": "Off",
+   "at": "000_SHARE_TEXT:1170"
+  },
+  {
+   "ja": "ｱ ～ ｲ",
+   "en": "ｱ - ｲ",
+   "at": "000_SHARE_TEXT:1180"
+  },
+  {
+   "ja": "0 ～ 1000",
+   "en": "0 - 1000",
+   "at": "000_SHARE_TEXT:1181"
+  },
+  {
+   "ja": "1000 ～ 5290",
+   "en": "1000 - 5290",
+   "at": "000_SHARE_TEXT:1182"
+  },
+  {
+   "ja": "5290 ～ 42100",
+   "en": "5290 - 42100",
+   "at": "000_SHARE_TEXT:1183"
+  },
+  {
+   "ja": "1位になるためのヒント！",
+   "en": "Tips for Winning!",
+   "at": "000_SHARE_TEXT:1190"
+  },
+  {
+   "ja": "だれよりもたくさんヒット数をかせぎましょう！",
+   "en": "Earn more hits than anyone else!",
+   "at": "000_SHARE_TEXT:1191"
+  },
+  {
+   "ja": "合計 600万 HIT",
+   "en": "Total: 6,000,000 HITS",
+   "at": "000_SHARE_TEXT:1192"
+  },
+  {
+   "ja": "パネルのコトバとのアンドケンサクで\nなるべくおおきなヒット数をだすことが\n１位への近道です",
+   "en": "The quickest way to 1st place is to\nget as many hits as you can by doing\nan AND Search with the panel words.",
+   "at": "000_SHARE_TEXT:1193"
+  },
+  {
+   "ja": "勝ち負けのきまり方",
+   "en": "How the Winner Is Decided",
+   "at": "000_SHARE_TEXT:1194"
+  },
+  {
+   "ja": "ゲットしたパネルのヒット数の合計",
+   "en": "Total hits of the panels you won",
+   "at": "000_SHARE_TEXT:1195"
+  },
+  {
+   "ja": "プレイヤーの得点",
+   "en": "Player's score",
+   "at": "000_SHARE_TEXT:1196"
+  },
+  {
+   "ja": "ゲットしたパネルの数と、そのパネルの\nヒット数をかけた数が得点になります\n一番たくさんの得点をゲットした人の勝ちです",
+   "en": "Your score is the number of panels you won\nmultiplied by their hits.\nThe player with the highest score wins!",
+   "at": "000_SHARE_TEXT:1197"
+  },
+  {
+   "ja": "ほかのゲームをえらぶ",
+   "en": "Choose Another Game",
+   "at": "000_SHARE_TEXT:1198"
+  },
+  {
+   "ja": "つづきから",
+   "en": "Continue",
+   "at": "000_SHARE_TEXT:1200"
+  },
+  {
+   "ja": "あそぶひとをかえる",
+   "en": "Change Players",
+   "at": "000_SHARE_TEXT:1201"
+  },
+  {
+   "ja": "「㌃」へいく",
+   "en": "Go to \"㌃\"",
+   "at": "000_SHARE_TEXT:1202"
+  },
+  {
+   "ja": "メインメニュー",
+   "en": "Main Menu",
+   "at": "000_SHARE_TEXT:1204"
+  },
+  {
+   "ja": "ステージ選択にもどる",
+   "en": "Back to Stage Select",
+   "at": "000_SHARE_TEXT:1205"
+  },
+  {
+   "ja": "リトライ",
+   "en": "Retry",
+   "at": "000_SHARE_TEXT:1206"
+  },
+  {
+   "ja": "前のページ",
+   "en": "Previous Page",
+   "at": "000_SHARE_TEXT:1207"
+  },
+  {
+   "ja": "次のページ",
+   "en": "Next Page",
+   "at": "000_SHARE_TEXT:1208"
+  },
+  {
+   "ja": "表示・Wii伝言板設定",
+   "en": "Display & Wii Message\nBoard Settings",
+   "at": "000_SHARE_TEXT:1209"
+  },
+  {
+   "ja": "戦士",
+   "en": "Warrior",
+   "at": "000_SHARE_TEXT:1210"
+  },
+  {
+   "ja": "防御:+10%",
+   "en": "DEF: +10%",
+   "at": "000_SHARE_TEXT:1211"
+  },
+  {
+   "ja": "魔法使い",
+   "en": "Mage",
+   "at": "000_SHARE_TEXT:1220"
+  },
+  {
+   "ja": "攻撃:+10%",
+   "en": "ATK: +10%",
+   "at": "000_SHARE_TEXT:1221"
+  },
+  {
+   "ja": "バーサーカー",
+   "en": "Berserker",
+   "at": "000_SHARE_TEXT:1230"
+  },
+  {
+   "ja": "攻撃:+20%\n防御:-10%",
+   "en": "ATK: +20%\nDEF: -10%",
+   "at": "000_SHARE_TEXT:1231"
+  },
+  {
+   "ja": "聖騎士",
+   "en": "Paladin",
+   "at": "000_SHARE_TEXT:1240"
+  },
+  {
+   "ja": "攻撃:-10%\n防御:+20%",
+   "en": "ATK: -10%\nDEF: +20%",
+   "at": "000_SHARE_TEXT:1241"
+  },
+  {
+   "ja": "僧侶",
+   "en": "Priest",
+   "at": "000_SHARE_TEXT:1250"
+  },
+  {
+   "ja": "毎ターンHP+1%",
+   "en": "HP +1% every turn",
+   "at": "000_SHARE_TEXT:1251"
+  },
+  {
+   "ja": "ギャンブラー",
+   "en": "Gambler",
+   "at": "000_SHARE_TEXT:1260"
+  },
+  {
+   "ja": "攻撃:-20%~+20%\n防御:-20%~+19%",
+   "en": "ATK: -20%~+20%\nDEF: -20%~+19%",
+   "at": "000_SHARE_TEXT:1261"
+  },
+  {
+   "ja": "コトバの☆表示：する",
+   "en": "Word ☆ Display: On",
+   "at": "000_SHARE_TEXT:1270"
+  },
+  {
+   "ja": "コトバの☆表示：しない",
+   "en": "Word ☆ Display: Off",
+   "at": "000_SHARE_TEXT:1271"
+  },
+  {
+   "ja": "フキダシボイス設定",
+   "en": "Speech Bubble Voice Settings",
+   "at": "000_SHARE_TEXT:1272"
+  },
+  {
+   "ja": "全体共通設定",
+   "en": "General Settings",
+   "at": "000_SHARE_TEXT:1273"
+  },
+  {
+   "ja": "再生箇所設定",
+   "en": "Playback Settings",
+   "at": "000_SHARE_TEXT:1274"
+  },
+  {
+   "ja": "フキダシ表示：する",
+   "en": "Speech Bubbles: On",
+   "at": "000_SHARE_TEXT:1275"
+  },
+  {
+   "ja": "フキダシ表示：しない",
+   "en": "Speech Bubbles: Off",
+   "at": "000_SHARE_TEXT:1276"
+  },
+  {
+   "ja": "ボイス　再生：する",
+   "en": "Voice Playback: On",
+   "at": "000_SHARE_TEXT:1277"
+  },
+  {
+   "ja": "ボイス　再生：しない",
+   "en": "Voice Playback: Off",
+   "at": "000_SHARE_TEXT:1278"
+  },
+  {
+   "ja": "ゲーム中に再生：する",
+   "en": "Play During Games: On",
+   "at": "000_SHARE_TEXT:1279"
+  },
+  {
+   "ja": "ゲーム中に再生：しない",
+   "en": "Play During Games: Off",
+   "at": "000_SHARE_TEXT:1280"
+  },
+  {
+   "ja": "結果発表で再生：する",
+   "en": "Play at Results: On",
+   "at": "000_SHARE_TEXT:1281"
+  },
+  {
+   "ja": "結果発表で再生：しない",
+   "en": "Play at Results: Off",
+   "at": "000_SHARE_TEXT:1282"
+  },
+  {
+   "ja": "メニューで再生：する",
+   "en": "Play in Menus: On",
+   "at": "000_SHARE_TEXT:1283"
+  },
+  {
+   "ja": "メニューで再生：しない",
+   "en": "Play in Menus: Off",
+   "at": "000_SHARE_TEXT:1284"
+  },
+  {
+   "ja": "コトバの☆表示",
+   "en": "Word ☆ Display",
+   "at": "000_SHARE_TEXT:1285"
+  },
+  {
+   "ja": "フキダシ表示",
+   "en": "Speech Bubbles",
+   "at": "000_SHARE_TEXT:1286"
+  },
+  {
+   "ja": "ボイス再生",
+   "en": "Voice Playback",
+   "at": "000_SHARE_TEXT:1287"
+  },
+  {
+   "ja": "ゲーム中に再生",
+   "en": "Play During Games",
+   "at": "000_SHARE_TEXT:1288"
+  },
+  {
+   "ja": "結果発表で再生",
+   "en": "Play at Results",
+   "at": "000_SHARE_TEXT:1289"
+  },
+  {
+   "ja": "メニューで再生",
+   "en": "Play in Menus",
+   "at": "000_SHARE_TEXT:1290"
+  },
+  {
+   "ja": "フキダシボイスを出しますか？",
+   "en": "Show speech bubble voices?",
+   "at": "000_SHARE_TEXT:1291"
+  },
+  {
+   "ja": "Wii伝言板へ送信：する",
+   "en": "Send to Wii Message Board: On",
+   "at": "000_SHARE_TEXT:1292"
+  },
+  {
+   "ja": "Wii伝言板へ送信：しない",
+   "en": "Send to Wii Message Board: Off",
+   "at": "000_SHARE_TEXT:1293"
+  },
+  {
+   "ja": "Wii伝言板へ送信",
+   "en": "Send to Wii Message Board",
+   "at": "000_SHARE_TEXT:1294"
+  },
+  {
+   "ja": "データ更新内容を確認する",
+   "en": "Check Data Update Contents",
+   "at": "000_SHARE_TEXT:1295"
+  },
+  {
+   "ja": "おだいはコレ",
+   "en": "Here's the Topic",
+   "at": "000_SHARE_TEXT:1300"
+  },
+  {
+   "ja": "お題",
+   "en": "Topic",
+   "at": "000_SHARE_TEXT:1310"
+  },
+  {
+   "ja": "編集",
+   "en": "Edit",
+   "at": "000_SHARE_TEXT:1320"
+  },
+  {
+   "ja": "再生",
+   "en": "Play",
+   "at": "000_SHARE_TEXT:1325"
+  },
+  {
+   "ja": "再生の条件",
+   "en": "Playback Condition",
+   "at": "000_SHARE_TEXT:1330"
+  },
+  {
+   "ja": "発生する条件が表示されます",
+   "en": "Shows when it plays.",
+   "at": "000_SHARE_TEXT:1335"
+  },
+  {
+   "ja": "ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "en": "ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "at": "000_SHARE_TEXT:1340"
+  },
+  {
+   "ja": "ボイスタイプ",
+   "en": "Voice Type",
+   "at": "000_SHARE_TEXT:1345"
+  },
+  {
+   "ja": "ｗｗｗｗｗｗ",
+   "en": "ｗｗｗｗｗｗ",
+   "at": "000_SHARE_TEXT:1350"
+  },
+  {
+   "ja": "フキダシボイス作成",
+   "en": "Create Speech Bubble Voice",
+   "at": "000_SHARE_TEXT:1355"
+  },
+  {
+   "ja": "フキダシボイスｱ",
+   "en": "Speech Bubble Voice ｱ",
+   "at": "000_SHARE_TEXT:1360"
+  },
+  {
+   "ja": "カーソルの移動\n必殺技ウィンドウの表示",
+   "en": "Move cursor\nShow special move window",
+   "at": "000_SHARE_TEXT:1400"
+  },
+  {
+   "ja": "決定",
+   "en": "Confirm",
+   "at": "000_SHARE_TEXT:1410"
+  },
+  {
+   "ja": "ひらがな表示きりかえ",
+   "en": "Toggle hiragana display",
+   "at": "000_SHARE_TEXT:1420"
+  },
+  {
+   "ja": "カーソルの移動",
+   "en": "Move cursor",
+   "at": "000_SHARE_TEXT:1430"
+  },
+  {
+   "ja": "キャンセル",
+   "en": "Cancel",
+   "at": "000_SHARE_TEXT:1440"
+  },
+  {
+   "ja": "ポーズメニューの表示",
+   "en": "Show pause menu",
+   "at": "000_SHARE_TEXT:1450"
+  },
+  {
+   "ja": "１ボタン",
+   "en": "1 Button",
+   "at": "000_SHARE_TEXT:1460"
+  },
+  {
+   "ja": "＋ボタン",
+   "en": "+ Button",
+   "at": "000_SHARE_TEXT:1470"
+  },
+  {
+   "ja": "ケンサクデータを更新中です。",
+   "en": "Updating search data.",
+   "at": "000_SHARE_TEXT:1500"
+  },
+  {
+   "ja": "電源を切らないでください！",
+   "en": "Do not turn off the power!",
+   "at": "000_SHARE_TEXT:1510"
+  },
+  {
+   "ja": "中止する",
+   "en": "Stop",
+   "at": "000_SHARE_TEXT:1520"
+  },
+  {
+   "ja": "更新の中断",
+   "en": "Update Stopped",
+   "at": "000_SHARE_TEXT:1530"
+  },
+  {
+   "ja": "ひきだす速さ",
+   "en": "Retrieval Speed",
+   "at": "000_SHARE_TEXT:1600"
+  },
+  {
+   "ja": "ケンサク経験値の整頓度",
+   "en": "Search EXP Tidiness",
+   "at": "000_SHARE_TEXT:1610"
+  },
+  {
+   "ja": "個/分",
+   "en": "/min.",
+   "at": "000_SHARE_TEXT:1620"
+  },
+  {
+   "ja": "秒",
+   "en": "sec.",
+   "at": "000_SHARE_TEXT:1630"
+  },
+  {
+   "ja": "コトバをえらぶ\nはやさ",
+   "en": "Word Choice\nSpeed",
+   "at": "000_SHARE_TEXT:1640"
+  },
+  {
+   "ja": "平均　　　　　秒",
+   "en": "Avg.             sec.",
+   "at": "000_SHARE_TEXT:1650"
+  },
+  {
+   "ja": "ラウンド",
+   "en": "Round",
+   "at": "000_SHARE_TEXT:1700"
+  },
+  {
+   "ja": "ラウンド一覧",
+   "en": "Round List",
+   "at": "000_SHARE_TEXT:1710"
+  },
+  {
+   "ja": "かち",
+   "en": "Win",
+   "at": "000_SHARE_TEXT:1720"
+  },
+  {
+   "ja": "まけ",
+   "en": "Lose",
+   "at": "000_SHARE_TEXT:1730"
+  },
+  {
+   "ja": "タイム　ｱ秒",
+   "en": "Time: ｱ sec.",
+   "at": "000_SHARE_TEXT:1740"
+  },
+  {
+   "ja": "じかんぎれ！",
+   "en": "Time's up!",
+   "at": "000_SHARE_TEXT:1750"
+  },
+  {
+   "ja": "残りラウンド",
+   "en": "Rounds Left",
+   "at": "000_SHARE_TEXT:1760"
+  },
+  {
+   "ja": "手札リフレッシュ",
+   "en": "Refresh Hand",
+   "at": "000_SHARE_TEXT:1800"
+  },
+  {
+   "ja": "３秒",
+   "en": "3 sec.",
+   "at": "000_SHARE_TEXT:1910"
+  },
+  {
+   "ja": "５秒",
+   "en": "5 sec.",
+   "at": "000_SHARE_TEXT:1915"
+  },
+  {
+   "ja": "１０秒",
+   "en": "10 sec.",
+   "at": "000_SHARE_TEXT:1920"
+  },
+  {
+   "ja": "１５秒",
+   "en": "15 sec.",
+   "at": "000_SHARE_TEXT:1925"
+  },
+  {
+   "ja": "？",
+   "en": "?",
+   "at": "000_SHARE_TEXT:1930"
+  },
+  {
+   "ja": "？？？",
+   "en": "???",
+   "at": "000_SHARE_TEXT:1931"
+  },
+  {
+   "ja": "段数×1.5",
+   "en": "Steps ×1.5",
+   "at": "000_SHARE_TEXT:1935"
+  },
+  {
+   "ja": "段数×2",
+   "en": "Steps ×2",
+   "at": "000_SHARE_TEXT:1940"
+  },
+  {
+   "ja": "お題リフレッシュ",
+   "en": "Refresh Topic",
+   "at": "000_SHARE_TEXT:1950"
+  },
+  {
+   "ja": "時間停止3秒",
+   "en": "Time Stop 3 sec.",
+   "at": "000_SHARE_TEXT:1955"
+  },
+  {
+   "ja": "時間停止5秒",
+   "en": "Time Stop 5 sec.",
+   "at": "000_SHARE_TEXT:1960"
+  },
+  {
+   "ja": "時間停止10秒",
+   "en": "Time Stop 10 sec.",
+   "at": "000_SHARE_TEXT:1965"
+  },
+  {
+   "ja": "時間停止15秒",
+   "en": "Time Stop 15 sec.",
+   "at": "000_SHARE_TEXT:1970"
+  },
+  {
+   "ja": "パワーアップ3秒",
+   "en": "Power Up 3 sec.",
+   "at": "000_SHARE_TEXT:1975"
+  },
+  {
+   "ja": "パワーアップ5秒",
+   "en": "Power Up 5 sec.",
+   "at": "000_SHARE_TEXT:1980"
+  },
+  {
+   "ja": "パワーアップ10秒",
+   "en": "Power Up 10 sec.",
+   "at": "000_SHARE_TEXT:1985"
+  },
+  {
+   "ja": "とりかえチャンス！",
+   "en": "Swap Chance!",
+   "at": "000_SHARE_TEXT:2000"
+  },
+  {
+   "ja": "よこどりチャンス！",
+   "en": "Steal Chance!",
+   "at": "000_SHARE_TEXT:2010"
+  },
+  {
+   "ja": "おきなおしチャンス！",
+   "en": "Reposition Chance!",
+   "at": "000_SHARE_TEXT:2020"
+  },
+  {
+   "ja": "リセットチャンス！",
+   "en": "Reset Chance!",
+   "at": "000_SHARE_TEXT:2030"
+  },
+  {
+   "ja": "限定パネルチャンス！",
+   "en": "Special Panel Chance!",
+   "at": "000_SHARE_TEXT:2040"
+  },
+  {
+   "ja": "交換チャンス！",
+   "en": "Trade Chance!",
+   "at": "000_SHARE_TEXT:2050"
+  },
+  {
+   "ja": "いれかえタイム！",
+   "en": "Switch Time!",
+   "at": "000_SHARE_TEXT:2060"
+  },
+  {
+   "ja": "暴落タイム！",
+   "en": "Crash Time!",
+   "at": "000_SHARE_TEXT:2070"
+  },
+  {
+   "ja": "パネルロックチャンス！",
+   "en": "Panel Lock Chance!",
+   "at": "000_SHARE_TEXT:2080"
+  },
+  {
+   "ja": "目隠しタイム！",
+   "en": "Blindfold Time!",
+   "at": "000_SHARE_TEXT:2090"
+  },
+  {
+   "ja": "リーチ",
+   "en": "Reach",
+   "at": "000_SHARE_TEXT:2110"
+  },
+  {
+   "ja": "リーチ！",
+   "en": "Reach!",
+   "at": "000_SHARE_TEXT:2111"
+  },
+  {
+   "ja": "手札\n交換",
+   "en": "Swap\nHand",
+   "at": "000_SHARE_TEXT:2200"
+  },
+  {
+   "ja": "手札交換",
+   "en": "Swap Hand",
+   "at": "000_SHARE_TEXT:2201"
+  },
+  {
+   "ja": "早送り中",
+   "en": "Fast-Forwarding",
+   "at": "000_SHARE_TEXT:2300"
+  },
+  {
+   "ja": "一発で撃て！",
+   "en": "One Shot Only!",
+   "at": "000_SHARE_TEXT:2500"
+  },
+  {
+   "ja": "明かりをてらせ！",
+   "en": "Light It Up!",
+   "at": "000_SHARE_TEXT:2510"
+  },
+  {
+   "ja": "見失うな！",
+   "en": "Don't Lose Sight!",
+   "at": "000_SHARE_TEXT:2520"
+  },
+  {
+   "ja": "まどわされるな！",
+   "en": "Don't Be Fooled!",
+   "at": "000_SHARE_TEXT:2530"
+  },
+  {
+   "ja": "早く撃て！",
+   "en": "Shoot Fast!",
+   "at": "000_SHARE_TEXT:2540"
+  },
+  {
+   "ja": "撃ちまくれ！",
+   "en": "Shoot Them All!",
+   "at": "000_SHARE_TEXT:2550"
+  },
+  {
+   "ja": "狙って撃て！",
+   "en": "Take Aim!",
+   "at": "000_SHARE_TEXT:2560"
+  },
+  {
+   "ja": "得点ボーナス2倍！",
+   "en": "2x Score Bonus!",
+   "at": "000_SHARE_TEXT:2570"
+  },
+  {
+   "ja": "得点ボーナス3倍！",
+   "en": "3x Score Bonus!",
+   "at": "000_SHARE_TEXT:2580"
+  },
+  {
+   "ja": "ＯＫ！",
+   "en": "OK!",
+   "at": "000_SHARE_TEXT:2600"
+  },
+  {
+   "ja": "ヒット数アップ",
+   "en": "Hits Up",
+   "at": "000_SHARE_TEXT:2700"
+  },
+  {
+   "ja": "検索後、アイテムを撃った人のヒット数を1.5倍にする",
+   "en": "After the search, the hits of whoever shot this item are multiplied by 1.5.",
+   "at": "000_SHARE_TEXT:2705"
+  },
+  {
+   "ja": "ヒット数ダウン",
+   "en": "Hits Down",
+   "at": "000_SHARE_TEXT:2710"
+  },
+  {
+   "ja": "検索後、アイテムを撃った人のヒット数を1/2倍にする",
+   "en": "After the search, the hits of whoever shot this item are halved.",
+   "at": "000_SHARE_TEXT:2715"
+  },
+  {
+   "ja": "目隠し",
+   "en": "Blindfold",
+   "at": "000_SHARE_TEXT:2720"
+  },
+  {
+   "ja": "バクハツを起こし、一定時間周囲を見えないようにする",
+   "en": "Causes an explosion that blocks everyone's view for a while.",
+   "at": "000_SHARE_TEXT:2725"
+  },
+  {
+   "ja": "アイテム説明",
+   "en": "Item Description",
+   "at": "000_SHARE_TEXT:2730"
+  },
+  {
+   "ja": "時計",
+   "en": "Clock",
+   "at": "000_SHARE_TEXT:2740"
+  },
+  {
+   "ja": "マトの動きを一定時間遅くして\nライバルがマトを撃てなくする",
+   "en": "Slows the targets for a while\nso your rivals can't hit them.",
+   "at": "000_SHARE_TEXT:2745"
+  },
+  {
+   "ja": "ｱ ﾁ x ｲ",
+   "en": "ｱ ﾁ x ｲ",
+   "at": "000_SHARE_TEXT:2800"
+  },
+  {
+   "ja": "+2 ﾁ x 3",
+   "en": "+2 ﾁ x 3",
+   "at": "000_SHARE_TEXT:2801"
+  },
+  {
+   "ja": "/ｱ",
+   "en": "/ｱ",
+   "at": "000_SHARE_TEXT:2900"
+  },
+  {
+   "ja": "ﾁｻ ﾆさん開始まで",
+   "en": "ﾁｻ ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2950"
+  },
+  {
+   "ja": "ﾁ○○○○ ﾆさん開始まで",
+   "en": "ﾁ○○○○ ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2951"
+  },
+  {
+   "ja": "ﾃｼ ﾆさん開始まで",
+   "en": "ﾃｼ ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2960"
+  },
+  {
+   "ja": "ﾃ●●●● ﾆさん開始まで",
+   "en": "ﾃ●●●● ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2961"
+  },
+  {
+   "ja": "ﾄｽ ﾆさん開始まで",
+   "en": "ﾄｽ ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2970"
+  },
+  {
+   "ja": "ﾄ○○●● ﾆさん開始まで",
+   "en": "ﾄ○○●● ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2971"
+  },
+  {
+   "ja": "ﾂｾ ﾆさん開始まで",
+   "en": "ﾂｾ ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2980"
+  },
+  {
+   "ja": "ﾂ○●○● ﾆさん開始まで",
+   "en": "ﾂ○●○● ﾆ's turn starts in",
+   "at": "000_SHARE_TEXT:2981"
+  },
+  {
+   "ja": "ｱ ﾅ秒",
+   "en": "ｱ ﾅsec.",
+   "at": "000_SHARE_TEXT:2990"
+  },
+  {
+   "ja": "52.90 ﾅ秒",
+   "en": "52.90 ﾅsec.",
+   "at": "000_SHARE_TEXT:2991"
+  },
+  {
+   "ja": "のこりHP",
+   "en": "HP Left",
+   "at": "000_SHARE_TEXT:3000"
+  },
+  {
+   "ja": "最大ダメージhit数",
+   "en": "Max Damage Hits",
+   "at": "000_SHARE_TEXT:3010"
+  },
+  {
+   "ja": "今回の相手との対戦成績",
+   "en": "Record Against This Opponent",
+   "at": "000_SHARE_TEXT:3020"
+  },
+  {
+   "ja": "通算勝率",
+   "en": "Overall Win Rate",
+   "at": "000_SHARE_TEXT:3030"
+  },
+  {
+   "ja": "ﾁｱ ﾆhit",
+   "en": "ﾁｱ ﾆhits",
+   "at": "000_SHARE_TEXT:3040"
+  },
+  {
+   "ja": "勝ち:　　　　　/ 負け:",
+   "en": "Wins:                / Losses:",
+   "at": "000_SHARE_TEXT:3050"
+  },
+  {
+   "ja": "％",
+   "en": "%",
+   "at": "000_SHARE_TEXT:3060"
+  },
+  {
+   "ja": "通算勝敗",
+   "en": "Overall Record",
+   "at": "000_SHARE_TEXT:3070"
+  },
+  {
+   "ja": "ステージクリア率",
+   "en": "Stage Clear Rate",
+   "at": "000_SHARE_TEXT:3500"
+  },
+  {
+   "ja": "問題セット挑戦数",
+   "en": "Question Sets Tried",
+   "at": "000_SHARE_TEXT:3505"
+  },
+  {
+   "ja": "問題挑戦数",
+   "en": "Questions Tried",
+   "at": "000_SHARE_TEXT:3506"
+  },
+  {
+   "ja": "ステージベストクリア率",
+   "en": "Best Stage Clear Rate",
+   "at": "000_SHARE_TEXT:3510"
+  },
+  {
+   "ja": "問題セット完全正解率",
+   "en": "Perfect Question Set Rate",
+   "at": "000_SHARE_TEXT:3515"
+  },
+  {
+   "ja": "ゴール到達率",
+   "en": "Goal Rate",
+   "at": "000_SHARE_TEXT:3520"
+  },
+  {
+   "ja": "ｱ ﾆ％",
+   "en": "ｱ ﾆ%",
+   "at": "000_SHARE_TEXT:3530"
+  },
+  {
+   "ja": "52.3 ﾆ％",
+   "en": "52.3 ﾆ%",
+   "at": "000_SHARE_TEXT:3531"
+  },
+  {
+   "ja": "ｱ ﾆ回",
+   "en": "ｱ ﾆtimes",
+   "at": "000_SHARE_TEXT:3540"
+  },
+  {
+   "ja": "50 ﾆ回",
+   "en": "50 ﾆtimes",
+   "at": "000_SHARE_TEXT:3541"
+  },
+  {
+   "ja": "ｱ ﾆコンボ",
+   "en": "ｱ ﾆcombo",
+   "at": "000_SHARE_TEXT:3542"
+  },
+  {
+   "ja": "Lv.１",
+   "en": "Lv. 1",
+   "at": "000_SHARE_TEXT:3550"
+  },
+  {
+   "ja": "Lv.２",
+   "en": "Lv. 2",
+   "at": "000_SHARE_TEXT:3560"
+  },
+  {
+   "ja": "Lv.３",
+   "en": "Lv. 3",
+   "at": "000_SHARE_TEXT:3570"
+  },
+  {
+   "ja": "Lv.４",
+   "en": "Lv. 4",
+   "at": "000_SHARE_TEXT:3580"
+  },
+  {
+   "ja": "Lv.５",
+   "en": "Lv. 5",
+   "at": "000_SHARE_TEXT:3590"
+  },
+  {
+   "ja": "A評価回数",
+   "en": "A Ratings",
+   "at": "000_SHARE_TEXT:3591"
+  },
+  {
+   "ja": "B評価回数",
+   "en": "B Ratings",
+   "at": "000_SHARE_TEXT:3592"
+  },
+  {
+   "ja": "C評価回数",
+   "en": "C Ratings",
+   "at": "000_SHARE_TEXT:3593"
+  },
+  {
+   "ja": "S評価回数",
+   "en": "S Ratings",
+   "at": "000_SHARE_TEXT:3594"
+  },
+  {
+   "ja": "ｱ ﾆ/ ｲ",
+   "en": "ｱ ﾆ/ ｲ",
+   "at": "000_SHARE_TEXT:3595"
+  },
+  {
+   "ja": "ｱ ﾆ段",
+   "en": "ｱ ﾆsteps",
+   "at": "000_SHARE_TEXT:3600"
+  },
+  {
+   "ja": "529 ﾆ段",
+   "en": "529 ﾆsteps",
+   "at": "000_SHARE_TEXT:3601"
+  },
+  {
+   "ja": "999億9999万9999 ﾆ段",
+   "en": "999,999,999,999 ﾆsteps",
+   "at": "000_SHARE_TEXT:3602"
+  },
+  {
+   "ja": "最高連続コンボ数",
+   "en": "Best Combo Streak",
+   "at": "000_SHARE_TEXT:3620"
+  },
+  {
+   "ja": "過去の戦績",
+   "en": "Past Records",
+   "at": "000_SHARE_TEXT:3630"
+  },
+  {
+   "ja": "１位",
+   "en": "1st",
+   "at": "000_SHARE_TEXT:3640"
+  },
+  {
+   "ja": "２位",
+   "en": "2nd",
+   "at": "000_SHARE_TEXT:3650"
+  },
+  {
+   "ja": "３位",
+   "en": "3rd",
+   "at": "000_SHARE_TEXT:3660"
+  },
+  {
+   "ja": "４位",
+   "en": "4th",
+   "at": "000_SHARE_TEXT:3670"
+  },
+  {
+   "ja": "５位",
+   "en": "5th",
+   "at": "000_SHARE_TEXT:3675"
+  },
+  {
+   "ja": "最速早うちタイム",
+   "en": "Fastest Quick-Draw Time",
+   "at": "000_SHARE_TEXT:3680"
+  },
+  {
+   "ja": "ｱ ﾆ秒",
+   "en": "ｱ ﾆsec.",
+   "at": "000_SHARE_TEXT:3690"
+  },
+  {
+   "ja": "52.90 ﾆ秒",
+   "en": "52.90 ﾆsec.",
+   "at": "000_SHARE_TEXT:3691"
+  },
+  {
+   "ja": "ベストリトライ回数",
+   "en": "Best Retry Count",
+   "at": "000_SHARE_TEXT:3700"
+  },
+  {
+   "ja": "最高得点:",
+   "en": "High Score:",
+   "at": "000_SHARE_TEXT:3710"
+  },
+  {
+   "ja": "問題解答率",
+   "en": "Answer Rate",
+   "at": "000_SHARE_TEXT:3715"
+  },
+  {
+   "ja": "ｱ ﾆ点",
+   "en": "ｱ ﾆpts.",
+   "at": "000_SHARE_TEXT:3720"
+  },
+  {
+   "ja": "通算プレイ回数",
+   "en": "Total Plays",
+   "at": "000_SHARE_TEXT:3730"
+  },
+  {
+   "ja": "通算ゴール回数",
+   "en": "Total Goals",
+   "at": "000_SHARE_TEXT:3740"
+  },
+  {
+   "ja": "通算勝利数",
+   "en": "Total Wins",
+   "at": "000_SHARE_TEXT:3760"
+  },
+  {
+   "ja": "通算敗北数",
+   "en": "Total Losses",
+   "at": "000_SHARE_TEXT:3770"
+  },
+  {
+   "ja": "最高ちいきマスゲット数:",
+   "en": "Most Region Spaces Won:",
+   "at": "000_SHARE_TEXT:3790"
+  },
+  {
+   "ja": "ｱ ﾆ個",
+   "en": "ｱ ﾆ",
+   "at": "000_SHARE_TEXT:3800"
+  },
+  {
+   "ja": "ｱのあそびかた",
+   "en": "How to Play ｱ",
+   "at": "000_SHARE_TEXT:4000"
+  },
+  {
+   "ja": "ｱとは？",
+   "en": "What Is ｱ?",
+   "at": "000_SHARE_TEXT:4010"
+  },
+  {
+   "ja": "次に遊ぶ時もこの説明を表示する",
+   "en": "Show this explanation next time too",
+   "at": "000_SHARE_TEXT:4020"
+  },
+  {
+   "ja": "ﾌ１ﾅばんめ",
+   "en": "ﾌ1ﾅst",
+   "at": "000_SHARE_TEXT:4500"
+  },
+  {
+   "ja": "ﾌ２ﾅばんめ",
+   "en": "ﾌ2ﾅnd",
+   "at": "000_SHARE_TEXT:4510"
+  },
+  {
+   "ja": "ﾌ３ﾅばんめ",
+   "en": "ﾌ3ﾅrd",
+   "at": "000_SHARE_TEXT:4520"
+  },
+  {
+   "ja": "ﾌ４ﾅばんめ",
+   "en": "ﾌ4ﾅth",
+   "at": "000_SHARE_TEXT:4530"
+  },
+  {
+   "ja": "総合点数",
+   "en": "Total Score",
+   "at": "000_SHARE_TEXT:5000"
+  },
+  {
+   "ja": "あと",
+   "en": "More",
+   "at": "000_SHARE_TEXT:5010"
+  },
+  {
+   "ja": "マス",
+   "en": "spaces",
+   "at": "000_SHARE_TEXT:5020"
+  },
+  {
+   "ja": "着順得点",
+   "en": "Placement Points",
+   "at": "000_SHARE_TEXT:5030"
+  },
+  {
+   "ja": "ヒット数ボーナス",
+   "en": "Hit Bonus",
+   "at": "000_SHARE_TEXT:5040"
+  },
+  {
+   "ja": "データ更新日",
+   "en": "Data Updated",
+   "at": "000_SHARE_TEXT:5500"
+  },
+  {
+   "ja": "問題更新日",
+   "en": "Questions Updated",
+   "at": "000_SHARE_TEXT:5510"
+  },
+  {
+   "ja": "ヒット数更新日",
+   "en": "Hit Counts Updated",
+   "at": "000_SHARE_TEXT:5520"
+  },
+  {
+   "ja": "２００９／０３／１９",
+   "en": "2009/03/19",
+   "at": "000_SHARE_TEXT:5550"
+  },
+  {
+   "ja": "本ゲームにて使用される検索ヒット数は配信日以前に取得したものです。実際のGoogle Inc.サイトは常に更新されていますので、サイト上での検索ヒット数と異なる場合がございます。",
+   "en": "The search hit counts used in this game were collected before its release. Google Inc.'s site is constantly updated, so the counts may differ from searches on the site.",
+   "at": "000_SHARE_TEXT:5600"
+  },
+  {
+   "ja": "1月",
+   "en": "Jan.",
+   "at": "000_SHARE_TEXT:5801"
+  },
+  {
+   "ja": "2月",
+   "en": "Feb.",
+   "at": "000_SHARE_TEXT:5802"
+  },
+  {
+   "ja": "3月",
+   "en": "Mar.",
+   "at": "000_SHARE_TEXT:5803"
+  },
+  {
+   "ja": "4月",
+   "en": "Apr.",
+   "at": "000_SHARE_TEXT:5804"
+  },
+  {
+   "ja": "5月",
+   "en": "May",
+   "at": "000_SHARE_TEXT:5805"
+  },
+  {
+   "ja": "6月",
+   "en": "June",
+   "at": "000_SHARE_TEXT:5806"
+  },
+  {
+   "ja": "7月",
+   "en": "July",
+   "at": "000_SHARE_TEXT:5807"
+  },
+  {
+   "ja": "8月",
+   "en": "Aug.",
+   "at": "000_SHARE_TEXT:5808"
+  },
+  {
+   "ja": "9月",
+   "en": "Sept.",
+   "at": "000_SHARE_TEXT:5809"
+  },
+  {
+   "ja": "10月",
+   "en": "Oct.",
+   "at": "000_SHARE_TEXT:5810"
+  },
+  {
+   "ja": "11月",
+   "en": "Nov.",
+   "at": "000_SHARE_TEXT:5811"
+  },
+  {
+   "ja": "12月",
+   "en": "Dec.",
+   "at": "000_SHARE_TEXT:5812"
+  },
+  {
+   "ja": "こたえのヒント",
+   "en": "Answer Hint",
+   "at": "000_SHARE_TEXT:5840"
+  },
+  {
+   "ja": "ヒント",
+   "en": "Hint",
+   "at": "000_SHARE_TEXT:5849"
+  },
+  {
+   "ja": "ヒント１",
+   "en": "Hint 1",
+   "at": "000_SHARE_TEXT:5850"
+  },
+  {
+   "ja": "ヒント２",
+   "en": "Hint 2",
+   "at": "000_SHARE_TEXT:5851"
+  },
+  {
+   "ja": "ヒント３",
+   "en": "Hint 3",
+   "at": "000_SHARE_TEXT:5852"
+  },
+  {
+   "ja": "ヒントを閉じる",
+   "en": "Close Hint",
+   "at": "000_SHARE_TEXT:5853"
+  },
+  {
+   "ja": "他のマスを選ぶ",
+   "en": "Choose Another Space",
+   "at": "000_SHARE_TEXT:5854"
+  },
+  {
+   "ja": "共に調べられるコトバ",
+   "en": "Words Searched Together",
+   "at": "000_SHARE_TEXT:5860"
+  },
+  {
+   "ja": "ケンサクされる地域",
+   "en": "Regions Where It's Searched",
+   "at": "000_SHARE_TEXT:5861"
+  },
+  {
+   "ja": "ケンサク回数のグラフ",
+   "en": "Search Count Graph",
+   "at": "000_SHARE_TEXT:5862"
+  },
+  {
+   "ja": "一文字削除",
+   "en": "Delete One Letter",
+   "at": "000_SHARE_TEXT:5900"
+  },
+  {
+   "ja": "ジャンル：",
+   "en": "Genre:",
+   "at": "000_SHARE_TEXT:5910"
+  },
+  {
+   "ja": "このような計算をして、\n一番得点をゲットした人の勝ちです",
+   "en": "After this calculation, the player\nwith the highest score wins.",
+   "at": "000_SHARE_TEXT:6010"
+  },
+  {
+   "ja": "ゲットしたパネルの\nヒット数の合計\nﾉ　【６００万ヒット】",
+   "en": "Total hits of\nthe panels you won\nﾉ  [6,000,000 hits]",
+   "at": "000_SHARE_TEXT:6020"
+  },
+  {
+   "ja": "ゲットしたパネルの\n合計枚数\nﾉ　【２枚】",
+   "en": "Total number of\npanels you won\nﾉ  [2 panels]",
+   "at": "000_SHARE_TEXT:6030"
+  },
+  {
+   "ja": "プレイヤーの得点\nﾉ　【１２００万点】",
+   "en": "Player's score\nﾉ  [12,000,000 pts.]",
+   "at": "000_SHARE_TEXT:6040"
+  },
+  {
+   "ja": "ビンゴボーナスルール",
+   "en": "Bingo Bonus Rules",
+   "at": "000_SHARE_TEXT:6050"
+  },
+  {
+   "ja": "シンプルモードの計算にプラスして\nビンゴボーナスがふえます",
+   "en": "On top of the Simple mode calculation,\nyou get a Bingo Bonus.",
+   "at": "000_SHARE_TEXT:6060"
+  },
+  {
+   "ja": "ゲットしたパネルの\n「ヒット数の合計」",
+   "en": "\"Total hits\" of\nthe panels you won",
+   "at": "000_SHARE_TEXT:6070"
+  },
+  {
+   "ja": "ゲットしたパネルの\n「合計枚数」\n＋\n「ビンゴボーナス」",
+   "en": "\"Total number\" of\npanels you won\n+\n\"Bingo Bonus\"",
+   "at": "000_SHARE_TEXT:6080"
+  },
+  {
+   "ja": "パネル枚数",
+   "en": "Panels",
+   "at": "000_SHARE_TEXT:6100"
+  },
+  {
+   "ja": "ビンゴ回数",
+   "en": "Bingos",
+   "at": "000_SHARE_TEXT:6110"
+  },
+  {
+   "ja": "タテ・ヨコ・ナナメいずれかに一列そろえるとビンゴ！\nビンゴの回数で得点の計算にボーナスが付きます！",
+   "en": "Line up a row across, down, or diagonally for a Bingo!\nEach Bingo adds a bonus to your score!",
+   "at": "000_SHARE_TEXT:6120"
+  },
+  {
+   "ja": "パネルボーナス！",
+   "en": "Panel Bonus!",
+   "at": "000_SHARE_TEXT:6130"
+  },
+  {
+   "ja": "パネルをたくさんゲットすればするほど有利！",
+   "en": "The more panels you win, the better!",
+   "at": "000_SHARE_TEXT:6140"
+  },
+  {
+   "ja": "パネルとビンゴをねらおう！",
+   "en": "Go for panels and Bingos!",
+   "at": "000_SHARE_TEXT:6150"
+  },
+  {
+   "ja": "ビンゴボーナス！",
+   "en": "Bingo Bonus!",
+   "at": "000_SHARE_TEXT:6160"
+  },
+  {
+   "ja": "1位になるには？",
+   "en": "How Do I Win?",
+   "at": "000_SHARE_TEXT:6170"
+  },
+  {
+   "ja": "あそびかた：｡",
+   "en": "How to Play: ｡",
+   "at": "000_SHARE_TEXT:6180"
+  },
+  {
+   "ja": "あそびかた：､",
+   "en": "How to Play: ､",
+   "at": "000_SHARE_TEXT:6213"
+  },
+  {
+   "ja": "あそびかた：･",
+   "en": "How to Play: ･",
+   "at": "000_SHARE_TEXT:6217"
+  },
+  {
+   "ja": "あそびかた：㍉",
+   "en": "How to Play: ㍉",
+   "at": "000_SHARE_TEXT:6219"
+  },
+  {
+   "ja": "あそびかた：ｨ",
+   "en": "How to Play: ｨ",
+   "at": "000_SHARE_TEXT:6221"
+  },
+  {
+   "ja": "あそびかた：㌘",
+   "en": "How to Play: ㌘",
+   "at": "000_SHARE_TEXT:6231"
+  },
+  {
+   "ja": "あそびかた：ｩ",
+   "en": "How to Play: ｩ",
+   "at": "000_SHARE_TEXT:6232"
+  },
+  {
+   "ja": "あそびかた：ｪ",
+   "en": "How to Play: ｪ",
+   "at": "000_SHARE_TEXT:6233"
+  },
+  {
+   "ja": "あそびかた：ｫ",
+   "en": "How to Play: ｫ",
+   "at": "000_SHARE_TEXT:6234"
+  },
+  {
+   "ja": "あそびかた：ｭ",
+   "en": "How to Play: ｭ",
+   "at": "000_SHARE_TEXT:6237"
+  },
+  {
+   "ja": "あそびかた：ｯ",
+   "en": "How to Play: ｯ",
+   "at": "000_SHARE_TEXT:6239"
+  },
+  {
+   "ja": "あそびかた：㌔",
+   "en": "How to Play: ㌔",
+   "at": "000_SHARE_TEXT:6252"
+  },
+  {
+   "ja": "あそびかた：㌢",
+   "en": "How to Play: ㌢",
+   "at": "000_SHARE_TEXT:6253"
+  },
+  {
+   "ja": "あそびかた：㍍",
+   "en": "How to Play: ㍍",
+   "at": "000_SHARE_TEXT:6254"
+  },
+  {
+   "ja": "使用中",
+   "en": "In Use",
+   "at": "000_SHARE_TEXT:6300"
+  },
+  {
+   "ja": "ワンポイント\nレッスン",
+   "en": "One-Point\nLesson",
+   "at": "000_SHARE_TEXT:6500"
+  },
+  {
+   "ja": "お題コトバ",
+   "en": "Topic Word",
+   "at": "000_SHARE_TEXT:7000"
+  },
+  {
+   "ja": "現在のヒット数",
+   "en": "Current Hits",
+   "at": "000_SHARE_TEXT:7005"
+  },
+  {
+   "ja": "のこりハート数",
+   "en": "Hearts Left",
+   "at": "000_SHARE_TEXT:7010"
+  },
+  {
+   "ja": "所持アイテム",
+   "en": "Items Held",
+   "at": "000_SHARE_TEXT:7015"
+  },
+  {
+   "ja": "タイマー",
+   "en": "Timer",
+   "at": "000_SHARE_TEXT:7020"
+  },
+  {
+   "ja": "目標きろく",
+   "en": "Goal Record",
+   "at": "000_SHARE_TEXT:7025"
+  },
+  {
+   "ja": "ステージ数",
+   "en": "Stages",
+   "at": "000_SHARE_TEXT:7030"
+  },
+  {
+   "ja": "ルーレット",
+   "en": "Roulette",
+   "at": "000_SHARE_TEXT:7035"
+  },
+  {
+   "ja": "段数ゲージ",
+   "en": "Steps Gauge",
+   "at": "000_SHARE_TEXT:7040"
+  },
+  {
+   "ja": "コトバリスト",
+   "en": "Word List",
+   "at": "000_SHARE_TEXT:7045"
+  },
+  {
+   "ja": "コトバパネル",
+   "en": "Word Panel",
+   "at": "000_SHARE_TEXT:7050"
+  },
+  {
+   "ja": "HPゲージ",
+   "en": "HP Gauge",
+   "at": "000_SHARE_TEXT:7055"
+  },
+  {
+   "ja": "ばくだん",
+   "en": "Bomb",
+   "at": "000_SHARE_TEXT:7060"
+  },
+  {
+   "ja": "鳥の巣箱",
+   "en": "Birdhouse",
+   "at": "000_SHARE_TEXT:7065"
+  },
+  {
+   "ja": "３×３パネル",
+   "en": "3×3 Panels",
+   "at": "000_SHARE_TEXT:7070"
+  },
+  {
+   "ja": "プレイヤー得点",
+   "en": "Player Score",
+   "at": "000_SHARE_TEXT:7075"
+  },
+  {
+   "ja": "ゴールゲージ",
+   "en": "Goal Gauge",
+   "at": "000_SHARE_TEXT:7080"
+  },
+  {
+   "ja": "マト",
+   "en": "Target",
+   "at": "000_SHARE_TEXT:7085"
+  },
+  {
+   "ja": "ラウンド数",
+   "en": "Rounds",
+   "at": "000_SHARE_TEXT:7090"
+  },
+  {
+   "ja": "プレイヤーきろく",
+   "en": "Player Records",
+   "at": "000_SHARE_TEXT:7093"
+  },
+  {
+   "ja": "ロケット",
+   "en": "Rocket",
+   "at": "000_SHARE_TEXT:7095"
+  },
+  {
+   "ja": "プレイヤー順位",
+   "en": "Player Ranking",
+   "at": "000_SHARE_TEXT:7100"
+  },
+  {
+   "ja": "しょうがい物",
+   "en": "Obstacle",
+   "at": "000_SHARE_TEXT:7105"
+  },
+  {
+   "ja": "コンボ数",
+   "en": "Combos",
+   "at": "000_SHARE_TEXT:7110"
+  },
+  {
+   "ja": "目標ヒット数",
+   "en": "Target Hits",
+   "at": "000_SHARE_TEXT:7115"
+  },
+  {
+   "ja": "検索ボタン",
+   "en": "Search Button",
+   "at": "000_SHARE_TEXT:7120"
+  },
+  {
+   "ja": "のこりラウンド数",
+   "en": "Rounds Left",
+   "at": "000_SHARE_TEXT:7125"
+  },
+  {
+   "ja": "ケンサク君",
+   "en": "Kensaku",
+   "at": "000_SHARE_TEXT:7135"
+  },
+  {
+   "ja": "空きパネル",
+   "en": "Empty Panel",
+   "at": "000_SHARE_TEXT:7140"
+  },
+  {
+   "ja": "手札交換ボタン",
+   "en": "Swap Hand Button",
+   "at": "000_SHARE_TEXT:7145"
+  },
+  {
+   "ja": "カード属性説明",
+   "en": "Card Type Description",
+   "at": "000_SHARE_TEXT:7150"
+  },
+  {
+   "ja": "アンドケンサクの対象\nとなるコトバです",
+   "en": "The words used\nfor the AND Search.",
+   "at": "000_SHARE_TEXT:7200"
+  },
+  {
+   "ja": "現在の合計ヒット数\nを表示します",
+   "en": "Shows your current\ntotal hits.",
+   "at": "000_SHARE_TEXT:7205"
+  },
+  {
+   "ja": "ハートが全部なくなると\nゲームオーバーです",
+   "en": "Lose all your hearts\nand it's game over.",
+   "at": "000_SHARE_TEXT:7210"
+  },
+  {
+   "ja": "（中級以上）プレイヤーが\n持っているアイテムです",
+   "en": "(Intermediate and up) Items\nthe player is holding.",
+   "at": "000_SHARE_TEXT:7215"
+  },
+  {
+   "ja": "のこり時間を表示し\nます",
+   "en": "Shows the time\nremaining.",
+   "at": "000_SHARE_TEXT:7220"
+  },
+  {
+   "ja": "だれかが目標を達成すると\nゲーム終了です",
+   "en": "The game ends when\nsomeone reaches the goal.",
+   "at": "000_SHARE_TEXT:7225"
+  },
+  {
+   "ja": "フレーズケンサクの対象\nとなるコトバです",
+   "en": "The words used\nfor the Phrase Search.",
+   "at": "000_SHARE_TEXT:7231"
+  },
+  {
+   "ja": "現在トライしている\nステージの番号です",
+   "en": "The number of the stage\nyou're trying now.",
+   "at": "000_SHARE_TEXT:7235"
+  },
+  {
+   "ja": "現在のステージ数を\n表示します",
+   "en": "Shows the current\nstage number.",
+   "at": "000_SHARE_TEXT:7236"
+  },
+  {
+   "ja": "移動できるマス数をきめる\nルーレットです",
+   "en": "Roulette that decides how\nmany spaces you can move.",
+   "at": "000_SHARE_TEXT:7240"
+  },
+  {
+   "ja": "今回のケンサクのヒット数が\n何段になるかが表示されます",
+   "en": "Shows how many steps this\nsearch's hits will give you.",
+   "at": "000_SHARE_TEXT:7245"
+  },
+  {
+   "ja": "コトバはこのリストの\n中からえらびます",
+   "en": "Choose words from\nthis list.",
+   "at": "000_SHARE_TEXT:7250"
+  },
+  {
+   "ja": "コトバをいれかえて　\n多い順になるように\nしましょう",
+   "en": "Swap the words so they're\nin order from most hits.",
+   "at": "000_SHARE_TEXT:7255"
+  },
+  {
+   "ja": "ゲージがゼロになると\nプレイヤーは負けです",
+   "en": "When the gauge hits zero,\nthat player loses.",
+   "at": "000_SHARE_TEXT:7260"
+  },
+  {
+   "ja": "ヒット数のいちばん少ない\nコトバをえらぶと\nバクハツします",
+   "en": "Choose the word with the\nfewest hits and it\nexplodes.",
+   "at": "000_SHARE_TEXT:7265"
+  },
+  {
+   "ja": "コトバが書かれた　　\nフタを外すと\n鳥がとびだします",
+   "en": "Remove the lid with\na word on it and\na bird flies out.",
+   "at": "000_SHARE_TEXT:7270"
+  },
+  {
+   "ja": "コトバリストのコトバと\nアンドケンサクして\nパネルをゲットします",
+   "en": "AND Search with a word\nfrom the Word List\nto win a panel.",
+   "at": "000_SHARE_TEXT:7275"
+  },
+  {
+   "ja": "コトバリストのコトバと\nフレーズケンサクして\nパネルをゲットします",
+   "en": "Phrase Search with a word\nfrom the Word List\nto win a panel.",
+   "at": "000_SHARE_TEXT:7276"
+  },
+  {
+   "ja": "各プレイヤーの現在の得点を\n表示します",
+   "en": "Shows each player's\ncurrent score.",
+   "at": "000_SHARE_TEXT:7280"
+  },
+  {
+   "ja": "現在の得点を表示し\nます",
+   "en": "Shows your current\nscore.",
+   "at": "000_SHARE_TEXT:7281"
+  },
+  {
+   "ja": "ゴールまでの各プレイヤーの\n距離を表示しています",
+   "en": "Shows how far each player\nis from the goal.",
+   "at": "000_SHARE_TEXT:7290"
+  },
+  {
+   "ja": "コトバが書かれたマトを\nえらんでうちます",
+   "en": "Choose a target with a\nword on it and shoot.",
+   "at": "000_SHARE_TEXT:7295"
+  },
+  {
+   "ja": "各プレイヤーの現在の\nきろくを表示します",
+   "en": "Shows each player's\ncurrent record.",
+   "at": "000_SHARE_TEXT:7300"
+  },
+  {
+   "ja": "現在のラウンド数を\n表示します",
+   "en": "Shows the current\nround number.",
+   "at": "000_SHARE_TEXT:7305"
+  },
+  {
+   "ja": "現在の合計ヒット数の位置が\nロケットの位置になります",
+   "en": "The rocket sits at your\ncurrent total hits.",
+   "at": "000_SHARE_TEXT:7310"
+  },
+  {
+   "ja": "各プレイヤーの現在の順位を\n計算して表示します",
+   "en": "Calculates and shows each\nplayer's current ranking.",
+   "at": "000_SHARE_TEXT:7315"
+  },
+  {
+   "ja": "マトをうつのを邪魔する\n壁です",
+   "en": "A wall that blocks\nyour shots.",
+   "at": "000_SHARE_TEXT:7320"
+  },
+  {
+   "ja": "連続コンボ数を\n表示します",
+   "en": "Shows your combo\nstreak.",
+   "at": "000_SHARE_TEXT:7325"
+  },
+  {
+   "ja": "この数字を超えれば\nステージクリアです",
+   "en": "Go above this number\nto clear the stage.",
+   "at": "000_SHARE_TEXT:7330"
+  },
+  {
+   "ja": "ならべおえたら　　\n押すボタンです",
+   "en": "Press this button when\nyou're done ordering.",
+   "at": "000_SHARE_TEXT:7335"
+  },
+  {
+   "ja": "ラウンド数がゼロになると\nその時点でゲーム終了です",
+   "en": "The game ends when the\nrounds run out.",
+   "at": "000_SHARE_TEXT:7340"
+  },
+  {
+   "ja": "Wiiリモコンで操作して\nマトをねらいます",
+   "en": "Aim at targets with\nthe Wii Remote.",
+   "at": "000_SHARE_TEXT:7345"
+  },
+  {
+   "ja": "ケンサク君が階段から\n落ちると\nゲームオーバーです",
+   "en": "If Kensaku falls off\nthe stairs, it's\ngame over.",
+   "at": "000_SHARE_TEXT:7350"
+  },
+  {
+   "ja": "このパネルにコトバを\nあてはめてください",
+   "en": "Put a word into\nthis panel.",
+   "at": "000_SHARE_TEXT:7355"
+  },
+  {
+   "ja": "バランスを崩すと崩した\nプレイヤーのきろくが\nゼロになります",
+   "en": "Whoever upsets the balance\nhas their record\nreset to zero.",
+   "at": "000_SHARE_TEXT:7360"
+  },
+  {
+   "ja": "コトバリストのコトバをすべて\n交換できるボタンです",
+   "en": "Swaps all the words in\nthe Word List.",
+   "at": "000_SHARE_TEXT:7365"
+  },
+  {
+   "ja": "これまでにのぼった\n階段の段数です",
+   "en": "The number of steps\nclimbed so far.",
+   "at": "000_SHARE_TEXT:7370"
+  },
+  {
+   "ja": "（上級のみ）カード属性の\n「つよい・よわい」を\nあらわす絵です",
+   "en": "(Expert only) Shows whether\na card type is\n\"strong\" or \"weak.\"",
+   "at": "000_SHARE_TEXT:7375"
+  },
+  {
+   "ja": "この範囲に入れば　\nステージクリアです",
+   "en": "Land in this range to\nclear the stage.",
+   "at": "000_SHARE_TEXT:7380"
+  },
+  {
+   "ja": "ヒット数がこの枠に\n入ればクリアです",
+   "en": "Get your hits into\nthis box to clear.",
+   "at": "000_SHARE_TEXT:7381"
+  },
+  {
+   "ja": "合計ヒット数",
+   "en": "Total Hits",
+   "at": "000_SHARE_TEXT:7385"
+  },
+  {
+   "ja": "クリア枠",
+   "en": "Clear Box",
+   "at": "000_SHARE_TEXT:7390"
+  },
+  {
+   "ja": "クリアエリア",
+   "en": "Clear Area",
+   "at": "000_SHARE_TEXT:7391"
+  },
+  {
+   "ja": "コトバを置いて検索し\nます",
+   "en": "Place a word\nand search.",
+   "at": "000_SHARE_TEXT:7395"
+  },
+  {
+   "ja": "パネルに置くコトバを\nえらびます",
+   "en": "Choose a word to\nplace on a panel.",
+   "at": "000_SHARE_TEXT:7400"
+  },
+  {
+   "ja": "特別なヒントを聞く\nことができます",
+   "en": "You can hear a\nspecial hint.",
+   "at": "000_SHARE_TEXT:7410"
+  },
+  {
+   "ja": "キーワードの特別なヒント\nを聞くことができます",
+   "en": "You can hear a special\nhint about the keyword.",
+   "at": "000_SHARE_TEXT:7411"
+  },
+  {
+   "ja": "タイトル",
+   "en": "Title",
+   "at": "000_SHARE_TEXT:7415"
+  },
+  {
+   "ja": "問題のタイトルです",
+   "en": "The question's title.",
+   "at": "000_SHARE_TEXT:7420"
+  },
+  {
+   "ja": "クリア状況",
+   "en": "Progress",
+   "at": "000_SHARE_TEXT:7425"
+  },
+  {
+   "ja": "ゲームクリアの達成状\n況です",
+   "en": "How far you are\nto clearing the game.",
+   "at": "000_SHARE_TEXT:7430"
+  },
+  {
+   "ja": "問題数",
+   "en": "Questions",
+   "at": "000_SHARE_TEXT:7435"
+  },
+  {
+   "ja": "現在何問目か表示し\nます",
+   "en": "Shows which question\nyou're on.",
+   "at": "000_SHARE_TEXT:7440"
+  },
+  {
+   "ja": "解答ボタン",
+   "en": "Answer Buttons",
+   "at": "000_SHARE_TEXT:7445"
+  },
+  {
+   "ja": "ヒット数が多いと思う\n方を選びます",
+   "en": "Choose the one you think\nhas more hits.",
+   "at": "000_SHARE_TEXT:7450"
+  },
+  {
+   "ja": "正解数",
+   "en": "Correct Answers",
+   "at": "000_SHARE_TEXT:7455"
+  },
+  {
+   "ja": "問題に正解した数を\n表示します",
+   "en": "Shows how many questions\nyou got right.",
+   "at": "000_SHARE_TEXT:7460"
+  },
+  {
+   "ja": "このコトバの過去の\n検索回数が問題です",
+   "en": "The question is how often\nthis word was searched.",
+   "at": "000_SHARE_TEXT:7465"
+  },
+  {
+   "ja": "過去の検索回数が多\nいものを選びます",
+   "en": "Choose the one searched\nmore often.",
+   "at": "000_SHARE_TEXT:7466"
+  },
+  {
+   "ja": "レーススキップ",
+   "en": "Skip Race",
+   "at": "000_SHARE_TEXT:7470"
+  },
+  {
+   "ja": "レースシーンをスキップ\nするか切り替えます",
+   "en": "Choose whether to skip\nthe race scene.",
+   "at": "000_SHARE_TEXT:7475"
+  },
+  {
+   "ja": "キーワードに対する\nヒントです",
+   "en": "A hint about\nthe keyword.",
+   "at": "000_SHARE_TEXT:7480"
+  },
+  {
+   "ja": "文字ボタン",
+   "en": "Letter Buttons",
+   "at": "000_SHARE_TEXT:7490"
+  },
+  {
+   "ja": "キーワード情報",
+   "en": "Keyword Info",
+   "at": "000_SHARE_TEXT:7492"
+  },
+  {
+   "ja": "キーワードの分類とヒット\n数を表示します",
+   "en": "Shows the keyword's\ncategory and hits.",
+   "at": "000_SHARE_TEXT:7493"
+  },
+  {
+   "ja": "キーワードの文字を一文\n字ずつ入力します",
+   "en": "Enter the keyword\none letter at a time.",
+   "at": "000_SHARE_TEXT:7495"
+  },
+  {
+   "ja": "一文字削除ボタン",
+   "en": "Delete Button",
+   "at": "000_SHARE_TEXT:7497"
+  },
+  {
+   "ja": "入力した文字を一つ\n戻ります",
+   "en": "Deletes the last\nletter you entered.",
+   "at": "000_SHARE_TEXT:7498"
+  },
+  {
+   "ja": "グッドプレイ",
+   "en": "Good Play",
+   "at": "000_SHARE_TEXT:7500"
+  },
+  {
+   "ja": "ノーミスクリア",
+   "en": "No-Miss Clear",
+   "at": "000_SHARE_TEXT:7510"
+  },
+  {
+   "ja": "ボーナス\nゲット！",
+   "en": "Bonus\nGet!",
+   "at": "000_SHARE_TEXT:7520"
+  },
+  {
+   "ja": "ゲット！",
+   "en": "Get!",
+   "at": "000_SHARE_TEXT:7521"
+  },
+  {
+   "ja": "ｱ 件",
+   "en": "ｱ results",
+   "at": "000_SHARE_TEXT:7600"
+  },
+  {
+   "ja": "ステージの最初状態に戻りますが\nよろしいですか？",
+   "en": "Return to the start of the stage?",
+   "at": "000_SHARE_TEXT:7700"
+  },
+  {
+   "ja": "ステージ選択にもどる（中断） ",
+   "en": "Back to Stage Select (Quit)",
+   "at": "000_SHARE_TEXT:7701"
+  },
+  {
+   "ja": "次の等級まで",
+   "en": "To Next Rank",
+   "at": "000_SHARE_TEXT:7800"
+  },
+  {
+   "ja": "合計",
+   "en": "Total",
+   "at": "000_SHARE_TEXT:7810"
+  },
+  {
+   "ja": "ノーミスボーナス",
+   "en": "No-Miss Bonus",
+   "at": "000_SHARE_TEXT:7815"
+  },
+  {
+   "ja": " ボーナス！",
+   "en": " Bonus!",
+   "at": "000_SHARE_TEXT:7820"
+  },
+  {
+   "ja": "ナイス",
+   "en": "Nice",
+   "at": "000_SHARE_TEXT:7825"
+  },
+  {
+   "ja": "大ヒット",
+   "en": "Big Hit",
+   "at": "000_SHARE_TEXT:7830"
+  },
+  {
+   "ja": "コンボ",
+   "en": "Combo",
+   "at": "000_SHARE_TEXT:7835"
+  },
+  {
+   "ja": "ブービー",
+   "en": "Booby Prize",
+   "at": "000_SHARE_TEXT:7840"
+  },
+  {
+   "ja": "ｺ さん",
+   "en": "ｺ",
+   "at": "000_SHARE_TEXT:8020"
+  },
+  {
+   "ja": "ｻ さん",
+   "en": "ｻ",
+   "at": "000_SHARE_TEXT:8021"
+  },
+  {
+   "ja": "ｼ さん",
+   "en": "ｼ",
+   "at": "000_SHARE_TEXT:8022"
+  },
+  {
+   "ja": "ｽ さん",
+   "en": "ｽ",
+   "at": "000_SHARE_TEXT:8023"
+  },
+  {
+   "ja": "ｾ さん",
+   "en": "ｾ",
+   "at": "000_SHARE_TEXT:8024"
+  },
+  {
+   "ja": "ケンサクデータの更新を確認中…",
+   "en": "Checking for search data updates...",
+   "at": "000_SHARE_TEXT:8200"
+  },
+  {
+   "ja": "エラーが発生しました。オプションから更新を確認してください。",
+   "en": "An error occurred. Please check for updates from Options.",
+   "at": "000_SHARE_TEXT:8210"
+  },
+  {
+   "ja": "データの更新がありました",
+   "en": "There was a data update.",
+   "at": "000_SHARE_TEXT:8220"
+  },
+  {
+   "ja": "データの更新はありませんでした ",
+   "en": "There were no data updates.",
+   "at": "000_SHARE_TEXT:8230"
+  },
+  {
+   "ja": "更新の有無を確認できませんでした。オプションから更新を確認してください",
+   "en": "Could not check for updates. Please check for updates from Options.",
+   "at": "000_SHARE_TEXT:8240"
+  },
+  {
+   "ja": "データを確認し、セーブしています",
+   "en": "Checking and saving data...",
+   "at": "000_SHARE_TEXT:8250"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "000_SHARE_TEXT:8800"
+  },
+  {
+   "ja": "※Googleトレンドのデータを基にしています",
+   "en": "* Based on Google Trends data",
+   "at": "000_SHARE_TEXT:8910"
+  },
+  {
+   "ja": "改行テスト○○○○○●●●●●○○○○○○\n2行目●●○○○○○○●●●●●○○○○○○\n3行目●●○○○○○○●●●●●○○○○○○\n4行目●●○○○○○○●●●●●○○○○○○\n5行目●●○○○○○○●●●●●○○○○○○\n6行目●●○○○○○○●●●●●○○○○○○",
+   "en": "改行テスト○○○○○●●●●●○○○○○○\n2行目●●○○○○○○●●●●●○○○○○○\n3行目●●○○○○○○●●●●●○○○○○○\n4行目●●○○○○○○●●●●●○○○○○○\n5行目●●○○○○○○●●●●●○○○○○○\n6行目●●○○○○○○●●●●●○○○○○○",
+   "at": "000_SHARE_TEXT:9000"
+  },
+  {
+   "ja": "98億7654万3210",
+   "en": "9,876,543,210",
+   "at": "000_SHARE_TEXT:9001"
+  },
+  {
+   "ja": "987億6543万",
+   "en": "98,765,430,000",
+   "at": "000_SHARE_TEXT:9006"
+  },
+  {
+   "ja": "１００個/分",
+   "en": "100/min.",
+   "at": "000_SHARE_TEXT:9010"
+  },
+  {
+   "ja": "2008/12/31 （金）",
+   "en": "2008/12/31 (Fri)",
+   "at": "000_SHARE_TEXT:9011"
+  },
+  {
+   "ja": "+999万9999",
+   "en": "+9,999,999",
+   "at": "000_SHARE_TEXT:9012"
+  },
+  {
+   "ja": "9億9999万9999",
+   "en": "999,999,999",
+   "at": "000_SHARE_TEXT:9013"
+  },
+  {
+   "ja": "998億7654万3210",
+   "en": "99,876,543,210",
+   "at": "000_SHARE_TEXT:9015"
+  },
+  {
+   "ja": "だるまさんがころんだ",
+   "en": "Red Light, Green Light",
+   "at": "000_SHARE_TEXT:9021"
+  },
+  {
+   "ja": "わわわわわねねねねねわわわわわねねねねね\nわわわわわねねねねねわわわわわねねねねね\nわわわわわねねねねねわわわわわねねねねね\nわわわわわねねねねねわわわわわねねねねね",
+   "en": "わわわわわねねねねねわわわわわねねねねね\nわわわわわねねねねねわわわわわねねねねね\nわわわわわねねねねねわわわわわねねねねね\nわわわわわねねねねねわわわわわねねねねね",
+   "at": "000_SHARE_TEXT:9022"
+  },
+  {
+   "ja": "設定をかえる",
+   "en": "Change Settings",
+   "at": "000_SHARE_TEXT:9090"
+  },
+  {
+   "ja": "　きろく＆　\nボイス作成",
+   "en": "Records &\nCreate Voice",
+   "at": "000_SHARE_TEXT:9098"
+  },
+  {
+   "ja": "改行テスト○○○○○●●●●●\n2行目●●○○○○○○●●●●●\n3行目●●○○○○○○●●●●●\n4行目●●○○○○○○●●●●●\n5行目●●○○○○○○●●●●●\n6行目●●○○○○○○●●●●●\n7行目●●○○○○○○●●●●●\n8行目●●○○○○○○●●●●●\n9行目●●○○○○○○●●●●●\n0行目●●○○○○○○●●●●●",
+   "en": "改行テスト○○○○○●●●●●\n2行目●●○○○○○○●●●●●\n3行目●●○○○○○○●●●●●\n4行目●●○○○○○○●●●●●\n5行目●●○○○○○○●●●●●\n6行目●●○○○○○○●●●●●\n7行目●●○○○○○○●●●●●\n8行目●●○○○○○○●●●●●\n9行目●●○○○○○○●●●●●\n0行目●●○○○○○○●●●●●",
+   "at": "000_SHARE_TEXT:9099"
+  },
+  {
+   "ja": "１",
+   "en": "1",
+   "at": "000_SHARE_TEXT:9101"
+  },
+  {
+   "ja": "２",
+   "en": "2",
+   "at": "000_SHARE_TEXT:9102"
+  },
+  {
+   "ja": "３",
+   "en": "3",
+   "at": "000_SHARE_TEXT:9103"
+  },
+  {
+   "ja": "４",
+   "en": "4",
+   "at": "000_SHARE_TEXT:9104"
+  },
+  {
+   "ja": "５",
+   "en": "5",
+   "at": "000_SHARE_TEXT:9105"
+  },
+  {
+   "ja": "６",
+   "en": "6",
+   "at": "000_SHARE_TEXT:9106"
+  },
+  {
+   "ja": "７",
+   "en": "7",
+   "at": "000_SHARE_TEXT:9107"
+  },
+  {
+   "ja": "８",
+   "en": "8",
+   "at": "000_SHARE_TEXT:9108"
+  },
+  {
+   "ja": "９",
+   "en": "9",
+   "at": "000_SHARE_TEXT:9109"
+  },
+  {
+   "ja": "１０",
+   "en": "10",
+   "at": "000_SHARE_TEXT:9110"
+  },
+  {
+   "ja": "１１",
+   "en": "11",
+   "at": "000_SHARE_TEXT:9111"
+  },
+  {
+   "ja": "１２",
+   "en": "12",
+   "at": "000_SHARE_TEXT:9112"
+  },
+  {
+   "ja": "１３",
+   "en": "13",
+   "at": "000_SHARE_TEXT:9113"
+  },
+  {
+   "ja": "１４",
+   "en": "14",
+   "at": "000_SHARE_TEXT:9114"
+  },
+  {
+   "ja": "１５",
+   "en": "15",
+   "at": "000_SHARE_TEXT:9115"
+  },
+  {
+   "ja": "１６",
+   "en": "16",
+   "at": "000_SHARE_TEXT:9116"
+  },
+  {
+   "ja": "1万",
+   "en": "10K",
+   "at": "000_SHARE_TEXT:9119"
+  },
+  {
+   "ja": "10万",
+   "en": "100K",
+   "at": "000_SHARE_TEXT:9120"
+  },
+  {
+   "ja": "100万",
+   "en": "1M",
+   "at": "000_SHARE_TEXT:9121"
+  },
+  {
+   "ja": "1000万",
+   "en": "10M",
+   "at": "000_SHARE_TEXT:9122"
+  },
+  {
+   "ja": "1億",
+   "en": "100M",
+   "at": "000_SHARE_TEXT:9123"
+  },
+  {
+   "ja": "10億",
+   "en": "1B",
+   "at": "000_SHARE_TEXT:9124"
+  },
+  {
+   "ja": "100億",
+   "en": "10B",
+   "at": "000_SHARE_TEXT:9125"
+  },
+  {
+   "ja": "1000億",
+   "en": "100B",
+   "at": "000_SHARE_TEXT:9126"
+  },
+  {
+   "ja": "ラウンド ｱ",
+   "en": "Round ｱ",
+   "at": "000_SHARE_TEXT:9190"
+  },
+  {
+   "ja": "HP ｱ",
+   "en": "HP ｱ",
+   "at": "000_SHARE_TEXT:9191"
+  },
+  {
+   "ja": "ｱ 点",
+   "en": "ｱ pts.",
+   "at": "000_SHARE_TEXT:9192"
+  },
+  {
+   "ja": "ｱ 羽",
+   "en": "ｱ birds",
+   "at": "000_SHARE_TEXT:9193"
+  },
+  {
+   "ja": "今回の経過",
+   "en": "Progress So Far",
+   "at": "000_SHARE_TEXT:9195"
+  },
+  {
+   "ja": "+ｱ",
+   "en": "+ｱ",
+   "at": "000_SHARE_TEXT:9196"
+  },
+  {
+   "ja": "６０分",
+   "en": "60 min.",
+   "at": "000_SHARE_TEXT:9200"
+  },
+  {
+   "ja": "棒高跳び世界記録 級",
+   "en": "Pole Vault World Record Class",
+   "at": "000_SHARE_TEXT:9210"
+  },
+  {
+   "ja": "ののわののわののわ 級",
+   "en": "ののわののわののわ Class",
+   "at": "000_SHARE_TEXT:9211"
+  },
+  {
+   "ja": "ｱ更新問題",
+   "en": "ｱ Update Questions",
+   "at": "000_SHARE_TEXT:9215"
+  },
+  {
+   "ja": "2010-01-29更新問題",
+   "en": "2010-01-29 Update Questions",
+   "at": "000_SHARE_TEXT:9216"
+  },
+  {
+   "ja": "323m 級",
+   "en": "323 m Class",
+   "at": "000_SHARE_TEXT:9220"
+  },
+  {
+   "ja": "2008年12月でしらべたい人が",
+   "en": "In Dec. 2008, people who wanted to search",
+   "at": "000_SHARE_TEXT:9300"
+  },
+  {
+   "ja": "少ない地域",
+   "en": "Fewest Searches",
+   "at": "000_SHARE_TEXT:9310"
+  },
+  {
+   "ja": "多い地域",
+   "en": "Most Searches",
+   "at": "000_SHARE_TEXT:9320"
+  },
+  {
+   "ja": "はいつ？",
+   "en": "When?",
+   "at": "000_SHARE_TEXT:9330"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9406"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9407"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9408"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9409"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9410"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9412"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9413"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9414"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9415"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9416"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9420"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9421"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9422"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9423"
+  },
+  {
+   "ja": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "en": "ＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷＷ",
+   "at": "000_SHARE_TEXT:9424"
+  },
+  {
+   "ja": "323m 級ﾁﾚ多い地域ﾀﾐ321m 級",
+   "en": "323 m Class ﾁﾚMost Searchesﾀﾐ321 m Class",
+   "at": "000_SHARE_TEXT:9800"
+  },
+  {
+   "ja": "323m 級ﾁﾚ多い地域ﾆﾗ322m 級",
+   "en": "323 m Class ﾁﾚMost Searchesﾆﾗ322 m Class",
+   "at": "000_SHARE_TEXT:9801"
+  },
+  {
+   "ja": "う゛　う゛　®　©　™",
+   "en": "う゛　う゛　®　©　™",
+   "at": "000_SHARE_TEXT:9900"
+  }
+ ]
+}

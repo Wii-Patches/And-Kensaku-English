@@ -1,0 +1,302 @@
+{
+ "files": [
+  "src/503_blog/503_blog.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "１月",
+   "en": "Jan.",
+   "at": "503_BLOG_TEXT:1"
+  },
+  {
+   "ja": "２月",
+   "en": "Feb.",
+   "at": "503_BLOG_TEXT:2"
+  },
+  {
+   "ja": "３月",
+   "en": "Mar.",
+   "at": "503_BLOG_TEXT:3"
+  },
+  {
+   "ja": "４月",
+   "en": "Apr.",
+   "at": "503_BLOG_TEXT:4"
+  },
+  {
+   "ja": "５月",
+   "en": "May",
+   "at": "503_BLOG_TEXT:5"
+  },
+  {
+   "ja": "６月",
+   "en": "Jun.",
+   "at": "503_BLOG_TEXT:6"
+  },
+  {
+   "ja": "７月",
+   "en": "Jul.",
+   "at": "503_BLOG_TEXT:7"
+  },
+  {
+   "ja": "８月",
+   "en": "Aug.",
+   "at": "503_BLOG_TEXT:8"
+  },
+  {
+   "ja": "９月",
+   "en": "Sep.",
+   "at": "503_BLOG_TEXT:9"
+  },
+  {
+   "ja": "１０月",
+   "en": "Oct.",
+   "at": "503_BLOG_TEXT:10"
+  },
+  {
+   "ja": "１１月",
+   "en": "Nov.",
+   "at": "503_BLOG_TEXT:11"
+  },
+  {
+   "ja": "１２月",
+   "en": "Dec.",
+   "at": "503_BLOG_TEXT:12"
+  },
+  {
+   "ja": "年間でベストの季節を当てろ",
+   "en": "Guess the best season of the year",
+   "at": "503_BLOG_TEXT:13"
+  },
+  {
+   "ja": "年間でベスト・ワーストの季節を当てろ",
+   "en": "Guess the best and worst seasons of the year",
+   "at": "503_BLOG_TEXT:14"
+  },
+  {
+   "ja": "年間でベストの月を当てろ",
+   "en": "Guess the best month of the year",
+   "at": "503_BLOG_TEXT:15"
+  },
+  {
+   "ja": "年間でベスト・ワーストの月を当てろ",
+   "en": "Guess the best and worst months of the year",
+   "at": "503_BLOG_TEXT:16"
+  },
+  {
+   "ja": "年間で１位・２位の月を当てろ",
+   "en": "Guess the 1st and 2nd months of the year",
+   "at": "503_BLOG_TEXT:17"
+  },
+  {
+   "ja": "春",
+   "en": "Spring",
+   "at": "503_BLOG_TEXT:18"
+  },
+  {
+   "ja": "夏",
+   "en": "Summer",
+   "at": "503_BLOG_TEXT:19"
+  },
+  {
+   "ja": "秋",
+   "en": "Fall",
+   "at": "503_BLOG_TEXT:20"
+  },
+  {
+   "ja": "冬",
+   "en": "Winter",
+   "at": "503_BLOG_TEXT:21"
+  },
+  {
+   "ja": "ベスト",
+   "en": "Best",
+   "at": "503_BLOG_TEXT:22"
+  },
+  {
+   "ja": "ワースト",
+   "en": "Worst",
+   "at": "503_BLOG_TEXT:23"
+  },
+  {
+   "ja": "１位",
+   "en": "1st",
+   "at": "503_BLOG_TEXT:24"
+  },
+  {
+   "ja": "２位",
+   "en": "2nd",
+   "at": "503_BLOG_TEXT:25"
+  },
+  {
+   "ja": "を調べたい人が一番多かった年は？",
+   "en": ": which year had the most people looking it up?",
+   "at": "503_BLOG_TEXT:26"
+  },
+  {
+   "ja": "を調べたい人が多い年と少ない年は？",
+   "en": ": which years had the most and fewest people looking it up?",
+   "at": "503_BLOG_TEXT:27"
+  },
+  {
+   "ja": "を調べたい人が多い季節と少ない季節は？",
+   "en": ": which seasons had the most and fewest people looking it up?",
+   "at": "503_BLOG_TEXT:28"
+  },
+  {
+   "ja": "を調べたい人が一番多かった月は？",
+   "en": ": which month had the most people looking it up?",
+   "at": "503_BLOG_TEXT:29"
+  },
+  {
+   "ja": "を調べたい人が多い月と少ない月は？",
+   "en": ": which months had the most and fewest people looking it up?",
+   "at": "503_BLOG_TEXT:30"
+  },
+  {
+   "ja": "得点２倍ラウンド！！",
+   "en": "Double Points Round!!",
+   "at": "503_BLOG_TEXT:31"
+  },
+  {
+   "ja": "問題のヒント",
+   "en": "Question Hint",
+   "at": "503_BLOG_TEXT:32"
+  },
+  {
+   "ja": "１位の年はどれ？",
+   "en": "Which year is 1st?",
+   "at": "503_BLOG_TEXT:33"
+  },
+  {
+   "ja": "１位の季節はどれ？",
+   "en": "Which season is 1st?",
+   "at": "503_BLOG_TEXT:34"
+  },
+  {
+   "ja": "１位の月はどれ？",
+   "en": "Which month is 1st?",
+   "at": "503_BLOG_TEXT:35"
+  },
+  {
+   "ja": "１位の週はどれ？",
+   "en": "Which week is 1st?",
+   "at": "503_BLOG_TEXT:36"
+  },
+  {
+   "ja": "１位の地域はどこ？",
+   "en": "Which region is 1st?",
+   "at": "503_BLOG_TEXT:37"
+  },
+  {
+   "ja": "」を​みんなが一番多く​ケンサクしたのは何年？",
+   "en": "\": which year​ was it searched​ the most?",
+   "at": "503_BLOG_TEXT:39"
+  },
+  {
+   "ja": "」を​みんなが一番多く​ケンサクしたのはどの季節？",
+   "en": "\": which season​ was it searched​ the most?",
+   "at": "503_BLOG_TEXT:40"
+  },
+  {
+   "ja": "」を​みんなが一番多く​ケンサクしたのは何月？",
+   "en": "\": which month​ was it searched​ the most?",
+   "at": "503_BLOG_TEXT:41"
+  },
+  {
+   "ja": "」を​みんなが一番多く​ケンサクしたのは何週目？",
+   "en": "\": which week​ was it searched​ the most?",
+   "at": "503_BLOG_TEXT:42"
+  },
+  {
+   "ja": "」のことを​一番多くケンサクした地域は？",
+   "en": "\": which region​ searched it the most?",
+   "at": "503_BLOG_TEXT:43"
+  },
+  {
+   "ja": "検索した人が",
+   "en": "<empty>",
+   "at": "503_BLOG_TEXT:44"
+  },
+  {
+   "ja": "多い年",
+   "en": "Most Searches",
+   "at": "503_BLOG_TEXT:45"
+  },
+  {
+   "ja": "多い季節",
+   "en": "Most Searches",
+   "at": "503_BLOG_TEXT:46"
+  },
+  {
+   "ja": "多い月",
+   "en": "Most Searches",
+   "at": "503_BLOG_TEXT:47"
+  },
+  {
+   "ja": "多い週",
+   "en": "Most Searches",
+   "at": "503_BLOG_TEXT:48"
+  },
+  {
+   "ja": "多い地域",
+   "en": "Most Searches",
+   "at": "503_BLOG_TEXT:49"
+  },
+  {
+   "ja": "はいつ？",
+   "en": "When?",
+   "at": "503_BLOG_TEXT:50"
+  },
+  {
+   "ja": "はどこ？",
+   "en": "Where?",
+   "at": "503_BLOG_TEXT:51"
+  },
+  {
+   "ja": "ｱ更新問題",
+   "en": "ｱ Update Questions",
+   "at": "503_BLOG_TEXT:52"
+  },
+  {
+   "ja": "ヒット数が最も多い「季節」をえらんでください。",
+   "en": "Choose the \"season\" with the most hits.",
+   "at": "503_BLOG_TEXT:100"
+  },
+  {
+   "ja": "ヒット数が最も少ない「季節」をえらんでください。",
+   "en": "Choose the \"season\" with the fewest hits.",
+   "at": "503_BLOG_TEXT:101"
+  },
+  {
+   "ja": "ヒット数が最も多い「月」をえらんでください。",
+   "en": "Choose the \"month\" with the most hits.",
+   "at": "503_BLOG_TEXT:102"
+  },
+  {
+   "ja": "ヒット数が2番目に多い「月」をえらんでください。",
+   "en": "Choose the \"month\" with the 2nd most hits.",
+   "at": "503_BLOG_TEXT:103"
+  },
+  {
+   "ja": "ヒット数が最も少ない「月」をえらんでください。",
+   "en": "Choose the \"month\" with the fewest hits.",
+   "at": "503_BLOG_TEXT:104"
+  },
+  {
+   "ja": "ケンサク結果を分析してみると…",
+   "en": "Analyzing the search results...",
+   "at": "503_BLOG_TEXT:105"
+  },
+  {
+   "ja": "ｱｲｳ",
+   "en": "ｱｲｳ",
+   "at": "503_BLOG_TEXT:106"
+  },
+  {
+   "ja": "ゲームをやめますか？",
+   "en": "Quit the game?",
+   "at": "503_BLOG_TEXT:107"
+  }
+ ]
+}

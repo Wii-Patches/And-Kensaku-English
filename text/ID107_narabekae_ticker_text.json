@@ -1,0 +1,22 @@
+{
+ "files": [
+  "src/107_narabekae/107_narabekae.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "入れかえる㌫コトバﾀを えらんで下さい。",
+   "en": "Choose a ㌫wordﾀ to swap.",
+   "at": "ticker_narabekae:100"
+  },
+  {
+   "ja": "入れかえ先の㌫コトバﾀを えらんで下さい。",
+   "en": "Choose the ㌫wordﾀ to swap it with.",
+   "at": "ticker_narabekae:101"
+  },
+  {
+   "ja": "使いません",
+   "en": "Unused",
+   "at": "ticker_narabekae:102"
+  }
+ ]
+}

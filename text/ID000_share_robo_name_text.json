@@ -1,0 +1,67 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "熱血ヒット",
+   "en": "Hotblood Hit",
+   "at": "ID000_robo_name_text:1"
+  },
+  {
+   "ja": "丹後ペコエモン",
+   "en": "Pekoemon Munch",
+   "at": "ID000_robo_name_text:2"
+  },
+  {
+   "ja": "不思議ピヨコ",
+   "en": "Piyoko Mystery",
+   "at": "ID000_robo_name_text:3"
+  },
+  {
+   "ja": "土目院データ",
+   "en": "Data Domayne",
+   "at": "ID000_robo_name_text:4"
+  },
+  {
+   "ja": "案内サグル",
+   "en": "Saguru Guide",
+   "at": "ID000_robo_name_text:5"
+  },
+  {
+   "ja": "言葉ウルル",
+   "en": "Ururu Wordsworth",
+   "at": "ID000_robo_name_text:6"
+  },
+  {
+   "ja": "情報アソブ",
+   "en": "Asobu Info",
+   "at": "ID000_robo_name_text:7"
+  },
+  {
+   "ja": "夏目ブンセキ",
+   "en": "Analysis Natsume",
+   "at": "ID000_robo_name_text:8"
+  },
+  {
+   "ja": "京野しらべ",
+   "en": "Shirabe Kyono",
+   "at": "ID000_robo_name_text:9"
+  },
+  {
+   "ja": "新着キラリ",
+   "en": "Kirari Fresh",
+   "at": "ID000_robo_name_text:10"
+  },
+  {
+   "ja": "野山ポチ",
+   "en": "Pochi Fields",
+   "at": "ID000_robo_name_text:11"
+  },
+  {
+   "ja": "キーワードFコスモ",
+   "en": "Keyword F. Cosmo",
+   "at": "ID000_robo_name_text:12"
+  }
+ ]
+}

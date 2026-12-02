@@ -1,0 +1,238 @@
+{
+ "files": [
+  "src/304_bingo/304_bingo.res.rz",
+  "src/310_panel9/310_panel9.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "とりかえチャンス",
+   "en": "Swap Chance",
+   "at": "bingo_event_title:1"
+  },
+  {
+   "ja": "よこどりチャンス",
+   "en": "Steal Chance",
+   "at": "bingo_event_title:2"
+  },
+  {
+   "ja": "おきなおしチャンス",
+   "en": "Re-place Chance",
+   "at": "bingo_event_title:3"
+  },
+  {
+   "ja": "リセットチャンス",
+   "en": "Reset Chance",
+   "at": "bingo_event_title:4"
+  },
+  {
+   "ja": "ちゅうもくタイム",
+   "en": "Spotlight Time",
+   "at": "bingo_event_title:5"
+  },
+  {
+   "ja": "こうかんチャンス",
+   "en": "Trade Chance",
+   "at": "bingo_event_title:6"
+  },
+  {
+   "ja": "いれかえチャンス",
+   "en": "Switch Chance",
+   "at": "bingo_event_title:7"
+  },
+  {
+   "ja": "やすうりチャンス",
+   "en": "Sale Chance",
+   "at": "bingo_event_title:8"
+  },
+  {
+   "ja": "パネルロックタイム",
+   "en": "Panel Lock Time",
+   "at": "bingo_event_title:9"
+  },
+  {
+   "ja": "おじゃまピンチ",
+   "en": "Jammer Pinch",
+   "at": "bingo_event_title:10"
+  },
+  {
+   "ja": "クイックタイム",
+   "en": "Quick Time",
+   "at": "bingo_event_title:11"
+  },
+  {
+   "ja": "おおやすうりチャンス",
+   "en": "Big Sale Chance",
+   "at": "bingo_event_title:12"
+  },
+  {
+   "ja": "２たくタイム",
+   "en": "2-Choice Time",
+   "at": "bingo_event_title:13"
+  },
+  {
+   "ja": "あたふたピンチ",
+   "en": "Panic Pinch",
+   "at": "bingo_event_title:14"
+  },
+  {
+   "ja": "２たくピンチ",
+   "en": "2-Choice Pinch",
+   "at": "bingo_event_title:15"
+  },
+  {
+   "ja": "ねあがりピンチ",
+   "en": "Price Hike Pinch",
+   "at": "bingo_event_title:16"
+  },
+  {
+   "ja": "ここしか置けない",
+   "en": "Only Here",
+   "at": "bingo_event_title:17"
+  },
+  {
+   "ja": "大ヒット",
+   "en": "Big Hit",
+   "at": "bingo_event_title:18"
+  },
+  {
+   "ja": "いれかえタイム",
+   "en": "Switch Time",
+   "at": "bingo_event_title:19"
+  },
+  {
+   "ja": "パネルガード",
+   "en": "Panel Guard",
+   "at": "bingo_event_title:20"
+  },
+  {
+   "ja": "手札交換回復",
+   "en": "Hand Swap Refill",
+   "at": "bingo_event_title:21"
+  },
+  {
+   "ja": "逆まわり",
+   "en": "Reverse Order",
+   "at": "bingo_event_title:22"
+  },
+  {
+   "ja": "パネルリフレッシュ",
+   "en": "Panel Refresh",
+   "at": "bingo_event_title:23"
+  },
+  {
+   "ja": "２つの「パネル」の位置を とりかえます。\nパネルを 好きな位置に動かすチャンスです！",
+   "en": "Swap the positions of 2 \"panels.\"\nA chance to move panels where you like!",
+   "at": "bingo_event_text:1"
+  },
+  {
+   "ja": "Ａボタンで止まった「パネル」をもらえます。\nパネルゲットのチャンスです！",
+   "en": "Get the \"panel\" you stop with the A Button.\nA chance to grab a panel!",
+   "at": "bingo_event_text:2"
+  },
+  {
+   "ja": "「置いた手札」を　「別のパネル」に　置きなおせます。",
+   "en": "You can move a \"placed card\" to a \"different panel.\"",
+   "at": "bingo_event_text:3"
+  },
+  {
+   "ja": "Ａボタンで止まった「パネル」を 空きパネルに もどします。\n取れなかったパネルを うばうチャンスです！",
+   "en": "The \"panel\" you stop with the A Button goes back to empty.\nA chance to take panels you couldn't get!",
+   "at": "bingo_event_text:4"
+  },
+  {
+   "ja": "このラウンド中  「特定のパネル」しか　置くことができません。\nよく考えてパネルを選びましょう！",
+   "en": "This round, you can only place on \"specific panels.\"\nChoose your panel carefully!",
+   "at": "bingo_event_text:5"
+  },
+  {
+   "ja": "「パネル札」を 「手札」と　取り替えることができます。",
+   "en": "You can trade \"panel cards\" with \"your hand.\"",
+   "at": "bingo_event_text:6"
+  },
+  {
+   "ja": "このターン中 パネルの「コトバ」が切り替わります。\nパネルが 取りやすくなりました！",
+   "en": "This turn, the panels' \"words\" change.\nPanels are easier to take now!",
+   "at": "bingo_event_text:7"
+  },
+  {
+   "ja": "このターン中 「パネルのヒット数」が少なくなります。\n取りたかったパネルを うばうチャンスです！",
+   "en": "This turn, \"panel hits\" go down.\nA chance to steal the panel you wanted!",
+   "at": "bingo_event_text:8"
+  },
+  {
+   "ja": "「パネル」を　えらんで 次の自分の番まで とられなくなくなります。",
+   "en": "Choose a \"panel,\" and it can't be taken until your next turn.",
+   "at": "bingo_event_text:9"
+  },
+  {
+   "ja": "このターン中 「おじゃま」でパネルが隠れています。\nよく考えてパネルを選びましょう。",
+   "en": "This turn, \"jammers\" hide the panels.\nChoose your panel carefully.",
+   "at": "bingo_event_text:10"
+  },
+  {
+   "ja": "このラウンド中 「制限時間」が 短くなります。\n時間切れに注意してください。",
+   "en": "This round, the \"time limit\" is shorter.\nWatch out for time running out.",
+   "at": "bingo_event_text:11"
+  },
+  {
+   "ja": "このターン中だけ　「パネルのヒット数」が 大幅に少なくなります。\nヒット数が多いパネルを ゲットするチャンスです！",
+   "en": "Just this turn, \"panel hits\" drop a lot.\nA chance to get panels with lots of hits!",
+   "at": "bingo_event_text:12"
+  },
+  {
+   "ja": "このラウンド中 「手札」が２枚になります。\nよく考えて手札を 選びましょう",
+   "en": "This round, your \"hand\" is just 2 cards.\nChoose your cards carefully.",
+   "at": "bingo_event_text:13"
+  },
+  {
+   "ja": "あなたの「制限時間」が 短くなります。\n時間切れに注意してください。",
+   "en": "Your \"time limit\" gets shorter.\nWatch out for time running out.",
+   "at": "bingo_event_text:14"
+  },
+  {
+   "ja": "あなたの「コトバ」が２枚になります。\nよく考えてコトバを 選びましょう。",
+   "en": "Your \"words\" drop to 2 cards.\nChoose your words carefully.",
+   "at": "bingo_event_text:15"
+  },
+  {
+   "ja": "このターン中だけ　「パネルのヒット数」が 多くなります。\nパネルを奪いにくいので注意です。",
+   "en": "Just this turn, \"panel hits\" go up.\nPanels are harder to steal, so be careful.",
+   "at": "bingo_event_text:16"
+  },
+  {
+   "ja": "このターン、ルーレットで選ばれたパネルにしか置けなくなります。",
+   "en": "This turn, you can only place on the panel chosen by the roulette.",
+   "at": "bingo_event_text:17"
+  },
+  {
+   "ja": "一番多いヒット数を出せるコトバを光って教えてくれます。\nどのパネルと組み合わせようか・・・？",
+   "en": "The word that can get the most hits lights up to show you.\nWhich panel will you pair it with...?",
+   "at": "bingo_event_text:18"
+  },
+  {
+   "ja": "このラウンド中 パネルの「コトバ」が切り替わります。\n今まで取れなかったパネルを取るチャンスです！",
+   "en": "This round, the panels' \"words\" change.\nA chance to take panels you couldn't before!",
+   "at": "bingo_event_text:19"
+  },
+  {
+   "ja": "あなたのパネルが、次のあなたの番まで誰も取れなくなります。",
+   "en": "Nobody can take your panels until your next turn.",
+   "at": "bingo_event_text:20"
+  },
+  {
+   "ja": "あなたの手札交換がもう1回できるようになります。",
+   "en": "You can swap your hand one more time.",
+   "at": "bingo_event_text:21"
+  },
+  {
+   "ja": "このラウンドは、順番が逆に回ります。",
+   "en": "This round, turns go in reverse order.",
+   "at": "bingo_event_text:22"
+  },
+  {
+   "ja": "ルーレットで選ばれたパネルの「コトバ」が、新しい「コトバ」に切り替わります。\n元の「コトバ」には戻りません。",
+   "en": "The \"word\" on the panel chosen by the roulette changes to a new \"word.\"\nIt won't change back.",
+   "at": "bingo_event_text:23"
+  }
+ ]
+}

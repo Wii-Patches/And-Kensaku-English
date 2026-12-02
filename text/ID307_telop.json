@@ -1,0 +1,1868 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "クリアを目指そう",
+   "en": "Let's aim for the clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "頑張っていきましょう",
+   "en": "Let's do our best.",
+   "at": "ID307_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "頑張ってください!",
+   "en": "Do your best!",
+   "at": "ID307_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "どこまでいけるか楽しみだね",
+   "en": "Can't wait to see how far we go.",
+   "at": "ID307_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "どうなるか楽しみだよ",
+   "en": "Can't wait to see what happens.",
+   "at": "ID307_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "目的地まで頑張って!",
+   "en": "Hang in there till the destination!",
+   "at": "ID307_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "クリアを目指そう!",
+   "en": "Let's aim for the clear!",
+   "at": "ID307_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "「ｱ」とは迷いますね",
+   "en": "\"ｱ\" is a tough one.",
+   "at": "ID307_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "「ｱ」と合う言葉ですよ",
+   "en": "A word that goes with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "「ｱ」と合う言葉かぁ",
+   "en": "A word that goes with \"ｱ\", huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "くせのあるお題ですね",
+   "en": "A quirky Topic.",
+   "at": "ID307_TELOP_TEXT_TEXT:11"
+  },
+  {
+   "ja": "ベストな言葉を選択しよう",
+   "en": "Let's choose the best word.",
+   "at": "ID307_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "注意が必要なステージだ",
+   "en": "A stage that needs care.",
+   "at": "ID307_TELOP_TEXT_TEXT:13"
+  },
+  {
+   "ja": "特殊ステージだ!",
+   "en": "A special stage!",
+   "at": "ID307_TELOP_TEXT_TEXT:14"
+  },
+  {
+   "ja": "危険なエリアが広がったよ",
+   "en": "The danger zone got bigger.",
+   "at": "ID307_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "青のエリアが大きくなった",
+   "en": "The blue area got bigger.",
+   "at": "ID307_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "青色のエリアが広がったわ",
+   "en": "The blue area spread out.",
+   "at": "ID307_TELOP_TEXT_TEXT:18"
+  },
+  {
+   "ja": "青には止まらないように",
+   "en": "Don't stop on blue.",
+   "at": "ID307_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "青には止まると危険だ",
+   "en": "Stopping on blue is dangerous.",
+   "at": "ID307_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "青は避けて進もう",
+   "en": "Let's avoid blue.",
+   "at": "ID307_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "クリアが狭くなった",
+   "en": "The clear area got narrower.",
+   "at": "ID307_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "これはクリアが狭いぞ",
+   "en": "The clear area is narrow.",
+   "at": "ID307_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "行き過ぎないように注意",
+   "en": "Careful not to overshoot.",
+   "at": "ID307_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "危険なエリアが多いぞ",
+   "en": "Lots of danger zones.",
+   "at": "ID307_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "注意して進もう",
+   "en": "Let's go carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "クリアが遠くなったぞ",
+   "en": "The clear area got farther.",
+   "at": "ID307_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "大きいヒット数を狙おう",
+   "en": "Go for big hits.",
+   "at": "ID307_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "クリアが近くなった!",
+   "en": "The clear area got closer!",
+   "at": "ID307_TELOP_TEXT_TEXT:33"
+  },
+  {
+   "ja": "小さいヒット数で進もう",
+   "en": "Let's move with small hits.",
+   "at": "ID307_TELOP_TEXT_TEXT:34"
+  },
+  {
+   "ja": "最初が肝心だ",
+   "en": "The start is key.",
+   "at": "ID307_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "飛ばしすぎは注意です",
+   "en": "Don't go too fast.",
+   "at": "ID307_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "目標まで頑張れよ!",
+   "en": "Hang in there till the goal!",
+   "at": "ID307_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "クリアを目指して頑張ろう",
+   "en": "Let's work toward the clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "スタートは重要だよ",
+   "en": "The start is important.",
+   "at": "ID307_TELOP_TEXT_TEXT:41"
+  },
+  {
+   "ja": "「ｱ」と合うのを選ぼう",
+   "en": "Choose one that goes with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:42"
+  },
+  {
+   "ja": "「ｱ」との相性を考えてね",
+   "en": "Think about how it pairs with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:43"
+  },
+  {
+   "ja": "お題は「ｱ」だよ",
+   "en": "The Topic is \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:44"
+  },
+  {
+   "ja": "「ｱ」と合うのはどれかな",
+   "en": "Which goes with \"ｱ\"?",
+   "at": "ID307_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "お題は「ｱ」か",
+   "en": "The Topic is \"ｱ\", huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "飛ばしすぎは注意だよ",
+   "en": "Careful not to go too fast.",
+   "at": "ID307_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "慎重になりすぎてもダメですよ",
+   "en": "Don't be too cautious either.",
+   "at": "ID307_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "「ｱ」と合うのだよ",
+   "en": "One that goes with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "次の選択に、うまく繋ごう",
+   "en": "Set up the next choice well.",
+   "at": "ID307_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "次を考えて選ぼう",
+   "en": "Choose with the next one in mind.",
+   "at": "ID307_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "ｺさん、頑張れよ",
+   "en": "Hang in there, ｺ.",
+   "at": "ID307_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "クリアまでの距離を考えてね",
+   "en": "Think about the distance to the clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "落ち着いて、考えて選ぼう",
+   "en": "Calm down and choose carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "「ｱ」との相性が重要だよ",
+   "en": "How it pairs with \"ｱ\" is key.",
+   "at": "ID307_TELOP_TEXT_TEXT:56"
+  },
+  {
+   "ja": "「ｱ」のヒット数を考えて",
+   "en": "Think about the hits for \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "「ｱ」は、難しいお題ですね",
+   "en": "\"ｱ\" is a hard Topic.",
+   "at": "ID307_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "あと2回移動できるぞ",
+   "en": "You can move 2 more times.",
+   "at": "ID307_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "慎重に言葉を選択しよう",
+   "en": "Choose your words carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "ｺさん、考えて選ぼう",
+   "en": "ｺ, think before you choose.",
+   "at": "ID307_TELOP_TEXT_TEXT:62"
+  },
+  {
+   "ja": "大丈夫かなぁ",
+   "en": "I wonder if it's OK...",
+   "at": "ID307_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "移動はあと、2回だけだぜ",
+   "en": "Only 2 more moves left.",
+   "at": "ID307_TELOP_TEXT_TEXT:64"
+  },
+  {
+   "ja": "「ｱ」と組み合わせるんだぞ",
+   "en": "Combine it with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "「ｱ」との相性を考えよう",
+   "en": "Think about how it pairs with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "「ｱ」との感覚はつかめた？",
+   "en": "Got a feel for \"ｱ\"?",
+   "at": "ID307_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "「ｱ」は、考えさせられるな",
+   "en": "\"ｱ\" makes you think.",
+   "at": "ID307_TELOP_TEXT_TEXT:68"
+  },
+  {
+   "ja": "「ｱ」は、悩むお題だな",
+   "en": "\"ｱ\" is a puzzling Topic.",
+   "at": "ID307_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "ラストは頼んだ!",
+   "en": "Counting on you for the last one!",
+   "at": "ID307_TELOP_TEXT_TEXT:71"
+  },
+  {
+   "ja": "もう失敗できないぞ",
+   "en": "No more room for failure.",
+   "at": "ID307_TELOP_TEXT_TEXT:72"
+  },
+  {
+   "ja": "最後だ! 応援してるぞ!",
+   "en": "The last one! I'm rooting for you!",
+   "at": "ID307_TELOP_TEXT_TEXT:73"
+  },
+  {
+   "ja": "クリアに収まれよ",
+   "en": "Land in the clear!",
+   "at": "ID307_TELOP_TEXT_TEXT:74"
+  },
+  {
+   "ja": "最後は任せました",
+   "en": "I'll leave the last one to you.",
+   "at": "ID307_TELOP_TEXT_TEXT:75"
+  },
+  {
+   "ja": "クリアに止まるんだ",
+   "en": "Stop in the clear!",
+   "at": "ID307_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "後は止まるだけ!",
+   "en": "All that's left is to stop!",
+   "at": "ID307_TELOP_TEXT_TEXT:77"
+  },
+  {
+   "ja": "ここまでこれたなら行ける!",
+   "en": "If you got this far, you can do it!",
+   "at": "ID307_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "スタートは慎重にね",
+   "en": "Start carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:80"
+  },
+  {
+   "ja": "油断するなよ",
+   "en": "Don't get careless.",
+   "at": "ID307_TELOP_TEXT_TEXT:81"
+  },
+  {
+   "ja": "うまく繋ごう!",
+   "en": "Link it up nicely!",
+   "at": "ID307_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "行けるって!",
+   "en": "You can do it!",
+   "at": "ID307_TELOP_TEXT_TEXT:83"
+  },
+  {
+   "ja": "ゴー!",
+   "en": "Go!",
+   "at": "ID307_TELOP_TEXT_TEXT:84"
+  },
+  {
+   "ja": "一気に行けぇ!",
+   "en": "Go all out!",
+   "at": "ID307_TELOP_TEXT_TEXT:85"
+  },
+  {
+   "ja": "考えて選びなさい",
+   "en": "Think before you choose.",
+   "at": "ID307_TELOP_TEXT_TEXT:87"
+  },
+  {
+   "ja": "頼んだわ!",
+   "en": "Counting on you!",
+   "at": "ID307_TELOP_TEXT_TEXT:88"
+  },
+  {
+   "ja": "焦らないで!",
+   "en": "Don't rush!",
+   "at": "ID307_TELOP_TEXT_TEXT:89"
+  },
+  {
+   "ja": "適当はダメですよ",
+   "en": "No random picks.",
+   "at": "ID307_TELOP_TEXT_TEXT:90"
+  },
+  {
+   "ja": "「ｱ」と合いそうなのか",
+   "en": "Will it go with \"ｱ\"?",
+   "at": "ID307_TELOP_TEXT_TEXT:91"
+  },
+  {
+   "ja": "もうちょっとだよ!",
+   "en": "Just a bit more!",
+   "at": "ID307_TELOP_TEXT_TEXT:92"
+  },
+  {
+   "ja": "慎重に!",
+   "en": "Carefully!",
+   "at": "ID307_TELOP_TEXT_TEXT:93"
+  },
+  {
+   "ja": "ここまでこれたなら行けそうです",
+   "en": "If you got this far, you can make it.",
+   "at": "ID307_TELOP_TEXT_TEXT:95"
+  },
+  {
+   "ja": "次を考えて選びましょう",
+   "en": "Choose with the next one in mind.",
+   "at": "ID307_TELOP_TEXT_TEXT:96"
+  },
+  {
+   "ja": "最後のステージだぞ",
+   "en": "It's the last stage.",
+   "at": "ID307_TELOP_TEXT_TEXT:97"
+  },
+  {
+   "ja": "あと少しだから",
+   "en": "Just a little more.",
+   "at": "ID307_TELOP_TEXT_TEXT:98"
+  },
+  {
+   "ja": "ここは重要だね",
+   "en": "This part's important.",
+   "at": "ID307_TELOP_TEXT_TEXT:99"
+  },
+  {
+   "ja": "ゴールまで少しだよ",
+   "en": "The goal is close.",
+   "at": "ID307_TELOP_TEXT_TEXT:100"
+  },
+  {
+   "ja": "最後は重要だよ",
+   "en": "The last one is important.",
+   "at": "ID307_TELOP_TEXT_TEXT:102"
+  },
+  {
+   "ja": "最後だよ、気を抜かないで!",
+   "en": "It's the last one, stay focused!",
+   "at": "ID307_TELOP_TEXT_TEXT:103"
+  },
+  {
+   "ja": "ラストよ!　止まれる？",
+   "en": "The last one! Can you stop?",
+   "at": "ID307_TELOP_TEXT_TEXT:104"
+  },
+  {
+   "ja": "本当の最後ね",
+   "en": "This is really the last one.",
+   "at": "ID307_TELOP_TEXT_TEXT:105"
+  },
+  {
+   "ja": "クリアまで少しよ",
+   "en": "The clear is close.",
+   "at": "ID307_TELOP_TEXT_TEXT:106"
+  },
+  {
+   "ja": "最後は任せたわ",
+   "en": "I'll leave the last one to you.",
+   "at": "ID307_TELOP_TEXT_TEXT:107"
+  },
+  {
+   "ja": "「ヒット数アップ」の使いどころだ",
+   "en": "Time to use \"Hits Up\"!",
+   "at": "ID307_TELOP_TEXT_TEXT:110"
+  },
+  {
+   "ja": "ここは「ヒット数アップ」アイテムだ",
+   "en": "Here's where \"Hits Up\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:111"
+  },
+  {
+   "ja": "「ヒット数アップ」アイテムを使おう",
+   "en": "Use the \"Hits Up\" item.",
+   "at": "ID307_TELOP_TEXT_TEXT:112"
+  },
+  {
+   "ja": "「ヒット数ダウン」の使いどころだ",
+   "en": "Time to use \"Hits Down\"!",
+   "at": "ID307_TELOP_TEXT_TEXT:115"
+  },
+  {
+   "ja": "ここは「ヒット数ダウン」アイテムだ",
+   "en": "Here's where \"Hits Down\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:116"
+  },
+  {
+   "ja": "「ヒット数ダウン」アイテムを使おう",
+   "en": "Use the \"Hits Down\" item.",
+   "at": "ID307_TELOP_TEXT_TEXT:117"
+  },
+  {
+   "ja": "「リトライチャンス」の使いどころだ",
+   "en": "Time to use \"Retry Chance\"!",
+   "at": "ID307_TELOP_TEXT_TEXT:123"
+  },
+  {
+   "ja": "ここは「リトライチャンス」アイテムだ",
+   "en": "Here's where \"Retry Chance\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:124"
+  },
+  {
+   "ja": "「リトライチャンス」アイテムを使おう",
+   "en": "Use the \"Retry Chance\" item.",
+   "at": "ID307_TELOP_TEXT_TEXT:125"
+  },
+  {
+   "ja": "「マックスサーチ」アイテムの使いどころだ",
+   "en": "Time to use the \"Max Search\" item!",
+   "at": "ID307_TELOP_TEXT_TEXT:128"
+  },
+  {
+   "ja": "ここは「マックスサーチ」アイテムだ",
+   "en": "Here's where \"Max Search\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:129"
+  },
+  {
+   "ja": "「マックスサーチ」アイテムを使おう",
+   "en": "Use the \"Max Search\" item.",
+   "at": "ID307_TELOP_TEXT_TEXT:130"
+  },
+  {
+   "ja": "「ミニマムサーチ」アイテムの使いどころだ",
+   "en": "Time to use the \"Min Search\" item!",
+   "at": "ID307_TELOP_TEXT_TEXT:134"
+  },
+  {
+   "ja": "ここは「ミニマムサーチ」アイテムだ",
+   "en": "Here's where \"Min Search\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:135"
+  },
+  {
+   "ja": "「ミニマムサーチ」アイテムを使おう",
+   "en": "Use the \"Min Search\" item.",
+   "at": "ID307_TELOP_TEXT_TEXT:136"
+  },
+  {
+   "ja": "「エリアアップ」アイテムの使いどころだ",
+   "en": "Time to use the \"Area Up\" item!",
+   "at": "ID307_TELOP_TEXT_TEXT:140"
+  },
+  {
+   "ja": "ここは「エリアアップ」アイテムだ",
+   "en": "Here's where \"Area Up\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:141"
+  },
+  {
+   "ja": "「エリアアップ」アイテムを使おう",
+   "en": "Use the \"Area Up\" item.",
+   "at": "ID307_TELOP_TEXT_TEXT:142"
+  },
+  {
+   "ja": "「テレポエリア」アイテムの使いどころだ",
+   "en": "Time to use the \"Teleport Area\" item!",
+   "at": "ID307_TELOP_TEXT_TEXT:146"
+  },
+  {
+   "ja": "ここは「テレポエリア」アイテムだ",
+   "en": "Here's where \"Teleport Area\" comes in.",
+   "at": "ID307_TELOP_TEXT_TEXT:147"
+  },
+  {
+   "ja": "「青エリアガード」アイテムで危険回避だ",
+   "en": "Avoid danger with \"Blue Area Guard\"!",
+   "at": "ID307_TELOP_TEXT_TEXT:151"
+  },
+  {
+   "ja": "「青エリアバイバイ」アイテムで危険回避だ",
+   "en": "Avoid danger with \"Bye-Bye Blue Area\"!",
+   "at": "ID307_TELOP_TEXT_TEXT:156"
+  },
+  {
+   "ja": "「赤エリアチェンジ」アイテムで危険回避だ",
+   "en": "Avoid danger with \"Red Area Change\"!",
+   "at": "ID307_TELOP_TEXT_TEXT:162"
+  },
+  {
+   "ja": "これでクリアに近づくぞ",
+   "en": "This gets you closer to the clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:166"
+  },
+  {
+   "ja": "アイテムか!",
+   "en": "An item!",
+   "at": "ID307_TELOP_TEXT_TEXT:167"
+  },
+  {
+   "ja": "ナイスタイミング",
+   "en": "Nice timing.",
+   "at": "ID307_TELOP_TEXT_TEXT:168"
+  },
+  {
+   "ja": "さすが!",
+   "en": "As expected!",
+   "at": "ID307_TELOP_TEXT_TEXT:169"
+  },
+  {
+   "ja": "いい判断だね!",
+   "en": "Good call!",
+   "at": "ID307_TELOP_TEXT_TEXT:170"
+  },
+  {
+   "ja": "ｺさん、いいよ!",
+   "en": "ｺ, nice!",
+   "at": "ID307_TELOP_TEXT_TEXT:171"
+  },
+  {
+   "ja": "「ｱ ｲ」ってあり？",
+   "en": "\"ｱ ｲ\", is that a thing?",
+   "at": "ID307_TELOP_TEXT_TEXT:177"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」だって?",
+   "en": "\"ｲ\" with \"ｱ\"?",
+   "at": "ID307_TELOP_TEXT_TEXT:178"
+  },
+  {
+   "ja": "「ｱ ｲ」はいい響きだ",
+   "en": "\"ｱ ｲ\" has a nice ring.",
+   "at": "ID307_TELOP_TEXT_TEXT:179"
+  },
+  {
+   "ja": "「ｱ ｲ」は癖になりそう",
+   "en": "\"ｱ ｲ\" could get addictive.",
+   "at": "ID307_TELOP_TEXT_TEXT:180"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」？",
+   "en": "\"ｲ\" with \"ｱ\"?",
+   "at": "ID307_TELOP_TEXT_TEXT:181"
+  },
+  {
+   "ja": "「ｱ ｲ」とは粋な選択です",
+   "en": "\"ｱ ｲ\" is a stylish choice.",
+   "at": "ID307_TELOP_TEXT_TEXT:182"
+  },
+  {
+   "ja": "「ｱ ｲ」は怪しい響きだ",
+   "en": "\"ｱ ｲ\" sounds suspicious.",
+   "at": "ID307_TELOP_TEXT_TEXT:183"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」だと分からないな",
+   "en": "\"ｲ\" with \"ｱ\", hard to say.",
+   "at": "ID307_TELOP_TEXT_TEXT:184"
+  },
+  {
+   "ja": "「ｱ」に「ｲ」なるほどね",
+   "en": "\"ｲ\" with \"ｱ\", I see.",
+   "at": "ID307_TELOP_TEXT_TEXT:185"
+  },
+  {
+   "ja": "「ｱ ｲ」のファンがいるかも",
+   "en": "\"ｱ ｲ\" might have fans.",
+   "at": "ID307_TELOP_TEXT_TEXT:186"
+  },
+  {
+   "ja": "心配だぜ、「ｱ ｲ」か",
+   "en": "\"ｱ ｲ\"? I'm worried.",
+   "at": "ID307_TELOP_TEXT_TEXT:187"
+  },
+  {
+   "ja": "「ｱ ｲ」は心配だ",
+   "en": "\"ｱ ｲ\" is worrying.",
+   "at": "ID307_TELOP_TEXT_TEXT:188"
+  },
+  {
+   "ja": "ナイス選択!",
+   "en": "Nice choice!",
+   "at": "ID307_TELOP_TEXT_TEXT:189"
+  },
+  {
+   "ja": "凄い!",
+   "en": "Amazing!",
+   "at": "ID307_TELOP_TEXT_TEXT:190"
+  },
+  {
+   "ja": "狙ったの! ?",
+   "en": "Was that on purpose!?",
+   "at": "ID307_TELOP_TEXT_TEXT:191"
+  },
+  {
+   "ja": "ｺさん、クールですよ!",
+   "en": "ｺ, that's cool!",
+   "at": "ID307_TELOP_TEXT_TEXT:192"
+  },
+  {
+   "ja": "ｺさん、素晴らしい選択です!",
+   "en": "ｺ, a wonderful choice!",
+   "at": "ID307_TELOP_TEXT_TEXT:193"
+  },
+  {
+   "ja": "いい場所に止まったわ",
+   "en": "Stopped in a good spot.",
+   "at": "ID307_TELOP_TEXT_TEXT:194"
+  },
+  {
+   "ja": "何か良い事がおきますよ",
+   "en": "Something good will happen.",
+   "at": "ID307_TELOP_TEXT_TEXT:195"
+  },
+  {
+   "ja": "いい場所に止まりましたね",
+   "en": "Stopped in a good spot.",
+   "at": "ID307_TELOP_TEXT_TEXT:196"
+  },
+  {
+   "ja": "赤エリアだといい事が起きるよ",
+   "en": "Good things happen in red areas.",
+   "at": "ID307_TELOP_TEXT_TEXT:197"
+  },
+  {
+   "ja": "うわぁ、悪い事が起きるの",
+   "en": "Oh no, something bad's going to happen.",
+   "at": "ID307_TELOP_TEXT_TEXT:201"
+  },
+  {
+   "ja": "何か悪い事が起こるみたい",
+   "en": "Looks like something bad will happen.",
+   "at": "ID307_TELOP_TEXT_TEXT:202"
+  },
+  {
+   "ja": "青エリアだと悪い事が起きるよ",
+   "en": "Bad things happen in blue areas.",
+   "at": "ID307_TELOP_TEXT_TEXT:203"
+  },
+  {
+   "ja": "止まってしまったかー",
+   "en": "Stopped there, huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:204"
+  },
+  {
+   "ja": "何が起きても落ち着いて",
+   "en": "Stay calm, whatever happens.",
+   "at": "ID307_TELOP_TEXT_TEXT:205"
+  },
+  {
+   "ja": "大丈夫だって!",
+   "en": "It'll be fine!",
+   "at": "ID307_TELOP_TEXT_TEXT:206"
+  },
+  {
+   "ja": "何が起こっても諦めないで",
+   "en": "Don't give up, whatever happens.",
+   "at": "ID307_TELOP_TEXT_TEXT:207"
+  },
+  {
+   "ja": "悪い事がおきるよ",
+   "en": "Something bad will happen.",
+   "at": "ID307_TELOP_TEXT_TEXT:208"
+  },
+  {
+   "ja": "後は出ないように注意!",
+   "en": "Now be careful not to go out!",
+   "at": "ID307_TELOP_TEXT_TEXT:213"
+  },
+  {
+   "ja": "よし、クリアに入った",
+   "en": "All right, in the clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:214"
+  },
+  {
+   "ja": "後ははみ出るなよ!",
+   "en": "Now don't overshoot!",
+   "at": "ID307_TELOP_TEXT_TEXT:215"
+  },
+  {
+   "ja": "次もクリアに止まれるようにね",
+   "en": "Stop in the clear next time too.",
+   "at": "ID307_TELOP_TEXT_TEXT:216"
+  },
+  {
+   "ja": "出たらアウトだ!",
+   "en": "Go out and you're done!",
+   "at": "ID307_TELOP_TEXT_TEXT:217"
+  },
+  {
+   "ja": "次でクリアに止まればいいぞ",
+   "en": "Just stop in the clear next time.",
+   "at": "ID307_TELOP_TEXT_TEXT:218"
+  },
+  {
+   "ja": "クリアから出ないように!",
+   "en": "Don't leave the clear!",
+   "at": "ID307_TELOP_TEXT_TEXT:219"
+  },
+  {
+   "ja": "クリアにうまく止まろう",
+   "en": "Stop nicely in the clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:220"
+  },
+  {
+   "ja": "次もクリアに止まればOKだ",
+   "en": "Stop in the clear next time and you're OK.",
+   "at": "ID307_TELOP_TEXT_TEXT:221"
+  },
+  {
+   "ja": "ステージクリアです",
+   "en": "Stage clear.",
+   "at": "ID307_TELOP_TEXT_TEXT:225"
+  },
+  {
+   "ja": "到着したぞ!",
+   "en": "We've arrived!",
+   "at": "ID307_TELOP_TEXT_TEXT:226"
+  },
+  {
+   "ja": "無事にたどり着いた!",
+   "en": "We made it safely!",
+   "at": "ID307_TELOP_TEXT_TEXT:227"
+  },
+  {
+   "ja": "凄い! 上手く止まれたね",
+   "en": "Amazing! Nice stop!",
+   "at": "ID307_TELOP_TEXT_TEXT:228"
+  },
+  {
+   "ja": "ナイス! いい感じだ!",
+   "en": "Nice! Looking good!",
+   "at": "ID307_TELOP_TEXT_TEXT:229"
+  },
+  {
+   "ja": "上手に止まったね!",
+   "en": "Nicely stopped!",
+   "at": "ID307_TELOP_TEXT_TEXT:230"
+  },
+  {
+   "ja": "ステージクリアだ!",
+   "en": "Stage clear!",
+   "at": "ID307_TELOP_TEXT_TEXT:231"
+  },
+  {
+   "ja": "素晴らしい選択だったよ!",
+   "en": "That was a wonderful choice!",
+   "at": "ID307_TELOP_TEXT_TEXT:232"
+  },
+  {
+   "ja": "うわぁ、行き過ぎちゃった",
+   "en": "Oh no, we went too far.",
+   "at": "ID307_TELOP_TEXT_TEXT:240"
+  },
+  {
+   "ja": "超えてしまいましたか",
+   "en": "Went past it, huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:241"
+  },
+  {
+   "ja": "オーバーランか!",
+   "en": "An overrun!",
+   "at": "ID307_TELOP_TEXT_TEXT:242"
+  },
+  {
+   "ja": "止まれなかったかぁ",
+   "en": "Couldn't stop, huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:243"
+  },
+  {
+   "ja": "惜しいー",
+   "en": "So close!",
+   "at": "ID307_TELOP_TEXT_TEXT:244"
+  },
+  {
+   "ja": "惜しかった!",
+   "en": "That was close!",
+   "at": "ID307_TELOP_TEXT_TEXT:245"
+  },
+  {
+   "ja": "あれは難しかった",
+   "en": "That was a hard one.",
+   "at": "ID307_TELOP_TEXT_TEXT:246"
+  },
+  {
+   "ja": "「ｲ」では多すぎたか",
+   "en": "\"ｲ\" was too much, huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:247"
+  },
+  {
+   "ja": "欲張りすぎたな",
+   "en": "Got too greedy.",
+   "at": "ID307_TELOP_TEXT_TEXT:248"
+  },
+  {
+   "ja": "「ｳ」ゲットしました",
+   "en": "Got \"ｳ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:252"
+  },
+  {
+   "ja": "上手に取れましたね!",
+   "en": "Nice grab!",
+   "at": "ID307_TELOP_TEXT_TEXT:253"
+  },
+  {
+   "ja": "ｺさんがアイテムを取った!",
+   "en": "ｺ got an item!",
+   "at": "ID307_TELOP_TEXT_TEXT:254"
+  },
+  {
+   "ja": "アイテムだ!",
+   "en": "An item!",
+   "at": "ID307_TELOP_TEXT_TEXT:255"
+  },
+  {
+   "ja": "アイテムは慎重に使おう!",
+   "en": "Use items carefully!",
+   "at": "ID307_TELOP_TEXT_TEXT:256"
+  },
+  {
+   "ja": "アイテムをゲット!",
+   "en": "Got an item!",
+   "at": "ID307_TELOP_TEXT_TEXT:257"
+  },
+  {
+   "ja": "アイテムが取れましたね!",
+   "en": "You got an item!",
+   "at": "ID307_TELOP_TEXT_TEXT:258"
+  },
+  {
+   "ja": "アイテムは危ない時に使おう",
+   "en": "Use items when things get risky.",
+   "at": "ID307_TELOP_TEXT_TEXT:259"
+  },
+  {
+   "ja": "アイテムはピンチになるまで温存しよう",
+   "en": "Save items until you're in a pinch.",
+   "at": "ID307_TELOP_TEXT_TEXT:260"
+  },
+  {
+   "ja": "あぁー",
+   "en": "Aaah.",
+   "at": "ID307_TELOP_TEXT_TEXT:264"
+  },
+  {
+   "ja": "おーう",
+   "en": "Ohhh.",
+   "at": "ID307_TELOP_TEXT_TEXT:265"
+  },
+  {
+   "ja": "「ｱ」に合う言葉だぞ",
+   "en": "A word that goes with \"ｱ\".",
+   "at": "ID307_TELOP_TEXT_TEXT:266"
+  },
+  {
+   "ja": "「ｱ」とはどれが良さそう?",
+   "en": "Which would go well with \"ｱ\"?",
+   "at": "ID307_TELOP_TEXT_TEXT:267"
+  },
+  {
+   "ja": "よく考えてるね",
+   "en": "You're thinking hard.",
+   "at": "ID307_TELOP_TEXT_TEXT:268"
+  },
+  {
+   "ja": "あの言葉がいいかも",
+   "en": "That word might be good.",
+   "at": "ID307_TELOP_TEXT_TEXT:269"
+  },
+  {
+   "ja": "悩んでるね",
+   "en": "You're torn.",
+   "at": "ID307_TELOP_TEXT_TEXT:270"
+  },
+  {
+   "ja": "結構考えるね",
+   "en": "Thinking pretty hard.",
+   "at": "ID307_TELOP_TEXT_TEXT:271"
+  },
+  {
+   "ja": "大丈夫? 「ｱ」だよ、頑張ってね",
+   "en": "You OK? It's \"ｱ\", hang in there.",
+   "at": "ID307_TELOP_TEXT_TEXT:277"
+  },
+  {
+   "ja": "だいぶ迷っているね",
+   "en": "You're really torn.",
+   "at": "ID307_TELOP_TEXT_TEXT:278"
+  },
+  {
+   "ja": "「ｱ」に合うのだよ? 大丈夫?",
+   "en": "One that goes with \"ｱ\"? You OK?",
+   "at": "ID307_TELOP_TEXT_TEXT:279"
+  },
+  {
+   "ja": "分からないなら勘でいったら?",
+   "en": "If you don't know, go with your gut?",
+   "at": "ID307_TELOP_TEXT_TEXT:280"
+  },
+  {
+   "ja": "大丈夫! 落ち着いて考えよう!",
+   "en": "It's OK! Calm down and think!",
+   "at": "ID307_TELOP_TEXT_TEXT:281"
+  },
+  {
+   "ja": "ゆっくり考えたらいいよ",
+   "en": "Take your time.",
+   "at": "ID307_TELOP_TEXT_TEXT:282"
+  },
+  {
+   "ja": "スタートは任せました",
+   "en": "I'll leave the start to you.",
+   "at": "ID307_TELOP_TEXT_TEXT:289"
+  },
+  {
+   "ja": "頑張って",
+   "en": "Hang in there.",
+   "at": "ID307_TELOP_TEXT_TEXT:290"
+  },
+  {
+   "ja": "慎重にね",
+   "en": "Carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:291"
+  },
+  {
+   "ja": "多分あれかな",
+   "en": "Probably that one.",
+   "at": "ID307_TELOP_TEXT_TEXT:292"
+  },
+  {
+   "ja": "あれだと思うな",
+   "en": "I think it's that one.",
+   "at": "ID307_TELOP_TEXT_TEXT:293"
+  },
+  {
+   "ja": "悩むね",
+   "en": "Tough choice.",
+   "at": "ID307_TELOP_TEXT_TEXT:294"
+  },
+  {
+   "ja": "後、3回だよ",
+   "en": "3 more to go.",
+   "at": "ID307_TELOP_TEXT_TEXT:301"
+  },
+  {
+   "ja": "まだ3回あるよ",
+   "en": "Still 3 more.",
+   "at": "ID307_TELOP_TEXT_TEXT:302"
+  },
+  {
+   "ja": "あと3回移動だ",
+   "en": "3 more moves.",
+   "at": "ID307_TELOP_TEXT_TEXT:303"
+  },
+  {
+   "ja": "やっぱりあれかな",
+   "en": "Maybe that one after all.",
+   "at": "ID307_TELOP_TEXT_TEXT:304"
+  },
+  {
+   "ja": "どれがいいかな",
+   "en": "Which one is good?",
+   "at": "ID307_TELOP_TEXT_TEXT:305"
+  },
+  {
+   "ja": "移動は後、3回!",
+   "en": "3 more moves!",
+   "at": "ID307_TELOP_TEXT_TEXT:306"
+  },
+  {
+   "ja": "後、2回だよ",
+   "en": "2 more to go.",
+   "at": "ID307_TELOP_TEXT_TEXT:313"
+  },
+  {
+   "ja": "大丈夫だって",
+   "en": "It'll be fine.",
+   "at": "ID307_TELOP_TEXT_TEXT:315"
+  },
+  {
+   "ja": "行けるよ!",
+   "en": "You can do it!",
+   "at": "ID307_TELOP_TEXT_TEXT:316"
+  },
+  {
+   "ja": "問題ないって",
+   "en": "No problem.",
+   "at": "ID307_TELOP_TEXT_TEXT:318"
+  },
+  {
+   "ja": "最後だよ!",
+   "en": "The last one!",
+   "at": "ID307_TELOP_TEXT_TEXT:325"
+  },
+  {
+   "ja": "最後の移動だよ",
+   "en": "The last move.",
+   "at": "ID307_TELOP_TEXT_TEXT:326"
+  },
+  {
+   "ja": "ラストだよ!",
+   "en": "The last one!",
+   "at": "ID307_TELOP_TEXT_TEXT:327"
+  },
+  {
+   "ja": "止まるんだよ!",
+   "en": "Stop!",
+   "at": "ID307_TELOP_TEXT_TEXT:328"
+  },
+  {
+   "ja": "ラストですよ",
+   "en": "The last one.",
+   "at": "ID307_TELOP_TEXT_TEXT:330"
+  },
+  {
+   "ja": "わーぉ",
+   "en": "Wowww.",
+   "at": "ID307_TELOP_TEXT_TEXT:337"
+  },
+  {
+   "ja": "うおっ",
+   "en": "Whoa.",
+   "at": "ID307_TELOP_TEXT_TEXT:339"
+  },
+  {
+   "ja": "おぉお",
+   "en": "Ooooh.",
+   "at": "ID307_TELOP_TEXT_TEXT:340"
+  },
+  {
+   "ja": "おっ",
+   "en": "Oh.",
+   "at": "ID307_TELOP_TEXT_TEXT:341"
+  },
+  {
+   "ja": "おおっ",
+   "en": "Ooh.",
+   "at": "ID307_TELOP_TEXT_TEXT:342"
+  },
+  {
+   "ja": "おーお!",
+   "en": "Oh-ho!",
+   "at": "ID307_TELOP_TEXT_TEXT:343"
+  },
+  {
+   "ja": "キャー!",
+   "en": "Eek!",
+   "at": "ID307_TELOP_TEXT_TEXT:344"
+  },
+  {
+   "ja": "わー!",
+   "en": "Waah!",
+   "at": "ID307_TELOP_TEXT_TEXT:345"
+  },
+  {
+   "ja": "わーお!",
+   "en": "Wow!",
+   "at": "ID307_TELOP_TEXT_TEXT:346"
+  },
+  {
+   "ja": "あっ",
+   "en": "Ah.",
+   "at": "ID307_TELOP_TEXT_TEXT:352"
+  },
+  {
+   "ja": "あー",
+   "en": "Aah.",
+   "at": "ID307_TELOP_TEXT_TEXT:353"
+  },
+  {
+   "ja": "ああー",
+   "en": "Aaah.",
+   "at": "ID307_TELOP_TEXT_TEXT:354"
+  },
+  {
+   "ja": "あれ",
+   "en": "Huh.",
+   "at": "ID307_TELOP_TEXT_TEXT:355"
+  },
+  {
+   "ja": "あれれ",
+   "en": "Huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:356"
+  },
+  {
+   "ja": "あら",
+   "en": "Oh my.",
+   "at": "ID307_TELOP_TEXT_TEXT:357"
+  },
+  {
+   "ja": "あらら",
+   "en": "Oh dear.",
+   "at": "ID307_TELOP_TEXT_TEXT:358"
+  },
+  {
+   "ja": "うう",
+   "en": "Ugh.",
+   "at": "ID307_TELOP_TEXT_TEXT:359"
+  },
+  {
+   "ja": "うそー",
+   "en": "No way!",
+   "at": "ID307_TELOP_TEXT_TEXT:360"
+  },
+  {
+   "ja": "うわぁ",
+   "en": "Whoa.",
+   "at": "ID307_TELOP_TEXT_TEXT:361"
+  },
+  {
+   "ja": "えっ",
+   "en": "Eh?",
+   "at": "ID307_TELOP_TEXT_TEXT:362"
+  },
+  {
+   "ja": "えー",
+   "en": "Huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:363"
+  },
+  {
+   "ja": "ファイトだ",
+   "en": "Fight!",
+   "at": "ID307_TELOP_TEXT_TEXT:367"
+  },
+  {
+   "ja": "頑張るんだぞ",
+   "en": "Do your best!",
+   "at": "ID307_TELOP_TEXT_TEXT:368"
+  },
+  {
+   "ja": "応援してるぞ",
+   "en": "I'm rooting for you!",
+   "at": "ID307_TELOP_TEXT_TEXT:369"
+  },
+  {
+   "ja": "信じてるからな",
+   "en": "I believe in you.",
+   "at": "ID307_TELOP_TEXT_TEXT:370"
+  },
+  {
+   "ja": "ワクワクする",
+   "en": "How exciting.",
+   "at": "ID307_TELOP_TEXT_TEXT:371"
+  },
+  {
+   "ja": "ドキドキする",
+   "en": "My heart's pounding.",
+   "at": "ID307_TELOP_TEXT_TEXT:372"
+  },
+  {
+   "ja": "まるで冒険だぜ",
+   "en": "It's like an adventure.",
+   "at": "ID307_TELOP_TEXT_TEXT:373"
+  },
+  {
+   "ja": "慎重に",
+   "en": "Carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:377"
+  },
+  {
+   "ja": "落ち着いて",
+   "en": "Stay calm.",
+   "at": "ID307_TELOP_TEXT_TEXT:379"
+  },
+  {
+   "ja": "間違えないでよ",
+   "en": "Don't mess up.",
+   "at": "ID307_TELOP_TEXT_TEXT:380"
+  },
+  {
+   "ja": "止まるだけ!",
+   "en": "Just stop!",
+   "at": "ID307_TELOP_TEXT_TEXT:381"
+  },
+  {
+   "ja": "一息つけるね",
+   "en": "We can catch our breath.",
+   "at": "ID307_TELOP_TEXT_TEXT:387"
+  },
+  {
+   "ja": "安心しました",
+   "en": "What a relief.",
+   "at": "ID307_TELOP_TEXT_TEXT:388"
+  },
+  {
+   "ja": "ドキドキでした",
+   "en": "My heart was pounding.",
+   "at": "ID307_TELOP_TEXT_TEXT:389"
+  },
+  {
+   "ja": "怖かったぁ",
+   "en": "That was scary.",
+   "at": "ID307_TELOP_TEXT_TEXT:390"
+  },
+  {
+   "ja": "フー、安心した",
+   "en": "Phew, what a relief.",
+   "at": "ID307_TELOP_TEXT_TEXT:391"
+  },
+  {
+   "ja": "やった! 到着だ!",
+   "en": "Yay! We've arrived!",
+   "at": "ID307_TELOP_TEXT_TEXT:392"
+  },
+  {
+   "ja": "大事なアイテムだ",
+   "en": "An important item.",
+   "at": "ID307_TELOP_TEXT_TEXT:397"
+  },
+  {
+   "ja": "大事に使え",
+   "en": "Use it wisely.",
+   "at": "ID307_TELOP_TEXT_TEXT:398"
+  },
+  {
+   "ja": "いい感じだ",
+   "en": "Looking good!",
+   "at": "ID307_TELOP_TEXT_TEXT:399"
+  },
+  {
+   "ja": "おぉ、いいねぇ",
+   "en": "Ooh, nice.",
+   "at": "ID307_TELOP_TEXT_TEXT:400"
+  },
+  {
+   "ja": "ナイス! いい選択だった",
+   "en": "Nice! Good choice.",
+   "at": "ID307_TELOP_TEXT_TEXT:401"
+  },
+  {
+   "ja": "到着したら旗を立てるぞ!",
+   "en": "When we arrive, I'll plant a flag!",
+   "at": "ID307_TELOP_TEXT_TEXT:407"
+  },
+  {
+   "ja": "到着したら名前をつけよう!",
+   "en": "When we arrive, let's name it!",
+   "at": "ID307_TELOP_TEXT_TEXT:408"
+  },
+  {
+   "ja": "俺が一番に星に立つぞ!",
+   "en": "I'll be first to stand on the planet!",
+   "at": "ID307_TELOP_TEXT_TEXT:409"
+  },
+  {
+   "ja": "なんで?",
+   "en": "Why?",
+   "at": "ID307_TELOP_TEXT_TEXT:417"
+  },
+  {
+   "ja": "私も! 私も!",
+   "en": "Me too! Me too!",
+   "at": "ID307_TELOP_TEXT_TEXT:418"
+  },
+  {
+   "ja": "アンド星とかどう？",
+   "en": "How about Planet AND?",
+   "at": "ID307_TELOP_TEXT_TEXT:419"
+  },
+  {
+   "ja": "コトバ星とかどう？",
+   "en": "How about Planet Kotoba?",
+   "at": "ID307_TELOP_TEXT_TEXT:420"
+  },
+  {
+   "ja": "ワード星とかどう？",
+   "en": "How about Planet Word?",
+   "at": "ID307_TELOP_TEXT_TEXT:421"
+  },
+  {
+   "ja": "タンゴ星とかどう？",
+   "en": "How about Planet Tango?",
+   "at": "ID307_TELOP_TEXT_TEXT:422"
+  },
+  {
+   "ja": "フレーズ星とかどお？",
+   "en": "How about Planet Phrase?",
+   "at": "ID307_TELOP_TEXT_TEXT:423"
+  },
+  {
+   "ja": "男って単純ね・・・",
+   "en": "Men are so simple...",
+   "at": "ID307_TELOP_TEXT_TEXT:424"
+  },
+  {
+   "ja": "船から出られるの?",
+   "en": "Can we leave the ship?",
+   "at": "ID307_TELOP_TEXT_TEXT:425"
+  },
+  {
+   "ja": "気がはやいね",
+   "en": "You're getting ahead of yourself.",
+   "at": "ID307_TELOP_TEXT_TEXT:426"
+  },
+  {
+   "ja": "到着した星はケンサク星だぜ",
+   "en": "We've arrived at Planet Search!",
+   "at": "ID307_TELOP_TEXT_TEXT:427"
+  },
+  {
+   "ja": "この星は人が住めそうだ!",
+   "en": "People could live on this planet!",
+   "at": "ID307_TELOP_TEXT_TEXT:428"
+  },
+  {
+   "ja": "この星は俺の物だ!",
+   "en": "This planet is mine!",
+   "at": "ID307_TELOP_TEXT_TEXT:429"
+  },
+  {
+   "ja": "嘘でしょ",
+   "en": "No way.",
+   "at": "ID307_TELOP_TEXT_TEXT:437"
+  },
+  {
+   "ja": "ホントなの?",
+   "en": "Really?",
+   "at": "ID307_TELOP_TEXT_TEXT:438"
+  },
+  {
+   "ja": "オシャレな名前ね",
+   "en": "What a stylish name.",
+   "at": "ID307_TELOP_TEXT_TEXT:439"
+  },
+  {
+   "ja": "いや、アンド星でしょ",
+   "en": "No, it's Planet AND.",
+   "at": "ID307_TELOP_TEXT_TEXT:440"
+  },
+  {
+   "ja": "いや、コトバ星でしょ",
+   "en": "No, it's Planet Kotoba.",
+   "at": "ID307_TELOP_TEXT_TEXT:441"
+  },
+  {
+   "ja": "いや、ワード星でしょ",
+   "en": "No, it's Planet Word.",
+   "at": "ID307_TELOP_TEXT_TEXT:442"
+  },
+  {
+   "ja": "いや、タンゴ星でしょ",
+   "en": "No, it's Planet Tango.",
+   "at": "ID307_TELOP_TEXT_TEXT:443"
+  },
+  {
+   "ja": "いや、フレーズ星でしょ",
+   "en": "No, it's Planet Phrase.",
+   "at": "ID307_TELOP_TEXT_TEXT:444"
+  },
+  {
+   "ja": "じゃあ住めば?",
+   "en": "Then why not live there?",
+   "at": "ID307_TELOP_TEXT_TEXT:445"
+  },
+  {
+   "ja": "宇宙人と間違われるよ",
+   "en": "They'll think you're an alien.",
+   "at": "ID307_TELOP_TEXT_TEXT:446"
+  },
+  {
+   "ja": "置いてくわよ",
+   "en": "I'll leave you behind.",
+   "at": "ID307_TELOP_TEXT_TEXT:447"
+  },
+  {
+   "ja": "クリアが広がるぞ",
+   "en": "The clear area grows!",
+   "at": "ID307_TELOP_TEXT_TEXT:448"
+  },
+  {
+   "ja": "やったね",
+   "en": "Nice!",
+   "at": "ID307_TELOP_TEXT_TEXT:449"
+  },
+  {
+   "ja": "クリアが大きく広がるぞ",
+   "en": "The clear area grows a lot!",
+   "at": "ID307_TELOP_TEXT_TEXT:450"
+  },
+  {
+   "ja": "クリア間違いなしよ",
+   "en": "A sure clear!",
+   "at": "ID307_TELOP_TEXT_TEXT:451"
+  },
+  {
+   "ja": "クリアが小さくなるぞ",
+   "en": "The clear area shrinks!",
+   "at": "ID307_TELOP_TEXT_TEXT:452"
+  },
+  {
+   "ja": "まずいぞ",
+   "en": "Uh-oh.",
+   "at": "ID307_TELOP_TEXT_TEXT:453"
+  },
+  {
+   "ja": "クリアが一気に小さくなるぞ",
+   "en": "The clear area shrinks a lot!",
+   "at": "ID307_TELOP_TEXT_TEXT:454"
+  },
+  {
+   "ja": "どうにかしないと",
+   "en": "Gotta do something.",
+   "at": "ID307_TELOP_TEXT_TEXT:455"
+  },
+  {
+   "ja": "さらに移動だ",
+   "en": "Moving even more.",
+   "at": "ID307_TELOP_TEXT_TEXT:456"
+  },
+  {
+   "ja": "いいぞー",
+   "en": "All right!",
+   "at": "ID307_TELOP_TEXT_TEXT:457"
+  },
+  {
+   "ja": "後ろに戻るぞ",
+   "en": "Going backward!",
+   "at": "ID307_TELOP_TEXT_TEXT:458"
+  },
+  {
+   "ja": "危ないぞ",
+   "en": "Careful!",
+   "at": "ID307_TELOP_TEXT_TEXT:459"
+  },
+  {
+   "ja": "最大ヒット数のコトバだぞ",
+   "en": "The word with the most hits!",
+   "at": "ID307_TELOP_TEXT_TEXT:460"
+  },
+  {
+   "ja": "一気に移動できるぞ",
+   "en": "We can move a lot at once.",
+   "at": "ID307_TELOP_TEXT_TEXT:461"
+  },
+  {
+   "ja": "小さいヒット数のコトバだ",
+   "en": "A word with few hits.",
+   "at": "ID307_TELOP_TEXT_TEXT:462"
+  },
+  {
+   "ja": "移動を抑えられるね",
+   "en": "We can hold back our movement.",
+   "at": "ID307_TELOP_TEXT_TEXT:463"
+  },
+  {
+   "ja": "えらべるコトバが3つになるぞ",
+   "en": "Only 3 words to choose from!",
+   "at": "ID307_TELOP_TEXT_TEXT:464"
+  },
+  {
+   "ja": "慎重に選ぼう",
+   "en": "Choose carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:465"
+  },
+  {
+   "ja": "えらべるコトバが2つになるぞ",
+   "en": "Only 2 words to choose from!",
+   "at": "ID307_TELOP_TEXT_TEXT:466"
+  },
+  {
+   "ja": "よく考えないと",
+   "en": "Gotta think hard.",
+   "at": "ID307_TELOP_TEXT_TEXT:467"
+  },
+  {
+   "ja": "いいね",
+   "en": "Nice.",
+   "at": "ID307_TELOP_TEXT_TEXT:469"
+  },
+  {
+   "ja": "もう一度やりなおせるぞ",
+   "en": "You can try again!",
+   "at": "ID307_TELOP_TEXT_TEXT:472"
+  },
+  {
+   "ja": "クリアを大きくできるぞ",
+   "en": "You can enlarge the clear area!",
+   "at": "ID307_TELOP_TEXT_TEXT:478"
+  },
+  {
+   "ja": "大きくとめよう",
+   "en": "Stop it big.",
+   "at": "ID307_TELOP_TEXT_TEXT:479"
+  },
+  {
+   "ja": "クリアを移動できるぞ",
+   "en": "You can move the clear area!",
+   "at": "ID307_TELOP_TEXT_TEXT:480"
+  },
+  {
+   "ja": "うまい位置に止めよう",
+   "en": "Stop it in a good spot.",
+   "at": "ID307_TELOP_TEXT_TEXT:481"
+  },
+  {
+   "ja": "青のエリアを無効にするぞ",
+   "en": "Blue areas are disabled!",
+   "at": "ID307_TELOP_TEXT_TEXT:482"
+  },
+  {
+   "ja": "安心して進もう",
+   "en": "Go ahead without worry.",
+   "at": "ID307_TELOP_TEXT_TEXT:483"
+  },
+  {
+   "ja": "青エリアが全部消えた",
+   "en": "All the blue areas vanished!",
+   "at": "ID307_TELOP_TEXT_TEXT:484"
+  },
+  {
+   "ja": "これで安心だ",
+   "en": "Now we're safe.",
+   "at": "ID307_TELOP_TEXT_TEXT:485"
+  },
+  {
+   "ja": "青エリアが赤に変わった",
+   "en": "The blue areas turned red!",
+   "at": "ID307_TELOP_TEXT_TEXT:486"
+  },
+  {
+   "ja": "慎重に行こう",
+   "en": "Let's go carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:489"
+  },
+  {
+   "ja": "助かったね",
+   "en": "That saved us.",
+   "at": "ID307_TELOP_TEXT_TEXT:491"
+  },
+  {
+   "ja": "出る単語が難しくなるぞ",
+   "en": "The words will get harder!",
+   "at": "ID307_TELOP_TEXT_TEXT:492"
+  },
+  {
+   "ja": "しゅっぱーつ!",
+   "en": "Departure!",
+   "at": "ID307_TELOP_TEXT_TEXT:499"
+  },
+  {
+   "ja": "ドキドキするー",
+   "en": "I'm so nervous!",
+   "at": "ID307_TELOP_TEXT_TEXT:500"
+  },
+  {
+   "ja": "安全運転をしましょう",
+   "en": "Let's drive safely.",
+   "at": "ID307_TELOP_TEXT_TEXT:501"
+  },
+  {
+   "ja": "慎重に進みましょう",
+   "en": "Let's proceed carefully.",
+   "at": "ID307_TELOP_TEXT_TEXT:502"
+  },
+  {
+   "ja": "厳しいかもね",
+   "en": "Might be tough.",
+   "at": "ID307_TELOP_TEXT_TEXT:503"
+  },
+  {
+   "ja": "何が起こるのかな?",
+   "en": "What will happen?",
+   "at": "ID307_TELOP_TEXT_TEXT:504"
+  },
+  {
+   "ja": "頑張って行きましょう",
+   "en": "Let's do our best.",
+   "at": "ID307_TELOP_TEXT_TEXT:505"
+  },
+  {
+   "ja": "まだ余裕だよね?",
+   "en": "Still plenty of room, right?",
+   "at": "ID307_TELOP_TEXT_TEXT:506"
+  },
+  {
+   "ja": "今度も大丈夫かな?",
+   "en": "Will it be OK this time too?",
+   "at": "ID307_TELOP_TEXT_TEXT:507"
+  },
+  {
+   "ja": "ラスト、頑張れ!",
+   "en": "Last one, hang in there!",
+   "at": "ID307_TELOP_TEXT_TEXT:508"
+  },
+  {
+   "ja": "行ける行ける!",
+   "en": "You can do it, you can do it!",
+   "at": "ID307_TELOP_TEXT_TEXT:509"
+  },
+  {
+   "ja": "気を抜かないで!",
+   "en": "Stay focused!",
+   "at": "ID307_TELOP_TEXT_TEXT:510"
+  },
+  {
+   "ja": "もうちょっと!",
+   "en": "Just a bit more!",
+   "at": "ID307_TELOP_TEXT_TEXT:511"
+  },
+  {
+   "ja": "最後だ!",
+   "en": "The last one!",
+   "at": "ID307_TELOP_TEXT_TEXT:512"
+  },
+  {
+   "ja": "ここで使うの?",
+   "en": "You're using it here?",
+   "at": "ID307_TELOP_TEXT_TEXT:513"
+  },
+  {
+   "ja": "よしよし!",
+   "en": "Good, good!",
+   "at": "ID307_TELOP_TEXT_TEXT:514"
+  },
+  {
+   "ja": "わーお",
+   "en": "Wow.",
+   "at": "ID307_TELOP_TEXT_TEXT:515"
+  },
+  {
+   "ja": "うわー…",
+   "en": "Oh no...",
+   "at": "ID307_TELOP_TEXT_TEXT:516"
+  },
+  {
+   "ja": "ありゃあ…",
+   "en": "Uh-oh...",
+   "at": "ID307_TELOP_TEXT_TEXT:517"
+  },
+  {
+   "ja": "ｺ船長! 頑張って!",
+   "en": "Captain ｺ! Hang in there!",
+   "at": "ID307_TELOP_TEXT_TEXT:518"
+  },
+  {
+   "ja": "ｺ艦長! 応援してます!",
+   "en": "Commander ｺ! We're rooting for you!",
+   "at": "ID307_TELOP_TEXT_TEXT:519"
+  },
+  {
+   "ja": "冒険に出発だ!",
+   "en": "Off on an adventure!",
+   "at": "ID307_TELOP_TEXT_TEXT:520"
+  },
+  {
+   "ja": "移住先を見つけよう!",
+   "en": "Let's find a new home!",
+   "at": "ID307_TELOP_TEXT_TEXT:521"
+  },
+  {
+   "ja": "未知なる惑星へ行こう!",
+   "en": "To an unknown planet!",
+   "at": "ID307_TELOP_TEXT_TEXT:522"
+  },
+  {
+   "ja": "宇宙人と出会えるかも",
+   "en": "We might meet aliens.",
+   "at": "ID307_TELOP_TEXT_TEXT:523"
+  },
+  {
+   "ja": "何かおこりそうで心配な旅だ",
+   "en": "A worrying trip; something might happen.",
+   "at": "ID307_TELOP_TEXT_TEXT:524"
+  },
+  {
+   "ja": "宇宙旅行だ!",
+   "en": "A space trip!",
+   "at": "ID307_TELOP_TEXT_TEXT:525"
+  },
+  {
+   "ja": "宇宙人と友達になるぞ!",
+   "en": "I'll make friends with aliens!",
+   "at": "ID307_TELOP_TEXT_TEXT:526"
+  },
+  {
+   "ja": "星を渡るゲームだから・・・",
+   "en": "It's a planet-hopping game, so...",
+   "at": "ID307_TELOP_TEXT_TEXT:527"
+  },
+  {
+   "ja": "なれたらいいね",
+   "en": "Hope you can.",
+   "at": "ID307_TELOP_TEXT_TEXT:528"
+  },
+  {
+   "ja": "避けて進もう",
+   "en": "Let's avoid them.",
+   "at": "ID307_TELOP_TEXT_TEXT:529"
+  },
+  {
+   "ja": "うまくよけよう",
+   "en": "Dodge them nicely.",
+   "at": "ID307_TELOP_TEXT_TEXT:530"
+  },
+  {
+   "ja": "前途多難だ",
+   "en": "A rocky road ahead.",
+   "at": "ID307_TELOP_TEXT_TEXT:531"
+  },
+  {
+   "ja": "宇宙人の手によって、クリアが離れた・・・",
+   "en": "Aliens moved the clear area away...",
+   "at": "ID307_TELOP_TEXT_TEXT:532"
+  },
+  {
+   "ja": "うへぇ、クリアが遠くなった・・・",
+   "en": "Ugh, the clear area got farther...",
+   "at": "ID307_TELOP_TEXT_TEXT:533"
+  },
+  {
+   "ja": "なんということだ・・・",
+   "en": "Oh, no...",
+   "at": "ID307_TELOP_TEXT_TEXT:534"
+  },
+  {
+   "ja": "こんなことが・・・",
+   "en": "How could this happen...",
+   "at": "ID307_TELOP_TEXT_TEXT:535"
+  },
+  {
+   "ja": "エイリアンにエリアを遠くされた!",
+   "en": "The aliens alienated the area!",
+   "at": "ID307_TELOP_TEXT_TEXT:536"
+  },
+  {
+   "ja": "ギャグのつもり?",
+   "en": "Was that supposed to be a joke?",
+   "at": "ID307_TELOP_TEXT_TEXT:537"
+  },
+  {
+   "ja": "君が遠くに行って欲しくなった",
+   "en": "Now I want YOU to go far away.",
+   "at": "ID307_TELOP_TEXT_TEXT:538"
+  },
+  {
+   "ja": "そうだね、で?",
+   "en": "Right. And?",
+   "at": "ID307_TELOP_TEXT_TEXT:539"
+  },
+  {
+   "ja": "これが宇宙人のパワーか! ?",
+   "en": "Is this the power of aliens!?",
+   "at": "ID307_TELOP_TEXT_TEXT:540"
+  },
+  {
+   "ja": "そりゃないわ!",
+   "en": "Come on!",
+   "at": "ID307_TELOP_TEXT_TEXT:541"
+  },
+  {
+   "ja": "嘘ぉぉん!",
+   "en": "No waaay!",
+   "at": "ID307_TELOP_TEXT_TEXT:542"
+  },
+  {
+   "ja": "楽には到着できないか",
+   "en": "Can't arrive easily, huh?",
+   "at": "ID307_TELOP_TEXT_TEXT:543"
+  },
+  {
+   "ja": "これが宇宙の脅威か・・・",
+   "en": "So this is the menace of space...",
+   "at": "ID307_TELOP_TEXT_TEXT:544"
+  },
+  {
+   "ja": "まさかこのタイミングで・・・",
+   "en": "At this timing, of all times...",
+   "at": "ID307_TELOP_TEXT_TEXT:545"
+  }
+ ]
+}

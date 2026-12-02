@@ -1,0 +1,27 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "あなたの㌫タイプﾀを えらんで下さい。タイプごとに手に入る㌫アイテムﾀが変わります。",
+   "en": "Choose your ㌫typeﾀ. The ㌫itemsﾀ you can get depend on your type.",
+   "at": "ticker_quest:100"
+  },
+  {
+   "ja": "使用しません",
+   "en": "Unused",
+   "at": "ticker_quest:101"
+  },
+  {
+   "ja": "㌫お題ﾀと㌫アンドケンサクﾀする㌫カードﾀをえらんで下さい。",
+   "en": "Choose a ㌫cardﾀ to ㌫AND Searchﾀ with the ㌫Topicﾀ.",
+   "at": "ticker_quest:103"
+  },
+  {
+   "ja": "使用する㌫アイテムﾀをえらんで下さい。発動に失敗したアイテムは ㌫手元にもどりますﾀ。",
+   "en": "Choose an ㌫itemﾀ to use. Items that fail to activate ㌫return to your handﾀ.",
+   "at": "ticker_quest:105"
+  }
+ ]
+}

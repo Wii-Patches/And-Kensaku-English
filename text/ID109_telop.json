@@ -1,0 +1,308 @@
+{
+ "files": [
+  "src/109_shiritori/109_shiritori.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "はい、こちら、検索サポートセンターです。",
+   "en": "Hello, this is the Search Support Center.",
+   "at": "ID109_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "ヒントをお教えします。",
+   "en": "Let me give you a hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "ｴ、ｴ、わ、",
+   "en": "ｴ, ｴ is...",
+   "at": "ID109_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "間違いない選択です。",
+   "en": "a sure choice.",
+   "at": "ID109_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "ｴ、ですよ。またどうぞ、ご利用ください。",
+   "en": "It's ｴ. Please call again anytime.",
+   "at": "ID109_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "もしもし、ｺさん? ヒントですね?",
+   "en": "Hello, ｺ? You need a hint?",
+   "at": "ID109_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "ｵ、にぴったりな言葉ですけど、",
+   "en": "The word that fits ｵ perfectly...",
+   "at": "ID109_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "ｵ、にわ、ｶ、という言葉がぴったりです。",
+   "en": "For ｵ, the word ｶ fits perfectly.",
+   "at": "ID109_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "ｵ、と、ｶ、です。がんばってください。",
+   "en": "ｵ and ｶ. Good luck.",
+   "at": "ID109_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "もしもし、ｺか!? 一回しか言わないからよく聞け!",
+   "en": "Hello, ｺ!? I'm only saying this once, so listen up!",
+   "at": "ID109_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "ｴ、ｴ、だ! いいかｴ、だぞ!",
+   "en": "ｴ, ｴ! Got it? ｴ!",
+   "at": "ID109_TELOP_TEXT_TEXT:11"
+  },
+  {
+   "ja": "わかったか? じゃあもう一回だけ言ってやる!",
+   "en": "Understand? Then I'll say it one more time!",
+   "at": "ID109_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "ｴ、だ! ｴ、だぞ! ｴ、に間違いねえ!  いいかｴ、だからな!",
+   "en": "ｴ! It's ｴ! No doubt about it, ｴ! Remember, ｴ!",
+   "at": "ID109_TELOP_TEXT_TEXT:13"
+  },
+  {
+   "ja": "ぐわあっ!! ちきしょう、やりやがったな!",
+   "en": "Gwaah!! Darn it, you got me!",
+   "at": "ID109_TELOP_TEXT_TEXT:14"
+  },
+  {
+   "ja": "よおｺ、ヒントだな。",
+   "en": "Yo, ｺ, you want a hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "よく聞けよ、",
+   "en": "Listen close,",
+   "at": "ID109_TELOP_TEXT_TEXT:16"
+  },
+  {
+   "ja": "ｴ、だぜ、",
+   "en": "it's ｴ,",
+   "at": "ID109_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "ｴ、がヒントだ。",
+   "en": "ｴ is the hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:18"
+  },
+  {
+   "ja": "じゃあな",
+   "en": "Later.",
+   "at": "ID109_TELOP_TEXT_TEXT:19"
+  },
+  {
+   "ja": "ｺくん、ヒントが欲しいのね?",
+   "en": "ｺ, you want a hint?",
+   "at": "ID109_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "ヒントは、ｴ、よ。",
+   "en": "The hint is ｴ.",
+   "at": "ID109_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "もう一度言うわね、",
+   "en": "I'll say it again:",
+   "at": "ID109_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "ｴ、がヒントよ。",
+   "en": "ｴ is the hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "それじゃ頑張ってね",
+   "en": "Good luck, then.",
+   "at": "ID109_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "もしもし、よく聞いて。",
+   "en": "Hello, listen carefully.",
+   "at": "ID109_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "ｴ、ｴ、よ、",
+   "en": "ｴ, ｴ...",
+   "at": "ID109_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "あたしとあなたをつなぐキーワード、",
+   "en": "the keyword that connects you and me,",
+   "at": "ID109_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "それが、ｴ、なの。",
+   "en": "that's ｴ.",
+   "at": "ID109_TELOP_TEXT_TEXT:30"
+  },
+  {
+   "ja": "みんなには内緒よ、じゃあね",
+   "en": "Keep it a secret from everyone. Bye.",
+   "at": "ID109_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "もしもしｺ、答えがわからないか?",
+   "en": "Hello, ｺ, can't figure out the answer?",
+   "at": "ID109_TELOP_TEXT_TEXT:33"
+  },
+  {
+   "ja": "しかたない、特別だぞ?",
+   "en": "Oh well, just this once, OK?",
+   "at": "ID109_TELOP_TEXT_TEXT:34"
+  },
+  {
+   "ja": "ヒントは、ｴ、だ、",
+   "en": "The hint is ｴ,",
+   "at": "ID109_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "ｴ、だぞ、ｴ、がヒントだ",
+   "en": "ｴ, I said. ｴ is the hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:36"
+  },
+  {
+   "ja": "じゃあな、明日は遅刻するなよ",
+   "en": "See ya. Don't be late tomorrow.",
+   "at": "ID109_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "ｵ、にわ、ｶ、がよい組み合わせです。",
+   "en": "ｵ and ｶ make a good combination.",
+   "at": "ID109_TELOP_TEXT_TEXT:41"
+  },
+  {
+   "ja": "もう一度、ｵ、と、ｶ、わ、よい組み合わせです。",
+   "en": "Once more: ｵ and ｶ make a good combination.",
+   "at": "ID109_TELOP_TEXT_TEXT:42"
+  },
+  {
+   "ja": "それでは、引き続き頑張ってください。",
+   "en": "Please keep up the good work.",
+   "at": "ID109_TELOP_TEXT_TEXT:43"
+  },
+  {
+   "ja": "もしもし、ｺだね",
+   "en": "Hello, is that ｺ?",
+   "at": "ID109_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "じゃあヒントだよ",
+   "en": "Here's a hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "ｵ、にわ、ｶ、がつながるよ",
+   "en": "ｵ connects with ｶ.",
+   "at": "ID109_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "もう一度、ｵ、わ、ｶ、とつながるからね",
+   "en": "Once more, ｵ connects with ｶ.",
+   "at": "ID109_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "じゃあがんばってね、たまには帰ってくるんだよ",
+   "en": "Good luck, and come home once in a while.",
+   "at": "ID109_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "ｺ、電話ありがとう。",
+   "en": "ｺ, thanks for calling.",
+   "at": "ID109_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "僕のヒントを聞いてくれ",
+   "en": "Listen to my hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "ｵ、と、ｶ、わ、きっとつながる",
+   "en": "ｵ and ｶ will surely connect.",
+   "at": "ID109_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "ｵ、と、ｶ、わ、きっときっとつながる",
+   "en": "ｵ and ｶ will surely, surely connect.",
+   "at": "ID109_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "明日が見えなくなったらまた電話してくれ、アデュー",
+   "en": "If you lose sight of tomorrow, call me again. Adieu.",
+   "at": "ID109_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "ｺくん、ヒントがほしいのね?",
+   "en": "ｺ, you want a hint?",
+   "at": "ID109_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "ヒントを言うよ",
+   "en": "Here's the hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:58"
+  },
+  {
+   "ja": "ｵ、わ、ｶ、となら合いそうよ",
+   "en": "ｵ seems to go well with ｶ.",
+   "at": "ID109_TELOP_TEXT_TEXT:59"
+  },
+  {
+   "ja": "ｵ、わ、ｶ、と合うはずよ",
+   "en": "ｵ should go with ｶ.",
+   "at": "ID109_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "それじゃあ頑張ってね",
+   "en": "Good luck, then.",
+   "at": "ID109_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "もしもし、ｺだな",
+   "en": "Hello, ｺ, is it?",
+   "at": "ID109_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "おとなしく言うことを聞くんだ",
+   "en": "Do as you're told, quietly.",
+   "at": "ID109_TELOP_TEXT_TEXT:64"
+  },
+  {
+   "ja": "ｵ、と、ｶ、わ、つながるぞ",
+   "en": "ｵ and ｶ connect.",
+   "at": "ID109_TELOP_TEXT_TEXT:65"
+  },
+  {
+   "ja": "もう一度言う、ｵ、わ、ｶ、とつながる",
+   "en": "I'll say it again: ｵ connects with ｶ.",
+   "at": "ID109_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "素直に聞いておいたほうが身のためだぞ、じゃあな",
+   "en": "You'd better listen, for your own good. Bye.",
+   "at": "ID109_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "ヒントです。",
+   "en": "Here's a hint.",
+   "at": "ID109_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "ｴ、ｴ、の組み合わせはどこかに置くことができます。",
+   "en": "The combination ｴ, ｴ can be placed somewhere.",
+   "at": "ID109_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "引き続き頑張ってください。",
+   "en": "Please keep up the good work.",
+   "at": "ID109_TELOP_TEXT_TEXT:71"
+  }
+ ]
+}

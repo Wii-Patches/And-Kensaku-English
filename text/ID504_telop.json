@@ -1,0 +1,93 @@
+{
+ "files": [
+  "src/504_crossword/504_crossword.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "はい、こちら、検索サポートセンターです。",
+   "en": "Hello, this is the Search Support Center.",
+   "at": "ID504_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "キーワードの一部を教えましょう。",
+   "en": "I'll tell you part of the keyword.",
+   "at": "ID504_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "あなたが選んでいるキーワードは、",
+   "en": "The keyword you've chosen is...",
+   "at": "ID504_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "ｵ",
+   "en": "ｵ",
+   "at": "ID504_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "なんとか",
+   "en": "something",
+   "at": "ID504_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "ｶ、です。",
+   "en": "ｶ.",
+   "at": "ID504_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "もう一度言いますよ。",
+   "en": "I'll say it once more.",
+   "at": "ID504_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "わかりましたか？",
+   "en": "Got it?",
+   "at": "ID504_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "ヒントを言いますよ。",
+   "en": "Here's a hint.",
+   "at": "ID504_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "ｶ、ですよ。",
+   "en": "It's ｶ.",
+   "at": "ID504_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "ｶです。",
+   "en": "ｶ.",
+   "at": "ID504_TELOP_TEXT_TEXT:15"
+  },
+  {
+   "ja": "ヒントをお教えします。",
+   "en": "Let me give you a hint.",
+   "at": "ID504_TELOP_TEXT_TEXT:17"
+  },
+  {
+   "ja": "ｶ、ですわ。",
+   "en": "It's ｶ, dear.",
+   "at": "ID504_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "わかりましたでしょうか？",
+   "en": "Did you get it?",
+   "at": "ID504_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "お手上げでしょうか？",
+   "en": "Are you stumped?",
+   "at": "ID504_TELOP_TEXT_TEXT:25"
+  },
+  {
+   "ja": "では、正解をお答えしましょう。",
+   "en": "Then I'll tell you the answer.",
+   "at": "ID504_TELOP_TEXT_TEXT:26"
+  },
+  {
+   "ja": "キーワードは、ｷ、ｷです。",
+   "en": "The keyword is ｷ, ｷ.",
+   "at": "ID504_TELOP_TEXT_TEXT:27"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こまかいルールの設定ができます。この設定でよければ「ゲームスタート」をえらんでください。",
+   "en": "You can adjust the detailed rules. If these settings are OK, choose \"Start Game.\"",
+   "at": "game_conf_ticker_text:10"
+  },
+  {
+   "ja": "【オミット予定】",
+   "en": "[To Be Omitted]",
+   "at": "game_conf_ticker_text:20"
+  },
+  {
+   "ja": "プレイするレベルをえらんでください。",
+   "en": "Choose the level to play.",
+   "at": "game_conf_ticker_text:30"
+  },
+  {
+   "ja": "説明を表示するかしないかを選んでください。「あり」に設定すると、すべての説明が表示されます。「なし」に設定すると見たことがなくとも一切表示されません。",
+   "en": "Choose whether to show explanations. \"On\" shows every explanation. \"Off\" never shows them, even ones you haven't seen.",
+   "at": "game_conf_ticker_text:40"
+  },
+  {
+   "ja": "アイテムの出現ルール をえらんでください。",
+   "en": "Choose the item rules.",
+   "at": "game_conf_ticker_text:1102"
+  },
+  {
+   "ja": "ゲームのステージ数を えらんでください。",
+   "en": "Choose the number of stages.",
+   "at": "game_conf_ticker_text:1107"
+  },
+  {
+   "ja": "ゲームのルールをえらんでください。中級からは「タイプ」と「アイテム」が、上級からは「カード属性」がルールに追加されます。",
+   "en": "Choose the game rules. Intermediate adds \"types\" and \"items,\" and Expert adds \"card types.\"",
+   "at": "game_conf_ticker_text:1201"
+  },
+  {
+   "ja": "ゲームのラウンド数を えらんでください。",
+   "en": "Choose the number of rounds.",
+   "at": "game_conf_ticker_text:1302"
+  },
+  {
+   "ja": "ゲームのルールをえらんでください。「シンプル」ではビンゴボーナスがなく最初のてもちのコトバが2枚から、「ノーマル」ではビンゴボーナスありで手持ちのコトバが4枚からになります。",
+   "en": "Choose the game rules. \"Simple\" has no Bingo Bonus and you start with 2 words. \"Normal\" has the Bingo Bonus and you start with 4 words.",
+   "at": "game_conf_ticker_text:1304"
+  },
+  {
+   "ja": "問題の 出題方法を えらんでください。「自動選択」では 問題は 自動で えらばれますが、「問題選択」をえらべば プレイしたことのある 問題の中から 自由にえらんで プレイすることができます。",
+   "en": "Choose how questions are picked. With \"Auto Select,\" questions are chosen for you. With \"Question Select,\" you can freely choose from questions you've played before.",
+   "at": "game_conf_ticker_text:1502"
+  },
+  {
+   "ja": "スタート時のコトバの数を えらんでください。",
+   "en": "Choose how many words to start with.",
+   "at": "game_conf_ticker_text:2107"
+  },
+  {
+   "ja": "バランスの崩れやすさを えらんでください。",
+   "en": "Choose how easily the balance tips.",
+   "at": "game_conf_ticker_text:2303"
+  }
+ ]
+}

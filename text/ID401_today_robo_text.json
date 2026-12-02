@@ -1,0 +1,32 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんにちは！",
+   "en": "Hello!",
+   "at": "scene_today_start:100"
+  },
+  {
+   "ja": "きょうの検索は?",
+   "en": "What's today's search?",
+   "at": "scene_today_start:101"
+  },
+  {
+   "ja": "ただいまケンサクちゅう…",
+   "en": "Searching now...",
+   "at": "scene_today_start:102"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_search_finish:100"
+  },
+  {
+   "ja": "きょうは、ｱさんのたんじょうびです！",
+   "en": "Today is ｱ's birthday!",
+   "at": "scene_happybirthday:100"
+  }
+ ]
+}

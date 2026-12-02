@@ -1,0 +1,162 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "はじめまして！\nワタシは ケンサクロボットの\n「安藤 ケンサク」です",
+   "en": "Nice to meet you!\nI'm the search robot\n\"Ando Kensaku.\"",
+   "at": "scene_game_intro:101"
+  },
+  {
+   "ja": "ゲームでは Wiiリモコンを タテにもち\nゆびさしアイコンか 十字ボタンで\nそうさしてください",
+   "en": "In the games, hold the Wii Remote upright\nand use the pointer or\nthe +Control Pad.",
+   "at": "scene_game_intro:106"
+  },
+  {
+   "ja": "ところで、「インターネット」は\nごぞんじですか？",
+   "en": "By the way, do you know\nabout the \"Internet\"?",
+   "at": "scene_hajimete_whatsnet:100"
+  },
+  {
+   "ja": "せかいじゅうの コンピューターが\nつながっている しくみが\n 「インターネット」です",
+   "en": "The system that connects\ncomputers all over the world\nis the \"Internet.\"",
+   "at": "scene_hajimete_whatsnet:101"
+  },
+  {
+   "ja": "このしくみを つかって\nせかいじゅうの ひとが\nコトバや絵を おくりだしています",
+   "en": "Using this system,\npeople all over the world\nsend out words and pictures.",
+   "at": "scene_hajimete_whatsnet:102"
+  },
+  {
+   "ja": "この、おくりだしているものを\n「ホームページ」といいます",
+   "en": "The things they send out\nare called \"web pages.\"",
+   "at": "scene_hajimete_whatsnet:103"
+  },
+  {
+   "ja": "それでは「ケンサク」について\nごせつめいします",
+   "en": "Now, let me explain\n\"searching.\"",
+   "at": "scene_hajimete_whatssearch:100"
+  },
+  {
+   "ja": "インターネットでケンサクすると、\nそのコトバがのっている\nホームページを あつめてきます",
+   "en": "When you search the Internet,\nit gathers web pages\nthat contain that word.",
+   "at": "scene_hajimete_whatssearch:101"
+  },
+  {
+   "ja": "この「ケンサクしたコトバがのっているホームページの数」を「ヒット数」と\nいいます",
+   "en": "The \"number of web pages containing the searched word\" is called\nthe \"hits.\"",
+   "at": "scene_hajimete_whatssearch:103"
+  },
+  {
+   "ja": "このゲームは ヒット数の\n多さをきそい合うゲームです\nためしに あそんでみましょう",
+   "en": "This game is a contest\nof who gets the most hits.\nLet's try playing!",
+   "at": "scene_hajimete_whatskensaks:100"
+  },
+  {
+   "ja": "㌢へ​ようこそ!​ このゲームでは​Googleトレンドのデータをつかいます",
+   "en": "Welcome to ㌢!​ This game uses​ Google Trends data.",
+   "at": "scene_whatsgoogletrends:100"
+  },
+  {
+   "ja": "Googleトレンドとは\n調べたい言葉の 過去の検索データを\nえつらんできるサービスです",
+   "en": "Google Trends is a service\nwhere you can view past search\ndata for words you want to look up.",
+   "at": "scene_whatsgoogletrends:101"
+  },
+  {
+   "ja": "いつ どれだけ ケンサクされたか\n折れ線グラフで 見ることができます",
+   "en": "You can see when and how much\nsomething was searched\nin a line graph.",
+   "at": "scene_whatsgoogletrends:102"
+  },
+  {
+   "ja": "このグラフを見ると\nコトバが 話題になった時期や\n知名度の変化が わかります",
+   "en": "This graph shows when\na word became a hot topic\nand how its fame changed.",
+   "at": "scene_whatsgoogletrends:103"
+  },
+  {
+   "ja": "ケンサクされた回数が\n多い地域などの情報もわかります",
+   "en": "You can also see info like the regions\nwhere it was searched the most.",
+   "at": "scene_whatsgoogletrends:104"
+  },
+  {
+   "ja": "フレーズケンサクとは\nダブルクォート「\"」で コトバをくくって ケンサクする方法です",
+   "en": "Phrase Search is a way of searching\nwith words wrapped in double quotes (\").",
+   "at": "scene_whatsphrasesearch:100"
+  },
+  {
+   "ja": "この方法でケンサクすると\n同じ表記を使用しているホームページ\nだけが みつかります",
+   "en": "Searching this way finds\nonly web pages that use\nthe exact same wording.",
+   "at": "scene_whatsphrasesearch:101"
+  },
+  {
+   "ja": "普通にケンサクするときよりも　ホームページがしぼりこまれることになるので\n結果のヒット数も変わります",
+   "en": "It narrows down the web pages more than a normal search,\nso the hit count changes too.",
+   "at": "scene_whatsphrasesearch:102"
+  },
+  {
+   "ja": "コトバを組み合わせて ケンサクする\n「アンドケンサク」について\nご説明します",
+   "en": "Let me explain \"AND Search,\"\nwhich searches with\nwords combined.",
+   "at": "scene_hajimete_whatsandsearch:100"
+  },
+  {
+   "ja": "２つのコトバで ケンサクすると\nケンサクした２つのコトバがのっているホームページを 集めてきます",
+   "en": "Search with 2 words, and it gathers web pages that contain both words.",
+   "at": "scene_hajimete_whatsandsearch:101"
+  },
+  {
+   "ja": "条件が しぼりこまれるので\nひとつだけでケンサクしたときよりも、ヒット数は 少なくなりやすいです",
+   "en": "The conditions are narrower,\nso hits tend to be lower than when you search one word alone.",
+   "at": "scene_hajimete_whatsandsearch:102"
+  },
+  {
+   "ja": "ゲームで大きなヒット数を狙う場合は\nいっしょに使われていそうなコトバを\nえらぶと よいでしょう",
+   "en": "To go for big hits in the game,\nchoose words that seem\nlikely to be used together.",
+   "at": "scene_hajimete_whatsandsearch:103"
+  },
+  {
+   "ja": "コトバの☆はアンドケンサクしたときの\n「ほかのコトバとの相性の良さ」を\n3段階で 表しています",
+   "en": "A word's ☆s show its\n\"compatibility with other words\"\nin AND Search on a 3-level scale.",
+   "at": "scene_hajimete_whatsandsearch:104"
+  },
+  {
+   "ja": "☆の数が多いほど\nアンド検索したときの ヒット数が\n多くなりやすいです",
+   "en": "The more ☆s, the more hits\nit tends to get when\nAND Searched.",
+   "at": "scene_hajimete_whatsandsearch:105"
+  },
+  {
+   "ja": "『｢』とは?",
+   "en": "What is \"｢\"?",
+   "at": "403_teacher_title_text:100"
+  },
+  {
+   "ja": "インターネットとは?",
+   "en": "What is the Internet?",
+   "at": "403_teacher_title_text:101"
+  },
+  {
+   "ja": "ケンサク&ヒット数",
+   "en": "Searches & Hits",
+   "at": "403_teacher_title_text:102"
+  },
+  {
+   "ja": "『｢』とは?2",
+   "en": "What is \"｢\"? 2",
+   "at": "403_teacher_title_text:103"
+  },
+  {
+   "ja": "Googleトレンドとは?",
+   "en": "What is Google Trends?",
+   "at": "403_teacher_title_text:104"
+  },
+  {
+   "ja": "フレーズケンサクとは?",
+   "en": "What is Phrase Search?",
+   "at": "403_teacher_title_text:105"
+  },
+  {
+   "ja": "アンドケンサクとは?",
+   "en": "What is AND Search?",
+   "at": "403_teacher_title_text:106"
+  }
+ ]
+}

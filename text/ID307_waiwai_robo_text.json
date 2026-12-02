@@ -1,0 +1,97 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんにちは！",
+   "en": "Hello!",
+   "at": "scene_kachinuke_team_start:100"
+  },
+  {
+   "ja": "ｭへ\nようこそ！",
+   "en": "Welcome to\nｭ!",
+   "at": "scene_kachinuke_team_start:101"
+  },
+  {
+   "ja": "これから 星を巡る旅に出ましょう！",
+   "en": "Let's set off on a journey through the stars!",
+   "at": "scene_kachinuke_team_start:102"
+  },
+  {
+   "ja": "どんな星たちが\n待っているでしょうか…？",
+   "en": "What kinds of planets\nawait us...?",
+   "at": "scene_kachinuke_team_start:103"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_round_start:100"
+  },
+  {
+   "ja": "やった！\n星に到着しました！！",
+   "en": "Yay!\nWe reached the planet!!",
+   "at": "scene_next_round_team_normal:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_next_round_team_great:100"
+  },
+  {
+   "ja": "ずいぶん遠くまできましたね！",
+   "en": "We've come a long way!",
+   "at": "scene_next_round_team_great:101"
+  },
+  {
+   "ja": "この勢いで\n次の星を目指しましょう！",
+   "en": "Let's keep this pace\nand head for the next planet!",
+   "at": "scene_next_round_team_great:102"
+  },
+  {
+   "ja": "おしいです！",
+   "en": "So close!",
+   "at": "scene_almost_call_team:100"
+  },
+  {
+   "ja": "あとすこし！",
+   "en": "Almost!",
+   "at": "scene_justabitmore_call_team:100"
+  },
+  {
+   "ja": "やった！\n「ｱ」発動！",
+   "en": "Yay!\n\"ｱ\" activated!",
+   "at": "scene_event_plus:100"
+  },
+  {
+   "ja": "ｲ",
+   "en": "ｲ",
+   "at": "scene_event_plus:101"
+  },
+  {
+   "ja": "アクシデント！\n「ｱ」発生！",
+   "en": "Accident!\n\"ｱ\" occurred!",
+   "at": "scene_event_minus:100"
+  },
+  {
+   "ja": "あぁ！\n星に降りられませんでした…",
+   "en": "Oh no!\nWe couldn't land on the planet...",
+   "at": "scene_failed2_call_team:100"
+  },
+  {
+   "ja": "あわゎゎゎゎ…",
+   "en": "Eek, eek, eek...",
+   "at": "scene_failed2_call_team:101"
+  },
+  {
+   "ja": "ゴール！",
+   "en": "Goal!",
+   "at": "scene_goal:100"
+  },
+  {
+   "ja": "みんなで話し合って考えて\nクリアの星を目指しましょう！",
+   "en": "Talk it over together\nand aim for the clear planet!",
+   "at": "scene_kachinuke_team_start_multy:103"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "files": [
+  "src/103_kakunou/103_kakunou.res.rz",
+  "src/x908_viewer_telop/x908_viewer_telop.res"
+ ],
+ "strings": [
+  {
+   "ja": "はい、こちら、検索サポートセンターです。",
+   "en": "Hello, this is the Search Support Center.",
+   "at": "ID103_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "ヒントです。",
+   "en": "Here's a hint.",
+   "at": "ID103_TELOP_TEXT_TEXT:2"
+  },
+  {
+   "ja": "ｱ、わ、ｲ、とつながります。",
+   "en": "ｱ connects to ｲ.",
+   "at": "ID103_TELOP_TEXT_TEXT:3"
+  },
+  {
+   "ja": "ｱ、と、ｲ、がつながります。頑張ってね。",
+   "en": "ｱ and ｲ connect. Good luck!",
+   "at": "ID103_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "最大ヒット数だね!",
+   "en": "That's the max hits!",
+   "at": "ID103_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "すごい、最大ヒット数だー",
+   "en": "Wow, the max hits!",
+   "at": "ID103_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "最大ヒット数でクリアよー",
+   "en": "Cleared with max hits!",
+   "at": "ID103_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "あと少しで、最大ヒット!",
+   "en": "Almost at max hits!",
+   "at": "ID103_TELOP_TEXT_TEXT:8"
+  },
+  {
+   "ja": "最大ヒット目前だ",
+   "en": "Max hits is right there!",
+   "at": "ID103_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "最大ヒットまであと一歩だったわ!",
+   "en": "Just one step from max hits!",
+   "at": "ID103_TELOP_TEXT_TEXT:10"
+  }
+ ]
+}

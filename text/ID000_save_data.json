@@ -1,0 +1,252 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "セーブします",
+   "en": "Saving...",
+   "at": "ID000_save_data_title_text:100"
+  },
+  {
+   "ja": "セーブデータがありません",
+   "en": "No Save Data",
+   "at": "ID000_save_data_title_text:101"
+  },
+  {
+   "ja": "このままはじめると記録されません",
+   "en": "Progress Will Not Be Saved",
+   "at": "ID000_save_data_title_text:102"
+  },
+  {
+   "ja": "記録を保存せずにはじめます",
+   "en": "Starting Without Saving",
+   "at": "ID000_save_data_title_text:103"
+  },
+  {
+   "ja": "Miiのセーブデータがありません",
+   "en": "No Mii Save Data",
+   "at": "ID000_save_data_title_text:104"
+  },
+  {
+   "ja": "空き容量が不足しています",
+   "en": "Not Enough Free Space",
+   "at": "ID000_save_data_title_text:200"
+  },
+  {
+   "ja": "空きファイル数が不足しています",
+   "en": "Not Enough Free Files",
+   "at": "ID000_save_data_title_text:300"
+  },
+  {
+   "ja": "空き容量が異常です",
+   "en": "Free Space Error",
+   "at": "ID000_save_data_title_text:500"
+  },
+  {
+   "ja": "空きファイル数が異常です",
+   "en": "Free File Count Error",
+   "at": "ID000_save_data_title_text:600"
+  },
+  {
+   "ja": "データが壊れています",
+   "en": "Data Corrupted",
+   "at": "ID000_save_data_title_text:700"
+  },
+  {
+   "ja": "Wiiメニューにもどりますか？",
+   "en": "Return to the Wii Menu?",
+   "at": "ID000_save_data_title_text:701"
+  },
+  {
+   "ja": "更新単語データが壊れています",
+   "en": "Update Word Data Corrupted",
+   "at": "ID000_save_data_title_text:702"
+  },
+  {
+   "ja": "単語データを​修復できませんでした",
+   "en": "Could not​ repair the word data.",
+   "at": "ID000_save_data_title_text:703"
+  },
+  {
+   "ja": "更新単語データの修復に成功しました",
+   "en": "Update word data repaired.",
+   "at": "ID000_save_data_title_text:704"
+  },
+  {
+   "ja": "更新した単語データを削除しますか?",
+   "en": "Delete the updated word data?",
+   "at": "ID000_save_data_title_text:705"
+  },
+  {
+   "ja": "Wii本体保存メモリが壊れています",
+   "en": "Wii System Memory Corrupted",
+   "at": "ID000_save_data_title_text:800"
+  },
+  {
+   "ja": "セーブデータを作成しました",
+   "en": "Save data created.",
+   "at": "ID000_save_data_title_text:901"
+  },
+  {
+   "ja": "Wii本体保存メモリを整理するには",
+   "en": "Managing Wii System Memory",
+   "at": "ID000_save_data_title_text:1000"
+  },
+  {
+   "ja": "Wii本体保存メモリの読み書きができません",
+   "en": "Cannot Access Wii System Memory",
+   "at": "ID000_save_data_title_text:1100"
+  },
+  {
+   "ja": "このまま進むと記録されません",
+   "en": "Progress Will Not Be Saved",
+   "at": "ID000_save_data_title_text:1200"
+  },
+  {
+   "ja": "Wii本体保存メモリの読み書き中にエラーが発生しました",
+   "en": "An error occurred while accessing the Wii System Memory.",
+   "at": "ID000_save_data_title_text:1300"
+  },
+  {
+   "ja": "エラーが発生しました",
+   "en": "An error has occurred.",
+   "at": "ID000_save_data_title_text:1400"
+  },
+  {
+   "ja": "このステージを​リトライしますか?",
+   "en": "Retry this​ stage?",
+   "at": "ID000_save_data_title_text:1500"
+  },
+  {
+   "ja": "セーブします。電源ボタンやリセットボタンにさわらないでください。",
+   "en": "Saving... Do not touch the POWER or RESET buttons.",
+   "at": "ID000_save_data_text:100"
+  },
+  {
+   "ja": "「｢」のセーブデータが​ありません。\nセーブデータを作成しますか？",
+   "en": "There is no save data for​ \"｢\".\nCreate save data?",
+   "at": "ID000_save_data_text:101"
+  },
+  {
+   "ja": "このままはじめると記録が保存されません。\nセーブデータを作成せずにゲームをはじめますか？",
+   "en": "If you start now, your progress will not be saved.\nStart the game without creating save data?",
+   "at": "ID000_save_data_text:102"
+  },
+  {
+   "ja": "セーブデータを使用せずにゲームをはじめます。\n記録は保存されず、データも更新されません。",
+   "en": "Starting the game without save data.\nYour progress will not be saved, and data will not be updated.",
+   "at": "ID000_save_data_text:103"
+  },
+  {
+   "ja": "ゲームのセーブデータがきろくできるMiiがいません。\n似顔絵チャンネルでMiiを作成してください。",
+   "en": "There is no Mii that can hold game save data.\nPlease create a Mii in the Mii Channel.",
+   "at": "ID000_save_data_text:104"
+  },
+  {
+   "ja": "Wii本体保存メモリの空き容量が不足しています。\nWiiメニューのデータ管理画面でデータをSDカードに移動するか、データを消去してｱブロックの空きブロックを用意してください。",
+   "en": "There is not enough free space in the Wii System Memory.\nMove data to an SD Card or erase data in Data Management on the Wii Menu to free up ｱ blocks.",
+   "at": "ID000_save_data_text:200"
+  },
+  {
+   "ja": "Wii本体保存メモリの空きファイル数が不足しています。\nWiiメニューのデータ管理画面でデータをSDカードに移動するか、データを消去してください。",
+   "en": "There are not enough free files in the Wii System Memory.\nMove data to an SD Card or erase data in Data Management on the Wii Menu.",
+   "at": "ID000_save_data_text:300"
+  },
+  {
+   "ja": "Wii本体保存メモリの空き容量が異常です。\nくわしくはWii本体の取扱説明書をお読みください。",
+   "en": "There is a problem with the free space in the Wii System Memory.\nPlease refer to the Wii Operations Manual for details.",
+   "at": "ID000_save_data_text:500"
+  },
+  {
+   "ja": "Wii本体保存メモリの空きファイル数が異常です。\nくわしくはWii本体の取扱説明書をお読みください。",
+   "en": "There is a problem with the free file count in the Wii System Memory.\nPlease refer to the Wii Operations Manual for details.",
+   "at": "ID000_save_data_text:600"
+  },
+  {
+   "ja": "データが壊れているため、このセーブデータは使用できません。\nこのセーブデータを削除してあたらしく作成しますか？",
+   "en": "This save data is corrupted and cannot be used.\nDelete this save data and create new save data?",
+   "at": "ID000_save_data_text:700"
+  },
+  {
+   "ja": "ゲームを終了してWiiメニューにもどりますか？",
+   "en": "Quit the game and return to the Wii Menu?",
+   "at": "ID000_save_data_text:701"
+  },
+  {
+   "ja": "更新単語データが壊れているため、このデータは使用できません。\n単語データを修復します。",
+   "en": "The updated word data is corrupted and cannot be used.\nThe word data will now be repaired.",
+   "at": "ID000_save_data_text:702"
+  },
+  {
+   "ja": "単語データを修復できませんでした。\nもういちど修復をこころみますか？",
+   "en": "The word data could not be repaired.\nTry repairing it again?",
+   "at": "ID000_save_data_text:703"
+  },
+  {
+   "ja": "単語データの修復に成功しました。\n単語データは初期のものになりますが、ゲームのセーブデータは引き継がれます。",
+   "en": "The word data was repaired.\nThe word data has been reset to its original state, but your game save data has been kept.",
+   "at": "ID000_save_data_text:704"
+  },
+  {
+   "ja": "更新した単語データを削除しますか?\n削除すると、単語データは初期のものになりますが、ゲームのセーブデータは引き継がれます。",
+   "en": "Delete the updated word data?\nThe word data will be reset to its original state, but your game save data will be kept.",
+   "at": "ID000_save_data_text:705"
+  },
+  {
+   "ja": "Wii本体保存メモリが壊れました。\nくわしくはWii本体の取扱説明書をお読みください。",
+   "en": "The Wii System Memory has been corrupted.\nPlease refer to the Wii Operations Manual for details.",
+   "at": "ID000_save_data_text:800"
+  },
+  {
+   "ja": "電源ボタンやリセットボタンに​さわらないでください。",
+   "en": "Do not touch the POWER​ or RESET buttons.",
+   "at": "ID000_save_data_text:900"
+  },
+  {
+   "ja": "今後、セーブデータは自動で保存されます。",
+   "en": "From now on, your progress will be saved automatically.",
+   "at": "ID000_save_data_text:901"
+  },
+  {
+   "ja": "Wii本体保存メモリの内容を整理するには、Wii本体のセーブデータ画面で行なってください。",
+   "en": "To manage the contents of the Wii System Memory, use the Save Data screen in Wii Settings.",
+   "at": "ID000_save_data_text:1000"
+  },
+  {
+   "ja": "Wii本体保存メモリの書き込み/読み出しができませんでした。\nくわしくはWii本体の取扱説明書をお読みください。",
+   "en": "Could not write to or read from the Wii System Memory.\nPlease refer to the Wii Operations Manual for details.",
+   "at": "ID000_save_data_text:1100"
+  },
+  {
+   "ja": "このまま進むとゲームモードの記録が保存されませんがよろしいですか？",
+   "en": "If you continue, this game mode's records will not be saved. Is that OK?",
+   "at": "ID000_save_data_text:1200"
+  },
+  {
+   "ja": "Wii本体保存メモリの書き込み/読み出し中にエラーが発生しました。\nくわしくはWii本体の取扱説明書をお読みください。",
+   "en": "An error occurred while writing to or reading from the Wii System Memory.\nPlease refer to the Wii Operations Manual for details.",
+   "at": "ID000_save_data_text:1300"
+  },
+  {
+   "ja": "Wii本体保存メモリの書き込み/読み出し中にエラーが発生しました。",
+   "en": "An error occurred while writing to or reading from the Wii System Memory.",
+   "at": "ID000_save_data_text:1400"
+  },
+  {
+   "ja": "このステージの途中までの記録をけして、\nゲーム開始状態に戻ります。\nよろしいですか？",
+   "en": "Your progress partway through this stage will be erased,\nand you will return to the start of the game.\nIs that OK?",
+   "at": "ID000_save_data_text:1500"
+  },
+  {
+   "ja": "｢",
+   "en": "\"",
+   "at": "ID000_save_data_text:10000"
+  },
+  {
+   "ja": "｣",
+   "en": "\"",
+   "at": "ID000_save_data_text:10001"
+  }
+ ]
+}

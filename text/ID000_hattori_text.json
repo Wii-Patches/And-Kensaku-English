@@ -1,0 +1,1612 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ケンサクス",
+   "en": "Kensakus",
+   "at": "000_HATTORI_TEXT:1"
+  },
+  {
+   "ja": "億",
+   "en": "億",
+   "at": "000_HATTORI_TEXT:11"
+  },
+  {
+   "ja": "万",
+   "en": "万",
+   "at": "000_HATTORI_TEXT:12"
+  },
+  {
+   "ja": "マリオ",
+   "en": "Mario",
+   "at": "000_HATTORI_TEXT:51"
+  },
+  {
+   "ja": "ルイージ",
+   "en": "Luigi",
+   "at": "000_HATTORI_TEXT:52"
+  },
+  {
+   "ja": "ピーチ",
+   "en": "Peach",
+   "at": "000_HATTORI_TEXT:53"
+  },
+  {
+   "ja": "ドンキー",
+   "en": "Donkey Kong",
+   "at": "000_HATTORI_TEXT:54"
+  },
+  {
+   "ja": "さん",
+   "en": "<empty>",
+   "at": "000_HATTORI_TEXT:2002"
+  },
+  {
+   "ja": "キャンセル",
+   "en": "Cancel",
+   "at": "000_HATTORI_TEXT:2004"
+  },
+  {
+   "ja": "目標",
+   "en": "Goal",
+   "at": "000_HATTORI_TEXT:2005"
+  },
+  {
+   "ja": "お題",
+   "en": "Topic",
+   "at": "000_HATTORI_TEXT:2006"
+  },
+  {
+   "ja": "目的地",
+   "en": "Destination",
+   "at": "000_HATTORI_TEXT:2007"
+  },
+  {
+   "ja": "現在地",
+   "en": "Current Location",
+   "at": "000_HATTORI_TEXT:2008"
+  },
+  {
+   "ja": "点",
+   "en": "pts.",
+   "at": "000_HATTORI_TEXT:2009"
+  },
+  {
+   "ja": "ステージ",
+   "en": "Stage",
+   "at": "000_HATTORI_TEXT:2010"
+  },
+  {
+   "ja": "ラウンド",
+   "en": "Round",
+   "at": "000_HATTORI_TEXT:2011"
+  },
+  {
+   "ja": "のこり",
+   "en": "Left",
+   "at": "000_HATTORI_TEXT:2012"
+  },
+  {
+   "ja": "枚",
+   "en": "cards",
+   "at": "000_HATTORI_TEXT:2013"
+  },
+  {
+   "ja": "マス　すすむ",
+   "en": "spaces forward",
+   "at": "000_HATTORI_TEXT:2014"
+  },
+  {
+   "ja": "マス　もどる",
+   "en": "spaces back",
+   "at": "000_HATTORI_TEXT:2015"
+  },
+  {
+   "ja": "位と　入れ替わる",
+   "en": "Swap with place",
+   "at": "000_HATTORI_TEXT:2016"
+  },
+  {
+   "ja": "回　休む",
+   "en": "turn(s) skipped",
+   "at": "000_HATTORI_TEXT:2017"
+  },
+  {
+   "ja": "イベント",
+   "en": "Event",
+   "at": "000_HATTORI_TEXT:2018"
+  },
+  {
+   "ja": "ゴール",
+   "en": "Goal",
+   "at": "000_HATTORI_TEXT:2019"
+  },
+  {
+   "ja": "０",
+   "en": "0",
+   "at": "000_HATTORI_TEXT:2020"
+  },
+  {
+   "ja": "１",
+   "en": "1",
+   "at": "000_HATTORI_TEXT:2021"
+  },
+  {
+   "ja": "２",
+   "en": "2",
+   "at": "000_HATTORI_TEXT:2022"
+  },
+  {
+   "ja": "３",
+   "en": "3",
+   "at": "000_HATTORI_TEXT:2023"
+  },
+  {
+   "ja": "４",
+   "en": "4",
+   "at": "000_HATTORI_TEXT:2024"
+  },
+  {
+   "ja": "５",
+   "en": "5",
+   "at": "000_HATTORI_TEXT:2025"
+  },
+  {
+   "ja": "６",
+   "en": "6",
+   "at": "000_HATTORI_TEXT:2026"
+  },
+  {
+   "ja": "７",
+   "en": "7",
+   "at": "000_HATTORI_TEXT:2027"
+  },
+  {
+   "ja": "８",
+   "en": "8",
+   "at": "000_HATTORI_TEXT:2028"
+  },
+  {
+   "ja": "９",
+   "en": "9",
+   "at": "000_HATTORI_TEXT:2029"
+  },
+  {
+   "ja": "１０",
+   "en": "10",
+   "at": "000_HATTORI_TEXT:2030"
+  },
+  {
+   "ja": "はい",
+   "en": "Yes",
+   "at": "000_HATTORI_TEXT:2031"
+  },
+  {
+   "ja": "いいえ",
+   "en": "No",
+   "at": "000_HATTORI_TEXT:2032"
+  },
+  {
+   "ja": "同じ側から もう一度取りますか？",
+   "en": "Take from the same side again?",
+   "at": "000_HATTORI_TEXT:2033"
+  },
+  {
+   "ja": "目的地まで",
+   "en": "To Destination",
+   "at": "000_HATTORI_TEXT:2034"
+  },
+  {
+   "ja": "あと",
+   "en": "More",
+   "at": "000_HATTORI_TEXT:2035"
+  },
+  {
+   "ja": "マス",
+   "en": "spaces",
+   "at": "000_HATTORI_TEXT:2036"
+  },
+  {
+   "ja": "あなたの順番です。",
+   "en": "It's your turn.",
+   "at": "000_HATTORI_TEXT:2037"
+  },
+  {
+   "ja": "コンピューターの順番です。",
+   "en": "It's the CPU's turn.",
+   "at": "000_HATTORI_TEXT:2038"
+  },
+  {
+   "ja": "ボーナス",
+   "en": "Bonus",
+   "at": "000_HATTORI_TEXT:2039"
+  },
+  {
+   "ja": "＋１",
+   "en": "+1",
+   "at": "000_HATTORI_TEXT:2040"
+  },
+  {
+   "ja": "＋２",
+   "en": "+2",
+   "at": "000_HATTORI_TEXT:2041"
+  },
+  {
+   "ja": "匹",
+   "en": "<empty>",
+   "at": "000_HATTORI_TEXT:2042"
+  },
+  {
+   "ja": "ステージをえらぶ",
+   "en": "Choose a Stage",
+   "at": "000_HATTORI_TEXT:2043"
+  },
+  {
+   "ja": "総合点数",
+   "en": "Total Score",
+   "at": "000_HATTORI_TEXT:2044"
+  },
+  {
+   "ja": "ハイスコア",
+   "en": "High Score",
+   "at": "000_HATTORI_TEXT:2045"
+  },
+  {
+   "ja": "今回の到達ステージ数",
+   "en": "Stages Reached This Time",
+   "at": "000_HATTORI_TEXT:2046"
+  },
+  {
+   "ja": "ボーナスラウンド中",
+   "en": "Bonus Round",
+   "at": "000_HATTORI_TEXT:2047"
+  },
+  {
+   "ja": "アタリ！",
+   "en": "Correct!",
+   "at": "000_HATTORI_TEXT:2048"
+  },
+  {
+   "ja": "ハズレ！",
+   "en": "Wrong!",
+   "at": "000_HATTORI_TEXT:2049"
+  },
+  {
+   "ja": "インターネット",
+   "en": "Internet",
+   "at": "000_HATTORI_TEXT:2050"
+  },
+  {
+   "ja": "検索",
+   "en": "Search",
+   "at": "000_HATTORI_TEXT:2051"
+  },
+  {
+   "ja": "ケ ン サ ク",
+   "en": "S E A R C H",
+   "at": "000_HATTORI_TEXT:2052"
+  },
+  {
+   "ja": "検 索",
+   "en": "Search",
+   "at": "000_HATTORI_TEXT:2053"
+  },
+  {
+   "ja": "118万0000",
+   "en": "1,180,000",
+   "at": "000_HATTORI_TEXT:2054"
+  },
+  {
+   "ja": "112万0000",
+   "en": "1,120,000",
+   "at": "000_HATTORI_TEXT:2055"
+  },
+  {
+   "ja": "52万9000",
+   "en": "529,000",
+   "at": "000_HATTORI_TEXT:2056"
+  },
+  {
+   "ja": "ヒット数",
+   "en": "Hits",
+   "at": "000_HATTORI_TEXT:2057"
+  },
+  {
+   "ja": "件！",
+   "en": "results!",
+   "at": "000_HATTORI_TEXT:2058"
+  },
+  {
+   "ja": "ゲームをやめる",
+   "en": "Quit Game",
+   "at": "000_HATTORI_TEXT:2059"
+  },
+  {
+   "ja": "ステージをえらびなおす",
+   "en": "Choose Another Stage",
+   "at": "000_HATTORI_TEXT:2060"
+  },
+  {
+   "ja": "もういちどおなじステージであそぶ",
+   "en": "Play the Same Stage Again",
+   "at": "000_HATTORI_TEXT:2061"
+  },
+  {
+   "ja": "おなじステージでもういちど",
+   "en": "Same Stage Again",
+   "at": "000_HATTORI_TEXT:2062"
+  },
+  {
+   "ja": "このゲームモードをやめて\nメニューに戻りますか?",
+   "en": "Quit this game mode and\nreturn to the menu?",
+   "at": "000_HATTORI_TEXT:2063"
+  },
+  {
+   "ja": "現在",
+   "en": "Now",
+   "at": "000_HATTORI_TEXT:2064"
+  },
+  {
+   "ja": "今回クリアしたステージ数",
+   "en": "Stages Cleared This Time",
+   "at": "000_HATTORI_TEXT:2065"
+  },
+  {
+   "ja": "ベストヒット数",
+   "en": "Best Hits",
+   "at": "000_HATTORI_TEXT:2066"
+  },
+  {
+   "ja": "結果発表",
+   "en": "Results",
+   "at": "000_HATTORI_TEXT:2067"
+  },
+  {
+   "ja": "ツアーをえらぶ",
+   "en": "Choose a Tour",
+   "at": "000_HATTORI_TEXT:2068"
+  },
+  {
+   "ja": "短距離",
+   "en": "Short Trip",
+   "at": "000_HATTORI_TEXT:2069"
+  },
+  {
+   "ja": "中距離",
+   "en": "Medium Trip",
+   "at": "000_HATTORI_TEXT:2070"
+  },
+  {
+   "ja": "長距離",
+   "en": "Long Trip",
+   "at": "000_HATTORI_TEXT:2071"
+  },
+  {
+   "ja": "あとｱ羽",
+   "en": "ｱ birds to go",
+   "at": "000_HATTORI_TEXT:2072"
+  },
+  {
+   "ja": "ちいきマス ゲット",
+   "en": "Region Space Get",
+   "at": "000_HATTORI_TEXT:2073"
+  },
+  {
+   "ja": "目的地まで あと",
+   "en": "To destination:",
+   "at": "000_HATTORI_TEXT:2075"
+  },
+  {
+   "ja": "現在の所有者",
+   "en": "Current Owner",
+   "at": "000_HATTORI_TEXT:2076"
+  },
+  {
+   "ja": "順位ボーナス",
+   "en": "Ranking Bonus",
+   "at": "000_HATTORI_TEXT:2077"
+  },
+  {
+   "ja": "固定",
+   "en": "Fixed",
+   "at": "000_HATTORI_TEXT:2078"
+  },
+  {
+   "ja": "ランダム",
+   "en": "Random",
+   "at": "000_HATTORI_TEXT:2079"
+  },
+  {
+   "ja": "ステージがふえました！",
+   "en": "New stages added!",
+   "at": "000_HATTORI_TEXT:2080"
+  },
+  {
+   "ja": "リストにもどる",
+   "en": "Back to List",
+   "at": "000_HATTORI_TEXT:2081"
+  },
+  {
+   "ja": "リストを隠す",
+   "en": "Hide List",
+   "at": "000_HATTORI_TEXT:2082"
+  },
+  {
+   "ja": "つぎの説明にすすみますか？",
+   "en": "Go to the next explanation?",
+   "at": "000_HATTORI_TEXT:2083"
+  },
+  {
+   "ja": "ちいきマスゲットに挑戦です！",
+   "en": "Try to win a region space!",
+   "at": "000_HATTORI_TEXT:2084"
+  },
+  {
+   "ja": "現在の検索レート",
+   "en": "Current Search Rate",
+   "at": "000_HATTORI_TEXT:2085"
+  },
+  {
+   "ja": "位",
+   "en": "place",
+   "at": "000_HATTORI_TEXT:2086"
+  },
+  {
+   "ja": "ｧ",
+   "en": "ｧ",
+   "at": "000_HATTORI_TEXT:2087"
+  },
+  {
+   "ja": "１位",
+   "en": "1st",
+   "at": "000_HATTORI_TEXT:2091"
+  },
+  {
+   "ja": "２位",
+   "en": "2nd",
+   "at": "000_HATTORI_TEXT:2092"
+  },
+  {
+   "ja": "３位",
+   "en": "3rd",
+   "at": "000_HATTORI_TEXT:2093"
+  },
+  {
+   "ja": "４位",
+   "en": "4th",
+   "at": "000_HATTORI_TEXT:2094"
+  },
+  {
+   "ja": "５位",
+   "en": "5th",
+   "at": "000_HATTORI_TEXT:2095"
+  },
+  {
+   "ja": "折り返し地点",
+   "en": "Halfway Point",
+   "at": "000_HATTORI_TEXT:2096"
+  },
+  {
+   "ja": "現在の所有ちいきマス",
+   "en": "Region Spaces Owned",
+   "at": "000_HATTORI_TEXT:2097"
+  },
+  {
+   "ja": "マップを見る",
+   "en": "See Map",
+   "at": "000_HATTORI_TEXT:2098"
+  },
+  {
+   "ja": "グッドイベント",
+   "en": "Good Event",
+   "at": "000_HATTORI_TEXT:2099"
+  },
+  {
+   "ja": "バッドイベント",
+   "en": "Bad Event",
+   "at": "000_HATTORI_TEXT:2100"
+  },
+  {
+   "ja": "テーマ",
+   "en": "Theme",
+   "at": "000_HATTORI_TEXT:2101"
+  },
+  {
+   "ja": "固定テーマ",
+   "en": "Fixed Theme",
+   "at": "000_HATTORI_TEXT:2102"
+  },
+  {
+   "ja": "コトバおまかせテーマ",
+   "en": "Random Word Theme",
+   "at": "000_HATTORI_TEXT:2103"
+  },
+  {
+   "ja": "コンボ！",
+   "en": "Combo!",
+   "at": "000_HATTORI_TEXT:2104"
+  },
+  {
+   "ja": "段",
+   "en": "steps",
+   "at": "000_HATTORI_TEXT:2105"
+  },
+  {
+   "ja": "到達！",
+   "en": "Reached!",
+   "at": "000_HATTORI_TEXT:2106"
+  },
+  {
+   "ja": "新しい星に到達！",
+   "en": "Reached a new star!",
+   "at": "000_HATTORI_TEXT:2107"
+  },
+  {
+   "ja": "ちいきマスゲットチャンス",
+   "en": "Region Space Chance",
+   "at": "000_HATTORI_TEXT:2108"
+  },
+  {
+   "ja": "ツアー時間　：",
+   "en": "Tour Time:",
+   "at": "000_HATTORI_TEXT:2109"
+  },
+  {
+   "ja": "乗り物ボーナス　＋１",
+   "en": "Vehicle Bonus +1",
+   "at": "000_HATTORI_TEXT:2111"
+  },
+  {
+   "ja": "乗り物ボーナス　＋２",
+   "en": "Vehicle Bonus +2",
+   "at": "000_HATTORI_TEXT:2112"
+  },
+  {
+   "ja": "乗り物ボーナス　＋３",
+   "en": "Vehicle Bonus +3",
+   "at": "000_HATTORI_TEXT:2113"
+  },
+  {
+   "ja": "乗り物ボーナス　＋４",
+   "en": "Vehicle Bonus +4",
+   "at": "000_HATTORI_TEXT:2114"
+  },
+  {
+   "ja": "今回の最高到達ステージ数",
+   "en": "Best Stage Reached This Time",
+   "at": "000_HATTORI_TEXT:2115"
+  },
+  {
+   "ja": "スタート",
+   "en": "Start",
+   "at": "000_HATTORI_TEXT:2118"
+  },
+  {
+   "ja": "一覧に戻る",
+   "en": "Back to List",
+   "at": "000_HATTORI_TEXT:2119"
+  },
+  {
+   "ja": "このステージで遊ぶ",
+   "en": "Play This Stage",
+   "at": "000_HATTORI_TEXT:2120"
+  },
+  {
+   "ja": "すすむマス",
+   "en": "Forward Space",
+   "at": "000_HATTORI_TEXT:2121"
+  },
+  {
+   "ja": "いれかえマス",
+   "en": "Swap Space",
+   "at": "000_HATTORI_TEXT:2122"
+  },
+  {
+   "ja": "ワープマス",
+   "en": "Warp Space",
+   "at": "000_HATTORI_TEXT:2123"
+  },
+  {
+   "ja": "トップ１回休みマス",
+   "en": "Leader Loses a Turn Space",
+   "at": "000_HATTORI_TEXT:2124"
+  },
+  {
+   "ja": "ちいきよこどりマス",
+   "en": "Region Steal Space",
+   "at": "000_HATTORI_TEXT:2125"
+  },
+  {
+   "ja": "１移動マス",
+   "en": "Move 1 Space",
+   "at": "000_HATTORI_TEXT:2126"
+  },
+  {
+   "ja": "もどるマス",
+   "en": "Back Space",
+   "at": "000_HATTORI_TEXT:2127"
+  },
+  {
+   "ja": "１回休みマス",
+   "en": "Lose a Turn Space",
+   "at": "000_HATTORI_TEXT:2128"
+  },
+  {
+   "ja": "クリア！",
+   "en": "Clear!",
+   "at": "000_HATTORI_TEXT:2129"
+  },
+  {
+   "ja": "レベル",
+   "en": "Level",
+   "at": "000_HATTORI_TEXT:2130"
+  },
+  {
+   "ja": "＋３",
+   "en": "+3",
+   "at": "000_HATTORI_TEXT:2131"
+  },
+  {
+   "ja": "＋４",
+   "en": "+4",
+   "at": "000_HATTORI_TEXT:2132"
+  },
+  {
+   "ja": "すすむ",
+   "en": "Forward",
+   "at": "000_HATTORI_TEXT:2133"
+  },
+  {
+   "ja": "もどる",
+   "en": "Back",
+   "at": "000_HATTORI_TEXT:2134"
+  },
+  {
+   "ja": "ワープ",
+   "en": "Warp",
+   "at": "000_HATTORI_TEXT:2135"
+  },
+  {
+   "ja": "１回休み",
+   "en": "Lose a Turn",
+   "at": "000_HATTORI_TEXT:2136"
+  },
+  {
+   "ja": "ちいきよこどり",
+   "en": "Region Steal",
+   "at": "000_HATTORI_TEXT:2137"
+  },
+  {
+   "ja": "イベント発生！",
+   "en": "Event!",
+   "at": "000_HATTORI_TEXT:2138"
+  },
+  {
+   "ja": "Pから奪う",
+   "en": "Take from P",
+   "at": "000_HATTORI_TEXT:2139"
+  },
+  {
+   "ja": "回",
+   "en": "times",
+   "at": "000_HATTORI_TEXT:2140"
+  },
+  {
+   "ja": "ナイスプレイ合計",
+   "en": "Nice Plays Total",
+   "at": "000_HATTORI_TEXT:2141"
+  },
+  {
+   "ja": "ボーナスON",
+   "en": "Bonus ON",
+   "at": "000_HATTORI_TEXT:2142"
+  },
+  {
+   "ja": "ボーナスOFF",
+   "en": "Bonus OFF",
+   "at": "000_HATTORI_TEXT:2143"
+  },
+  {
+   "ja": "ナイス!!",
+   "en": "Nice!!",
+   "at": "000_HATTORI_TEXT:2144"
+  },
+  {
+   "ja": "と　入れ替わる",
+   "en": "Swap with",
+   "at": "000_HATTORI_TEXT:2145"
+  },
+  {
+   "ja": "アイテム",
+   "en": "Items",
+   "at": "000_HATTORI_TEXT:2146"
+  },
+  {
+   "ja": "アイテム一覧",
+   "en": "Item List",
+   "at": "000_HATTORI_TEXT:2147"
+  },
+  {
+   "ja": "手札にもどる",
+   "en": "Back to Hand",
+   "at": "000_HATTORI_TEXT:2148"
+  },
+  {
+   "ja": "アイテム選択",
+   "en": "Item Select",
+   "at": "000_HATTORI_TEXT:2149"
+  },
+  {
+   "ja": "アイテムを手にいれました！",
+   "en": "You got an item!",
+   "at": "000_HATTORI_TEXT:2150"
+  },
+  {
+   "ja": "アイテムを使いました！",
+   "en": "You used an item!",
+   "at": "000_HATTORI_TEXT:2151"
+  },
+  {
+   "ja": "裏ステージ",
+   "en": "Hidden Stages",
+   "at": "000_HATTORI_TEXT:2152"
+  },
+  {
+   "ja": "表ステージ",
+   "en": "Main Stages",
+   "at": "000_HATTORI_TEXT:2153"
+  },
+  {
+   "ja": "移動",
+   "en": "Move",
+   "at": "000_HATTORI_TEXT:2154"
+  },
+  {
+   "ja": "ストップ",
+   "en": "Stop",
+   "at": "000_HATTORI_TEXT:2155"
+  },
+  {
+   "ja": "スロット開始",
+   "en": "Start Slots",
+   "at": "000_HATTORI_TEXT:2156"
+  },
+  {
+   "ja": "クリア",
+   "en": "Clear",
+   "at": "000_HATTORI_TEXT:2157"
+  },
+  {
+   "ja": "アウト!",
+   "en": "Out!",
+   "at": "000_HATTORI_TEXT:2159"
+  },
+  {
+   "ja": "羽",
+   "en": "birds",
+   "at": "000_HATTORI_TEXT:2160"
+  },
+  {
+   "ja": "トータル羽数",
+   "en": "Total Birds",
+   "at": "000_HATTORI_TEXT:2161"
+  },
+  {
+   "ja": "ｱ ゲット!",
+   "en": "ｱ Get!",
+   "at": "000_HATTORI_TEXT:2168"
+  },
+  {
+   "ja": "ステージクリアボーナス",
+   "en": "Stage Clear Bonus",
+   "at": "000_HATTORI_TEXT:2169"
+  },
+  {
+   "ja": "ホームページ",
+   "en": "Web Page",
+   "at": "000_HATTORI_TEXT:2170"
+  },
+  {
+   "ja": "まで あと",
+   "en": "to go:",
+   "at": "000_HATTORI_TEXT:2171"
+  },
+  {
+   "ja": "勝ち負けのきまり方",
+   "en": "How the Winner Is Decided",
+   "at": "000_HATTORI_TEXT:2172"
+  },
+  {
+   "ja": "ゴールした順位",
+   "en": "Finishing Order",
+   "at": "000_HATTORI_TEXT:2173"
+  },
+  {
+   "ja": "ヒット数の順位",
+   "en": "Hits Ranking",
+   "at": "000_HATTORI_TEXT:2174"
+  },
+  {
+   "ja": "ゆびさしアイコン",
+   "en": "Pointer Icon",
+   "at": "000_HATTORI_TEXT:2175"
+  },
+  {
+   "ja": "十字ボタン",
+   "en": "+Control Pad",
+   "at": "000_HATTORI_TEXT:2176"
+  },
+  {
+   "ja": "Aボタン",
+   "en": "A Button",
+   "at": "000_HATTORI_TEXT:2177"
+  },
+  {
+   "ja": "Bボタン",
+   "en": "B Button",
+   "at": "000_HATTORI_TEXT:2178"
+  },
+  {
+   "ja": "＋ボタン",
+   "en": "+ Button",
+   "at": "000_HATTORI_TEXT:2179"
+  },
+  {
+   "ja": "／",
+   "en": "/",
+   "at": "000_HATTORI_TEXT:2180"
+  },
+  {
+   "ja": "②ボタン",
+   "en": "2 Button",
+   "at": "000_HATTORI_TEXT:2181"
+  },
+  {
+   "ja": "もくじにもどる",
+   "en": "Back to Contents",
+   "at": "000_HATTORI_TEXT:2183"
+  },
+  {
+   "ja": "パネルゲット",
+   "en": "Panel Get",
+   "at": "000_HATTORI_TEXT:2184"
+  },
+  {
+   "ja": "ｱ/ｱ",
+   "en": "ｱ/ｱ",
+   "at": "000_HATTORI_TEXT:2185"
+  },
+  {
+   "ja": "ケンサクについて",
+   "en": "About Searching",
+   "at": "000_HATTORI_TEXT:2191"
+  },
+  {
+   "ja": "ケンサクまめちしき",
+   "en": "Search Trivia",
+   "at": "000_HATTORI_TEXT:2192"
+  },
+  {
+   "ja": "パーフェクト中!",
+   "en": "Perfect so far!",
+   "at": "000_HATTORI_TEXT:2193"
+  },
+  {
+   "ja": "問題をえらぶ",
+   "en": "Choose a Question",
+   "at": "000_HATTORI_TEXT:2194"
+  },
+  {
+   "ja": "種類",
+   "en": "Type",
+   "at": "000_HATTORI_TEXT:2195"
+  },
+  {
+   "ja": "サイズ",
+   "en": "Size",
+   "at": "000_HATTORI_TEXT:2196"
+  },
+  {
+   "ja": "コトバをもどす",
+   "en": "Return Word",
+   "at": "000_HATTORI_TEXT:2197"
+  },
+  {
+   "ja": "URLアドレス",
+   "en": "URL Address",
+   "at": "000_HATTORI_TEXT:2198"
+  },
+  {
+   "ja": "ドメイン",
+   "en": "Domain",
+   "at": "000_HATTORI_TEXT:2199"
+  },
+  {
+   "ja": "1回休みマス",
+   "en": "Lose a Turn Space",
+   "at": "000_HATTORI_TEXT:2204"
+  },
+  {
+   "ja": "ちいきマスゲットマス",
+   "en": "Region Get Space",
+   "at": "000_HATTORI_TEXT:2205"
+  },
+  {
+   "ja": "ちいきマスオープンマス",
+   "en": "Region Open Space",
+   "at": "000_HATTORI_TEXT:2206"
+  },
+  {
+   "ja": "ちいきマスチャレンジマス",
+   "en": "Region Challenge Space",
+   "at": "000_HATTORI_TEXT:2207"
+  },
+  {
+   "ja": "誰かを１回休みマス",
+   "en": "Make Someone Lose a Turn Space",
+   "at": "000_HATTORI_TEXT:2208"
+  },
+  {
+   "ja": "誰かを１マス移動マス",
+   "en": "Move Someone 1 Space",
+   "at": "000_HATTORI_TEXT:2209"
+  },
+  {
+   "ja": "誰かにワープマス",
+   "en": "Warp to Someone Space",
+   "at": "000_HATTORI_TEXT:2210"
+  },
+  {
+   "ja": "アクシデント発生！",
+   "en": "Accident!",
+   "at": "000_HATTORI_TEXT:2211"
+  },
+  {
+   "ja": "チャンス到来！",
+   "en": "Here's Your Chance!",
+   "at": "000_HATTORI_TEXT:2212"
+  },
+  {
+   "ja": "ゴールまで あと",
+   "en": "To the goal:",
+   "at": "000_HATTORI_TEXT:2213"
+  },
+  {
+   "ja": "34万6000",
+   "en": "346,000",
+   "at": "000_HATTORI_TEXT:2215"
+  },
+  {
+   "ja": "2点",
+   "en": "2 pts.",
+   "at": "000_HATTORI_TEXT:2216"
+  },
+  {
+   "ja": "-1点",
+   "en": "-1 pt.",
+   "at": "000_HATTORI_TEXT:2217"
+  },
+  {
+   "ja": "1点",
+   "en": "1 pt.",
+   "at": "000_HATTORI_TEXT:2218"
+  },
+  {
+   "ja": "プレイヤー得点",
+   "en": "Player Score",
+   "at": "000_HATTORI_TEXT:2219"
+  },
+  {
+   "ja": "ふたつの順位によって点数が決まります",
+   "en": "Your points depend on your two rankings.",
+   "at": "000_HATTORI_TEXT:2220"
+  },
+  {
+   "ja": "1位＝2点    2位＝1点    3位＝0点    4位＝-1点",
+   "en": "1st = 2 pts.    2nd = 1 pt.    3rd = 0 pts.    4th = -1 pt.",
+   "at": "000_HATTORI_TEXT:2221"
+  },
+  {
+   "ja": "１位になるには？",
+   "en": "How Do I Win?",
+   "at": "000_HATTORI_TEXT:2222"
+  },
+  {
+   "ja": "ゴールしたときの着順で点数が決まります",
+   "en": "Your points depend on the order you reach the goal.",
+   "at": "000_HATTORI_TEXT:2223"
+  },
+  {
+   "ja": "ヒット数ボーナス",
+   "en": "Hit Bonus",
+   "at": "000_HATTORI_TEXT:2224"
+  },
+  {
+   "ja": "フランス",
+   "en": "France",
+   "at": "000_HATTORI_TEXT:2225"
+  },
+  {
+   "ja": "パン",
+   "en": "Bread",
+   "at": "000_HATTORI_TEXT:2226"
+  },
+  {
+   "ja": "96万5000",
+   "en": "965,000",
+   "at": "000_HATTORI_TEXT:2227"
+  },
+  {
+   "ja": "距離",
+   "en": "Distance",
+   "at": "000_HATTORI_TEXT:2228"
+  },
+  {
+   "ja": "しょうさい",
+   "en": "Details",
+   "at": "000_HATTORI_TEXT:2230"
+  },
+  {
+   "ja": "ゲージ",
+   "en": "Gauge",
+   "at": "000_HATTORI_TEXT:2231"
+  },
+  {
+   "ja": "左から取る",
+   "en": "Take from Left",
+   "at": "000_HATTORI_TEXT:2232"
+  },
+  {
+   "ja": "右から取る",
+   "en": "Take from Right",
+   "at": "000_HATTORI_TEXT:2233"
+  },
+  {
+   "ja": "でゴール！",
+   "en": "reached the goal!",
+   "at": "000_HATTORI_TEXT:2234"
+  },
+  {
+   "ja": "ｱ ﾁ x 2",
+   "en": "ｱ ﾁ x 2",
+   "at": "000_HATTORI_TEXT:2235"
+  },
+  {
+   "ja": "ｱ ﾁ x 3",
+   "en": "ｱ ﾁ x 3",
+   "at": "000_HATTORI_TEXT:2236"
+  },
+  {
+   "ja": "アウト",
+   "en": "Out",
+   "at": "000_HATTORI_TEXT:2237"
+  },
+  {
+   "ja": "全体を見る",
+   "en": "See Everything",
+   "at": "000_HATTORI_TEXT:2238"
+  },
+  {
+   "ja": "問題",
+   "en": "Question",
+   "at": "000_HATTORI_TEXT:2239"
+  },
+  {
+   "ja": "総合結果",
+   "en": "Overall Results",
+   "at": "000_HATTORI_TEXT:2351"
+  },
+  {
+   "ja": "ゲーム",
+   "en": "Game",
+   "at": "000_HATTORI_TEXT:2353"
+  },
+  {
+   "ja": "味噌",
+   "en": "Miso",
+   "at": "000_HATTORI_TEXT:2354"
+  },
+  {
+   "ja": "1980万0000",
+   "en": "19,800,000",
+   "at": "000_HATTORI_TEXT:2355"
+  },
+  {
+   "ja": "23万9000",
+   "en": "239,000",
+   "at": "000_HATTORI_TEXT:2356"
+  },
+  {
+   "ja": "共に調べられるコトバのカギ",
+   "en": "Key to Words Searched Together",
+   "at": "000_HATTORI_TEXT:2361"
+  },
+  {
+   "ja": "クリア達成！",
+   "en": "Cleared!",
+   "at": "000_HATTORI_TEXT:2363"
+  },
+  {
+   "ja": "インターネットにつなげていない",
+   "en": "Not connected to the Internet",
+   "at": "000_HATTORI_TEXT:2400"
+  },
+  {
+   "ja": "インターネットにつなげている",
+   "en": "Connected to the Internet",
+   "at": "000_HATTORI_TEXT:2401"
+  },
+  {
+   "ja": "ケンサクデータ",
+   "en": "Search Data",
+   "at": "000_HATTORI_TEXT:2402"
+  },
+  {
+   "ja": "コトバA",
+   "en": "Word A",
+   "at": "000_HATTORI_TEXT:2403"
+  },
+  {
+   "ja": "コトバB",
+   "en": "Word B",
+   "at": "000_HATTORI_TEXT:2404"
+  },
+  {
+   "ja": "コトバC",
+   "en": "Word C",
+   "at": "000_HATTORI_TEXT:2405"
+  },
+  {
+   "ja": "データ更新",
+   "en": "Data Update",
+   "at": "000_HATTORI_TEXT:2412"
+  },
+  {
+   "ja": "ルール",
+   "en": "Rules",
+   "at": "000_HATTORI_TEXT:2500"
+  },
+  {
+   "ja": "ラウンド数",
+   "en": "Rounds",
+   "at": "000_HATTORI_TEXT:2501"
+  },
+  {
+   "ja": "ステージ数",
+   "en": "Stages",
+   "at": "000_HATTORI_TEXT:2502"
+  },
+  {
+   "ja": "ｱラウンド",
+   "en": "ｱ Rounds",
+   "at": "000_HATTORI_TEXT:2503"
+  },
+  {
+   "ja": "ｱステージ",
+   "en": "ｱ Stages",
+   "at": "000_HATTORI_TEXT:2504"
+  },
+  {
+   "ja": "クリア率",
+   "en": "Clear Rate",
+   "at": "000_HATTORI_TEXT:2505"
+  },
+  {
+   "ja": "ｱ％",
+   "en": "ｱ%",
+   "at": "000_HATTORI_TEXT:2506"
+  },
+  {
+   "ja": "グッドプレイ",
+   "en": "Good Play",
+   "at": "000_HATTORI_TEXT:2507"
+  },
+  {
+   "ja": "Lv.1クリア条件",
+   "en": "Lv. 1 Goal",
+   "at": "000_HATTORI_TEXT:2511"
+  },
+  {
+   "ja": "Lv.2クリア条件",
+   "en": "Lv. 2 Goal",
+   "at": "000_HATTORI_TEXT:2512"
+  },
+  {
+   "ja": "Lv.3クリア条件",
+   "en": "Lv. 3 Goal",
+   "at": "000_HATTORI_TEXT:2513"
+  },
+  {
+   "ja": "Lv.4クリア条件",
+   "en": "Lv. 4 Goal",
+   "at": "000_HATTORI_TEXT:2514"
+  },
+  {
+   "ja": "Lv.5クリア条件",
+   "en": "Lv. 5 Goal",
+   "at": "000_HATTORI_TEXT:2515"
+  },
+  {
+   "ja": "\"ｱﾁﾖ ｲ ﾀﾐ\"",
+   "en": "\"ｱﾁﾖ ｲ ﾀﾐ\"",
+   "at": "000_HATTORI_TEXT:2601"
+  },
+  {
+   "ja": "\"ｱﾃﾖ ｲ ﾀﾐ\"",
+   "en": "\"ｱﾃﾖ ｲ ﾀﾐ\"",
+   "at": "000_HATTORI_TEXT:2602"
+  },
+  {
+   "ja": "\"ｱﾄﾖ ｲ ﾀﾐ\"",
+   "en": "\"ｱﾄﾖ ｲ ﾀﾐ\"",
+   "at": "000_HATTORI_TEXT:2603"
+  },
+  {
+   "ja": "\"ｱﾂﾖ ｲ ﾀﾐ\"",
+   "en": "\"ｱﾂﾖ ｲ ﾀﾐ\"",
+   "at": "000_HATTORI_TEXT:2604"
+  },
+  {
+   "ja": "ｱﾁﾖ ｲ ﾀﾐ",
+   "en": "ｱﾁﾖ ｲ ﾀﾐ",
+   "at": "000_HATTORI_TEXT:2611"
+  },
+  {
+   "ja": "ｱﾃﾖ ｲ ﾀﾐ",
+   "en": "ｱﾃﾖ ｲ ﾀﾐ",
+   "at": "000_HATTORI_TEXT:2612"
+  },
+  {
+   "ja": "ｱﾄﾖ ｲ ﾀﾐ",
+   "en": "ｱﾄﾖ ｲ ﾀﾐ",
+   "at": "000_HATTORI_TEXT:2613"
+  },
+  {
+   "ja": "ｱﾂﾖ ｲ ﾀﾐ",
+   "en": "ｱﾂﾖ ｲ ﾀﾐ",
+   "at": "000_HATTORI_TEXT:2614"
+  },
+  {
+   "ja": "あいうえお魑魅魍魎ABCabc789？！",
+   "en": "あいうえお魑魅魍魎ABCabc789？！",
+   "at": "000_HATTORI_TEXT:3000"
+  },
+  {
+   "ja": "9億9999万9999",
+   "en": "999,999,999",
+   "at": "000_HATTORI_TEXT:3001"
+  },
+  {
+   "ja": "だるまさんがころんだ",
+   "en": "Red Light, Green Light",
+   "at": "000_HATTORI_TEXT:3002"
+  },
+  {
+   "ja": "ぱぴぷぺぽ　パピプペポ",
+   "en": "ぱぴぷぺぽ　パピプペポ",
+   "at": "000_HATTORI_TEXT:3005"
+  },
+  {
+   "ja": "ばびぶべぼ　バビブベボ",
+   "en": "ばびぶべぼ　バビブベボ",
+   "at": "000_HATTORI_TEXT:3006"
+  },
+  {
+   "ja": "ゔ",
+   "en": "ゔ",
+   "at": "000_HATTORI_TEXT:3008"
+  },
+  {
+   "ja": "このあと衝撃の展開が?!",
+   "en": "A shocking twist is coming?!",
+   "at": "000_HATTORI_TEXT:3009"
+  },
+  {
+   "ja": "ではっ!次、いってみましょ",
+   "en": "Okay! On to the next one!",
+   "at": "000_HATTORI_TEXT:3010"
+  },
+  {
+   "ja": "\"バイオリン\"",
+   "en": "\"Violin\"",
+   "at": "000_HATTORI_TEXT:3100"
+  },
+  {
+   "ja": "バイオリン",
+   "en": "Violin",
+   "at": "000_HATTORI_TEXT:3101"
+  },
+  {
+   "ja": "ヴァイオリン",
+   "en": "Violin",
+   "at": "000_HATTORI_TEXT:3102"
+  },
+  {
+   "ja": "ばいおりん",
+   "en": "violin",
+   "at": "000_HATTORI_TEXT:3103"
+  },
+  {
+   "ja": "｡",
+   "en": "｡",
+   "at": "000_HATTORI_TEXT:4001"
+  },
+  {
+   "ja": "､",
+   "en": "､",
+   "at": "000_HATTORI_TEXT:4002"
+  },
+  {
+   "ja": "･",
+   "en": "･",
+   "at": "000_HATTORI_TEXT:4004"
+  },
+  {
+   "ja": "ｨ",
+   "en": "ｨ",
+   "at": "000_HATTORI_TEXT:4006"
+  },
+  {
+   "ja": "ｩ",
+   "en": "ｩ",
+   "at": "000_HATTORI_TEXT:4007"
+  },
+  {
+   "ja": "ｪ",
+   "en": "ｪ",
+   "at": "000_HATTORI_TEXT:4008"
+  },
+  {
+   "ja": "ｫ",
+   "en": "ｫ",
+   "at": "000_HATTORI_TEXT:4009"
+  },
+  {
+   "ja": "ｮ",
+   "en": "ｮ",
+   "at": "000_HATTORI_TEXT:4010"
+  },
+  {
+   "ja": "ｬ",
+   "en": "ｬ",
+   "at": "000_HATTORI_TEXT:4011"
+  },
+  {
+   "ja": "ｭ",
+   "en": "ｭ",
+   "at": "000_HATTORI_TEXT:4012"
+  },
+  {
+   "ja": "ｯ",
+   "en": "ｯ",
+   "at": "000_HATTORI_TEXT:4014"
+  },
+  {
+   "ja": "ｰ",
+   "en": "ｰ",
+   "at": "000_HATTORI_TEXT:4016"
+  },
+  {
+   "ja": "名前：熱血 ヒット",
+   "en": "Name: Hotblood Hit",
+   "at": "000_HATTORI_TEXT:4301"
+  },
+  {
+   "ja": "名前：丹後 ペコエモン",
+   "en": "Name: Pekoemon Munch",
+   "at": "000_HATTORI_TEXT:4302"
+  },
+  {
+   "ja": "名前：不思議 ピヨコ",
+   "en": "Name: Piyoko Mystery",
+   "at": "000_HATTORI_TEXT:4303"
+  },
+  {
+   "ja": "名前：土目院 データ",
+   "en": "Name: Data Domayne",
+   "at": "000_HATTORI_TEXT:4304"
+  },
+  {
+   "ja": "名前：案内 サグル",
+   "en": "Name: Saguru Guide",
+   "at": "000_HATTORI_TEXT:4305"
+  },
+  {
+   "ja": "名前：言葉 ウルル",
+   "en": "Name: Ururu Wordsworth",
+   "at": "000_HATTORI_TEXT:4306"
+  },
+  {
+   "ja": "名前：情報 アソブ",
+   "en": "Name: Asobu Info",
+   "at": "000_HATTORI_TEXT:4307"
+  },
+  {
+   "ja": "名前：夏目 ブンセキ",
+   "en": "Name: Analysis Natsume",
+   "at": "000_HATTORI_TEXT:4308"
+  },
+  {
+   "ja": "名前：京野 しらべ",
+   "en": "Name: Shirabe Kyono",
+   "at": "000_HATTORI_TEXT:4309"
+  },
+  {
+   "ja": "名前：新着 キラリ",
+   "en": "Name: Kirari Fresh",
+   "at": "000_HATTORI_TEXT:4310"
+  },
+  {
+   "ja": "名前：野山 ポチ",
+   "en": "Name: Pochi Fields",
+   "at": "000_HATTORI_TEXT:4311"
+  },
+  {
+   "ja": "名前：キーワード・F・コスモ",
+   "en": "Name: Keyword F. Cosmo",
+   "at": "000_HATTORI_TEXT:4312"
+  },
+  {
+   "ja": "いつでもアツい がんばり屋\n必殺技をケンサクするのが大好き!",
+   "en": "Always fired up, never gives up!\nLoves searching for special moves!",
+   "at": "000_HATTORI_TEXT:4401"
+  },
+  {
+   "ja": "いつもお腹がペコペコな くいしんぼう　\nおいしい物をケンサクするのが得意!",
+   "en": "A glutton who's always hungry.\nGreat at searching for tasty food!",
+   "at": "000_HATTORI_TEXT:4402"
+  },
+  {
+   "ja": "マイペースな のんきもの\n楽しい事をケンサクするのが好きらしい?",
+   "en": "An easygoing free spirit.\nSeems to like searching for fun stuff?",
+   "at": "000_HATTORI_TEXT:4403"
+  },
+  {
+   "ja": "おカタい性格の アンテナ強化型検索ロボ\nケンサクの早さはピカいちかも?!",
+   "en": "A stiff, antenna-boosted search robot.\nMight be the fastest searcher around?!",
+   "at": "000_HATTORI_TEXT:4404"
+  },
+  {
+   "ja": "なにかと気がきく ダンドリじょうず\nケンサクで 下しらべもバッチリです!",
+   "en": "Thoughtful and great at planning ahead.\nAlways does the research with a search!",
+   "at": "000_HATTORI_TEXT:4405"
+  },
+  {
+   "ja": "やさしくて おそうじ上手なしっかりもの\nお天気情報のケンサクが得意!",
+   "en": "Kind, tidy and dependable.\nGreat at searching for weather info!",
+   "at": "000_HATTORI_TEXT:4406"
+  },
+  {
+   "ja": "明るく元気な やんちゃもの\n楽しい遊び場を ケンサクで発見!",
+   "en": "A bright, lively little rascal.\nFinds fun places to play by searching!",
+   "at": "000_HATTORI_TEXT:4407"
+  },
+  {
+   "ja": "マジメな 勉強家!\n得意な事は ケンサク結果の分析です",
+   "en": "A serious, studious type!\nSpecialty: analyzing search results.",
+   "at": "000_HATTORI_TEXT:4408"
+  },
+  {
+   "ja": "ロマンチストな おっとりさん\n旅の情報をケンサクするのが上手です!",
+   "en": "A gentle romantic dreamer.\nGreat at searching for travel info!",
+   "at": "000_HATTORI_TEXT:4409"
+  },
+  {
+   "ja": "いつでも元気で ハイテンション↑↑↑\n最新の流行は ケンサクでチェック!",
+   "en": "Always energetic and super hyper↑↑↑\nChecks the latest trends by searching!",
+   "at": "000_HATTORI_TEXT:4410"
+  },
+  {
+   "ja": "おさんぽ大好き! 犬型検索ロボ\nしっぽの電池で 野外でのケンサクもOK!",
+   "en": "Loves going for walks! A dog-type search robot.\nIts tail battery lets it search outdoors too!",
+   "at": "000_HATTORI_TEXT:4411"
+  },
+  {
+   "ja": "ナゾのコトバでしゃべる フシギなロボ\nケンサクで宇宙の事を調べているみたい…",
+   "en": "A mysterious robot that speaks in strange words.\nSeems to be researching outer space...",
+   "at": "000_HATTORI_TEXT:4412"
+  },
+  {
+   "ja": "ケンサク君のなかまたち",
+   "en": "Kensaku's Friends",
+   "at": "000_HATTORI_TEXT:4501"
+  },
+  {
+   "ja": "先にすすまないで国マスゲットに\n挑戦しますか？",
+   "en": "Stay here and try to win\na country space?",
+   "at": "000_HATTORI_ALERT:2001"
+  },
+  {
+   "ja": "ゲームモードのきろくが\n\n保存されませんがよろしいですか？",
+   "en": "This game mode's records\n\nwill not be saved. Is that OK?",
+   "at": "000_HATTORI_ALERT:2002"
+  },
+  {
+   "ja": "アイテムに関する説明文を入れてください。",
+   "en": "Enter the item description text here.",
+   "at": "000_HATTORI_ALERT:2003"
+  },
+  {
+   "ja": "「ちいきマス」でヒット数をあつめて\n「ゴールマス」を目指しましょう",
+   "en": "Collect hits on \"region spaces\"\nand head for the \"goal space.\"",
+   "at": "000_HATTORI_ALERT:2004"
+  },
+  {
+   "ja": "ふたつの順位で\n一番点数を獲得した人の勝ちです",
+   "en": "The player who earns the most\npoints from both rankings wins.",
+   "at": "000_HATTORI_ALERT:2005"
+  },
+  {
+   "ja": "ふたつの点数を合計して\n一番得点をゲットした人の勝ちです",
+   "en": "Add up both scores. The player\nwith the most points wins.",
+   "at": "000_HATTORI_ALERT:2006"
+  },
+  {
+   "ja": "集めたヒット数の順位でボーナス！\nヒット数を集めつつゴールへいそげ！",
+   "en": "Bonus points for your hits ranking!\nCollect hits and race to the goal!",
+   "at": "000_HATTORI_ALERT:2008"
+  },
+  {
+   "ja": "パネル\n\nゲット!",
+   "en": "Panel\n\nGet!",
+   "at": "000_HATTORI_ALERT:2009"
+  },
+  {
+   "ja": "ボーナス\n\nゲット!",
+   "en": "Bonus\n\nGet!",
+   "at": "000_HATTORI_ALERT:2010"
+  },
+  {
+   "ja": "焦がしバターキャラメルは、ちょっと違うんじゃない",
+   "en": "Burnt butter caramel? That's not quite right.",
+   "at": "000_HATTORI_ALERT:2011"
+  },
+  {
+   "ja": "韓国風キムチ鍋ってありきたりすぎるけど、安牌といえば安牌だよな。",
+   "en": "Korean kimchi hot pot is pretty ordinary, but it's a safe bet.",
+   "at": "000_HATTORI_ALERT:2012"
+  },
+  {
+   "ja": "行ってみたい別所真福寺貝塚は同感だな。いいチョイスだと褒めちぎりたいね。",
+   "en": "I'd love to visit the Bessho Shinpukuji Shell Mound too. Great choice!",
+   "at": "000_HATTORI_ALERT:2013"
+  },
+  {
+   "ja": "Googleサジェスト機能をつかったヒント",
+   "en": "Hints from Google Suggest",
+   "at": "000_HATTORI_ALERT:2361"
+  },
+  {
+   "ja": "よく一緒にケンサクされるコトバを表示してくれる機能がGoogleサジェストです。このコトバをカギに逆算してキーワードを推理してみましょう。",
+   "en": "Google Suggest shows words that are often searched together. Use these words as clues to work backward and figure out the keyword.",
+   "at": "000_HATTORI_ALERT:2362"
+  },
+  {
+   "ja": "\"だるまさんがころんだﾁﾖだるまさんがころんだﾀﾐ\"",
+   "en": "\"だるまさんがころんだﾁﾖだるまさんがころんだﾀﾐ\"",
+   "at": "000_HATTORI_ALERT:2601"
+  },
+  {
+   "ja": "\"だるまさんがころんだﾃﾖだるまさんがころんだﾀﾐ\"",
+   "en": "\"だるまさんがころんだﾃﾖだるまさんがころんだﾀﾐ\"",
+   "at": "000_HATTORI_ALERT:2602"
+  },
+  {
+   "ja": "\"だるまさんがころんだﾄﾖだるまさんがころんだﾀﾐ\"",
+   "en": "\"だるまさんがころんだﾄﾖだるまさんがころんだﾀﾐ\"",
+   "at": "000_HATTORI_ALERT:2603"
+  },
+  {
+   "ja": "\"だるまさんがころんだﾂﾖだるまさんがころんだﾀﾐ\"",
+   "en": "\"だるまさんがころんだﾂﾖだるまさんがころんだﾀﾐ\"",
+   "at": "000_HATTORI_ALERT:2604"
+  },
+  {
+   "ja": "あいうえおアイウエオぱぴぷぺぽパピプペポばびぶべぼバビブベボがぎぐげごガギグゲゴざじずぜぞザジズゼゾ",
+   "en": "あいうえおアイウエオぱぴぷぺぽパピプペポばびぶべぼバビブベボがぎぐげごガギグゲゴざじずぜぞザジズゼゾ",
+   "at": "000_HATTORI_ALERT:3000"
+  }
+ ]
+}

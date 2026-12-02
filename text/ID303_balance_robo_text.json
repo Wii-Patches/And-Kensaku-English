@@ -1,0 +1,42 @@
+{
+ "files": [
+  "src/303_balance/303_balance.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "結果発表～",
+   "en": "And the results are...",
+   "at": "scene_gameend:100"
+  },
+  {
+   "ja": "ちょうど一回りしましたので並びかえをします！",
+   "en": "We've gone all the way around, so let's reorder!",
+   "at": "scene_balance_playerorder_change:100"
+  },
+  {
+   "ja": "得点の低い人から始めます！",
+   "en": "Lowest score goes first!",
+   "at": "scene_balance_playerorder_change:101"
+  },
+  {
+   "ja": "初めに順番をシャッフルします！",
+   "en": "First, let's shuffle the order!",
+   "at": "scene_balance_playershuffle:100"
+  },
+  {
+   "ja": "あー危なかった。注意してくださいね",
+   "en": "Whew, that was close. Be careful!",
+   "at": "scene_balance_after_fall:100"
+  },
+  {
+   "ja": "失敗した次の人から続きをどうぞ！",
+   "en": "The next person after the miss, go ahead!",
+   "at": "scene_balance_after_fall:101"
+  },
+  {
+   "ja": "一回りしたので、一番得点の低い人から始めます！",
+   "en": "We've gone around once, so lowest score goes first!",
+   "at": "scene_balance_after_fall_turn_end:101"
+  }
+ ]
+}

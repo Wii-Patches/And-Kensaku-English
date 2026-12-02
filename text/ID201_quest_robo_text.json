@@ -1,0 +1,92 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんにちは！",
+   "en": "Hello!",
+   "at": "scene_quest_intro_start:100"
+  },
+  {
+   "ja": "たたかいの場へ\nようこそ！",
+   "en": "Welcome to\nthe battlefield!",
+   "at": "scene_quest_intro_start:101"
+  },
+  {
+   "ja": "ｻさん\nおすきなタイプを\nえらんでください！",
+   "en": "ｻ,\nchoose your\nfavorite type!",
+   "at": "scene_quest_select_job_1p:100"
+  },
+  {
+   "ja": "つづいて\nｼさん\nえらんでください！",
+   "en": "Next,\nｼ,\nmake your choice!",
+   "at": "scene_quest_select_job_2p:100"
+  },
+  {
+   "ja": "おふたりの\nヒットポイントを\nだします",
+   "en": "Here are your\nHit Points!",
+   "at": "scene_quest_proc_hp_1p:100"
+  },
+  {
+   "ja": "てもとの カードを\n3枚 えらんで\nください！",
+   "en": "Choose 3 cards\nfrom your\nhand!",
+   "at": "scene_quest_proc_hp_1p:101"
+  },
+  {
+   "ja": "ｻさんの\nばんです",
+   "en": "It's ｻ's\nturn.",
+   "at": "scene_quest_proc_hp_1p:102"
+  },
+  {
+   "ja": "ｼさんの\nばんです",
+   "en": "It's ｼ's\nturn.",
+   "at": "scene_quest_proc_hp_2p:100"
+  },
+  {
+   "ja": "それでは、\nスタート！",
+   "en": "Ready,\nstart!",
+   "at": "scene_quest_intro_end:100"
+  },
+  {
+   "ja": "お題と くみあわせる\nコトバカードを\nえらんで ください！",
+   "en": "Choose a word card\nto combine with\nthe Topic!",
+   "at": "scene_quest_select_handcard_first_1p:100"
+  },
+  {
+   "ja": "まずは、「ｺさん」からどうぞ！",
+   "en": "First up, \"ｺ\"!",
+   "at": "scene_quest_select_handcard_first_1p:101"
+  },
+  {
+   "ja": "さあ、「ｺさん」はどれを えらぶでしょうか？",
+   "en": "Now, which will \"ｺ\" choose?",
+   "at": "scene_quest_select_handcard_first_2p:100"
+  },
+  {
+   "ja": "それでは、\n勝負！",
+   "en": "Now,\nlet's battle!",
+   "at": "scene_quest_select_handcard_first_2p:101"
+  },
+  {
+   "ja": "すごいです！",
+   "en": "Amazing!",
+   "at": "scene_quest_good_cheer:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_quest_great_cheer:100"
+  },
+  {
+   "ja": "エクセレント！",
+   "en": "Excellent!",
+   "at": "scene_quest_excellent_cheer:100"
+  },
+  {
+   "ja": "結果発表～",
+   "en": "And the results are...",
+   "at": "scene_quest_game_end:100"
+  }
+ ]
+}

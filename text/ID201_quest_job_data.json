@@ -1,0 +1,77 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "魔法使い",
+   "en": "Mage",
+   "at": "201_QUESTJOBDATA_NAME:5001"
+  },
+  {
+   "ja": "戦士",
+   "en": "Warrior",
+   "at": "201_QUESTJOBDATA_NAME:5002"
+  },
+  {
+   "ja": "バーサーカー",
+   "en": "Berserker",
+   "at": "201_QUESTJOBDATA_NAME:5003"
+  },
+  {
+   "ja": "聖騎士",
+   "en": "Paladin",
+   "at": "201_QUESTJOBDATA_NAME:5004"
+  },
+  {
+   "ja": "錬金術師",
+   "en": "Alchemist",
+   "at": "201_QUESTJOBDATA_NAME:5005"
+  },
+  {
+   "ja": "ギャンブラー",
+   "en": "Gambler",
+   "at": "201_QUESTJOBDATA_NAME:5006"
+  },
+  {
+   "ja": "ランダム",
+   "en": "Random",
+   "at": "201_QUESTJOBDATA_NAME:5007"
+  },
+  {
+   "ja": "【上級者向け】\n相手の邪魔をする妨害タイプ",
+   "en": "[For Experts]\nA disruptor type that hinders foes",
+   "at": "201_QUESTJOBDATA_FEATURE:5001"
+  },
+  {
+   "ja": "【初心者向け】\n堅実な攻めのバランスタイプ",
+   "en": "[For Beginners]\nA balanced type with steady offense",
+   "at": "201_QUESTJOBDATA_FEATURE:5002"
+  },
+  {
+   "ja": "【上級者向け】\n捨て身の一撃狙いのパワフルタイプ",
+   "en": "[For Experts]\nA powerful type going all-in on one hit",
+   "at": "201_QUESTJOBDATA_FEATURE:5003"
+  },
+  {
+   "ja": "【中級者向け】\n鉄壁の防御のガードタイプ",
+   "en": "[For Intermediate]\nA guard type with ironclad defense",
+   "at": "201_QUESTJOBDATA_FEATURE:5004"
+  },
+  {
+   "ja": "【初心者向け】\n傷ついた体を癒す回復タイプ",
+   "en": "[For Beginners]\nA recovery type that heals wounds",
+   "at": "201_QUESTJOBDATA_FEATURE:5005"
+  },
+  {
+   "ja": "【中級者向け】\n運まかせのギャンブルタイプ",
+   "en": "[For Intermediate]\nA gambler type that trusts to luck",
+   "at": "201_QUESTJOBDATA_FEATURE:5006"
+  },
+  {
+   "ja": "タイプをランダムに選択",
+   "en": "Choose a type at random",
+   "at": "201_QUESTJOBDATA_FEATURE:5007"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ケンサク10級",
+   "en": "Novice Lv. 10",
+   "at": "ID000_share_comparison_list_text:1"
+  },
+  {
+   "ja": "ケンサク9級",
+   "en": "Novice Lv. 9",
+   "at": "ID000_share_comparison_list_text:2"
+  },
+  {
+   "ja": "ケンサク8級",
+   "en": "Novice Lv. 8",
+   "at": "ID000_share_comparison_list_text:3"
+  },
+  {
+   "ja": "ケンサク7級",
+   "en": "Novice Lv. 7",
+   "at": "ID000_share_comparison_list_text:4"
+  },
+  {
+   "ja": "ケンサク6級",
+   "en": "Novice Lv. 6",
+   "at": "ID000_share_comparison_list_text:5"
+  },
+  {
+   "ja": "ケンサク5級",
+   "en": "Novice Lv. 5",
+   "at": "ID000_share_comparison_list_text:6"
+  },
+  {
+   "ja": "ケンサク4級",
+   "en": "Novice Lv. 4",
+   "at": "ID000_share_comparison_list_text:7"
+  },
+  {
+   "ja": "ケンサク3級",
+   "en": "Novice Lv. 3",
+   "at": "ID000_share_comparison_list_text:8"
+  },
+  {
+   "ja": "ケンサク2級",
+   "en": "Novice Lv. 2",
+   "at": "ID000_share_comparison_list_text:9"
+  },
+  {
+   "ja": "ケンサク1級",
+   "en": "Novice Lv. 1",
+   "at": "ID000_share_comparison_list_text:10"
+  },
+  {
+   "ja": "ケンサク初段",
+   "en": "Expert Lv. 1",
+   "at": "ID000_share_comparison_list_text:11"
+  },
+  {
+   "ja": "ケンサク2段",
+   "en": "Expert Lv. 2",
+   "at": "ID000_share_comparison_list_text:12"
+  },
+  {
+   "ja": "ケンサク3段",
+   "en": "Expert Lv. 3",
+   "at": "ID000_share_comparison_list_text:13"
+  },
+  {
+   "ja": "ケンサク4段",
+   "en": "Expert Lv. 4",
+   "at": "ID000_share_comparison_list_text:14"
+  },
+  {
+   "ja": "ケンサク5段",
+   "en": "Expert Lv. 5",
+   "at": "ID000_share_comparison_list_text:15"
+  },
+  {
+   "ja": "ケンサク6段",
+   "en": "Expert Lv. 6",
+   "at": "ID000_share_comparison_list_text:16"
+  },
+  {
+   "ja": "ケンサク7段",
+   "en": "Expert Lv. 7",
+   "at": "ID000_share_comparison_list_text:17"
+  },
+  {
+   "ja": "ケンサク8段",
+   "en": "Expert Lv. 8",
+   "at": "ID000_share_comparison_list_text:18"
+  },
+  {
+   "ja": "ケンサク9段",
+   "en": "Expert Lv. 9",
+   "at": "ID000_share_comparison_list_text:19"
+  },
+  {
+   "ja": "ケンサク10段",
+   "en": "Expert Lv. 10",
+   "at": "ID000_share_comparison_list_text:20"
+  },
+  {
+   "ja": "ケンサク名人",
+   "en": "Search Wizard",
+   "at": "ID000_share_comparison_list_text:21"
+  },
+  {
+   "ja": "ケンサクマスター",
+   "en": "Search Master",
+   "at": "ID000_share_comparison_list_text:22"
+  }
+ ]
+}

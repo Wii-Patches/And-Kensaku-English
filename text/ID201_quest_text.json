@@ -1,0 +1,172 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "のこり",
+   "en": "Left",
+   "at": "201_QUESTTEXT_DATA:1001"
+  },
+  {
+   "ja": "まい",
+   "en": "cards",
+   "at": "201_QUESTTEXT_DATA:1002"
+  },
+  {
+   "ja": "必殺技ウィンドウ",
+   "en": "Special Move Window",
+   "at": "201_QUESTTEXT_DATA:1003"
+  },
+  {
+   "ja": "必殺技を使う",
+   "en": "Use Special Move",
+   "at": "201_QUESTTEXT_DATA:1004"
+  },
+  {
+   "ja": "必殺技を使わない",
+   "en": "Don't Use Special Move",
+   "at": "201_QUESTTEXT_DATA:1005"
+  },
+  {
+   "ja": "切り替え",
+   "en": "Switch",
+   "at": "201_QUESTTEXT_DATA:1006"
+  },
+  {
+   "ja": "メラホイミ",
+   "en": "Fire Heal",
+   "at": "201_QUESTTEXT_DATA:1007"
+  },
+  {
+   "ja": "はやぶさ斬り",
+   "en": "Falcon Slash",
+   "at": "201_QUESTTEXT_DATA:1008"
+  },
+  {
+   "ja": "すてみの強打",
+   "en": "Reckless Smash",
+   "at": "201_QUESTTEXT_DATA:1009"
+  },
+  {
+   "ja": "精霊の加護",
+   "en": "Spirit's Blessing",
+   "at": "201_QUESTTEXT_DATA:1010"
+  },
+  {
+   "ja": "あやしい薬",
+   "en": "Shady Potion",
+   "at": "201_QUESTTEXT_DATA:1011"
+  },
+  {
+   "ja": "運命のサイコロ",
+   "en": "Dice of Fate",
+   "at": "201_QUESTTEXT_DATA:1012"
+  },
+  {
+   "ja": "攻撃",
+   "en": "Attack",
+   "at": "201_QUESTTEXT_DATA:1013"
+  },
+  {
+   "ja": "防御",
+   "en": "Defend",
+   "at": "201_QUESTTEXT_DATA:1014"
+  },
+  {
+   "ja": "あいうち",
+   "en": "Trade Blows",
+   "at": "201_QUESTTEXT_DATA:1015"
+  },
+  {
+   "ja": "所持アイテム",
+   "en": "Items Held",
+   "at": "201_QUESTTEXT_DATA:1016"
+  },
+  {
+   "ja": "アイテムセレクト中",
+   "en": "Selecting Item",
+   "at": "201_QUESTTEXT_DATA:1017"
+  },
+  {
+   "ja": "アイテムを使用しない",
+   "en": "Don't Use an Item",
+   "at": "201_QUESTTEXT_DATA:1018"
+  },
+  {
+   "ja": "先攻専用アイテム",
+   "en": "First-Turn-Only Item",
+   "at": "201_QUESTTEXT_DATA:1019"
+  },
+  {
+   "ja": "アイテムを選ぶ",
+   "en": "Choose an Item",
+   "at": "201_QUESTTEXT_DATA:1020"
+  },
+  {
+   "ja": "炎",
+   "en": "Fire",
+   "at": "201_QUESTTEXT_DATA:1021"
+  },
+  {
+   "ja": "水",
+   "en": "Wed",
+   "at": "201_QUESTTEXT_DATA:1022"
+  },
+  {
+   "ja": "樹",
+   "en": "Wood",
+   "at": "201_QUESTTEXT_DATA:1023"
+  },
+  {
+   "ja": "弱点をついた！",
+   "en": "Hit a weak point!",
+   "at": "201_QUESTTEXT_DATA:1024"
+  },
+  {
+   "ja": "効果はいまひとつ",
+   "en": "It's not very effective",
+   "at": "201_QUESTTEXT_DATA:1025"
+  },
+  {
+   "ja": "効果は変わらず",
+   "en": "No change in effect",
+   "at": "201_QUESTTEXT_DATA:1026"
+  },
+  {
+   "ja": "300万0000",
+   "en": "3,000,000",
+   "at": "201_QUESTTEXT_DATA:1028"
+  },
+  {
+   "ja": "空きスロット",
+   "en": "Empty Slot",
+   "at": "201_QUESTTEXT_DATA:1029"
+  },
+  {
+   "ja": "もどる",
+   "en": "Back",
+   "at": "201_QUESTTEXT_DATA:1030"
+  },
+  {
+   "ja": "ピンチ時に入手の必殺アイテム",
+   "en": "Special item obtained in a pinch",
+   "at": "201_QUESTTEXT_DATA:1031"
+  },
+  {
+   "ja": "残り",
+   "en": "Left",
+   "at": "201_QUESTTEXT_DATA:1032"
+  },
+  {
+   "ja": "ラウンド",
+   "en": "Round",
+   "at": "201_QUESTTEXT_DATA:1034"
+  },
+  {
+   "ja": "後攻専用アイテム",
+   "en": "Second-Turn-Only Item",
+   "at": "201_QUESTTEXT_DATA:1035"
+  }
+ ]
+}

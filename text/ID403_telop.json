@@ -1,0 +1,17 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "このように、リモコンから音声が再生されます。",
+   "en": "Like this, sound plays from the Wii Remote.",
+   "at": "ID403_TELOP_TEXT_TEXT:1"
+  },
+  {
+   "ja": "重要なヒントのこともあるので、よく注意して聞いてみましょう。",
+   "en": "It may be an important hint, so listen carefully.",
+   "at": "ID403_TELOP_TEXT_TEXT:2"
+  }
+ ]
+}

@@ -1,0 +1,888 @@
+{
+ "files": [
+  "src/310_panel9/310_panel9.res.rz",
+  "src/user_qtd/user_qtd.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ちょっと良さげなコトバだね",
+   "en": "That's a pretty nice word.",
+   "at": "ID310_FEELING_GAYA_TEXT:3"
+  },
+  {
+   "ja": "ちょっとワクワクするかな？",
+   "en": "A little exciting, maybe?",
+   "at": "ID310_FEELING_GAYA_TEXT:4"
+  },
+  {
+   "ja": "少し興味ある感じだね",
+   "en": "Sounds kind of interesting.",
+   "at": "ID310_FEELING_GAYA_TEXT:5"
+  },
+  {
+   "ja": "ちょっと気になる言葉だね",
+   "en": "A word that catches your eye.",
+   "at": "ID310_FEELING_GAYA_TEXT:6"
+  },
+  {
+   "ja": "ドキドキするよね!",
+   "en": "Makes your heart race!",
+   "at": "ID310_FEELING_GAYA_TEXT:7"
+  },
+  {
+   "ja": "とってもワクワクするね!",
+   "en": "So exciting!",
+   "at": "ID310_FEELING_GAYA_TEXT:8"
+  },
+  {
+   "ja": "興味津々やね!",
+   "en": "I'm really curious!",
+   "at": "ID310_FEELING_GAYA_TEXT:9"
+  },
+  {
+   "ja": "ウキウキして夜眠れないね!",
+   "en": "Too excited to sleep tonight!",
+   "at": "ID310_FEELING_GAYA_TEXT:10"
+  },
+  {
+   "ja": "プチ欝な感じ?",
+   "en": "A little gloomy?",
+   "at": "ID310_FEELING_GAYA_TEXT:11"
+  },
+  {
+   "ja": "まあ少し嫌だね",
+   "en": "Well, kind of unpleasant.",
+   "at": "ID310_FEELING_GAYA_TEXT:12"
+  },
+  {
+   "ja": "ちょっとダメかもね",
+   "en": "Might be a bit of a dud.",
+   "at": "ID310_FEELING_GAYA_TEXT:13"
+  },
+  {
+   "ja": "少し元気がなくなりそうだよ",
+   "en": "Feels a little draining.",
+   "at": "ID310_FEELING_GAYA_TEXT:14"
+  },
+  {
+   "ja": "す、すごくネガティブで暗いなぁ",
+   "en": "S-so negative and dark...",
+   "at": "ID310_FEELING_GAYA_TEXT:15"
+  },
+  {
+   "ja": "気分が重くなるね",
+   "en": "It weighs on you.",
+   "at": "ID310_FEELING_GAYA_TEXT:16"
+  },
+  {
+   "ja": "僕の人生も、こんなもんさ",
+   "en": "That's my life, too.",
+   "at": "ID310_FEELING_GAYA_TEXT:17"
+  },
+  {
+   "ja": "お先真っ暗だね",
+   "en": "The future looks bleak.",
+   "at": "ID310_FEELING_GAYA_TEXT:18"
+  },
+  {
+   "ja": "絶体絶命だね",
+   "en": "It's a dire situation.",
+   "at": "ID310_FEELING_GAYA_TEXT:19"
+  },
+  {
+   "ja": "もう手遅れだね",
+   "en": "It's already too late.",
+   "at": "ID310_FEELING_GAYA_TEXT:20"
+  },
+  {
+   "ja": "全然ダメな感じだね",
+   "en": "Totally hopeless.",
+   "at": "ID310_FEELING_GAYA_TEXT:21"
+  },
+  {
+   "ja": "少し皮肉が入ってるような・・・",
+   "en": "Sounds a little sarcastic...",
+   "at": "ID310_FEELING_GAYA_TEXT:22"
+  },
+  {
+   "ja": "ちょっと、ムッとした",
+   "en": "That kinda annoyed me.",
+   "at": "ID310_FEELING_GAYA_TEXT:23"
+  },
+  {
+   "ja": "あれ? 図星? なんか心当たりあるの?",
+   "en": "Huh? Hit a nerve? Ring a bell?",
+   "at": "ID310_FEELING_GAYA_TEXT:24"
+  },
+  {
+   "ja": "嫌味に聞こえないこともないね",
+   "en": "Could sound a bit snide.",
+   "at": "ID310_FEELING_GAYA_TEXT:25"
+  },
+  {
+   "ja": "チクリときたね",
+   "en": "That stung a little.",
+   "at": "ID310_FEELING_GAYA_TEXT:26"
+  },
+  {
+   "ja": "ちょっと耳が痛い感じだね",
+   "en": "That hits a little close to home.",
+   "at": "ID310_FEELING_GAYA_TEXT:27"
+  },
+  {
+   "ja": "皮肉に聞こえないことも無いよね",
+   "en": "Could sound sarcastic.",
+   "at": "ID310_FEELING_GAYA_TEXT:28"
+  },
+  {
+   "ja": "わざと言ってる感じだね",
+   "en": "Sounds like it's on purpose.",
+   "at": "ID310_FEELING_GAYA_TEXT:29"
+  },
+  {
+   "ja": "裏を返すと、嫌な感じだね",
+   "en": "Flip it around and it's not nice.",
+   "at": "ID310_FEELING_GAYA_TEXT:30"
+  },
+  {
+   "ja": "これ、いいの?",
+   "en": "Is this OK?",
+   "at": "ID310_FEELING_GAYA_TEXT:31"
+  },
+  {
+   "ja": "あーあって感じだね",
+   "en": "Kind of an \"oh, man\" feeling.",
+   "at": "ID310_FEELING_GAYA_TEXT:32"
+  },
+  {
+   "ja": "引き返すなら今のうちって感じだね",
+   "en": "Feels like \"turn back while you can.\"",
+   "at": "ID310_FEELING_GAYA_TEXT:33"
+  },
+  {
+   "ja": "いいのかな、って感じがします",
+   "en": "Makes you wonder, \"Is this OK?\"",
+   "at": "ID310_FEELING_GAYA_TEXT:34"
+  },
+  {
+   "ja": "懺悔したくなるね",
+   "en": "Makes you want to confess.",
+   "at": "ID310_FEELING_GAYA_TEXT:35"
+  },
+  {
+   "ja": "これは、やってしまったね",
+   "en": "Well, that's done it now.",
+   "at": "ID310_FEELING_GAYA_TEXT:36"
+  },
+  {
+   "ja": "もう戻れませんって感じだね",
+   "en": "Feels like no turning back.",
+   "at": "ID310_FEELING_GAYA_TEXT:37"
+  },
+  {
+   "ja": "人によっては、おいおい、って言うかもね",
+   "en": "Some people might say, \"Hey, now!\"",
+   "at": "ID310_FEELING_GAYA_TEXT:38"
+  },
+  {
+   "ja": "気になる言い方だね",
+   "en": "An intriguing way to put it.",
+   "at": "ID310_FEELING_GAYA_TEXT:39"
+  },
+  {
+   "ja": "少しトゲがあるよね",
+   "en": "It's a little prickly.",
+   "at": "ID310_FEELING_GAYA_TEXT:40"
+  },
+  {
+   "ja": "自分なら、「えぇっ」ってなるなぁ",
+   "en": "I'd be like, \"Whaaat?\"",
+   "at": "ID310_FEELING_GAYA_TEXT:41"
+  },
+  {
+   "ja": "これは怒られて当然だね",
+   "en": "Naturally, you'd get scolded for this.",
+   "at": "ID310_FEELING_GAYA_TEXT:42"
+  },
+  {
+   "ja": "人には言わない方が無難だね",
+   "en": "Best not to tell anyone.",
+   "at": "ID310_FEELING_GAYA_TEXT:43"
+  },
+  {
+   "ja": "そりゃ、怒られるわね",
+   "en": "Of course you'd get scolded.",
+   "at": "ID310_FEELING_GAYA_TEXT:44"
+  },
+  {
+   "ja": "まあ、ないことはないかな",
+   "en": "Well, it's not impossible.",
+   "at": "ID310_FEELING_GAYA_TEXT:47"
+  },
+  {
+   "ja": "何か見えないものを感じそうだね",
+   "en": "You might sense something unseen.",
+   "at": "ID310_FEELING_GAYA_TEXT:48"
+  },
+  {
+   "ja": "そういうときってあるかもね",
+   "en": "That happens sometimes.",
+   "at": "ID310_FEELING_GAYA_TEXT:49"
+  },
+  {
+   "ja": "ちょっと不思議な感じかも",
+   "en": "Kind of mysterious.",
+   "at": "ID310_FEELING_GAYA_TEXT:50"
+  },
+  {
+   "ja": "あー、あるある",
+   "en": "Oh yeah, that happens!",
+   "at": "ID310_FEELING_GAYA_TEXT:51"
+  },
+  {
+   "ja": "これは偶然じゃなく必然だね",
+   "en": "This isn't chance, it's fate.",
+   "at": "ID310_FEELING_GAYA_TEXT:52"
+  },
+  {
+   "ja": "女神のいたずらだね",
+   "en": "A goddess's mischief.",
+   "at": "ID310_FEELING_GAYA_TEXT:53"
+  },
+  {
+   "ja": "神秘的だね",
+   "en": "How mystical.",
+   "at": "ID310_FEELING_GAYA_TEXT:54"
+  },
+  {
+   "ja": "フフッ、なんか良いね",
+   "en": "Heh, that's kinda nice.",
+   "at": "ID310_FEELING_GAYA_TEXT:55"
+  },
+  {
+   "ja": "あら、素敵",
+   "en": "Oh, how lovely.",
+   "at": "ID310_FEELING_GAYA_TEXT:56"
+  },
+  {
+   "ja": "いいじゃん、これ",
+   "en": "Hey, this is good.",
+   "at": "ID310_FEELING_GAYA_TEXT:57"
+  },
+  {
+   "ja": "あはは",
+   "en": "Ha ha!",
+   "at": "ID310_FEELING_GAYA_TEXT:58"
+  },
+  {
+   "ja": "ちょっと心が温まるね",
+   "en": "Warms the heart a little.",
+   "at": "ID310_FEELING_GAYA_TEXT:59"
+  },
+  {
+   "ja": "ジーンと胸にくるかもね",
+   "en": "Might tug at your heartstrings.",
+   "at": "ID310_FEELING_GAYA_TEXT:60"
+  },
+  {
+   "ja": "ちょっと元気が出てきたよ",
+   "en": "I feel a little more cheerful.",
+   "at": "ID310_FEELING_GAYA_TEXT:61"
+  },
+  {
+   "ja": "ちょっと胸キュンかもね",
+   "en": "My heart skipped a beat.",
+   "at": "ID310_FEELING_GAYA_TEXT:62"
+  },
+  {
+   "ja": "ちょっとラブリーだね",
+   "en": "A little lovely.",
+   "at": "ID310_FEELING_GAYA_TEXT:63"
+  },
+  {
+   "ja": "まさに、愛と言えないこともないね",
+   "en": "You could almost call it love.",
+   "at": "ID310_FEELING_GAYA_TEXT:64"
+  },
+  {
+   "ja": "あぁ、ポジティブでいい言葉だねぇ!",
+   "en": "Ah, a nice positive word!",
+   "at": "ID310_FEELING_GAYA_TEXT:65"
+  },
+  {
+   "ja": "愛のある、言葉だね",
+   "en": "A word with love in it.",
+   "at": "ID310_FEELING_GAYA_TEXT:66"
+  },
+  {
+   "ja": "いい言葉じゃないか",
+   "en": "What a nice word.",
+   "at": "ID310_FEELING_GAYA_TEXT:67"
+  },
+  {
+   "ja": "本当ねぇ",
+   "en": "So true.",
+   "at": "ID310_FEELING_GAYA_TEXT:68"
+  },
+  {
+   "ja": "ああ、いいねぇ",
+   "en": "Ah, that's nice.",
+   "at": "ID310_FEELING_GAYA_TEXT:69"
+  },
+  {
+   "ja": "聞くとなんだか元気がでてきたよ",
+   "en": "Hearing it cheers me up.",
+   "at": "ID310_FEELING_GAYA_TEXT:70"
+  },
+  {
+   "ja": "明日もがんばれそうな気がする言葉だね",
+   "en": "A word that makes tomorrow feel doable.",
+   "at": "ID310_FEELING_GAYA_TEXT:71"
+  },
+  {
+   "ja": "掛け軸にして飾っておきたくなるいい言葉だね",
+   "en": "A word nice enough to hang on the wall.",
+   "at": "ID310_FEELING_GAYA_TEXT:72"
+  },
+  {
+   "ja": "ボクのお母さんも好きな言葉だって言ってたよ",
+   "en": "My mom says she likes that word too.",
+   "at": "ID310_FEELING_GAYA_TEXT:73"
+  },
+  {
+   "ja": "食べたらとってもおいしそうな言葉だね",
+   "en": "A word that sounds delicious.",
+   "at": "ID310_FEELING_GAYA_TEXT:74"
+  },
+  {
+   "ja": "心が温まる感じだね",
+   "en": "It warms the heart.",
+   "at": "ID310_FEELING_GAYA_TEXT:75"
+  },
+  {
+   "ja": "胸がキュンってしちゃうよね",
+   "en": "Makes your heart flutter.",
+   "at": "ID310_FEELING_GAYA_TEXT:76"
+  },
+  {
+   "ja": "考えると夜も眠れなくなっちゃうね",
+   "en": "Thinking about it keeps you up at night.",
+   "at": "ID310_FEELING_GAYA_TEXT:77"
+  },
+  {
+   "ja": "おお・・・",
+   "en": "Whoa...",
+   "at": "ID310_FEELING_GAYA_TEXT:78"
+  },
+  {
+   "ja": "ちょっとビックリかも",
+   "en": "A little surprising.",
+   "at": "ID310_FEELING_GAYA_TEXT:79"
+  },
+  {
+   "ja": "そんなことあるの? ってちょっと思いそうだね",
+   "en": "Makes you think, \"Is that possible?\"",
+   "at": "ID310_FEELING_GAYA_TEXT:80"
+  },
+  {
+   "ja": "何があったんだろう、気になる",
+   "en": "What happened? I'm curious.",
+   "at": "ID310_FEELING_GAYA_TEXT:81"
+  },
+  {
+   "ja": "なんだか分からないけど、すごい感じがするねぇ",
+   "en": "No idea what it is, but it feels amazing.",
+   "at": "ID310_FEELING_GAYA_TEXT:82"
+  },
+  {
+   "ja": "まさかこんなことが起きるとは・・・って感じだね",
+   "en": "Like, \"I never thought this would happen...\"",
+   "at": "ID310_FEELING_GAYA_TEXT:83"
+  },
+  {
+   "ja": "もしかして、ちょっと残念な感じじゃない?",
+   "en": "Isn't it a bit of a letdown?",
+   "at": "ID310_FEELING_GAYA_TEXT:84"
+  },
+  {
+   "ja": "ちょっとやってしまった感じだね",
+   "en": "Feels like a bit of a blunder.",
+   "at": "ID310_FEELING_GAYA_TEXT:85"
+  },
+  {
+   "ja": "なんか、ひとごととは思えない状況だ",
+   "en": "I can't think of it as someone else's problem.",
+   "at": "ID310_FEELING_GAYA_TEXT:86"
+  },
+  {
+   "ja": "まさに後悔先に立たずだね",
+   "en": "No use crying over spilled milk.",
+   "at": "ID310_FEELING_GAYA_TEXT:87"
+  },
+  {
+   "ja": "従わせてください、みたいな",
+   "en": "Like, \"Let me obey you.\"",
+   "at": "ID310_FEELING_GAYA_TEXT:91"
+  },
+  {
+   "ja": "ちょっと言うこと聞くしかないかもね",
+   "en": "Might have to just do as told.",
+   "at": "ID310_FEELING_GAYA_TEXT:92"
+  },
+  {
+   "ja": "はい、今やります! って感じかな?",
+   "en": "Like, \"Yes, I'll do it right now!\"",
+   "at": "ID310_FEELING_GAYA_TEXT:93"
+  },
+  {
+   "ja": "もう、かないません、っていう雰囲気だ",
+   "en": "A \"you've got me beat\" kind of mood.",
+   "at": "ID310_FEELING_GAYA_TEXT:94"
+  },
+  {
+   "ja": "いつまでもついていきます!",
+   "en": "I'll follow you forever!",
+   "at": "ID310_FEELING_GAYA_TEXT:95"
+  },
+  {
+   "ja": "恐れ入りました! って感じだね",
+   "en": "Like, \"I'm in awe!\"",
+   "at": "ID310_FEELING_GAYA_TEXT:96"
+  },
+  {
+   "ja": "何? この、ちょいガッカリ感",
+   "en": "What's with this slight letdown?",
+   "at": "ID310_FEELING_GAYA_TEXT:97"
+  },
+  {
+   "ja": "ちょいバッドニュースだね",
+   "en": "A bit of bad news.",
+   "at": "ID310_FEELING_GAYA_TEXT:98"
+  },
+  {
+   "ja": "ショッキングだよねぇ",
+   "en": "That's shocking.",
+   "at": "ID310_FEELING_GAYA_TEXT:99"
+  },
+  {
+   "ja": "まさに、ガッカリ、だね",
+   "en": "Truly disappointing.",
+   "at": "ID310_FEELING_GAYA_TEXT:100"
+  },
+  {
+   "ja": "がっかりだよ",
+   "en": "What a letdown.",
+   "at": "ID310_FEELING_GAYA_TEXT:101"
+  },
+  {
+   "ja": "全く希望が無いね",
+   "en": "Not a shred of hope.",
+   "at": "ID310_FEELING_GAYA_TEXT:102"
+  },
+  {
+   "ja": "まさに八方塞がりだね",
+   "en": "Truly at a dead end.",
+   "at": "ID310_FEELING_GAYA_TEXT:104"
+  },
+  {
+   "ja": "前向きなのは、いいことやね",
+   "en": "Being positive is a good thing.",
+   "at": "ID310_FEELING_GAYA_TEXT:107"
+  },
+  {
+   "ja": "少し明るい話だね",
+   "en": "A slightly brighter story.",
+   "at": "ID310_FEELING_GAYA_TEXT:108"
+  },
+  {
+   "ja": "これからって感じだね",
+   "en": "Feels like it's just getting started.",
+   "at": "ID310_FEELING_GAYA_TEXT:109"
+  },
+  {
+   "ja": "なんだかワクワクするね!",
+   "en": "Somehow it's exciting!",
+   "at": "ID310_FEELING_GAYA_TEXT:110"
+  },
+  {
+   "ja": "こういう言葉は、気分が明るくなるわー",
+   "en": "Words like this brighten my mood!",
+   "at": "ID310_FEELING_GAYA_TEXT:111"
+  },
+  {
+   "ja": "あたし、頑張る! ・・・って気になるね!",
+   "en": "Makes you think, \"I'll do my best!\"",
+   "at": "ID310_FEELING_GAYA_TEXT:112"
+  },
+  {
+   "ja": "前向きなパワーを感じるよ",
+   "en": "I feel positive power.",
+   "at": "ID310_FEELING_GAYA_TEXT:113"
+  },
+  {
+   "ja": "生きる喜びを感じるよ",
+   "en": "I feel the joy of living.",
+   "at": "ID310_FEELING_GAYA_TEXT:114"
+  },
+  {
+   "ja": "ほんのり感動的?",
+   "en": "Faintly moving?",
+   "at": "ID310_FEELING_GAYA_TEXT:115"
+  },
+  {
+   "ja": "ちょっと、グッと来た",
+   "en": "That got to me a little.",
+   "at": "ID310_FEELING_GAYA_TEXT:116"
+  },
+  {
+   "ja": "ちょっとウルウルしちゃったよ",
+   "en": "I got a little teary.",
+   "at": "ID310_FEELING_GAYA_TEXT:117"
+  },
+  {
+   "ja": "ちょっと心がふるえる表現ですね",
+   "en": "A slightly heart-stirring phrase.",
+   "at": "ID310_FEELING_GAYA_TEXT:118"
+  },
+  {
+   "ja": "忘れないように今日の日記に書いておこう",
+   "en": "I'll write it in my diary so I don't forget.",
+   "at": "ID310_FEELING_GAYA_TEXT:119"
+  },
+  {
+   "ja": "おばあちゃんになっても伝えたい言葉だ",
+   "en": "Words I'd pass on even as a grandma.",
+   "at": "ID310_FEELING_GAYA_TEXT:120"
+  },
+  {
+   "ja": "心にガツンと来る表現だわ",
+   "en": "A phrase that hits you right in the heart.",
+   "at": "ID310_FEELING_GAYA_TEXT:121"
+  },
+  {
+   "ja": "感動した!",
+   "en": "I'm so moved!",
+   "at": "ID310_FEELING_GAYA_TEXT:122"
+  },
+  {
+   "ja": "涙で画面が見えないよ",
+   "en": "I can't see the screen through my tears.",
+   "at": "ID310_FEELING_GAYA_TEXT:123"
+  },
+  {
+   "ja": "ある意味、涙がでそうな気持ちになるね",
+   "en": "In a way, it almost makes you cry.",
+   "at": "ID310_FEELING_GAYA_TEXT:124"
+  },
+  {
+   "ja": "これを聞くと、なんでもできそうな気がしてきたよ",
+   "en": "Hearing this, I feel like I can do anything.",
+   "at": "ID310_FEELING_GAYA_TEXT:125"
+  },
+  {
+   "ja": "関西の人が聞いたら 「ほんまでっか?」 って言いそうですね",
+   "en": "Someone from Osaka might say, \"Fer real?\"",
+   "at": "ID310_FEELING_GAYA_TEXT:126"
+  },
+  {
+   "ja": "うーん、すこし寂しげね",
+   "en": "Hmm, a little lonely.",
+   "at": "ID310_FEELING_GAYA_TEXT:127"
+  },
+  {
+   "ja": "秋の夕日を見ているような気分になるね",
+   "en": "Like watching an autumn sunset.",
+   "at": "ID310_FEELING_GAYA_TEXT:128"
+  },
+  {
+   "ja": "そこはかとない寂しさを感じるね",
+   "en": "A faint sense of loneliness.",
+   "at": "ID310_FEELING_GAYA_TEXT:129"
+  },
+  {
+   "ja": "俳句を作りたくなっちゃうね",
+   "en": "Makes me want to write a haiku.",
+   "at": "ID310_FEELING_GAYA_TEXT:130"
+  },
+  {
+   "ja": "もの悲しい表現だねぇ",
+   "en": "A melancholy phrase.",
+   "at": "ID310_FEELING_GAYA_TEXT:131"
+  },
+  {
+   "ja": "なんだか、ため息がでちゃうよ",
+   "en": "It makes me sigh.",
+   "at": "ID310_FEELING_GAYA_TEXT:132"
+  },
+  {
+   "ja": "おセンチになっちゃうね",
+   "en": "It makes me sentimental.",
+   "at": "ID310_FEELING_GAYA_TEXT:133"
+  },
+  {
+   "ja": "しんみりきちゃった",
+   "en": "That made me wistful.",
+   "at": "ID310_FEELING_GAYA_TEXT:134"
+  },
+  {
+   "ja": "どこか遠くに行きたくなるような、もの悲しさがあるね",
+   "en": "A melancholy that makes you want to go far away.",
+   "at": "ID310_FEELING_GAYA_TEXT:135"
+  },
+  {
+   "ja": "誰かに電話したくなっちゃいそうな気持ちになるね",
+   "en": "Makes you want to call someone.",
+   "at": "ID310_FEELING_GAYA_TEXT:136"
+  },
+  {
+   "ja": "田舎の母さんに会いたくなったよ",
+   "en": "Now I miss my mom back home.",
+   "at": "ID310_FEELING_GAYA_TEXT:137"
+  },
+  {
+   "ja": "少し、恥ずかしいね",
+   "en": "A little embarrassing.",
+   "at": "ID310_FEELING_GAYA_TEXT:138"
+  },
+  {
+   "ja": "人に見せられないかもね",
+   "en": "Maybe not one to show people.",
+   "at": "ID310_FEELING_GAYA_TEXT:139"
+  },
+  {
+   "ja": "思わず赤面しちゃうかもね",
+   "en": "Might make you blush.",
+   "at": "ID310_FEELING_GAYA_TEXT:140"
+  },
+  {
+   "ja": "ちょっと、顔が赤くなりそうです",
+   "en": "My face might turn a little red.",
+   "at": "ID310_FEELING_GAYA_TEXT:141"
+  },
+  {
+   "ja": "男なら、むしろ堂々としていたいね",
+   "en": "A real man would hold his head high.",
+   "at": "ID310_FEELING_GAYA_TEXT:142"
+  },
+  {
+   "ja": "これはまだ経験したことがないです",
+   "en": "I've never experienced this yet.",
+   "at": "ID310_FEELING_GAYA_TEXT:143"
+  },
+  {
+   "ja": "うん、恥ずかしくなるね",
+   "en": "Yeah, that's embarrassing.",
+   "at": "ID310_FEELING_GAYA_TEXT:144"
+  },
+  {
+   "ja": "外に出られないって感じだね",
+   "en": "Feels like you can't go outside.",
+   "at": "ID310_FEELING_GAYA_TEXT:145"
+  },
+  {
+   "ja": "顔が赤くなっちゃうよ",
+   "en": "My face is turning red.",
+   "at": "ID310_FEELING_GAYA_TEXT:146"
+  },
+  {
+   "ja": "穴があったら入りたい、って気持ちになるね",
+   "en": "Makes you want to crawl into a hole.",
+   "at": "ID310_FEELING_GAYA_TEXT:147"
+  },
+  {
+   "ja": "とてもまともに見てられない、って雰囲気だ",
+   "en": "A \"can't bear to look\" kind of mood.",
+   "at": "ID310_FEELING_GAYA_TEXT:148"
+  },
+  {
+   "ja": "この場を楽しめる人は逆にツワモノだね",
+   "en": "Anyone who enjoys this is tough stuff.",
+   "at": "ID310_FEELING_GAYA_TEXT:149"
+  },
+  {
+   "ja": "ちょっと、悲しいねぇ・・・",
+   "en": "That's a little sad...",
+   "at": "ID310_FEELING_GAYA_TEXT:152"
+  },
+  {
+   "ja": "少し悲観的ですね",
+   "en": "A little pessimistic.",
+   "at": "ID310_FEELING_GAYA_TEXT:153"
+  },
+  {
+   "ja": "希望の光がなかなか見えてこないね",
+   "en": "The light of hope is hard to see.",
+   "at": "ID310_FEELING_GAYA_TEXT:154"
+  },
+  {
+   "ja": "キミとはやってられへんわ! って感じやね",
+   "en": "Like, \"I can't deal with you!\"",
+   "at": "ID310_FEELING_GAYA_TEXT:155"
+  },
+  {
+   "ja": "ある意味アンニュイな言葉だね",
+   "en": "A somewhat ennui-filled word.",
+   "at": "ID310_FEELING_GAYA_TEXT:156"
+  },
+  {
+   "ja": "日本のわびさびを感じる瞬間かもね",
+   "en": "A moment of Japanese wabi-sabi, maybe.",
+   "at": "ID310_FEELING_GAYA_TEXT:157"
+  },
+  {
+   "ja": "後ろ向きですね",
+   "en": "So backward-looking.",
+   "at": "ID310_FEELING_GAYA_TEXT:158"
+  },
+  {
+   "ja": "ネガティブな感じだね",
+   "en": "Feels negative.",
+   "at": "ID310_FEELING_GAYA_TEXT:159"
+  },
+  {
+   "ja": "マイナス思考やね",
+   "en": "Negative thinking.",
+   "at": "ID310_FEELING_GAYA_TEXT:160"
+  },
+  {
+   "ja": "世の中、悪と苦に満ち溢れているね",
+   "en": "The world is full of evil and suffering.",
+   "at": "ID310_FEELING_GAYA_TEXT:161"
+  },
+  {
+   "ja": "思わず耳をふさぎたくなる言葉だね",
+   "en": "A word that makes you want to cover your ears.",
+   "at": "ID310_FEELING_GAYA_TEXT:162"
+  },
+  {
+   "ja": "ほうっておくと逃げ出してしまいそうな状況だ",
+   "en": "A situation that might run off if left alone.",
+   "at": "ID310_FEELING_GAYA_TEXT:163"
+  },
+  {
+   "ja": "チョコを溶かしたようなドロドロした感じがあるね",
+   "en": "Gooey, like melted chocolate.",
+   "at": "ID310_FEELING_GAYA_TEXT:164"
+  },
+  {
+   "ja": "ある意味、チョイワルだよね、これ",
+   "en": "In a way, it's a little bad, huh?",
+   "at": "ID310_FEELING_GAYA_TEXT:165"
+  },
+  {
+   "ja": "コソコソしたくなるね",
+   "en": "Makes you want to sneak around.",
+   "at": "ID310_FEELING_GAYA_TEXT:166"
+  },
+  {
+   "ja": "これは堂々と人に言えないかもね",
+   "en": "Maybe not something to say out loud.",
+   "at": "ID310_FEELING_GAYA_TEXT:167"
+  },
+  {
+   "ja": "先生に見つかったらしかられそうな言葉だね",
+   "en": "A word that'd get you scolded by your teacher.",
+   "at": "ID310_FEELING_GAYA_TEXT:168"
+  },
+  {
+   "ja": "ちょっと背伸びしたいのかな? って感じだね",
+   "en": "Like someone trying to act grown-up.",
+   "at": "ID310_FEELING_GAYA_TEXT:169"
+  },
+  {
+   "ja": "昔、おじいちゃんが気をつけろって言ってたよ",
+   "en": "My grandpa used to warn me about this.",
+   "at": "ID310_FEELING_GAYA_TEXT:170"
+  },
+  {
+   "ja": "ワルやな!",
+   "en": "How naughty!",
+   "at": "ID310_FEELING_GAYA_TEXT:171"
+  },
+  {
+   "ja": "闇に隠れて生きるって感じかな",
+   "en": "Like living hidden in the shadows.",
+   "at": "ID310_FEELING_GAYA_TEXT:172"
+  },
+  {
+   "ja": "不健全な感じだね",
+   "en": "Feels unwholesome.",
+   "at": "ID310_FEELING_GAYA_TEXT:173"
+  },
+  {
+   "ja": "社会の裏の側面を見たよ",
+   "en": "I've seen society's dark side.",
+   "at": "ID310_FEELING_GAYA_TEXT:174"
+  },
+  {
+   "ja": "いえいえお代官様ほどではありません、って感じだね",
+   "en": "Like, \"Oh no, I'm not as wicked as you, my lord.\"",
+   "at": "ID310_FEELING_GAYA_TEXT:175"
+  },
+  {
+   "ja": "ある意味、警察を呼ばれそうな気がします",
+   "en": "In a way, someone might call the police.",
+   "at": "ID310_FEELING_GAYA_TEXT:176"
+  },
+  {
+   "ja": "食べたらおなかを壊しそうなコトバだね",
+   "en": "A word that might upset your stomach.",
+   "at": "ID310_FEELING_GAYA_TEXT:177"
+  },
+  {
+   "ja": "ちょっぴり、怖いね",
+   "en": "A little scary.",
+   "at": "ID310_FEELING_GAYA_TEXT:180"
+  },
+  {
+   "ja": "お化け屋敷ぐらいの怖さを感じるよ",
+   "en": "As scary as a haunted house.",
+   "at": "ID310_FEELING_GAYA_TEXT:181"
+  },
+  {
+   "ja": "少し心配な感じがするね",
+   "en": "It feels a little worrying.",
+   "at": "ID310_FEELING_GAYA_TEXT:182"
+  },
+  {
+   "ja": "給食を残してしまいそうな気持ちになるね",
+   "en": "Makes you feel like leaving your school lunch.",
+   "at": "ID310_FEELING_GAYA_TEXT:183"
+  },
+  {
+   "ja": "すこし心細くなりそうな言葉だね",
+   "en": "A word that might make you a little uneasy.",
+   "at": "ID310_FEELING_GAYA_TEXT:184"
+  },
+  {
+   "ja": "ちょっと怖くなる言葉じゃない?",
+   "en": "Isn't it a little scary?",
+   "at": "ID310_FEELING_GAYA_TEXT:185"
+  },
+  {
+   "ja": "怖くて夜も眠れないね",
+   "en": "Too scared to sleep at night.",
+   "at": "ID310_FEELING_GAYA_TEXT:186"
+  },
+  {
+   "ja": "不安が押し寄せてくるよ",
+   "en": "Anxiety comes flooding in.",
+   "at": "ID310_FEELING_GAYA_TEXT:187"
+  },
+  {
+   "ja": "今夜、夢に出てきそうな気がします",
+   "en": "I feel like it'll show up in my dreams tonight.",
+   "at": "ID310_FEELING_GAYA_TEXT:188"
+  },
+  {
+   "ja": "誰かに相談したくなる気持ちになるね",
+   "en": "Makes you want to talk to someone.",
+   "at": "ID310_FEELING_GAYA_TEXT:189"
+  },
+  {
+   "ja": "箱に入れて押し入れにしまいたい言葉だ",
+   "en": "A word I'd put in a box and hide in the closet.",
+   "at": "ID310_FEELING_GAYA_TEXT:190"
+  }
+ ]
+}

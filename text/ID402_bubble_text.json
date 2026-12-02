@@ -1,0 +1,17 @@
+{
+ "files": [
+  "src/402_bubble/402_bubble.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｰへようこそ",
+   "en": "Welcome to ｰ",
+   "at": "ID402_bubble_text:1"
+  },
+  {
+   "ja": "ここでは『｢』で、これまでにつかわれたコトバのつながりをバブルで表示します。\n\nたくさんつかったコトバほど、大きく中央の近くに表示されます。\n\nあそべばあそぶほど、たくさんのバブルがつながってゆきますので、どんどん成長させてみてください。",
+   "en": "Here, the words used so far in ｢ are shown connected as bubbles.\n\nThe more a word has been used, the bigger it gets and the closer to the center it appears.\n\nThe more you play, the more bubbles connect, so keep growing it!",
+   "at": "ID402_bubble_text:10"
+  }
+ ]
+}

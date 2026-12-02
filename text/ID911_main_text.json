@@ -1,0 +1,48 @@
+{
+ "files": [
+  "src/402_bubble/402_bubble.res.rz",
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "更新する",
+   "en": "Update",
+   "at": "911_MAIN_TEXT:10"
+  },
+  {
+   "ja": "更新しない",
+   "en": "Don't Update",
+   "at": "911_MAIN_TEXT:11"
+  },
+  {
+   "ja": "約ｱ分",
+   "en": "About ｱ min.",
+   "at": "911_MAIN_TEXT:40"
+  },
+  {
+   "ja": "ｱ-ｲ-ｳ",
+   "en": "ｱ-ｲ-ｳ",
+   "at": "911_MAIN_TEXT:50"
+  },
+  {
+   "ja": "ゲーム単品で\nあそぶ",
+   "en": "Play a\nSingle Game",
+   "at": "911_MAIN_TEXT:340"
+  },
+  {
+   "ja": "コースであそぶ",
+   "en": "Play a Course",
+   "at": "911_MAIN_TEXT:350"
+  },
+  {
+   "ja": "【ｱ】\nこちらでよろしいですか？",
+   "en": "[ｱ]\nIs this OK?",
+   "at": "911_MAIN_TEXT:360"
+  },
+  {
+   "ja": "◆ｱ 約ｲ分◆\n ｳ\n ｴ\n ｵ\nこれでよろしいですか?",
+   "en": "◆ｱ  About ｲ min.◆\n ｳ\n ｴ\n ｵ\nIs this OK?",
+   "at": "911_MAIN_TEXT:370"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "files": [
+  "src/309_shooting/309_shooting.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "早うちに挑戦です！\nだれよりも早く マトをうちぬきましょう！",
+   "en": "It's a quick-draw challenge!\nShoot the target before anyone else!",
+   "at": "scene_shooting_gamestart:100"
+  },
+  {
+   "ja": "Wiiリモコンを\n画面にむけてください",
+   "en": "Point the Wii Remote\nat the screen.",
+   "at": "scene_shooting_gamestart:101"
+  },
+  {
+   "ja": "それでは スタート！",
+   "en": "Ready, start!",
+   "at": "scene_shooting_gamestart:102"
+  },
+  {
+   "ja": "特別ラウンド！",
+   "en": "Special round!",
+   "at": "scene_shooting_eventstart:100"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_shooting_eventstart:101"
+  },
+  {
+   "ja": "カーソルのカウントが0になったら\nマトをうてるようになります！",
+   "en": "When the cursor's count hits 0,\nyou can shoot the targets!",
+   "at": "scene_shooting_delay_eventstart:101"
+  },
+  {
+   "ja": "順位が低い人から\n順にカウントが短いので よーく考えて！",
+   "en": "Lower-ranked players get\nshorter counts, so think carefully!",
+   "at": "scene_shooting_delay_eventstart:102"
+  },
+  {
+   "ja": "順番をシャッフルします！",
+   "en": "Shuffling the order!",
+   "at": "scene_shooting_playershuffle:100"
+  },
+  {
+   "ja": "さいごの\nラウンドです！",
+   "en": "This is the\nfinal round!",
+   "at": "scene_shooting_final_start:100"
+  },
+  {
+   "ja": "さいごなので\nサービス\nしちゃいます",
+   "en": "Since it's the last,\nhere's a little\nbonus!",
+   "at": "scene_shooting_final_start:101"
+  }
+ ]
+}

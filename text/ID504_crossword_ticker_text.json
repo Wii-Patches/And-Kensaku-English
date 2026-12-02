@@ -1,0 +1,32 @@
+{
+ "files": [
+  "src/504_crossword/504_crossword.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "遊びたい㌫ステージﾀを えらんでください。",
+   "en": "Choose a ㌫stageﾀ to play.",
+   "at": "ticker_crossword:100"
+  },
+  {
+   "ja": "このステージで遊ぶか ちがうステージで遊ぶか えらんでください。",
+   "en": "Choose whether to play this stage or a different one.",
+   "at": "ticker_crossword:200"
+  },
+  {
+   "ja": "こたえる㌫マスﾀをえらんでください。",
+   "en": "Choose a ㌫squareﾀ to answer.",
+   "at": "ticker_crossword:300"
+  },
+  {
+   "ja": "㌫タテのキーワードﾀか ㌫ヨコのキーワードﾀか えらんでください。",
+   "en": "Choose the ㌫Down keywordﾀ or the ㌫Across keywordﾀ.",
+   "at": "ticker_crossword:301"
+  },
+  {
+   "ja": "キーワードの㌫文字ﾀを入力してください。㌫(－)ボタンﾀで㌫おたすけ電話ﾀが聞けます。",
+   "en": "Enter the keyword's ㌫lettersﾀ. Press the ㌫- Buttonﾀ for a ㌫helper callﾀ.",
+   "at": "ticker_crossword:400"
+  }
+ ]
+}

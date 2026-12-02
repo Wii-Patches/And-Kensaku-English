@@ -1,0 +1,37 @@
+{
+ "files": [
+  "src/502_dotch/502_dotch.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ケンサク結果を分析してみると…",
+   "en": "Analyzing the search results...",
+   "at": "502_DOTCH_TEXT:1"
+  },
+  {
+   "ja": "リトライすると中断していたデータは\n削除されますがよろしいですか？",
+   "en": "If you retry, your suspended data\nwill be deleted. Is that OK?",
+   "at": "502_DOTCH_TEXT:2"
+  },
+  {
+   "ja": "あとｱ問正解",
+   "en": "ｱ more correct",
+   "at": "502_DOTCH_TEXT:3"
+  },
+  {
+   "ja": "達成！",
+   "en": "Achieved!",
+   "at": "502_DOTCH_TEXT:4"
+  },
+  {
+   "ja": "ゲームをやめますか？",
+   "en": "Quit the game?",
+   "at": "502_DOTCH_TEXT:5"
+  },
+  {
+   "ja": "「フキダシボイス」をみますか?",
+   "en": "View the \"Speech Bubble Voices\"?",
+   "at": "502_DOTCH_TEXT:6"
+  }
+ ]
+}

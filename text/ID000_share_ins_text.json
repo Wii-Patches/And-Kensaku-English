@@ -1,0 +1,72 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｱ.ｲ",
+   "en": "ｱ.ｲ",
+   "at": "ID000_share_ins_text:101"
+  },
+  {
+   "ja": "ｱﾆ.ﾀｲ",
+   "en": "ｱﾆ.ﾀｲ",
+   "at": "ID000_share_ins_text:102"
+  },
+  {
+   "ja": "ｱ:ｲ",
+   "en": "ｱ:ｲ",
+   "at": "ID000_share_ins_text:201"
+  },
+  {
+   "ja": "ｱﾆ:ﾀｲ",
+   "en": "ｱﾆ:ﾀｲ",
+   "at": "ID000_share_ins_text:202"
+  },
+  {
+   "ja": "ｱ:ｲ:ｳ",
+   "en": "ｱ:ｲ:ｳ",
+   "at": "ID000_share_ins_text:301"
+  },
+  {
+   "ja": "ｱﾆ:ﾀｲﾆ:ﾀｳ",
+   "en": "ｱﾆ:ﾀｲﾆ:ﾀｳ",
+   "at": "ID000_share_ins_text:302"
+  },
+  {
+   "ja": "ｱ 分 ｲ 秒",
+   "en": "ｱ min. ｲ sec.",
+   "at": "ID000_share_ins_text:401"
+  },
+  {
+   "ja": "ｱ ﾆ分ﾀ ｲ ﾆ秒ﾀ",
+   "en": "ｱ ﾆmin.ﾀ ｲ ﾆsec.ﾀ",
+   "at": "ID000_share_ins_text:402"
+  },
+  {
+   "ja": "ｱ 秒",
+   "en": "ｱ sec.",
+   "at": "ID000_share_ins_text:501"
+  },
+  {
+   "ja": "ｱ ﾆ秒ﾀ",
+   "en": "ｱ ﾆsec.ﾀ",
+   "at": "ID000_share_ins_text:502"
+  },
+  {
+   "ja": "ｱ 時 ｲ 分 ｳ 秒",
+   "en": "ｱ h ｲ min. ｳ sec.",
+   "at": "ID000_share_ins_text:601"
+  },
+  {
+   "ja": "ｱ ﾆ時ﾀ ｲ ﾆ分ﾀ ｳ ﾆ秒ﾀ",
+   "en": "ｱ ﾆhﾀ ｲ ﾆmin.ﾀ ｳ ﾆsec.ﾀ",
+   "at": "ID000_share_ins_text:602"
+  },
+  {
+   "ja": "ｱ 年 ｲ 月 ｳ 日",
+   "en": "ｲ/ｳ/ｱ",
+   "at": "ID000_share_ins_text:1001"
+  }
+ ]
+}

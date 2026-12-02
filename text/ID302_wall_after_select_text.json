@@ -1,0 +1,62 @@
+{
+ "files": [
+  "src/302_wall/302_wall.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "安全にいきましょう",
+   "en": "Let's play it safe.",
+   "at": "302_WALL_AFTER_SELECT_TEXT:101"
+  },
+  {
+   "ja": "回",
+   "en": "times",
+   "at": "302_WALL_AFTER_SELECT_TEXT:104"
+  },
+  {
+   "ja": "まだ 安心できません…",
+   "en": "Not safe yet...",
+   "at": "302_WALL_AFTER_SELECT_TEXT:201"
+  },
+  {
+   "ja": "つぎも 大丈夫でしょうか…",
+   "en": "Will the next one be OK...?",
+   "at": "302_WALL_AFTER_SELECT_TEXT:202"
+  },
+  {
+   "ja": "戦",
+   "en": "Round",
+   "at": "302_WALL_AFTER_SELECT_TEXT:203"
+  },
+  {
+   "ja": "あわゎゎ…",
+   "en": "Eek...",
+   "at": "302_WALL_AFTER_SELECT_TEXT:301"
+  },
+  {
+   "ja": "ギリギリ でした…！",
+   "en": "That was close...!",
+   "at": "302_WALL_AFTER_SELECT_TEXT:302"
+  },
+  {
+   "ja": "エクセレント！",
+   "en": "Excellent!",
+   "at": "302_WALL_AFTER_SELECT_TEXT:401"
+  },
+  {
+   "ja": "すばらしい コトバえらびです！",
+   "en": "A wonderful word choice!",
+   "at": "302_WALL_AFTER_SELECT_TEXT:402"
+  },
+  {
+   "ja": "これは あぶないです！",
+   "en": "This is dangerous!",
+   "at": "302_WALL_AFTER_SELECT_TEXT:501"
+  },
+  {
+   "ja": "バクハツしそうです…！",
+   "en": "It's about to blow...!",
+   "at": "302_WALL_AFTER_SELECT_TEXT:502"
+  }
+ ]
+}

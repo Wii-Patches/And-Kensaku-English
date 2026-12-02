@@ -1,0 +1,187 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ゾロ目Hit数賞",
+   "en": "Matching Digits Hits Award",
+   "at": "PRIZE_SUBJECT:101"
+  },
+  {
+   "ja": "ラッキーセブンHit数賞",
+   "en": "Lucky Seven Hits Award",
+   "at": "PRIZE_SUBJECT:102"
+  },
+  {
+   "ja": "ミリオンHit数賞",
+   "en": "Million Hits Award",
+   "at": "PRIZE_SUBJECT:103"
+  },
+  {
+   "ja": "テンミリオンHit数賞",
+   "en": "Ten Million Hits Award",
+   "at": "PRIZE_SUBJECT:104"
+  },
+  {
+   "ja": "最高Hit数記録賞",
+   "en": "Record Hits Award",
+   "at": "PRIZE_SUBJECT:105"
+  },
+  {
+   "ja": "0Hit残念賞",
+   "en": "0 Hits Consolation Prize",
+   "at": "PRIZE_SUBJECT:106"
+  },
+  {
+   "ja": "1桁Hit残念賞",
+   "en": "Single-Digit Hits Consolation Prize",
+   "at": "PRIZE_SUBJECT:107"
+  },
+  {
+   "ja": "10回連続ミリオンHit賞",
+   "en": "10 Million-Hit Streak Award",
+   "at": "PRIZE_SUBJECT:108"
+  },
+  {
+   "ja": "20回連続ミリオンHit賞",
+   "en": "20 Million-Hit Streak Award",
+   "at": "PRIZE_SUBJECT:109"
+  },
+  {
+   "ja": "30回連続ミリオンHit賞",
+   "en": "30 Million-Hit Streak Award",
+   "at": "PRIZE_SUBJECT:110"
+  },
+  {
+   "ja": "同ゲーム10回プレイ賞",
+   "en": "10 Plays of One Game Award",
+   "at": "PRIZE_SUBJECT:139"
+  },
+  {
+   "ja": "同ゲーム50回プレイ賞",
+   "en": "50 Plays of One Game Award",
+   "at": "PRIZE_SUBJECT:140"
+  },
+  {
+   "ja": "同ゲーム100回プレイ賞",
+   "en": "100 Plays of One Game Award",
+   "at": "PRIZE_SUBJECT:141"
+  },
+  {
+   "ja": "ゲーム10回プレイ賞",
+   "en": "10 Games Played Award",
+   "at": "PRIZE_SUBJECT:142"
+  },
+  {
+   "ja": "ゲーム50回プレイ賞",
+   "en": "50 Games Played Award",
+   "at": "PRIZE_SUBJECT:143"
+  },
+  {
+   "ja": "ゲーム100回プレイ賞",
+   "en": "100 Games Played Award",
+   "at": "PRIZE_SUBJECT:144"
+  },
+  {
+   "ja": "ゲーム500回プレイ賞",
+   "en": "500 Games Played Award",
+   "at": "PRIZE_SUBJECT:145"
+  },
+  {
+   "ja": "ゲーム1000回プレイ賞",
+   "en": "1000 Games Played Award",
+   "at": "PRIZE_SUBJECT:146"
+  },
+  {
+   "ja": "累計100回AND検索賞",
+   "en": "100 AND Searches Award",
+   "at": "PRIZE_SUBJECT:147"
+  },
+  {
+   "ja": "累計1000回AND検索賞",
+   "en": "1000 AND Searches Award",
+   "at": "PRIZE_SUBJECT:148"
+  },
+  {
+   "ja": "累計10000回AND検索賞",
+   "en": "10000 AND Searches Award",
+   "at": "PRIZE_SUBJECT:149"
+  },
+  {
+   "ja": "誕生日おめでとう賞",
+   "en": "Happy Birthday Award",
+   "at": "PRIZE_SUBJECT:153"
+  },
+  {
+   "ja": "累計1億Hit賞",
+   "en": "100 Million Total Hits Award",
+   "at": "PRIZE_SUBJECT:154"
+  },
+  {
+   "ja": "10連賞",
+   "en": "10 Wins in a Row Award",
+   "at": "PRIZE_SUBJECT:157"
+  },
+  {
+   "ja": "20連賞",
+   "en": "20 Wins in a Row Award",
+   "at": "PRIZE_SUBJECT:158"
+  },
+  {
+   "ja": "30連賞",
+   "en": "30 Wins in a Row Award",
+   "at": "PRIZE_SUBJECT:159"
+  },
+  {
+   "ja": "40連賞",
+   "en": "40 Wins in a Row Award",
+   "at": "PRIZE_SUBJECT:160"
+  },
+  {
+   "ja": "50連賞",
+   "en": "50 Wins in a Row Award",
+   "at": "PRIZE_SUBJECT:161"
+  },
+  {
+   "ja": "プレイ時間累計10時間賞",
+   "en": "10 Hours Played Award",
+   "at": "PRIZE_SUBJECT:168"
+  },
+  {
+   "ja": "プレイ時間累計100時間賞",
+   "en": "100 Hours Played Award",
+   "at": "PRIZE_SUBJECT:169"
+  },
+  {
+   "ja": "プレイ時間累計1000時間賞",
+   "en": "1000 Hours Played Award",
+   "at": "PRIZE_SUBJECT:170"
+  },
+  {
+   "ja": "リベンジ賞",
+   "en": "Revenge Award",
+   "at": "PRIZE_SUBJECT:197"
+  },
+  {
+   "ja": "昼も夜もケンサクス賞",
+   "en": "Searching Day and Night Award",
+   "at": "PRIZE_SUBJECT:205"
+  },
+  {
+   "ja": "早く寝ま賞",
+   "en": "Go to Bed Early Award",
+   "at": "PRIZE_SUBJECT:206"
+  },
+  {
+   "ja": "ベスト組み合わせ賞",
+   "en": "Best Combination Award",
+   "at": "PRIZE_SUBJECT:207"
+  },
+  {
+   "ja": "ベストヒット賞",
+   "en": "Best Hit Award",
+   "at": "PRIZE_SUBJECT:208"
+  }
+ ]
+}

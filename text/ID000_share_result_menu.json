@@ -1,0 +1,42 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "もういちどあそぶ",
+   "en": "Play Again",
+   "at": "ID000_share_result_menu_text:1"
+  },
+  {
+   "ja": "設定をかえる",
+   "en": "Change Settings",
+   "at": "ID000_share_result_menu_text:2"
+  },
+  {
+   "ja": "みんなのきろくをみる",
+   "en": "See Everyone's Records",
+   "at": "ID000_share_result_menu_text:3"
+  },
+  {
+   "ja": "メニューにもどる",
+   "en": "Back to Menu",
+   "at": "ID000_share_result_menu_text:4"
+  },
+  {
+   "ja": "次のレベルにすすむ",
+   "en": "Go to the Next Level",
+   "at": "ID000_share_result_menu_text:5"
+  },
+  {
+   "ja": "マップ選択に戻る",
+   "en": "Back to Map Select",
+   "at": "ID000_share_result_menu_text:6"
+  },
+  {
+   "ja": "問題一覧へ",
+   "en": "To Question List",
+   "at": "ID000_share_result_menu_text:8"
+  }
+ ]
+}

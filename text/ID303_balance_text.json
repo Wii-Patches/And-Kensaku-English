@@ -1,0 +1,112 @@
+{
+ "files": [
+  "src/303_balance/303_balance.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "バランスケンサクス",
+   "en": "Balance Searchers",
+   "at": "303_BALANCE:1"
+  },
+  {
+   "ja": "はい",
+   "en": "Yes",
+   "at": "303_BALANCE:100"
+  },
+  {
+   "ja": "いいえ",
+   "en": "No",
+   "at": "303_BALANCE:101"
+  },
+  {
+   "ja": "重さレベル",
+   "en": "Weight Level",
+   "at": "303_BALANCE:102"
+  },
+  {
+   "ja": "位置ボーナス＋１",
+   "en": "Position Bonus +1",
+   "at": "303_BALANCE:103"
+  },
+  {
+   "ja": "位置ボーナス＋２",
+   "en": "Position Bonus +2",
+   "at": "303_BALANCE:104"
+  },
+  {
+   "ja": "目標 ",
+   "en": "Goal:",
+   "at": "303_BALANCE:105"
+  },
+  {
+   "ja": "点を目指せ",
+   "en": " pts",
+   "at": "303_BALANCE:106"
+  },
+  {
+   "ja": "目標 ｱ点を目指せ",
+   "en": "Goal: ｱ pts",
+   "at": "303_BALANCE:107"
+  },
+  {
+   "ja": "ここで最後のボーナスラウンドっ！",
+   "en": "Here's the final bonus round!",
+   "at": "303_BALANCE:170"
+  },
+  {
+   "ja": "ポイント",
+   "en": "Points",
+   "at": "303_BALANCE:200"
+  },
+  {
+   "ja": "個",
+   "en": "<empty>",
+   "at": "303_BALANCE:201"
+  },
+  {
+   "ja": "目標：先に10ポイントを目指せ",
+   "en": "Goal: First to 10 points",
+   "at": "303_BALANCE:202"
+  },
+  {
+   "ja": "目標：先に10個を目指せ",
+   "en": "Goal: First to 10",
+   "at": "303_BALANCE:203"
+  },
+  {
+   "ja": "選んだ単語の検索ヒット数に応じて重さが決まります",
+   "en": "Weight depends on the chosen word's search hits",
+   "at": "303_BALANCE:300"
+  },
+  {
+   "ja": "同じ方向からもう一度取ることができます",
+   "en": "You can take from the same side again",
+   "at": "303_BALANCE:301"
+  },
+  {
+   "ja": "現在の順位です",
+   "en": "Current rankings",
+   "at": "303_BALANCE:302"
+  },
+  {
+   "ja": "左右のどちらから取りますか？",
+   "en": "Take from the left or right?",
+   "at": "303_BALANCE:303"
+  },
+  {
+   "ja": "ゲームの結果です",
+   "en": "Game results",
+   "at": "303_BALANCE:304"
+  },
+  {
+   "ja": "ｱ/ｲ",
+   "en": "ｱ/ｲ",
+   "at": "303_BALANCE:500"
+  },
+  {
+   "ja": "ラウンド数",
+   "en": "Rounds",
+   "at": "303_BALANCE:501"
+  }
+ ]
+}

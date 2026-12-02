@@ -1,0 +1,107 @@
+{
+ "files": [
+  "src/103_kakunou/103_kakunou.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｺさん、こんにちは！",
+   "en": "Hello, ｺ!",
+   "at": "scene_kakunou_stage_select:100"
+  },
+  {
+   "ja": "ステージを\nえらんで ください！",
+   "en": "Please choose\na stage!",
+   "at": "scene_kakunou_stage_select:101"
+  },
+  {
+   "ja": "おや…？",
+   "en": "Oh...?",
+   "at": "scene_kakunou_new_stage:100"
+  },
+  {
+   "ja": "わーい！",
+   "en": "Yay!",
+   "at": "scene_kakunou_new_stage:101"
+  },
+  {
+   "ja": "新しいステージが\nあそべるように なりました！",
+   "en": "A new stage\nis now playable!",
+   "at": "scene_kakunou_new_stage:102"
+  },
+  {
+   "ja": "全てのクリアを目指して\n引き続きがんばってください！",
+   "en": "Keep at it and aim\nto clear them all!",
+   "at": "scene_kakunou_new_stage:103"
+  },
+  {
+   "ja": "すごいです！",
+   "en": "Amazing!",
+   "at": "scene_good_cheer:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_great_cheer:100"
+  },
+  {
+   "ja": "エクセレント！",
+   "en": "Excellent!",
+   "at": "scene_excellent_cheer:100"
+  },
+  {
+   "ja": "おめでとうございます！\n「ベストヒット」です！",
+   "en": "Congratulations!\nA \"Best Hit\"!",
+   "at": "scene_kakunou_best_stage:100"
+  },
+  {
+   "ja": "ヒット数が\n一番多い組み合わせになると\nこのマークが もらえます！",
+   "en": "Make the combination with\nthe most hits to\nearn this mark!",
+   "at": "scene_kakunou_best_stage:101"
+  },
+  {
+   "ja": "ロックされたパネルです！\n",
+   "en": "This panel is locked!\n",
+   "at": "scene_kakunou_keylock:100"
+  },
+  {
+   "ja": "鍵のパネルをうめると 開放されます！\nステージによっては\n隠れたコトバを発見できるかも……",
+   "en": "Fill the key panels to unlock it!\nOn some stages you might\ndiscover hidden words...",
+   "at": "scene_kakunou_keylock:101"
+  },
+  {
+   "ja": "おめでとうございます！\n全てクリアです！",
+   "en": "Congratulations!\nYou cleared them all!",
+   "at": "scene_kakunou_all_stage:100"
+  },
+  {
+   "ja": "なんと①ボタンで\nクリア枠が通常の逆になる裏ステージで遊べるようになりました",
+   "en": "Now you can press the 1 Button\nto play Reverse Stages, where the clear zone is flipped!",
+   "at": "scene_kakunou_all_stage:101"
+  },
+  {
+   "ja": "次は全ての裏ステージクリアを\n目指してみましょう！",
+   "en": "Next, aim to clear\nall the Reverse Stages!",
+   "at": "scene_kakunou_all_stage:102"
+  },
+  {
+   "ja": "おめでとうございます！\n全裏ステージクリアです！",
+   "en": "Congratulations!\nAll Reverse Stages cleared!",
+   "at": "scene_kakunou_all_ura_stage:100"
+  },
+  {
+   "ja": "次は全てSランククリアを\n目指してみましょう！",
+   "en": "Next, aim for an\nS rank on every stage!",
+   "at": "scene_kakunou_all_ura_stage:101"
+  },
+  {
+   "ja": "おめでとうございます！\n全てSランククリアです！",
+   "en": "Congratulations!\nS rank on every stage!",
+   "at": "scene_kakunou_all_best_stage:100"
+  },
+  {
+   "ja": "これであなたも\nケンサクパズルマスターですね！",
+   "en": "Now you're a true\nSearch Puzzle Master!",
+   "at": "scene_kakunou_all_best_stage:101"
+  }
+ ]
+}

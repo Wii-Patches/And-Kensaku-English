@@ -1,0 +1,117 @@
+{
+ "files": [
+  "src/503_blog/503_blog.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌢へ\nようこそ！",
+   "en": "Welcome to\n㌢!",
+   "at": "scene_blog_start:100"
+  },
+  {
+   "ja": "いくつ正解することができるでしょうか…？",
+   "en": "How many can you get right...?",
+   "at": "scene_blog_start:101"
+  },
+  {
+   "ja": "スタート！",
+   "en": "Start!",
+   "at": "scene_blog_round_start:100"
+  },
+  {
+   "ja": "ｺさんのばんです",
+   "en": "It's ｺ's turn.",
+   "at": "scene_blog_player_call:100"
+  },
+  {
+   "ja": "さあ！\nレースがはじまります……！",
+   "en": "Now!\nThe race begins...!",
+   "at": "scene_blog_round_end:100"
+  },
+  {
+   "ja": "ボーナスラウンド！",
+   "en": "Bonus Round!",
+   "at": "scene_blog_round_bonus_start:100"
+  },
+  {
+   "ja": "こんかいは\n点数が2倍に\nなります！",
+   "en": "This time,\npoints are\ndoubled!",
+   "at": "scene_blog_round_bonus_start:101"
+  },
+  {
+   "ja": "点数をかせぐチャンスですよ～",
+   "en": "A chance to rack up points!",
+   "at": "scene_blog_round_bonus_start:102"
+  },
+  {
+   "ja": "さいごの\nラウンドです！",
+   "en": "This is the\nfinal round!",
+   "at": "scene_blog_round_final_start:100"
+  },
+  {
+   "ja": "得点2倍の\nボーナスラウンド！",
+   "en": "A double-points\nBonus Round!",
+   "at": "scene_blog_round_final_start:101"
+  },
+  {
+   "ja": "全て当てれば\n大逆転のチャンス！",
+   "en": "Get them all right\nfor a big comeback!",
+   "at": "scene_blog_round_final_start:102"
+  },
+  {
+   "ja": "みなさん\n最後まで頑張ってください！",
+   "en": "Everyone,\ngive it your all to the end!",
+   "at": "scene_blog_round_final_start:103"
+  },
+  {
+   "ja": "どんどん\nいきますよ～！",
+   "en": "Here we\ngo!",
+   "at": "scene_blog_next_round:100"
+  },
+  {
+   "ja": "つぎの お題は\nこちら！",
+   "en": "The next Topic\nis this!",
+   "at": "scene_blog_next_round:101"
+  },
+  {
+   "ja": "補足説明を見てみましょう！",
+   "en": "Let's see the extra explanation!",
+   "at": "scene_blog_answer_end:100"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_blog_answer_details:100"
+  },
+  {
+   "ja": "1位を当てると２点\n２位は1点\nもらえます！",
+   "en": "Guess 1st place for 2 pts,\n2nd place for 1 pt!",
+   "at": "scene_blog_start_round:100"
+  },
+  {
+   "ja": "さいしょの 問題は\nこちら！",
+   "en": "The first question\nis this!",
+   "at": "scene_blog_start_round:101"
+  },
+  {
+   "ja": "最終ラウンドです！",
+   "en": "It's the final round!",
+   "at": "scene_blog_round_final_start_solo:100"
+  },
+  {
+   "ja": "泣いても笑っても\nこれがラスト！",
+   "en": "Win or lose,\nthis is the last one!",
+   "at": "scene_blog_round_final_start_solo:101"
+  },
+  {
+   "ja": "それでは\n最後のお題はこちら！",
+   "en": "Now then,\nthe final Topic is this!",
+   "at": "scene_blog_round_final_start_solo:102"
+  },
+  {
+   "ja": "当てれば\n大逆転のチャンス！",
+   "en": "Get it right\nfor a big comeback!",
+   "at": "scene_blog_round_final_start_multi:102"
+  }
+ ]
+}

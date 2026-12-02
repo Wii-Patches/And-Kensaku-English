@@ -1,0 +1,47 @@
+{
+ "files": [
+  "src/503_blog/503_blog.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ヒット数が最も多い「季節」をえらんでください。",
+   "en": "Choose the \"season\" with the most hits.",
+   "at": "ticker_blog:100"
+  },
+  {
+   "ja": "ヒット数が最も少ない「季節」をえらんでください。",
+   "en": "Choose the \"season\" with the fewest hits.",
+   "at": "ticker_blog:101"
+  },
+  {
+   "ja": "ヒット数が最も多い「月」をえらんでください。",
+   "en": "Choose the \"month\" with the most hits.",
+   "at": "ticker_blog:102"
+  },
+  {
+   "ja": "ヒット数が2番目に多い「月」をえらんでください。",
+   "en": "Choose the \"month\" with the 2nd most hits.",
+   "at": "ticker_blog:103"
+  },
+  {
+   "ja": "ヒット数が最も少ない「月」をえらんでください。",
+   "en": "Choose the \"month\" with the fewest hits.",
+   "at": "ticker_blog:104"
+  },
+  {
+   "ja": "遊びたい「問題」をえらんでください。",
+   "en": "Choose a \"question\" to play.",
+   "at": "ticker_blog:105"
+  },
+  {
+   "ja": "1位＝2点 / 2位＝1点",
+   "en": "1st = 2 pts / 2nd = 1 pt",
+   "at": "ticker_blog:106"
+  },
+  {
+   "ja": "1位＝1点 / ビリ＝1点 / 両方当たり=3点",
+   "en": "1st = 1 pt / Last = 1 pt / Both right = 3 pts",
+   "at": "ticker_blog:107"
+  }
+ ]
+}

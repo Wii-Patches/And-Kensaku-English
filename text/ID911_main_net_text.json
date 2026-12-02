@@ -1,0 +1,228 @@
+{
+ "files": [
+  "src/402_bubble/402_bubble.res.rz",
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "更新を確認しています",
+   "en": "Checking for updates",
+   "at": "911_main_net_title_text:0"
+  },
+  {
+   "ja": "ケンサクデータの更新が​あります",
+   "en": "A search data update​ is available",
+   "at": "911_main_net_title_text:10"
+  },
+  {
+   "ja": "ケンサクデータを更新しています",
+   "en": "Updating search data",
+   "at": "911_main_net_title_text:20"
+  },
+  {
+   "ja": "更新データはありません",
+   "en": "No updates available",
+   "at": "911_main_net_title_text:30"
+  },
+  {
+   "ja": "更新処理が中断されました",
+   "en": "The update was interrupted",
+   "at": "911_main_net_title_text:40"
+  },
+  {
+   "ja": "更新を中断しますか？",
+   "en": "Cancel the update?",
+   "at": "911_main_net_title_text:41"
+  },
+  {
+   "ja": "更新しませんでした",
+   "en": "Not updated",
+   "at": "911_main_net_title_text:42"
+  },
+  {
+   "ja": "更新を完了しました",
+   "en": "Update complete",
+   "at": "911_main_net_title_text:50"
+  },
+  {
+   "ja": "通信を中断しています",
+   "en": "Disconnecting",
+   "at": "911_main_net_title_text:60"
+  },
+  {
+   "ja": "更新できません",
+   "en": "Unable to update",
+   "at": "911_main_net_title_text:70"
+  },
+  {
+   "ja": "Wi-Fiコネクションに接続できません",
+   "en": "Unable to connect to Nintendo Wi-Fi Connection",
+   "at": "911_main_net_title_text:100"
+  },
+  {
+   "ja": "サービスは終了しています",
+   "en": "The service has ended",
+   "at": "911_main_net_title_text:300"
+  },
+  {
+   "ja": "Wii本体保存メモリの空き容量不足です",
+   "en": "Not enough free space in Wii System Memory",
+   "at": "911_main_net_title_text:400"
+  },
+  {
+   "ja": "Wii本体保存メモリが壊れました",
+   "en": "Wii System Memory is corrupted",
+   "at": "911_main_net_title_text:500"
+  },
+  {
+   "ja": "インターネットに接続できません",
+   "en": "Unable to connect to the Internet",
+   "at": "911_main_net_title_text:600"
+  },
+  {
+   "ja": "通信エラーでインターネットから切断されました",
+   "en": "Disconnected from the Internet due to a communication error",
+   "at": "911_main_net_title_text:700"
+  },
+  {
+   "ja": "通信中にエラーが発生しました",
+   "en": "An error occurred during communication",
+   "at": "911_main_net_title_text:701"
+  },
+  {
+   "ja": "ダウンロードに失敗しました",
+   "en": "Download failed",
+   "at": "911_main_net_title_text:800"
+  },
+  {
+   "ja": "通信エラーが発生しました",
+   "en": "A communication error occurred",
+   "at": "911_main_net_title_text:900"
+  },
+  {
+   "ja": "Wi-Fiコネクションの機能を使用できません",
+   "en": "Nintendo Wi-Fi Connection features can't be used",
+   "at": "911_main_net_title_text:1000"
+  },
+  {
+   "ja": "データ配信日 ｱ-ｲ-ｳ",
+   "en": "Data released ｲ/ｳ/ｱ",
+   "at": "911_main_net_title_text:1100"
+  },
+  {
+   "ja": "ケンサクデータの更新を確認しています。\n自動で確認したくないときは、オプションメニューで設定できます。",
+   "en": "Checking for search data updates.\nIf you don't want to check automatically, you can change this in the Options menu.",
+   "at": "911_main_net_text:0"
+  },
+  {
+   "ja": "新しいコトバや問題で遊べます。更新しますか?",
+   "en": "You can play with new words and questions. Update now?",
+   "at": "911_main_net_text:10"
+  },
+  {
+   "ja": "ケンサクデータを更新しています。\n通信の状況によって時間がかかることがあります。",
+   "en": "Updating search data.\nThis may take a while depending on your connection.",
+   "at": "911_main_net_text:20"
+  },
+  {
+   "ja": "ケンサクデータの更新はありません。",
+   "en": "There are no search data updates.",
+   "at": "911_main_net_text:30"
+  },
+  {
+   "ja": "更新処理が中断されました。",
+   "en": "The update was interrupted.",
+   "at": "911_main_net_text:40"
+  },
+  {
+   "ja": "ケンサクデータの更新を中断しますが、よろしいですか？",
+   "en": "Cancel the search data update?",
+   "at": "911_main_net_text:41"
+  },
+  {
+   "ja": "ケンサクデータを更新しませんでした。\nオプションの「ケンサクデータの更新を確認する」を選ぶことで、いつでも更新できます。",
+   "en": "Search data was not updated.\nYou can update anytime by choosing \"Check for Search Data Updates\" in Options.",
+   "at": "911_main_net_text:42"
+  },
+  {
+   "ja": "ケンサクデータの更新が完了しました。",
+   "en": "The search data update is complete.",
+   "at": "911_main_net_text:50"
+  },
+  {
+   "ja": "通信を中断しています。\n通信の状況によって時間がかかることがあります。",
+   "en": "Disconnecting.\nThis may take a while depending on your connection.",
+   "at": "911_main_net_text:60"
+  },
+  {
+   "ja": "セーブデータを作成しないときはケンサクデータの更新はできません。\nケンサクデータの更新をしたい場合はセーブデータを作成してください。",
+   "en": "Search data can't be updated without save data.\nTo update the search data, please create save data.",
+   "at": "911_main_net_text:70"
+  },
+  {
+   "ja": "エラーコード:ｱ\nWi-Fiコネクションに接続できません。\n詳しくは取扱説明書をご覧ください。",
+   "en": "Error Code: ｱ\nUnable to connect to Nintendo Wi-Fi Connection.\nPlease see the Operations Manual for details.",
+   "at": "911_main_net_text:100"
+  },
+  {
+   "ja": "エラーコード:ｱ\nWi-Fiコネクションが混み合っているか、サービスが停止しているために接続できません。\nしばらく待ってやり直してください。",
+   "en": "Error Code: ｱ\nUnable to connect because Nintendo Wi-Fi Connection is busy or the service is down.\nPlease wait a while and try again.",
+   "at": "911_main_net_text:200"
+  },
+  {
+   "ja": "エラーコード:ｱ\nこのソフトのWi-Fiコネクションサービスは終了しました。\nご利用ありがとうございました。",
+   "en": "Error Code: ｱ\nThe Nintendo Wi-Fi Connection service for this software has ended.\nThank you for playing.",
+   "at": "911_main_net_text:300"
+  },
+  {
+   "ja": "エラーコード:ｱ\nWii本体保存メモリの空き容量が不足しています。本体の電源をOFFにするか、Wiiメニューへ戻ってください。",
+   "en": "Error Code: ｱ\nNot enough free space in Wii System Memory. Turn off the console or return to the Wii Menu.",
+   "at": "911_main_net_text:400"
+  },
+  {
+   "ja": "エラーコード:ｱ\nWii本体保存メモリが壊れました。\n詳しくはWii本体の取扱説明書をお読みください。",
+   "en": "Error Code: ｱ\nWii System Memory is corrupted.\nPlease see the Wii Operations Manual for details.",
+   "at": "911_main_net_text:500"
+  },
+  {
+   "ja": "エラーコード:ｱ\nインターネットに接続できません。\nWii本体設定のインターネット設定をご確認ください。",
+   "en": "Error Code: ｱ\nUnable to connect to the Internet.\nPlease check the Internet settings in Wii Settings.",
+   "at": "911_main_net_text:600"
+  },
+  {
+   "ja": "エラーコード:ｱ\n通信エラーによってインターネットから切断されました。",
+   "en": "Error Code: ｱ\nDisconnected from the Internet due to a communication error.",
+   "at": "911_main_net_text:700"
+  },
+  {
+   "ja": "通信中にエラーが発生したため、インターネットとの接続を切断しました。",
+   "en": "An error occurred during communication, so the Internet connection was closed.",
+   "at": "911_main_net_text:701"
+  },
+  {
+   "ja": "通信エラーによってインターネットから切断されました。\n（タイムアウト）",
+   "en": "Disconnected from the Internet due to a communication error.\n(Timeout)",
+   "at": "911_main_net_text:702"
+  },
+  {
+   "ja": "エラーコード:ｱ\nダウンロードに失敗しました。",
+   "en": "Error Code: ｱ\nDownload failed.",
+   "at": "911_main_net_text:800"
+  },
+  {
+   "ja": "エラーコード:ｱ\n通信エラーが発生しました。",
+   "en": "Error Code: ｱ\nA communication error occurred.",
+   "at": "911_main_net_text:900"
+  },
+  {
+   "ja": "エラーコード:ｱ\nエラーが発生したため、Wi-Fiコネクションの機能を使用できません。\nリセットしてやり直してください。",
+   "en": "Error Code: ｱ\nAn error occurred, so Nintendo Wi-Fi Connection features can't be used.\nPlease reset and try again.",
+   "at": "911_main_net_text:1000"
+  },
+  {
+   "ja": "(本ゲームにて使用される検索ヒット数は配信日以前に取得したものです。実際のGoogle Inc.サイトは常に更新されていますので、サイト上での検索ヒット数と異なる場合がございます。)",
+   "en": "(Search hit counts used in this game were collected before the release date. The actual Google Inc. site is always being updated, so they may differ from hit counts on the site.)",
+   "at": "911_main_net_text:1100"
+  }
+ ]
+}

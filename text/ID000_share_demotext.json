@@ -1,0 +1,1207 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "このゲームモードでは\nお題のコトバと……",
+   "en": "In this game mode, you take\nthe Topic word and...",
+   "at": "ID000_Share_DemoText_102:101"
+  },
+  {
+   "ja": "リストのコトバをえらんで\nなるべく多いヒット数を\nねらいましょう",
+   "en": "choose a word from the list\nto get as many hits\nas you can.",
+   "at": "ID000_Share_DemoText_102:102"
+  },
+  {
+   "ja": "ヒット数の多さによって\nふえる段数がきまります",
+   "en": "The number of hits decides\nhow many steps are added.",
+   "at": "ID000_Share_DemoText_102:201"
+  },
+  {
+   "ja": "ふやした階段の段数は\n画面右下に表示されます",
+   "en": "The number of steps you've added\nis shown in the lower right.",
+   "at": "ID000_Share_DemoText_102:202"
+  },
+  {
+   "ja": "前回つかったコトバが\nつぎのお題のコトバになります",
+   "en": "The word you used last time\nbecomes the next Topic word.",
+   "at": "ID000_Share_DemoText_102:301"
+  },
+  {
+   "ja": "組み合わせる順番も考えて\nコトバをえらんでいきましょう！",
+   "en": "Think about the order you'll\ncombine them in as you choose!",
+   "at": "ID000_Share_DemoText_102:302"
+  },
+  {
+   "ja": "階段はうしろから\nくずれてくるので落ちないように\nケンサクしていきましょう！",
+   "en": "The stairs crumble from behind,\nso keep searching\nand don't fall off!",
+   "at": "ID000_Share_DemoText_102:401"
+  },
+  {
+   "ja": "このような図柄のカードをつかうと\nアイテムをゲットできます!",
+   "en": "Use a card with a picture like this\nto get an item!",
+   "at": "ID000_Share_DemoText_102:501"
+  },
+  {
+   "ja": "これはアイテムです。\nつかうとアイテムの種類によって\n色々な効果があります！",
+   "en": "This is an item.\nUsing it has different effects\ndepending on the item!",
+   "at": "ID000_Share_DemoText_102:601"
+  },
+  {
+   "ja": "時間切れになると\nリストのコトバは捨てられてしまいます",
+   "en": "When time runs out,\nthe words in the list are thrown away.",
+   "at": "ID000_Share_DemoText_102:701"
+  },
+  {
+   "ja": "のぼりきるまえにあたらしく階段を\nふやせるとコンボです",
+   "en": "Add new steps before you reach\nthe top to get a combo.",
+   "at": "ID000_Share_DemoText_102:801"
+  },
+  {
+   "ja": "どこまでコンボをふやせるか\n挑戦してみましょう！",
+   "en": "See how long you can\nkeep your combo going!",
+   "at": "ID000_Share_DemoText_102:802"
+  },
+  {
+   "ja": "コンボを10回達成したので\nケンサク経験値にボーナスが加算されます",
+   "en": "You got a 10 combo, so a bonus\nwas added to your Search EXP.",
+   "at": "ID000_Share_DemoText_102:901"
+  },
+  {
+   "ja": "20コンボ以上でさらにボーナスがもらえます",
+   "en": "Get a 20 combo or more for an even bigger bonus.",
+   "at": "ID000_Share_DemoText_102:902"
+  },
+  {
+   "ja": "手元のコトバを使い切らず、万が一の為にとっておくこともクリアの秘訣です",
+   "en": "Another secret to clearing is to save some of your words for an emergency instead of using them all.",
+   "at": "ID000_Share_DemoText_102:1001"
+  },
+  {
+   "ja": "階段をのばしすぎるのも実はかんがえもの。突き抜けすぎず、慎重に進めていきましょう",
+   "en": "Making the stairs too long isn't always wise. Don't overshoot; take it carefully.",
+   "at": "ID000_Share_DemoText_102:1101"
+  },
+  {
+   "ja": "アイテムの使いどころも考えてみましょう。すぐ使うことがベストではないことも多いです",
+   "en": "Think about when to use your items. Using them right away often isn't best.",
+   "at": "ID000_Share_DemoText_102:1201"
+  },
+  {
+   "ja": "落下速度を見ながら、ある程度階段を伸ばしてヒット数の少なそうなコトバを消化してみましょう",
+   "en": "Watch the falling speed, build the stairs up a bit, then use up the words that seem to have fewer hits.",
+   "at": "ID000_Share_DemoText_102:1301"
+  },
+  {
+   "ja": "実は、危なくなるといいコトバがでやすくなります。いつも危ない状況にしておけば…？",
+   "en": "Actually, good words show up more often when you're in danger. So if you're always in danger...?",
+   "at": "ID000_Share_DemoText_102:1401"
+  },
+  {
+   "ja": "Aボタンでこのまま\nこのステージであそびます",
+   "en": "Press the A Button to\nplay this stage.",
+   "at": "ID000_Share_DemoText_103:201"
+  },
+  {
+   "ja": "やっぱり違うステージで\n遊びたいときは\nBボタンで前の画面にもどります",
+   "en": "If you'd rather play\na different stage, press the\nB Button to go back.",
+   "at": "ID000_Share_DemoText_103:202"
+  },
+  {
+   "ja": "関係ありそうな コトバをつなげて\n合計ヒット数が目標をこえるよう\n空きパネルに はめていきましょう!",
+   "en": "Link words that seem related\nand fit them into empty panels so\nthe total hits beat the goal!",
+   "at": "ID000_Share_DemoText_103:301"
+  },
+  {
+   "ja": "まずは、画面左のリストから\nコトバを1つえらんでください",
+   "en": "First, choose one word\nfrom the list on the left.",
+   "at": "ID000_Share_DemoText_103:302"
+  },
+  {
+   "ja": "つぎに、隣とアンドケンサクして\n『ヒット数が多くなりそう』な\n空きパネルに おいてください",
+   "en": "Next, put it in an empty panel\nwhere an AND Search with its neighbor\nlooks like it'll get lots of hits.",
+   "at": "ID000_Share_DemoText_103:401"
+  },
+  {
+   "ja": "なお、このゲームモードでは、\nすぐ隣のコトバ同士としか\nケンサクしません",
+   "en": "Note that in this game mode,\nwords are only searched with\nthe words right next to them.",
+   "at": "ID000_Share_DemoText_103:402"
+  },
+  {
+   "ja": "そこはコトバがもうおいてあるので\nおけません",
+   "en": "There's already a word there,\nso you can't put one there.",
+   "at": "ID000_Share_DemoText_103:501"
+  },
+  {
+   "ja": "隣同士のコトバのヒット数の\n「合計」が、この枠に入れば\nステージクリアです!",
+   "en": "If the \"total\" hits of the\nneighboring words lands in this box,\nyou clear the stage!",
+   "at": "ID000_Share_DemoText_103:601"
+  },
+  {
+   "ja": "このように\n組み合わせによっては目標をクリアできないことがあります",
+   "en": "Like this, some combinations\nmay not reach the goal.",
+   "at": "ID000_Share_DemoText_103:701"
+  },
+  {
+   "ja": "コトバのつながりをよく考えて\n置いていきましょう！",
+   "en": "Think carefully about how\nthe words connect as you place them!",
+   "at": "ID000_Share_DemoText_103:702"
+  },
+  {
+   "ja": "このゲームモードでは上下左右の\nどこにもコトバがおかれていない\nパネルにはおけません",
+   "en": "In this game mode, you can't place\na word on a panel with no words\nabove, below, left or right of it.",
+   "at": "ID000_Share_DemoText_103:801"
+  },
+  {
+   "ja": "ロックされたパネルは​鍵のパネルをうめるとおけるようになります",
+   "en": "Locked panels open up​ when you fill the key panel.",
+   "at": "ID000_Share_DemoText_103:901"
+  },
+  {
+   "ja": "ステージによっては、隠れたコトバを発見できるかもしれません",
+   "en": "On some stages, you might discover hidden words.",
+   "at": "ID000_Share_DemoText_103:902"
+  },
+  {
+   "ja": "ヒット数が多いものが上、\n少ないものが下になるように\nコトバを並べ替えるとクリアです",
+   "en": "Rearrange the words so the ones\nwith more hits are on top\nand fewer are below to clear.",
+   "at": "ID000_Share_DemoText_107:101"
+  },
+  {
+   "ja": "動かしたいコトバを選んで\nAボタンで決定してください",
+   "en": "Choose the word you want to move\nand press the A Button.",
+   "at": "ID000_Share_DemoText_107:102"
+  },
+  {
+   "ja": "移動先が矢印で表示されます",
+   "en": "Arrows show where it will move.",
+   "at": "ID000_Share_DemoText_107:201"
+  },
+  {
+   "ja": "この移動先でよければ、Aボタン",
+   "en": "If that's where you want it, press the A Button.",
+   "at": "ID000_Share_DemoText_107:202"
+  },
+  {
+   "ja": "他の移動先がよければ、十字ボタンか\nゆびさしアイコンで選択してください",
+   "en": "To pick a different spot, use the\n+Control Pad or the pointer.",
+   "at": "ID000_Share_DemoText_107:203"
+  },
+  {
+   "ja": "並べ替えが完了したら、検索ボタンを押してください",
+   "en": "When you're done rearranging, press the Search button.",
+   "at": "ID000_Share_DemoText_107:301"
+  },
+  {
+   "ja": "失敗するとハートがひとつ消えます",
+   "en": "If you fail, you lose one heart.",
+   "at": "ID000_Share_DemoText_107:401"
+  },
+  {
+   "ja": "全部なくなると\nゲームオーバーです",
+   "en": "Lose them all and\nit's game over.",
+   "at": "ID000_Share_DemoText_107:402"
+  },
+  {
+   "ja": "コトバをつなげて\nキチンとした 文章ができるように\n空きパネルにはめていきましょう！",
+   "en": "Link the words together and\nfit them into the empty panels\nto make a proper sentence!",
+   "at": "ID000_Share_DemoText_109:301"
+  },
+  {
+   "ja": "まずは、画面下のリストから\nコトバを１つえらんでください",
+   "en": "First, choose one word\nfrom the list at the bottom.",
+   "at": "ID000_Share_DemoText_109:302"
+  },
+  {
+   "ja": "これは「ミラーパネル」です",
+   "en": "This is a \"Mirror Panel.\"",
+   "at": "ID000_Share_DemoText_109:401"
+  },
+  {
+   "ja": "こちらのパネルにコトバを置くと、",
+   "en": "If you put a word on this panel,",
+   "at": "ID000_Share_DemoText_109:402"
+  },
+  {
+   "ja": "コピーされて​もうひとつの​ミラーパネルにも​コトバを置いたことになります",
+   "en": "it's copied, and the word​ is placed on the​ other Mirror Panel​ too.",
+   "at": "ID000_Share_DemoText_109:403"
+  },
+  {
+   "ja": "場にあるコトバと文章になるように\n選んだコトバを置いてください",
+   "en": "Place the word you chose so it makes\na sentence with the words on the board.",
+   "at": "ID000_Share_DemoText_109:501"
+  },
+  {
+   "ja": "このように、できた文章のヒット数が0の場合はおてつきになります",
+   "en": "Like this, if the sentence you made has 0 hits, it counts as a mistake.",
+   "at": "ID000_Share_DemoText_109:901"
+  },
+  {
+   "ja": "どうしてもわからない時は「おたすけ電話」を呼び出してみましょう。\n呼び出しは-(マイナス)ボタンです",
+   "en": "If you're really stuck, try calling the \"Help Line.\"\nPress the - Button to call.",
+   "at": "ID000_Share_DemoText_109:1001"
+  },
+  {
+   "ja": "リモコンから音が鳴りますのでHOMEボタンメニューの「Wiiリモコンの設定」から音量を調整してください",
+   "en": "The sound plays from the Wii Remote, so adjust the volume from \"Wii Remote Settings\" in the HOME Menu.",
+   "at": "ID000_Share_DemoText_109:1002"
+  },
+  {
+   "ja": "【注意】なお、呼び出しをすると\nゲーム評価に影響しますので\n聞きすぎに注意しましょう",
+   "en": "[Note] Calling the Help Line\naffects your game rating,\nso don't call too often.",
+   "at": "ID000_Share_DemoText_109:1003"
+  },
+  {
+   "ja": "コトバが7枚以上あるときは、\nこのようにスクロールボタンが出現します",
+   "en": "When you have 7 or more words,\nscroll buttons appear like this.",
+   "at": "ID000_Share_DemoText_109:1101"
+  },
+  {
+   "ja": "7枚目以降のコトバを選ぶときは\nスクロールボタンを押して\nスクロールさせてください",
+   "en": "To choose the 7th word or later,\npress the scroll buttons\nto scroll.",
+   "at": "ID000_Share_DemoText_109:1102"
+  },
+  {
+   "ja": "コトバのケンサクが2回以上つづくとコンボになります",
+   "en": "Search words 2 or more times in a row for a combo.",
+   "at": "ID000_Share_DemoText_109:1201"
+  },
+  {
+   "ja": "たくさんコンボできるようにコトバを置く順番も考えてみましょう",
+   "en": "Think about the order you place words so you can get lots of combos.",
+   "at": "ID000_Share_DemoText_109:1202"
+  },
+  {
+   "ja": "コンボを特定回数起こすと、\nケンサク経験値にボーナスが加算されます",
+   "en": "Get a certain number of combos\nand a bonus is added to your Search EXP.",
+   "at": "ID000_Share_DemoText_109:1301"
+  },
+  {
+   "ja": "ボーナスがもらえる回数は、​3コンボ・5コンボです",
+   "en": "You get bonuses at​ 3 combos and 5 combos.",
+   "at": "ID000_Share_DemoText_109:1302"
+  },
+  {
+   "ja": "また、コンボボーナスを出したパネルを入れ替えると、ボーナスが無効になるので注意してください",
+   "en": "Also note that if you swap a panel that gave a combo bonus, the bonus is canceled.",
+   "at": "ID000_Share_DemoText_109:1303"
+  },
+  {
+   "ja": "このような順番で コトバがつながり、\nケンサクされます",
+   "en": "The words link up and are\nsearched in this order.",
+   "at": "ID000_Share_DemoText_109:1401"
+  },
+  {
+   "ja": "つなげてできた コトバのヒット数の\n「合計」が、この枠に入れば\nステージクリアです!",
+   "en": "If the \"total\" hits of the\nlinked words lands in this box,\nyou clear the stage!",
+   "at": "ID000_Share_DemoText_109:1501"
+  },
+  {
+   "ja": "なお、一度置いたコトバは、\nもう一度そのパネルを選択することで、\n別のところに置くこともできます",
+   "en": "You can also move a word you've\nplaced by selecting that panel again\nand putting it somewhere else.",
+   "at": "ID000_Share_DemoText_109:1601"
+  },
+  {
+   "ja": "3連続のコトバでは、まずこのようにつながり",
+   "en": "With 3 words in a row, they first link like this,",
+   "at": "ID000_Share_DemoText_109:1701"
+  },
+  {
+   "ja": "次にこのようにつながります",
+   "en": "and then like this.",
+   "at": "ID000_Share_DemoText_109:1801"
+  },
+  {
+   "ja": "おたがいに共通の\n「お題」コトバと……",
+   "en": "You both share the same\n\"Topic\" word, and...",
+   "at": "ID000_Share_DemoText_201:101"
+  },
+  {
+   "ja": "アンドケンサクして\nヒット数が多くなりそうなコトバを\n1枚えらんでください",
+   "en": "choose 1 word that looks like it'll\nget lots of hits in an\nAND Search with it.",
+   "at": "ID000_Share_DemoText_201:102"
+  },
+  {
+   "ja": "Bボタンで\nアイテムを使うことができます",
+   "en": "Press the B Button\nto use an item.",
+   "at": "ID000_Share_DemoText_201:201"
+  },
+  {
+   "ja": "上級ルールでは\nカードに属性があります",
+   "en": "With Expert Rules,\ncards have types.",
+   "at": "ID000_Share_DemoText_201:301"
+  },
+  {
+   "ja": "属性の組み合わせで\nダメージがふえたりへったりします",
+   "en": "Depending on the types,\ndamage goes up or down.",
+   "at": "ID000_Share_DemoText_201:302"
+  },
+  {
+   "ja": "攻撃ヒット数がきまったあとに\n属性をくらべます",
+   "en": "Types are compared after\nthe attack hits are decided.",
+   "at": "ID000_Share_DemoText_201:303"
+  },
+  {
+   "ja": "カードのヒット数だけでなく\n属性の関係も考えてえらびましょう！",
+   "en": "Think about the types as well as\nthe card's hits when you choose!",
+   "at": "ID000_Share_DemoText_201:304"
+  },
+  {
+   "ja": "十字ボタンの上下左右で\nアイテムを使用します\n押すと決定されてしまうので注意！",
+   "en": "Use items with Up, Down, Left\nor Right on the +Control Pad.\nCareful, pressing it confirms!",
+   "at": "ID000_Share_DemoText_201:401"
+  },
+  {
+   "ja": "Aボタンを押して\n『つかったふり』をすることもできます",
+   "en": "You can also press the A Button\nto \"pretend\" to use one.",
+   "at": "ID000_Share_DemoText_201:402"
+  },
+  {
+   "ja": "なお\nアイテムは発動しなければ\n手元にのこります",
+   "en": "If an item isn't triggered,\nyou keep it.",
+   "at": "ID000_Share_DemoText_201:403"
+  },
+  {
+   "ja": "ヒット数をくらべて多い方が\n攻撃できます",
+   "en": "Whoever has more hits\nattacks.",
+   "at": "ID000_Share_DemoText_201:501"
+  },
+  {
+   "ja": "少ない方は防御になります",
+   "en": "Whoever has fewer defends.",
+   "at": "ID000_Share_DemoText_201:502"
+  },
+  {
+   "ja": "ダメージを受けるとHPがへります",
+   "en": "Taking damage lowers your HP.",
+   "at": "ID000_Share_DemoText_201:601"
+  },
+  {
+   "ja": "あいてのHPを先に\nゼロにすると勝利です",
+   "en": "Bring your opponent's HP\nto zero first to win.",
+   "at": "ID000_Share_DemoText_201:602"
+  },
+  {
+   "ja": "ＨＰが左の光っている位置までへると\n必殺アイテムが手に入ります",
+   "en": "When your HP drops to the glowing\nmark on the left, you get a\nspecial item.",
+   "at": "ID000_Share_DemoText_201:701"
+  },
+  {
+   "ja": "使い方によっては\n勝負を左右する大事なアイテムです",
+   "en": "Depending on how you use it,\nit can decide the match.",
+   "at": "ID000_Share_DemoText_201:702"
+  },
+  {
+   "ja": "おたがいのヒット数の差がそのままダメージになります",
+   "en": "The difference in your hits becomes the damage.",
+   "at": "ID000_Share_DemoText_201:801"
+  },
+  {
+   "ja": "アイテム欄がうまっているときは……",
+   "en": "When your item slots are full...",
+   "at": "ID000_Share_DemoText_201:901"
+  },
+  {
+   "ja": "新しいアイテムが出現しても\n戻してしまうので注意です",
+   "en": "any new items that appear\nare sent back, so be careful.",
+   "at": "ID000_Share_DemoText_201:902"
+  },
+  {
+   "ja": "これが必殺アイテムです",
+   "en": "This is a special item.",
+   "at": "ID000_Share_DemoText_201:1001"
+  },
+  {
+   "ja": "発動すれば一発逆転のチャンス！\nしかし発動に失敗すると\n捨てられてしまいます…",
+   "en": "If it triggers, it's your chance for\na comeback! But if it fails,\nit's thrown away...",
+   "at": "ID000_Share_DemoText_201:1002"
+  },
+  {
+   "ja": "使うタイミングは慎重に考えて！",
+   "en": "Think carefully about when to use it!",
+   "at": "ID000_Share_DemoText_201:1003"
+  },
+  {
+   "ja": "コトバのヒット数を想像してください",
+   "en": "Imagine the hits for each word.",
+   "at": "ID000_Share_DemoText_302:101"
+  },
+  {
+   "ja": "このなかで\nいちばん少ないヒット数の\nコトバを選ぶとバクハツします",
+   "en": "Of these, if you choose\nthe word with the fewest hits,\nit explodes.",
+   "at": "ID000_Share_DemoText_302:102"
+  },
+  {
+   "ja": "なるべくヒット数が\n多そうなコトバをえらびましょう",
+   "en": "Try to choose words that\nlook like they have lots of hits.",
+   "at": "ID000_Share_DemoText_302:103"
+  },
+  {
+   "ja": "制限時間が切れると\n勝手にえらばれてしまいますので\n注意です！",
+   "en": "When time runs out, one is\nchosen for you automatically,\nso watch out!",
+   "at": "ID000_Share_DemoText_302:104"
+  },
+  {
+   "ja": "ヒット数が2番目に少ないコトバを選択したのでケンサク経験値にボーナスが加算されます",
+   "en": "You chose the word with the second-fewest hits, so a bonus was added to your Search EXP.",
+   "at": "ID000_Share_DemoText_302:201"
+  },
+  {
+   "ja": "3回以上えらぶとさらにボーナスがもらえます",
+   "en": "Choose it 3 or more times for an even bigger bonus.",
+   "at": "ID000_Share_DemoText_302:202"
+  },
+  {
+   "ja": "ケンサク君が\n巣箱をささえています",
+   "en": "Kensaku is holding\nup the birdhouses.",
+   "at": "ID000_Share_DemoText_303:101"
+  },
+  {
+   "ja": "バランスを崩さないように\n鳥を開放して調節してあげましょう",
+   "en": "Set the birds free to keep\nthings balanced!",
+   "at": "ID000_Share_DemoText_303:102"
+  },
+  {
+   "ja": "左右の巣箱には\nコトバがかかれたフタがついています",
+   "en": "The birdhouses on the left and right\nhave lids with words on them.",
+   "at": "ID000_Share_DemoText_303:103"
+  },
+  {
+   "ja": "フタをあけると\n鳥がとびだして軽くなります",
+   "en": "Open a lid and birds fly out,\nmaking it lighter.",
+   "at": "ID000_Share_DemoText_303:104"
+  },
+  {
+   "ja": "何羽とびだすかは\nコトバのヒット数によってきまります",
+   "en": "How many birds fly out depends\non the word's hits.",
+   "at": "ID000_Share_DemoText_303:105"
+  },
+  {
+   "ja": "とびだした鳥の数が\nきろくになります",
+   "en": "The number of birds that\nfly out is your record.",
+   "at": "ID000_Share_DemoText_303:106"
+  },
+  {
+   "ja": "バランスを崩してしまうと\nきろくはゼロにもどってしまいます",
+   "en": "If you upset the balance,\nyour record goes back to zero.",
+   "at": "ID000_Share_DemoText_303:107"
+  },
+  {
+   "ja": "だれかが\n画面左上の目標の鳥の数を\n開放するか…",
+   "en": "When someone frees the number\nof birds shown in the upper left...",
+   "at": "ID000_Share_DemoText_303:301"
+  },
+  {
+   "ja": "規定のラウンド数を\nすぎればゲーム終了です",
+   "en": "or the set number of\nrounds is over, the game ends.",
+   "at": "ID000_Share_DemoText_303:302"
+  },
+  {
+   "ja": "そのときのきろくで\nプレイヤーの順位が決まります",
+   "en": "The players are ranked by\ntheir records at that point.",
+   "at": "ID000_Share_DemoText_303:303"
+  },
+  {
+   "ja": "さあ\nどれだけ開放できるでしょうか？",
+   "en": "Now, how many birds\ncan you set free?",
+   "at": "ID000_Share_DemoText_303:304"
+  },
+  {
+   "ja": "左右のバランスを考えながら\n鳥を開放してあげましょう",
+   "en": "Think about the left-right balance\nas you set the birds free.",
+   "at": "ID000_Share_DemoText_303:401"
+  },
+  {
+   "ja": "まずは\nどちら側のフタをとるかきめましょう",
+   "en": "First, decide which side's\nlid to take.",
+   "at": "ID000_Share_DemoText_303:402"
+  },
+  {
+   "ja": "ボタンが光っている方がオススメです",
+   "en": "The glowing button is the recommended one.",
+   "at": "ID000_Share_DemoText_303:403"
+  },
+  {
+   "ja": "Bボタンで\nもう片方からえらべます",
+   "en": "Press the B Button\nto choose from the other side.",
+   "at": "ID000_Share_DemoText_303:501"
+  },
+  {
+   "ja": "Aボタンを押すと\nフタがひらき鳥がとびだします",
+   "en": "Press the A Button to open\nthe lid and let the birds out.",
+   "at": "ID000_Share_DemoText_303:502"
+  },
+  {
+   "ja": "フタのコトバのヒット数に応じて\n1羽～6羽がとびだします",
+   "en": "Between 1 and 6 birds fly out,\ndepending on the hits of the lid's word.",
+   "at": "ID000_Share_DemoText_303:503"
+  },
+  {
+   "ja": "ヒット数が多いと\nバランスがくずれやすくなります",
+   "en": "The more hits, the more\nlikely the balance tips.",
+   "at": "ID000_Share_DemoText_303:504"
+  },
+  {
+   "ja": "なるべく少なそうなコトバのフタを\nとるとよいでしょう",
+   "en": "It's best to take lids with\nwords that seem to have few hits.",
+   "at": "ID000_Share_DemoText_303:505"
+  },
+  {
+   "ja": "これが今回飛び出す鳥の数です",
+   "en": "This is how many birds fly out this time.",
+   "at": "ID000_Share_DemoText_303:601"
+  },
+  {
+   "ja": "さあ\nケンサク君はバランスを\n取れるでしょうか…？",
+   "en": "Now, can Kensaku\nkeep his balance...?",
+   "at": "ID000_Share_DemoText_303:602"
+  },
+  {
+   "ja": "成功です！",
+   "en": "Success!",
+   "at": "ID000_Share_DemoText_303:701"
+  },
+  {
+   "ja": "飛び出した鳥の数は\nそのままプレイヤーのきろくになります",
+   "en": "The number of birds that flew out\nbecomes the player's record.",
+   "at": "ID000_Share_DemoText_303:702"
+  },
+  {
+   "ja": "成功すると\n再びフタをあけることができます",
+   "en": "When you succeed,\nyou can open another lid.",
+   "at": "ID000_Share_DemoText_303:801"
+  },
+  {
+   "ja": "ただし\nさきほどと同じ側のフタしか\nとることはできません",
+   "en": "However, you can only take\nlids from the same side\nas before.",
+   "at": "ID000_Share_DemoText_303:802"
+  },
+  {
+   "ja": "ケンサク君の様子をみて\nトライするかどうか決めてください",
+   "en": "Watch how Kensaku's doing\nand decide whether to try.",
+   "at": "ID000_Share_DemoText_303:803"
+  },
+  {
+   "ja": "Bボタンで\n取るのをやめることができます",
+   "en": "Press the B Button\nto stop taking lids.",
+   "at": "ID000_Share_DemoText_303:901"
+  },
+  {
+   "ja": "失敗です…",
+   "en": "Failure...",
+   "at": "ID000_Share_DemoText_303:1001"
+  },
+  {
+   "ja": "ケンサク君がバランスを\nくずしておちてしまいました",
+   "en": "Kensaku lost his balance\nand fell.",
+   "at": "ID000_Share_DemoText_303:1002"
+  },
+  {
+   "ja": "失敗すると\nこれまでのきろくがゼロになります",
+   "en": "If you fail, your record\nso far goes back to zero.",
+   "at": "ID000_Share_DemoText_303:1003"
+  },
+  {
+   "ja": "次はもっと注意して\nコトバをえらびましょう！",
+   "en": "Choose your words more\ncarefully next time!",
+   "at": "ID000_Share_DemoText_303:1004"
+  },
+  {
+   "ja": "まずは持っている\nコトバをよくみてください",
+   "en": "First, take a good look at\nthe words you have.",
+   "at": "ID000_Share_DemoText_304:101"
+  },
+  {
+   "ja": "つぎに上の9枚のパネルのコトバに\nこれらのコトバと合うパネルが\nあるかみてみましょう",
+   "en": "Next, see if any of the 9 panels above\nhave words that go well\nwith yours.",
+   "at": "ID000_Share_DemoText_304:102"
+  },
+  {
+   "ja": "合いそうな組み合わせをみつけたら\nAボタンでコトバを一枚選んでください",
+   "en": "When you find a good match,\nchoose one word with the A Button.",
+   "at": "ID000_Share_DemoText_304:103"
+  },
+  {
+   "ja": "このように\n自分のコトバとのヒット数が\n相手のヒット数よりも多いときは…",
+   "en": "Like this, when the hits with your\nword are higher than your\nopponent's hits...",
+   "at": "ID000_Share_DemoText_304:401"
+  },
+  {
+   "ja": "相手のパネルをゲットして\n自分のものとすることができます",
+   "en": "you can take your opponent's\npanel and make it yours.",
+   "at": "ID000_Share_DemoText_304:402"
+  },
+  {
+   "ja": "このように\nパネルのヒット数が相手よりも\n同じか少ないときは…",
+   "en": "Like this, when your panel hits\nare the same as or lower than\nyour opponent's...",
+   "at": "ID000_Share_DemoText_304:501"
+  },
+  {
+   "ja": "相手のパネルを\nゲットすることはできません",
+   "en": "you can't take your\nopponent's panel.",
+   "at": "ID000_Share_DemoText_304:502"
+  },
+  {
+   "ja": "パネルを一列にゲットすると\nビンゴ成功です",
+   "en": "Get a whole row of panels\nfor a Bingo.",
+   "at": "ID000_Share_DemoText_304:601"
+  },
+  {
+   "ja": "ビンゴを成立させると\nパネルの数が1枚ふえた計算になるボーナスがつきます！",
+   "en": "Getting a Bingo gives you a bonus, as if you had one more panel!",
+   "at": "ID000_Share_DemoText_304:602"
+  },
+  {
+   "ja": "ビンゴが崩されても、\nビンゴした回数は変わりません。",
+   "en": "Even if your Bingo is broken,\nyour Bingo count doesn't change.",
+   "at": "ID000_Share_DemoText_304:603"
+  },
+  {
+   "ja": "つまり、ビンゴボーナスは\nビンゴをすればするほど大きくなるので何度もビンゴをねらいましょう",
+   "en": "In other words, the Bingo Bonus grows with every Bingo, so go for as many as you can!",
+   "at": "ID000_Share_DemoText_304:604"
+  },
+  {
+   "ja": "このコトバはめったにでない\nとてもつよいコトバです",
+   "en": "This word rarely shows up.\nIt's a very strong word.",
+   "at": "ID000_Share_DemoText_304:701"
+  },
+  {
+   "ja": "どうしてもとれなかった\nパネルにつかってみましょう！",
+   "en": "Try using it on a panel you\njust couldn't win!",
+   "at": "ID000_Share_DemoText_304:702"
+  },
+  {
+   "ja": "ヒット数の多い組み合わせを3回達成したのでケンサク経験値にボーナスが加算されます",
+   "en": "You got 3 high-hit combinations, so a bonus was added to your Search EXP.",
+   "at": "ID000_Share_DemoText_304:801"
+  },
+  {
+   "ja": "5回でさらにボーナスがもらえます",
+   "en": "Get 5 for an even bigger bonus.",
+   "at": "ID000_Share_DemoText_304:802"
+  },
+  {
+   "ja": "すでにとられているパネルでも、\nコトバをそのパネルにおくと\nうばえるチャンスがあります！",
+   "en": "Even if a panel's already taken,\nplacing a word on it gives you\na chance to steal it!",
+   "at": "ID000_Share_DemoText_304:901"
+  },
+  {
+   "ja": "合うコトバがみつからないときは\n「手札交換」ボタンですべて交換することができます",
+   "en": "If you can't find a good word, you can swap them all with the \"Swap Hand\" button.",
+   "at": "ID000_Share_DemoText_304:1001"
+  },
+  {
+   "ja": "ただしプレイ中に使えるのは\n【2回】までなので\n大事に使ってください",
+   "en": "But you can only use it\n[2 times] per game,\nso use it wisely.",
+   "at": "ID000_Share_DemoText_304:1002"
+  },
+  {
+   "ja": "後半につかうと とても強いコトバが\nゲットできるかも…？",
+   "en": "Use it later in the game and you\nmight get some very strong words...?",
+   "at": "ID000_Share_DemoText_304:1003"
+  },
+  {
+   "ja": "ゲットしたパネルのコトバのヒット数の「合計」と、",
+   "en": "The \"total\" hits of the words on the panels you won,",
+   "at": "ID000_Share_DemoText_304:1201"
+  },
+  {
+   "ja": "ゲットしたパネルの「枚数」をかけた点数で順位が決まります",
+   "en": "multiplied by the \"number\" of panels you won, decides the rankings.",
+   "at": "ID000_Share_DemoText_304:1202"
+  },
+  {
+   "ja": "ビンゴを達成したので\nケンサク経験値にボーナスが加算されます",
+   "en": "You got a Bingo, so a bonus\nwas added to your Search EXP.",
+   "at": "ID000_Share_DemoText_304:1301"
+  },
+  {
+   "ja": "ビンゴを1回と2回達成でボーナスとなります",
+   "en": "You get bonuses for 1 and 2 Bingos.",
+   "at": "ID000_Share_DemoText_304:1302"
+  },
+  {
+   "ja": "ロケットを次の惑星まで\nがんばって すすめましょう！",
+   "en": "Work together to get the\nrocket to the next planet!",
+   "at": "ID000_Share_DemoText_307:101"
+  },
+  {
+   "ja": "このお題のコトバと\n各プレイヤーのコトバの\nアンドケンサクのヒット数で……",
+   "en": "The AND Search hits of this\nTopic word and each player's\nword...",
+   "at": "ID000_Share_DemoText_307:102"
+  },
+  {
+   "ja": "ロケットがすすんでいきます",
+   "en": "move the rocket forward.",
+   "at": "ID000_Share_DemoText_307:103"
+  },
+  {
+   "ja": "4回のヒット数の合計が\nクリアエリアの中に入れば成功です",
+   "en": "If the total of the 4 hits lands\nin the clear area, you succeed.",
+   "at": "ID000_Share_DemoText_307:104"
+  },
+  {
+   "ja": "ステージをクリアするには\nプレイヤーの4回のヒット数合計が\nここから……",
+   "en": "To clear the stage, the players'\ntotal of 4 hits needs to stop\nsomewhere from here...",
+   "at": "ID000_Share_DemoText_307:201"
+  },
+  {
+   "ja": "ここまでの間に止まる必要があります",
+   "en": "to here.",
+   "at": "ID000_Share_DemoText_307:202"
+  },
+  {
+   "ja": "ステージによっては\n越えてしまうことがあるので\n注意です！",
+   "en": "On some stages you\nmight overshoot,\nso be careful!",
+   "at": "ID000_Share_DemoText_307:203"
+  },
+  {
+   "ja": "このエリアにロケットを止めると\nアイテムがゲットできます。\nピンチのときは使ってみましょう！",
+   "en": "Stop the rocket in this area\nto get an item.\nUse it when you're in a pinch!",
+   "at": "ID000_Share_DemoText_307:301"
+  },
+  {
+   "ja": "ゲットしたアイテムを使いたい時は\nBボタンをおしてください",
+   "en": "To use an item you got,\npress the B Button.",
+   "at": "ID000_Share_DemoText_307:401"
+  },
+  {
+   "ja": "ゲットしたアイテムは\nだれでもつかえます",
+   "en": "Anyone can use the\nitems you get.",
+   "at": "ID000_Share_DemoText_307:501"
+  },
+  {
+   "ja": "最大6つまで持てることができ\nアイテムがいっぱいのときは\n新しいアイテムはもらえません",
+   "en": "You can hold up to 6.\nWhen your items are full,\nyou can't get new ones.",
+   "at": "ID000_Share_DemoText_307:502"
+  },
+  {
+   "ja": "Bボタンで\nもどることができます",
+   "en": "Press the B Button\nto go back.",
+   "at": "ID000_Share_DemoText_307:503"
+  },
+  {
+   "ja": "赤いエリアに止めると\nいいことがおこります！\nねらってみましょう！",
+   "en": "Stop in a red area and\nsomething good happens!\nGo for it!",
+   "at": "ID000_Share_DemoText_307:601"
+  },
+  {
+   "ja": "注意！\n青いエリアに止まってしまうと\nわるいことがおこります…",
+   "en": "Careful!\nStop in a blue area and\nsomething bad happens...",
+   "at": "ID000_Share_DemoText_307:701"
+  },
+  {
+   "ja": "クリアエリアに\n届きそうもないときは……",
+   "en": "When it looks like you won't\nreach the clear area...",
+   "at": "ID000_Share_DemoText_307:801"
+  },
+  {
+   "ja": "「ヒット数アップ」アイテムを使うと\nヒット数を多くかせぐことができます",
+   "en": "use a \"Hits Up\" item\nto earn more hits.",
+   "at": "ID000_Share_DemoText_307:802"
+  },
+  {
+   "ja": "クリアエリアを越えそうなときは……",
+   "en": "When it looks like you'll\novershoot the clear area...",
+   "at": "ID000_Share_DemoText_307:901"
+  },
+  {
+   "ja": "「ヒット数ダウン」アイテムを使うと \nヒット数をおさえることができます",
+   "en": "use a \"Hits Down\" item\nto keep your hits down.",
+   "at": "ID000_Share_DemoText_307:902"
+  },
+  {
+   "ja": "失敗しそうなときは……",
+   "en": "When it looks like you'll fail...",
+   "at": "ID000_Share_DemoText_307:1001"
+  },
+  {
+   "ja": "「リトライチャンス」アイテムを使うと\n失敗してももう１回チャレンジできます",
+   "en": "use a \"Retry Chance\" item to\ntry again even if you fail.",
+   "at": "ID000_Share_DemoText_307:1002"
+  },
+  {
+   "ja": "多いヒット数を\n狙いたいときは……",
+   "en": "When you want to go\nfor lots of hits...",
+   "at": "ID000_Share_DemoText_307:1101"
+  },
+  {
+   "ja": "「マックスサーチ」アイテムを使うと\n一番ヒット数が多いコトバがわかります！",
+   "en": "use a \"Max Search\" item to see\nthe word with the most hits!",
+   "at": "ID000_Share_DemoText_307:1102"
+  },
+  {
+   "ja": "クリアエリアを\n越えそうなときは……",
+   "en": "When it looks like you'll\novershoot the clear area...",
+   "at": "ID000_Share_DemoText_307:1201"
+  },
+  {
+   "ja": "「ミニマムサーチ」アイテムを使うと\n一番ヒット数が少ないコトバがわかります！",
+   "en": "use a \"Min Search\" item to see\nthe word with the fewest hits!",
+   "at": "ID000_Share_DemoText_307:1202"
+  },
+  {
+   "ja": "クリアエリアが\n狭いときは……",
+   "en": "When the clear area\nis narrow...",
+   "at": "ID000_Share_DemoText_307:1301"
+  },
+  {
+   "ja": "「エリアアップ」アイテムを使うと\nクリアエリアを大きくすることができます！",
+   "en": "use an \"Area Up\" item to\nmake the clear area bigger!",
+   "at": "ID000_Share_DemoText_307:1302"
+  },
+  {
+   "ja": "クリアエリアを\n動かしたいときは……",
+   "en": "When you want to move\nthe clear area...",
+   "at": "ID000_Share_DemoText_307:1401"
+  },
+  {
+   "ja": "「テレポエリア」アイテムを使うと\nクリアエリアの場所を前後に動かすことができます！",
+   "en": "use a \"Teleport Area\" item to move\nthe clear area forward or back!",
+   "at": "ID000_Share_DemoText_307:1402"
+  },
+  {
+   "ja": "先に青エリアがあるときは……",
+   "en": "When there's a blue area ahead...",
+   "at": "ID000_Share_DemoText_307:1501"
+  },
+  {
+   "ja": "「青エリアガード」アイテムを使うと\nこの回だけ青エリアをふせぐことができます！",
+   "en": "use a \"Blue Area Guard\" item to\nblock blue areas, just this once!",
+   "at": "ID000_Share_DemoText_307:1502"
+  },
+  {
+   "ja": "「青エリアバイバイ」アイテムを使うと\n青エリアを全て消すことができます",
+   "en": "Use a \"Bye-Bye Blue Area\" item\nto erase all blue areas.",
+   "at": "ID000_Share_DemoText_307:1602"
+  },
+  {
+   "ja": "「赤エリアチェンジ」アイテムを使うと\n全ての青エリアを赤エリアに変化することができます！",
+   "en": "Use a \"Red Area Change\" item\nto turn all blue areas red!",
+   "at": "ID000_Share_DemoText_307:1702"
+  },
+  {
+   "ja": "クリアエリア、赤エリア、アイテムエリアのいずれかに3回止まったのでケンサク経験値ボーナスです",
+   "en": "You stopped on a clear, red or item area 3 times, so you get a Search EXP bonus.",
+   "at": "ID000_Share_DemoText_307:1901"
+  },
+  {
+   "ja": "選択肢と組み合わせたコトバのなかで\n一番ヒット数が少ないものはここ",
+   "en": "Of the words combined with the options,\nthe one with the fewest hits is here.",
+   "at": "ID000_Share_DemoText_307:2001"
+  },
+  {
+   "ja": "一番多いものはここになります\n参考にしてください",
+   "en": "The one with the most is here.\nUse it as a reference.",
+   "at": "ID000_Share_DemoText_307:2002"
+  },
+  {
+   "ja": "このあと\nコトバがかかれたマトが\n飛んできます",
+   "en": "Next, targets with words\non them will come\nflying in.",
+   "at": "ID000_Share_DemoText_309:101"
+  },
+  {
+   "ja": "このお題のコトバと\nケンサクして……",
+   "en": "Search with this\nTopic word, and...",
+   "at": "ID000_Share_DemoText_309:102"
+  },
+  {
+   "ja": "いちばんヒット数が\n多そうなマトを\nAボタンでねらいうちましょう",
+   "en": "aim at the target that looks\nlike it'll get the most hits\nwith the A Button.",
+   "at": "ID000_Share_DemoText_309:103"
+  },
+  {
+   "ja": "このように\nヒット数の順位に応じて\n点数がもらえます",
+   "en": "Like this, you get points\nbased on your hits ranking.",
+   "at": "ID000_Share_DemoText_309:201"
+  },
+  {
+   "ja": "1位は2点",
+   "en": "1st place gets 2 points,",
+   "at": "ID000_Share_DemoText_309:202"
+  },
+  {
+   "ja": "2位は1点",
+   "en": "2nd place gets 1 point,",
+   "at": "ID000_Share_DemoText_309:203"
+  },
+  {
+   "ja": "3位は0点",
+   "en": "3rd place gets 0 points,",
+   "at": "ID000_Share_DemoText_309:204"
+  },
+  {
+   "ja": "4位はマイナス1点です…",
+   "en": "and 4th place gets minus 1 point...",
+   "at": "ID000_Share_DemoText_309:205"
+  },
+  {
+   "ja": "最終的な点数の合計で\nゲームの順位がきまります",
+   "en": "The final point total decides\nthe game's rankings.",
+   "at": "ID000_Share_DemoText_309:206"
+  },
+  {
+   "ja": "ヒット数の多い組み合わせを 3回\n達成したので ケンサク経験値に\nボーナスが加算されます",
+   "en": "You got 3 high-hit combinations,\nso a bonus was added to\nyour Search EXP.",
+   "at": "ID000_Share_DemoText_309:301"
+  },
+  {
+   "ja": "ただしプレイ中に使えるのは\n【1回】までなので\n大事に使ってください",
+   "en": "But you can only use it\n[1 time] per game,\nso use it wisely.",
+   "at": "ID000_Share_DemoText_310:1002"
+  },
+  {
+   "ja": "このゲームモードのコトバの☆は\nヒット数の平均の強さを\n3段階であらわしています",
+   "en": "In this game mode, a word's ☆s\nshow its average hit strength\non a 3-level scale.",
+   "at": "ID000_Share_DemoText_310:1101"
+  },
+  {
+   "ja": "☆が多いほど、他のコトバと\nケンサクしたときのヒット数が\n多くなる可能性が高いです",
+   "en": "The more ☆s, the more likely it\nis to get lots of hits when\nsearched with other words.",
+   "at": "ID000_Share_DemoText_310:1102"
+  },
+  {
+   "ja": "コンピュータの操作中にAボタンを押しっぱなしにすると早送りができます",
+   "en": "Hold the A Button during the CPU's turn to fast-forward.",
+   "at": "ID000_Share_DemoText_310:1401"
+  },
+  {
+   "ja": "「まだかな～、おそいな～」と思った時に使ってみてください",
+   "en": "Try it when you're thinking, \"Come on, hurry up!\"",
+   "at": "ID000_Share_DemoText_310:1402"
+  },
+  {
+   "ja": "これが選択肢です。\nこちらの文章のヒット数が\n多いと思ったらこちらを、",
+   "en": "These are your choices.\nIf you think this sentence\nhas more hits, choose this one.",
+   "at": "ID000_Share_DemoText_502:101"
+  },
+  {
+   "ja": "逆にこちらの文章のヒット数の方が\n多いと思ったら、\nこちらをえらんでください",
+   "en": "If you think this sentence\nhas more hits instead,\nchoose this one.",
+   "at": "ID000_Share_DemoText_502:102"
+  },
+  {
+   "ja": "なお、Wiiリモコンの2ボタンを押すと、選択肢の「よみがな」をみることができます",
+   "en": "Press the 2 Button on the Wii Remote to see how the choices are \"read.\"",
+   "at": "ID000_Share_DemoText_502:401"
+  },
+  {
+   "ja": "この操作は他のゲームモードでもできますので、コトバがよめないときに使ってください",
+   "en": "This works in other game modes too, so use it when you can't read a word.",
+   "at": "ID000_Share_DemoText_502:402"
+  },
+  {
+   "ja": "このゲームモードでは制限時間があります",
+   "en": "This game mode has a time limit.",
+   "at": "ID000_Share_DemoText_502:501"
+  },
+  {
+   "ja": "制限時間がなくなると、失敗あつかいになりますので注意!",
+   "en": "If time runs out, it counts as a failure, so watch out!",
+   "at": "ID000_Share_DemoText_502:502"
+  },
+  {
+   "ja": "今回のプレイ結果によって、​【ケンサク経験値】がゲットできます",
+   "en": "Your results this time earn​ you [Search EXP].",
+   "at": "ID000_Share_DemoText_502:601"
+  },
+  {
+   "ja": "全問正解したり、素早く回答するとたくさんゲットできます",
+   "en": "Get every question right or answer quickly to earn lots.",
+   "at": "ID000_Share_DemoText_502:602"
+  },
+  {
+   "ja": "このモードでは、即答できたとき、ノーミスだったときにボーナスのケンサク経験値をゲットできます",
+   "en": "In this mode, you get bonus Search EXP for instant answers and no-miss runs.",
+   "at": "ID000_Share_DemoText_502:701"
+  },
+  {
+   "ja": "今回ゲットできた​ケンサク経験値の合計です",
+   "en": "This is the total​ Search EXP you earned this time.",
+   "at": "ID000_Share_DemoText_502:801"
+  },
+  {
+   "ja": "今回ゲットしたケンサク経験値を​トータルの記録に加えます",
+   "en": "The Search EXP you earned​ is added to your total.",
+   "at": "ID000_Share_DemoText_502:901"
+  },
+  {
+   "ja": "一定数ケンサク経験値が貯まると、​あなたの称号が上がります!",
+   "en": "Save up enough Search EXP​ and your title goes up!",
+   "at": "ID000_Share_DemoText_502:1001"
+  },
+  {
+   "ja": "高い称号になると、​特別なごほうびが…?",
+   "en": "Reach a high title,​ and a special reward...?",
+   "at": "ID000_Share_DemoText_502:1002"
+  },
+  {
+   "ja": "㌢は\nGoogleトレンドをつかったクイズです。",
+   "en": "㌢ is a quiz\nthat uses Google Trends.",
+   "at": "ID000_Share_DemoText_503:101"
+  },
+  {
+   "ja": "あるコトバをみんながどのくらい\nケンサクしたのか、予想してください",
+   "en": "Guess how often everyone\nsearched for a certain word.",
+   "at": "ID000_Share_DemoText_503:102"
+  },
+  {
+   "ja": "「ホームページのヒット数」ではなく「みんながケンサクした回数」ですので気を付けてください",
+   "en": "Careful: it's not \"web page hits,\" it's \"how many times everyone searched.\"",
+   "at": "ID000_Share_DemoText_503:103"
+  },
+  {
+   "ja": "ケンサクされた数が「1位」だろうとおもわれる選択肢をえらんでください",
+   "en": "Choose the option you think ranked \"1st\" in searches.",
+   "at": "ID000_Share_DemoText_503:401"
+  },
+  {
+   "ja": "ゲームをやめて、メニューにもどるばあいはBボタンを押して下さい",
+   "en": "To quit the game and return to the menu, press the B Button.",
+   "at": "ID000_Share_DemoText_503:701"
+  },
+  {
+   "ja": "ヒントを教えてくれる電話が\nかかって きました!",
+   "en": "A call with a hint is\ncoming in!",
+   "at": "ID000_Share_DemoText_503:801"
+  },
+  {
+   "ja": "Wiiリモコンの スピーカーに\n耳をあてて、-(マイナス)ボタンを\n押してみましょう",
+   "en": "Hold the Wii Remote speaker\nto your ear and press\nthe - Button.",
+   "at": "ID000_Share_DemoText_503:802"
+  },
+  {
+   "ja": "全問正解したり、素早く回答するとたくさんゲットできます ",
+   "en": "Get every question right or answer quickly to earn lots.",
+   "at": "ID000_Share_DemoText_503:902"
+  },
+  {
+   "ja": "ゲットしたケンサク経験値に応じて、​ランク評価されます",
+   "en": "You're given a rank based on​ the Search EXP you earned.",
+   "at": "ID000_Share_DemoText_503:1201"
+  },
+  {
+   "ja": "ランクはA、B、C、そしてSの​4段階があります",
+   "en": "There are 4 ranks:​ A, B, C and S.",
+   "at": "ID000_Share_DemoText_503:1202"
+  },
+  {
+   "ja": "まずは、Aボタンで\n最初のステージに入りましょう",
+   "en": "First, press the A Button\nto enter the first stage.",
+   "at": "ID000_Share_DemoText_504:101"
+  },
+  {
+   "ja": "それでは 実際に プレイしながら\n説明します。\nまずはマスを えらびましょう",
+   "en": "Let me explain as you play.\nFirst, choose a square.",
+   "at": "ID000_Share_DemoText_504:301"
+  },
+  {
+   "ja": "ポインターで、マスが選びにくい人には\n十字ボタン操作が、オススメです",
+   "en": "If it's hard to choose squares with the\npointer, try the +Control Pad.",
+   "at": "ID000_Share_DemoText_504:302"
+  },
+  {
+   "ja": "こたえは、1文字ずつえらんで\n入力してください\nどれかがキーワードの1文字目です",
+   "en": "Enter your answer one letter\nat a time. One of these is the\nfirst letter of the keyword.",
+   "at": "ID000_Share_DemoText_504:401"
+  },
+  {
+   "ja": "入力するたびに 文字の選択肢は\n切り替わります。\n最初の1文字目を入力してみましょう",
+   "en": "The letter choices change each\ntime you enter one.\nTry entering the first letter.",
+   "at": "ID000_Share_DemoText_504:402"
+  },
+  {
+   "ja": "これはヒントです",
+   "en": "This is a hint.",
+   "at": "ID000_Share_DemoText_504:501"
+  },
+  {
+   "ja": "このヒントのコトバで、\n答えのキーワードを\n連想してみてください",
+   "en": "Use the words in this hint\nto figure out the\nanswer keyword.",
+   "at": "ID000_Share_DemoText_504:502"
+  },
+  {
+   "ja": "このヒントは、こたえが\n過去にケンサクされた数のグラフです",
+   "en": "This hint is a graph of how often\nthe answer was searched in the past.",
+   "at": "ID000_Share_DemoText_504:601"
+  },
+  {
+   "ja": "グラフが、大きく変化している時期に\n注目です",
+   "en": "Pay attention to when\nthe graph changes a lot.",
+   "at": "ID000_Share_DemoText_504:602"
+  },
+  {
+   "ja": "グラフが、上がる時期は\n多くの人が注目して調べた時ということですし",
+   "en": "When the graph goes up, it means\nlots of people were curious\nand looked it up.",
+   "at": "ID000_Share_DemoText_504:603"
+  },
+  {
+   "ja": "一方でグラフがさがる時期は\nみんな興味がなくなって、調べない時期ということになります",
+   "en": "When the graph goes down, everyone\nlost interest and stopped\nlooking it up.",
+   "at": "ID000_Share_DemoText_504:604"
+  },
+  {
+   "ja": "3年分のグラフがありますので\nこれらを参考に推理してみてください",
+   "en": "There's 3 years of graph data,\nso use it to make your guess.",
+   "at": "ID000_Share_DemoText_504:605"
+  },
+  {
+   "ja": "このヒントは、こたえが\nよくケンサクされた地域のリストです",
+   "en": "This hint is a list of regions\nwhere the answer was searched a lot.",
+   "at": "ID000_Share_DemoText_504:701"
+  },
+  {
+   "ja": "こたえのコトバが\n気になっている人が多い地域、といえるかも…？",
+   "en": "You could say these are the regions\nwhere lots of people are curious\nabout the answer...?",
+   "at": "ID000_Share_DemoText_504:702"
+  },
+  {
+   "ja": "このボタンをおすと\nこたえのカギとなるヒントが見れます\nヒント1は最初から見ることができます",
+   "en": "Press this button to see hints\nthat are the key to the answer.\nHint 1 is available from the start.",
+   "at": "ID000_Share_DemoText_504:1001"
+  },
+  {
+   "ja": "ヒント2以降は、見ないまま解くことで\n点数が高くなります。\n高得点目指して頑張りましょう！",
+   "en": "Solve it without looking at Hint 2\nor later for more points.\nGo for a high score!",
+   "at": "ID000_Share_DemoText_504:1002"
+  },
+  {
+   "ja": "全てのマスを埋めると、\nステージクリアです",
+   "en": "Fill in every square\nto clear the stage.",
+   "at": "ID000_Share_DemoText_504:1101"
+  },
+  {
+   "ja": "なおこのヒントは、こたえのキーワードと一緒に、よくケンサクされるコトバです",
+   "en": "This hint shows words that are often searched together with the answer keyword.",
+   "at": "ID000_Share_DemoText_504:1201"
+  },
+  {
+   "ja": "この機能をGoogleサジェストといいます。実際のケンサクの時には、このように表示されます",
+   "en": "This feature is called Google Suggest. It shows up like this when you actually search.",
+   "at": "ID000_Share_DemoText_504:1202"
+  },
+  {
+   "ja": "このヒントをもとに ??? に入る\n答えのコトバをあてましょう!",
+   "en": "Use this hint to guess the\nanswer word that goes in ???!",
+   "at": "ID000_Share_DemoText_504:1203"
+  },
+  {
+   "ja": "文字をまちがえたときは、\nこのボタン(またはBボタン)を\n押して消すことができます",
+   "en": "If you enter the wrong letter,\npress this button (or the B Button)\nto erase it.",
+   "at": "ID000_Share_DemoText_504:1301"
+  },
+  {
+   "ja": "入力中の文字を全部消して、Bボタンで他のキーワードを選べます",
+   "en": "Erase all the letters you've entered, then press the B Button to choose another keyword.",
+   "at": "ID000_Share_DemoText_504:1401"
+  },
+  {
+   "ja": "なお、ヒントが複数ある場合は、他のヒントを見ることもできます",
+   "en": "If there's more than one hint, you can look at the other hints too.",
+   "at": "ID000_Share_DemoText_504:1402"
+  }
+ ]
+}

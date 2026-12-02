@@ -1,0 +1,77 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "女性",
+   "en": "Woman",
+   "at": "VirtualVoice_Name:0"
+  },
+  {
+   "ja": "男性",
+   "en": "Man",
+   "at": "VirtualVoice_Name:1"
+  },
+  {
+   "ja": "少年",
+   "en": "Boy",
+   "at": "VirtualVoice_Name:2"
+  },
+  {
+   "ja": "少女",
+   "en": "Girl",
+   "at": "VirtualVoice_Name:3"
+  },
+  {
+   "ja": "お嬢様",
+   "en": "Young Lady",
+   "at": "VirtualVoice_Name:4"
+  },
+  {
+   "ja": "貴婦人",
+   "en": "Fine Lady",
+   "at": "VirtualVoice_Name:5"
+  },
+  {
+   "ja": "自信家",
+   "en": "Show-Off",
+   "at": "VirtualVoice_Name:6"
+  },
+  {
+   "ja": "巨漢",
+   "en": "Big Guy",
+   "at": "VirtualVoice_Name:7"
+  },
+  {
+   "ja": "内気",
+   "en": "Shy",
+   "at": "VirtualVoice_Name:8"
+  },
+  {
+   "ja": "ひ弱",
+   "en": "Weakling",
+   "at": "VirtualVoice_Name:9"
+  },
+  {
+   "ja": "アナウンサー",
+   "en": "Announcer",
+   "at": "VirtualVoice_Name:10"
+  },
+  {
+   "ja": "ダンディ",
+   "en": "Dandy",
+   "at": "VirtualVoice_Name:11"
+  },
+  {
+   "ja": "黒幕",
+   "en": "Mastermind",
+   "at": "VirtualVoice_Name:12"
+  },
+  {
+   "ja": "妖精",
+   "en": "Fairy",
+   "at": "VirtualVoice_Name:13"
+  }
+ ]
+}

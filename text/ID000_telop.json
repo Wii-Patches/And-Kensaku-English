@@ -1,0 +1,727 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "いい感じですね",
+   "en": "Looking good!",
+   "at": "ID000_TELOP_TEXT_TEXT:4"
+  },
+  {
+   "ja": "さすがｺさんです",
+   "en": "Nice one, ｺ!",
+   "at": "ID000_TELOP_TEXT_TEXT:5"
+  },
+  {
+   "ja": "すごい、お見事です!",
+   "en": "Wow, brilliant!",
+   "at": "ID000_TELOP_TEXT_TEXT:6"
+  },
+  {
+   "ja": "やりましたね!",
+   "en": "You did it!",
+   "at": "ID000_TELOP_TEXT_TEXT:7"
+  },
+  {
+   "ja": "残念でした",
+   "en": "Too bad.",
+   "at": "ID000_TELOP_TEXT_TEXT:9"
+  },
+  {
+   "ja": "無念です",
+   "en": "How disappointing.",
+   "at": "ID000_TELOP_TEXT_TEXT:10"
+  },
+  {
+   "ja": "残念無念だ",
+   "en": "What a shame.",
+   "at": "ID000_TELOP_TEXT_TEXT:11"
+  },
+  {
+   "ja": "不覚でした",
+   "en": "I slipped up.",
+   "at": "ID000_TELOP_TEXT_TEXT:12"
+  },
+  {
+   "ja": "見事クリアだね",
+   "en": "What a clear!",
+   "at": "ID000_TELOP_TEXT_TEXT:20"
+  },
+  {
+   "ja": "やったね、おめでとう!",
+   "en": "You did it, congrats!",
+   "at": "ID000_TELOP_TEXT_TEXT:21"
+  },
+  {
+   "ja": "ナイスクリアだ!",
+   "en": "Nice clear!",
+   "at": "ID000_TELOP_TEXT_TEXT:22"
+  },
+  {
+   "ja": "すごい、クリアだー",
+   "en": "Wow, you cleared it!",
+   "at": "ID000_TELOP_TEXT_TEXT:23"
+  },
+  {
+   "ja": "クリアだ!",
+   "en": "Cleared!",
+   "at": "ID000_TELOP_TEXT_TEXT:24"
+  },
+  {
+   "ja": "ｺさんの実力ですね",
+   "en": "That's ｺ's skill!",
+   "at": "ID000_TELOP_TEXT_TEXT:27"
+  },
+  {
+   "ja": "ｺさんの次の活躍に期待です",
+   "en": "Can't wait to see what ｺ does next!",
+   "at": "ID000_TELOP_TEXT_TEXT:28"
+  },
+  {
+   "ja": "この調子でどんどんいこう",
+   "en": "Keep it up!",
+   "at": "ID000_TELOP_TEXT_TEXT:29"
+  },
+  {
+   "ja": "残念だ・・・",
+   "en": "Too bad...",
+   "at": "ID000_TELOP_TEXT_TEXT:31"
+  },
+  {
+   "ja": "惜しかったです",
+   "en": "So close!",
+   "at": "ID000_TELOP_TEXT_TEXT:32"
+  },
+  {
+   "ja": "次はクリアだ",
+   "en": "You'll clear it next time!",
+   "at": "ID000_TELOP_TEXT_TEXT:33"
+  },
+  {
+   "ja": "今回の評価はどうかな？",
+   "en": "How'd you do this time?",
+   "at": "ID000_TELOP_TEXT_TEXT:35"
+  },
+  {
+   "ja": "でたーSランクだ",
+   "en": "Whoa, an S rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:37"
+  },
+  {
+   "ja": "Sランクだぞー",
+   "en": "It's an S rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:38"
+  },
+  {
+   "ja": "驚きのSランクだ!",
+   "en": "An amazing S rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:39"
+  },
+  {
+   "ja": "おーSランクだって!",
+   "en": "Ooh, an S rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:40"
+  },
+  {
+   "ja": "Sがでたー!",
+   "en": "An S!",
+   "at": "ID000_TELOP_TEXT_TEXT:41"
+  },
+  {
+   "ja": "すばらしいね",
+   "en": "Wonderful!",
+   "at": "ID000_TELOP_TEXT_TEXT:44"
+  },
+  {
+   "ja": "これはすごい結果だ!",
+   "en": "What an amazing result!",
+   "at": "ID000_TELOP_TEXT_TEXT:45"
+  },
+  {
+   "ja": "感動した!",
+   "en": "I'm so moved!",
+   "at": "ID000_TELOP_TEXT_TEXT:46"
+  },
+  {
+   "ja": "これは素晴らしい結果だ",
+   "en": "What a great result!",
+   "at": "ID000_TELOP_TEXT_TEXT:47"
+  },
+  {
+   "ja": "Aランクとは、やりますね",
+   "en": "An A rank, not bad!",
+   "at": "ID000_TELOP_TEXT_TEXT:48"
+  },
+  {
+   "ja": "よし、Aランクだよ",
+   "en": "All right, an A rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:49"
+  },
+  {
+   "ja": "やったAランク!",
+   "en": "Yay, A rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:50"
+  },
+  {
+   "ja": "ナイスです",
+   "en": "Nice!",
+   "at": "ID000_TELOP_TEXT_TEXT:51"
+  },
+  {
+   "ja": "おおーAランク",
+   "en": "Ooh, A rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:52"
+  },
+  {
+   "ja": "Aランクだー",
+   "en": "It's an A rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:53"
+  },
+  {
+   "ja": "おみごとです!",
+   "en": "Brilliant!",
+   "at": "ID000_TELOP_TEXT_TEXT:54"
+  },
+  {
+   "ja": "いい感じだ",
+   "en": "Looking good!",
+   "at": "ID000_TELOP_TEXT_TEXT:55"
+  },
+  {
+   "ja": "ブラボー!",
+   "en": "Bravo!",
+   "at": "ID000_TELOP_TEXT_TEXT:56"
+  },
+  {
+   "ja": "いい結果ですね",
+   "en": "Good result!",
+   "at": "ID000_TELOP_TEXT_TEXT:57"
+  },
+  {
+   "ja": "まぁまぁの結果ですね",
+   "en": "Not a bad result.",
+   "at": "ID000_TELOP_TEXT_TEXT:60"
+  },
+  {
+   "ja": "Bランクかー",
+   "en": "A B rank, huh?",
+   "at": "ID000_TELOP_TEXT_TEXT:61"
+  },
+  {
+   "ja": "Bだったか",
+   "en": "So it was a B.",
+   "at": "ID000_TELOP_TEXT_TEXT:62"
+  },
+  {
+   "ja": "それなりな感じですね",
+   "en": "Not bad, not great.",
+   "at": "ID000_TELOP_TEXT_TEXT:63"
+  },
+  {
+   "ja": "そこそこかな",
+   "en": "Pretty decent.",
+   "at": "ID000_TELOP_TEXT_TEXT:66"
+  },
+  {
+   "ja": "悪くないね",
+   "en": "Not bad!",
+   "at": "ID000_TELOP_TEXT_TEXT:67"
+  },
+  {
+   "ja": "微妙なランクだ",
+   "en": "A so-so rank.",
+   "at": "ID000_TELOP_TEXT_TEXT:68"
+  },
+  {
+   "ja": "ギリギリって感じだ",
+   "en": "Just barely.",
+   "at": "ID000_TELOP_TEXT_TEXT:69"
+  },
+  {
+   "ja": "ちょっと厳しかったね",
+   "en": "That was a tough one.",
+   "at": "ID000_TELOP_TEXT_TEXT:70"
+  },
+  {
+   "ja": "次は上のランクを目指そう",
+   "en": "Aim for a higher rank next time!",
+   "at": "ID000_TELOP_TEXT_TEXT:71"
+  },
+  {
+   "ja": "Cランクだったかー",
+   "en": "A C rank, huh...",
+   "at": "ID000_TELOP_TEXT_TEXT:72"
+  },
+  {
+   "ja": "イマイチな結果だった・・・",
+   "en": "Not the best result...",
+   "at": "ID000_TELOP_TEXT_TEXT:73"
+  },
+  {
+   "ja": "結果を経験値に変換だ",
+   "en": "Converting results to EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:75"
+  },
+  {
+   "ja": "経験値をためると称号がもらえるぞ",
+   "en": "Save up EXP to earn titles!",
+   "at": "ID000_TELOP_TEXT_TEXT:76"
+  },
+  {
+   "ja": "経験値をためて称号ゲットだ",
+   "en": "Save up EXP and get a title!",
+   "at": "ID000_TELOP_TEXT_TEXT:77"
+  },
+  {
+   "ja": "いい結果だと経験値が多くもらえるぞ",
+   "en": "Good results earn more EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:78"
+  },
+  {
+   "ja": "どんどん遊んで称号をもらおう",
+   "en": "Keep playing and earn titles!",
+   "at": "ID000_TELOP_TEXT_TEXT:79"
+  },
+  {
+   "ja": "称号が上がった",
+   "en": "Your title went up!",
+   "at": "ID000_TELOP_TEXT_TEXT:82"
+  },
+  {
+   "ja": "経験値が貯まったね",
+   "en": "You've saved up lots of EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:83"
+  },
+  {
+   "ja": "称号アップだね",
+   "en": "Title up!",
+   "at": "ID000_TELOP_TEXT_TEXT:84"
+  },
+  {
+   "ja": "「ｲ」とは、うらやましい",
+   "en": "\"ｲ\"? I'm jealous!",
+   "at": "ID000_TELOP_TEXT_TEXT:87"
+  },
+  {
+   "ja": "「ｲ」、すごいぞ",
+   "en": "\"ｲ\"! Amazing!",
+   "at": "ID000_TELOP_TEXT_TEXT:88"
+  },
+  {
+   "ja": "頑張った、「ｲ」だ",
+   "en": "You earned it: \"ｲ\"!",
+   "at": "ID000_TELOP_TEXT_TEXT:89"
+  },
+  {
+   "ja": "メダルが付いたね",
+   "en": "You got a medal!",
+   "at": "ID000_TELOP_TEXT_TEXT:92"
+  },
+  {
+   "ja": "Miiになにかついたぞ",
+   "en": "Something's on your Mii!",
+   "at": "ID000_TELOP_TEXT_TEXT:93"
+  },
+  {
+   "ja": "たくさん経験値をためた印だな",
+   "en": "That's the mark of lots of EXP.",
+   "at": "ID000_TELOP_TEXT_TEXT:96"
+  },
+  {
+   "ja": "おめでとう!",
+   "en": "Congratulations!",
+   "at": "ID000_TELOP_TEXT_TEXT:99"
+  },
+  {
+   "ja": "すごいわ!",
+   "en": "Amazing!",
+   "at": "ID000_TELOP_TEXT_TEXT:100"
+  },
+  {
+   "ja": "すばらしいですね",
+   "en": "Wonderful!",
+   "at": "ID000_TELOP_TEXT_TEXT:101"
+  },
+  {
+   "ja": "Sなんて初めて見た!",
+   "en": "First time I've seen an S!",
+   "at": "ID000_TELOP_TEXT_TEXT:102"
+  },
+  {
+   "ja": "Sはかなり珍しいよ",
+   "en": "S ranks are pretty rare!",
+   "at": "ID000_TELOP_TEXT_TEXT:103"
+  },
+  {
+   "ja": "めったにお目にかかれない",
+   "en": "You don't see that often!",
+   "at": "ID000_TELOP_TEXT_TEXT:104"
+  },
+  {
+   "ja": "Sだと、今日はいい事あるかも",
+   "en": "An S? Today might be your lucky day!",
+   "at": "ID000_TELOP_TEXT_TEXT:105"
+  },
+  {
+   "ja": "Sなんてマジかよ!",
+   "en": "An S? No way!",
+   "at": "ID000_TELOP_TEXT_TEXT:106"
+  },
+  {
+   "ja": "うお!すげぇSだって",
+   "en": "Whoa! An S, awesome!",
+   "at": "ID000_TELOP_TEXT_TEXT:107"
+  },
+  {
+   "ja": "マジでS! ? 初めて見たぜ!",
+   "en": "An S for real?! First time I've seen one!",
+   "at": "ID000_TELOP_TEXT_TEXT:108"
+  },
+  {
+   "ja": "Sだ! ハッピーな1日になるな!",
+   "en": "An S! It'll be a happy day!",
+   "at": "ID000_TELOP_TEXT_TEXT:109"
+  },
+  {
+   "ja": "すげぇ! Sなんてめったに出ないぞ!",
+   "en": "Awesome! S ranks are rare!",
+   "at": "ID000_TELOP_TEXT_TEXT:110"
+  },
+  {
+   "ja": "世界に挑戦できそうだ!",
+   "en": "You could take on the world!",
+   "at": "ID000_TELOP_TEXT_TEXT:111"
+  },
+  {
+   "ja": "最高ランクだ!",
+   "en": "The highest rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:112"
+  },
+  {
+   "ja": "おめでとさん、Aランクじゃ",
+   "en": "Congrats, an A rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:113"
+  },
+  {
+   "ja": "Aより上もあるからね",
+   "en": "There's still higher than A!",
+   "at": "ID000_TELOP_TEXT_TEXT:114"
+  },
+  {
+   "ja": "じゅうぶんな結果だ",
+   "en": "A solid result!",
+   "at": "ID000_TELOP_TEXT_TEXT:115"
+  },
+  {
+   "ja": "Aだ! 奮闘したね",
+   "en": "An A! You fought hard!",
+   "at": "ID000_TELOP_TEXT_TEXT:116"
+  },
+  {
+   "ja": "ほぉ、Aランクですか",
+   "en": "Oh, an A rank?",
+   "at": "ID000_TELOP_TEXT_TEXT:117"
+  },
+  {
+   "ja": "もう少しでSランクだよ",
+   "en": "You're almost at S rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:118"
+  },
+  {
+   "ja": "Aランクとはやりますな",
+   "en": "An A rank, impressive!",
+   "at": "ID000_TELOP_TEXT_TEXT:119"
+  },
+  {
+   "ja": "A・・・少しアナタに興味がわいてきた",
+   "en": "A... You've piqued my interest.",
+   "at": "ID000_TELOP_TEXT_TEXT:120"
+  },
+  {
+   "ja": "おぬしはAだったのか! 拙者は・・・",
+   "en": "Thou art an A! And I...",
+   "at": "ID000_TELOP_TEXT_TEXT:121"
+  },
+  {
+   "ja": "なかなかのランクだよ!",
+   "en": "A pretty good rank!",
+   "at": "ID000_TELOP_TEXT_TEXT:122"
+  },
+  {
+   "ja": "まずまずじゃの",
+   "en": "Not too shabby.",
+   "at": "ID000_TELOP_TEXT_TEXT:123"
+  },
+  {
+   "ja": "精進するんじゃ",
+   "en": "Keep honing your skills.",
+   "at": "ID000_TELOP_TEXT_TEXT:124"
+  },
+  {
+   "ja": "まだ上があるらしいぞ",
+   "en": "Apparently there's still higher!",
+   "at": "ID000_TELOP_TEXT_TEXT:125"
+  },
+  {
+   "ja": "Bで満足するなよ",
+   "en": "Don't settle for a B!",
+   "at": "ID000_TELOP_TEXT_TEXT:126"
+  },
+  {
+   "ja": "なんとかといった雰囲気か・・・",
+   "en": "Sort of scraped by...",
+   "at": "ID000_TELOP_TEXT_TEXT:127"
+  },
+  {
+   "ja": "これから上を目指そう!",
+   "en": "Aim higher from here!",
+   "at": "ID000_TELOP_TEXT_TEXT:128"
+  },
+  {
+   "ja": "どんどん称号を高めよう!",
+   "en": "Raise your title higher and higher!",
+   "at": "ID000_TELOP_TEXT_TEXT:129"
+  },
+  {
+   "ja": "称号が変わったね",
+   "en": "Your title changed!",
+   "at": "ID000_TELOP_TEXT_TEXT:130"
+  },
+  {
+   "ja": "おぉ、称号が良くなった",
+   "en": "Ooh, your title got better!",
+   "at": "ID000_TELOP_TEXT_TEXT:131"
+  },
+  {
+   "ja": "おめでとうメダルが貰えたね",
+   "en": "Congrats, you got a medal!",
+   "at": "ID000_TELOP_TEXT_TEXT:132"
+  },
+  {
+   "ja": "そんな時もあるって",
+   "en": "It happens sometimes.",
+   "at": "ID000_TELOP_TEXT_TEXT:133"
+  },
+  {
+   "ja": "次こそクリアよ",
+   "en": "You'll clear it next time!",
+   "at": "ID000_TELOP_TEXT_TEXT:134"
+  },
+  {
+   "ja": "失敗を生かそう",
+   "en": "Learn from your mistakes.",
+   "at": "ID000_TELOP_TEXT_TEXT:135"
+  },
+  {
+   "ja": "失敗は成功の始まりよ",
+   "en": "Failure is the first step to success!",
+   "at": "ID000_TELOP_TEXT_TEXT:136"
+  },
+  {
+   "ja": "この経験を生かそう",
+   "en": "Put this experience to good use.",
+   "at": "ID000_TELOP_TEXT_TEXT:137"
+  },
+  {
+   "ja": "次は大丈夫だって",
+   "en": "You'll be fine next time!",
+   "at": "ID000_TELOP_TEXT_TEXT:138"
+  },
+  {
+   "ja": "落ち込まないで",
+   "en": "Don't feel down.",
+   "at": "ID000_TELOP_TEXT_TEXT:139"
+  },
+  {
+   "ja": "だれだって通る道よ",
+   "en": "Everyone goes through it.",
+   "at": "ID000_TELOP_TEXT_TEXT:140"
+  },
+  {
+   "ja": "失敗ぐらいでくよくよしないでね",
+   "en": "Don't mope over one failure!",
+   "at": "ID000_TELOP_TEXT_TEXT:141"
+  },
+  {
+   "ja": "失敗を恐れないでね",
+   "en": "Don't be afraid to fail!",
+   "at": "ID000_TELOP_TEXT_TEXT:142"
+  },
+  {
+   "ja": "失敗があってこそだよ",
+   "en": "Failing is how you grow!",
+   "at": "ID000_TELOP_TEXT_TEXT:143"
+  },
+  {
+   "ja": "失敗から学ぼう!",
+   "en": "Learn from failure!",
+   "at": "ID000_TELOP_TEXT_TEXT:144"
+  },
+  {
+   "ja": "ただの失敗じゃないよ!",
+   "en": "It's not just a failure!",
+   "at": "ID000_TELOP_TEXT_TEXT:145"
+  },
+  {
+   "ja": "がんばれ",
+   "en": "Hang in there!",
+   "at": "ID000_TELOP_TEXT_TEXT:146"
+  },
+  {
+   "ja": "応援してるぞ",
+   "en": "I'm rooting for you!",
+   "at": "ID000_TELOP_TEXT_TEXT:147"
+  },
+  {
+   "ja": "あきらめるな",
+   "en": "Don't give up!",
+   "at": "ID000_TELOP_TEXT_TEXT:148"
+  },
+  {
+   "ja": "慣れだって",
+   "en": "You'll get used to it!",
+   "at": "ID000_TELOP_TEXT_TEXT:149"
+  },
+  {
+   "ja": "無事成功したね",
+   "en": "You made it!",
+   "at": "ID000_TELOP_TEXT_TEXT:150"
+  },
+  {
+   "ja": "感服いたしました",
+   "en": "I'm truly impressed.",
+   "at": "ID000_TELOP_TEXT_TEXT:151"
+  },
+  {
+   "ja": "クリア達成、おめでとう!",
+   "en": "Congrats on the clear!",
+   "at": "ID000_TELOP_TEXT_TEXT:152"
+  },
+  {
+   "ja": "おぉ、成功した!",
+   "en": "Ooh, you did it!",
+   "at": "ID000_TELOP_TEXT_TEXT:153"
+  },
+  {
+   "ja": "おめでとう!成功したよ",
+   "en": "Congrats! You did it!",
+   "at": "ID000_TELOP_TEXT_TEXT:154"
+  },
+  {
+   "ja": "素晴らしい結果でございます!",
+   "en": "A splendid result!",
+   "at": "ID000_TELOP_TEXT_TEXT:155"
+  },
+  {
+   "ja": "クリアできると信じておりました",
+   "en": "I knew you could clear it.",
+   "at": "ID000_TELOP_TEXT_TEXT:156"
+  },
+  {
+   "ja": "成功できると信じていました!",
+   "en": "I believed you'd succeed!",
+   "at": "ID000_TELOP_TEXT_TEXT:157"
+  },
+  {
+   "ja": "応援したかいがあるよ",
+   "en": "Cheering for you paid off!",
+   "at": "ID000_TELOP_TEXT_TEXT:158"
+  },
+  {
+   "ja": "クールに決めたね",
+   "en": "Cool as ice!",
+   "at": "ID000_TELOP_TEXT_TEXT:159"
+  },
+  {
+   "ja": "さすがの結果だね!",
+   "en": "As expected!",
+   "at": "ID000_TELOP_TEXT_TEXT:160"
+  },
+  {
+   "ja": "よくやった",
+   "en": "Well done!",
+   "at": "ID000_TELOP_TEXT_TEXT:162"
+  },
+  {
+   "ja": "凄い! 凄い!",
+   "en": "Amazing! Amazing!",
+   "at": "ID000_TELOP_TEXT_TEXT:163"
+  },
+  {
+   "ja": "この調子で!",
+   "en": "Keep it up!",
+   "at": "ID000_TELOP_TEXT_TEXT:164"
+  },
+  {
+   "ja": "ナイス!",
+   "en": "Nice!",
+   "at": "ID000_TELOP_TEXT_TEXT:165"
+  },
+  {
+   "ja": "褒美をつかわすぞよ",
+   "en": "I shall grant thee a reward!",
+   "at": "ID000_TELOP_TEXT_TEXT:166"
+  },
+  {
+   "ja": "ないやろそんなもん",
+   "en": "As if you've got one!",
+   "at": "ID000_TELOP_TEXT_TEXT:167"
+  },
+  {
+   "ja": "どこの姫様や",
+   "en": "What princess are you?",
+   "at": "ID000_TELOP_TEXT_TEXT:168"
+  },
+  {
+   "ja": "何くれるん?",
+   "en": "What're you giving us?",
+   "at": "ID000_TELOP_TEXT_TEXT:169"
+  },
+  {
+   "ja": "経験値がたまると称号が変わるよ",
+   "en": "Your title changes as you earn EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:170"
+  },
+  {
+   "ja": "たくさん経験値をかせごう!",
+   "en": "Earn lots of EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:171"
+  },
+  {
+   "ja": "もっと遊んで経験値を集めよう",
+   "en": "Play more and collect EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:172"
+  },
+  {
+   "ja": "経験値をあつめると称号がもらえるよ",
+   "en": "Collect EXP to earn titles!",
+   "at": "ID000_TELOP_TEXT_TEXT:173"
+  },
+  {
+   "ja": "経験値をガンガンかせごう!",
+   "en": "Rack up that EXP!",
+   "at": "ID000_TELOP_TEXT_TEXT:174"
+  },
+  {
+   "ja": "たまったね",
+   "en": "It's filled up!",
+   "at": "ID000_TELOP_TEXT_TEXT:175"
+  },
+  {
+   "ja": "たまってきたね",
+   "en": "It's filling up!",
+   "at": "ID000_TELOP_TEXT_TEXT:176"
+  },
+  {
+   "ja": "あがってきた",
+   "en": "It's going up!",
+   "at": "ID000_TELOP_TEXT_TEXT:177"
+  },
+  {
+   "ja": "かせいでるね",
+   "en": "You're racking it up!",
+   "at": "ID000_TELOP_TEXT_TEXT:178"
+  }
+ ]
+}

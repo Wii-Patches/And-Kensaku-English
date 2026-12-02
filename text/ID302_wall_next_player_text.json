@@ -1,0 +1,57 @@
+{
+ "files": [
+  "src/302_wall/302_wall.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "すばらしい！\nバクハツしませんでした！",
+   "en": "Wonderful!\nNo explosion!",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:101"
+  },
+  {
+   "ja": "みなさん なかなかやりますね",
+   "en": "You're all pretty good at this.",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:102"
+  },
+  {
+   "ja": "回",
+   "en": "times",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:104"
+  },
+  {
+   "ja": "いよいよ のこり「2枚」です！",
+   "en": "Only \"2 cards\" left!",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:201"
+  },
+  {
+   "ja": "つぎで きまります…！",
+   "en": "The next one decides it...!",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:202"
+  },
+  {
+   "ja": "戦",
+   "en": "Round",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:203"
+  },
+  {
+   "ja": "のこり あと「3枚」！\nさあ どうでしょうか…？",
+   "en": "Just \"3 cards\" left!\nHow will it go...?",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:301"
+  },
+  {
+   "ja": "まだまだ いけます！\nがんばってください！",
+   "en": "Still plenty to go!\nDo your best!",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:302"
+  },
+  {
+   "ja": "まだまだ あります！\nがんばってください！",
+   "en": "There's still more!\nDo your best!",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:401"
+  },
+  {
+   "ja": "つぎの人は どうでしょうか？",
+   "en": "How will the next person do?",
+   "at": "302_WALL_NEXT_PLAYER_TEXT:402"
+  }
+ ]
+}

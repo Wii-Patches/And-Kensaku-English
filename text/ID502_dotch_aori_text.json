@@ -1,0 +1,252 @@
+{
+ "files": [
+  "src/502_dotch/502_dotch.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "さてどっち！",
+   "en": "Which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1000"
+  },
+  {
+   "ja": "さてどちらでしょう！",
+   "en": "Which will it be!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1001"
+  },
+  {
+   "ja": "悩みますね……",
+   "en": "Tough call...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1002"
+  },
+  {
+   "ja": "これはどちらでしょうか……",
+   "en": "Which one could it be...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1003"
+  },
+  {
+   "ja": "これは悩ましいです",
+   "en": "This is a tricky one.",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1004"
+  },
+  {
+   "ja": "さあどっち！",
+   "en": "Come on, which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1005"
+  },
+  {
+   "ja": "悩みどころです",
+   "en": "Decisions, decisions.",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1100"
+  },
+  {
+   "ja": "前の人は上を選びましたが…\nさてどっち！",
+   "en": "The last person chose the top...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1101"
+  },
+  {
+   "ja": "上ですか\nこれは悩みますね……",
+   "en": "The top, huh?\nThis is a tough one...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1102"
+  },
+  {
+   "ja": "上はすでに選ばれています！\nさてどっち！",
+   "en": "The top's already been chosen!\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1103"
+  },
+  {
+   "ja": "直感で決めちゃいましょう！\nさあどうぞ！",
+   "en": "Go with your gut!\nGo ahead!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1104"
+  },
+  {
+   "ja": "ここは悩みどころです！\nさてどっち！",
+   "en": "This is a tough call!\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1105"
+  },
+  {
+   "ja": "上が選ばれました\nさあどうぞ！",
+   "en": "The top was chosen.\nGo ahead!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1106"
+  },
+  {
+   "ja": "前の人は下を選びましたが…\nさてどっち！",
+   "en": "The last person chose the bottom...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1111"
+  },
+  {
+   "ja": "下ですか\nこれは悩みますね……",
+   "en": "The bottom, huh?\nThis is a tough one...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1112"
+  },
+  {
+   "ja": "下はすでに選ばれています！\nさてどっち！",
+   "en": "The bottom's already been chosen!\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1113"
+  },
+  {
+   "ja": "自分を信じていきましょう！\nさあどうぞ！",
+   "en": "Trust yourself!\nGo ahead!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1114"
+  },
+  {
+   "ja": "ここは悩みどころです！\nどちらでしょう！",
+   "en": "This is a tough call!\nWhich will it be!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1115"
+  },
+  {
+   "ja": "連続で上をせんたくです\nさてどっち！",
+   "en": "The top again, in a row.\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1120"
+  },
+  {
+   "ja": "連続で上ですね…\nさてどっち！",
+   "en": "The top again in a row...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1121"
+  },
+  {
+   "ja": "上が続いていますね…\nさてどっち！",
+   "en": "The top keeps getting picked...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1122"
+  },
+  {
+   "ja": "上が続いています…\nどうしましょう……",
+   "en": "The top keeps getting picked...\nWhat to do...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1123"
+  },
+  {
+   "ja": "連続で下をせんたくです\nさてどっち！",
+   "en": "The bottom again, in a row.\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1130"
+  },
+  {
+   "ja": "連続で下ですね…\nさてどっち！",
+   "en": "The bottom again in a row...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1131"
+  },
+  {
+   "ja": "下が続いていますね…\nさてどっち！",
+   "en": "The bottom keeps getting picked...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1132"
+  },
+  {
+   "ja": "下が続いています…\nさてどっち！",
+   "en": "The bottom keeps getting picked...\nSo which one!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1133"
+  },
+  {
+   "ja": "みなさん上をせんたくです！\nさてどっちを選ぶ！？",
+   "en": "Everyone chose the top!\nSo which will you pick!?",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1140"
+  },
+  {
+   "ja": "上つづきです！\nこの流れをあなたはどうする！",
+   "en": "Top after top!\nWhat will you do with this streak!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1141"
+  },
+  {
+   "ja": "下が選択されていません！\n一発逆転狙いなら……",
+   "en": "Nobody's chosen the bottom!\nIf you want a big comeback...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1142"
+  },
+  {
+   "ja": "みなさん下をせんたくです！\nさてどっちを選ぶ！？",
+   "en": "Everyone chose the bottom!\nSo which will you pick!?",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1150"
+  },
+  {
+   "ja": "下つづきです！\nこの流れをあなたはどうする！",
+   "en": "Bottom after bottom!\nWhat will you do with this streak!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1151"
+  },
+  {
+   "ja": "上が選択されていません！\n一発逆転狙いなら……",
+   "en": "Nobody's chosen the top!\nIf you want a big comeback...",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:1152"
+  },
+  {
+   "ja": "本当にこちらでよいのでしょうか？\nでは 結果はどうでしょう！！",
+   "en": "Is this really the one?\nNow, what are the results!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2000"
+  },
+  {
+   "ja": "後悔はないでしょうか？\nでは 結果はどうでしょう！！",
+   "en": "No regrets?\nNow, what are the results!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2001"
+  },
+  {
+   "ja": "迷いはないですか？\nでは 結果はどうでしょう！！",
+   "en": "No hesitation?\nNow, what are the results!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2002"
+  },
+  {
+   "ja": "こちらで合っているでしょうか…\n検索開始！！",
+   "en": "Is this the right one...?\nSearch start!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2003"
+  },
+  {
+   "ja": "正解はどちらでしょう？\n検索開始！！",
+   "en": "Which is correct?\nSearch start!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2004"
+  },
+  {
+   "ja": "上の方に集まりましたが…\nでは 結果はどうでしょう！！",
+   "en": "Everyone went for the top...\nNow, what are the results!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2100"
+  },
+  {
+   "ja": "一人だけ取り残されてしまいましたね…\n結果はどうでしょう！",
+   "en": "Just one person left out...\nWhat are the results!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2101"
+  },
+  {
+   "ja": "一人だけ取り残されてしまいましたね…\n正解はどっちでしょう！",
+   "en": "Just one person left out...\nWhich is correct!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2102"
+  },
+  {
+   "ja": "己を信じる人が一名…\nその選択は吉と出るか！",
+   "en": "One person trusts themselves...\nWill that choice pay off!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2103"
+  },
+  {
+   "ja": "下の方に集まりましたが…\nでは 結果はどうでしょう！！",
+   "en": "Everyone went for the bottom...\nNow, what are the results!!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2110"
+  },
+  {
+   "ja": "一人だけ取り残されてしまいましたね…\n結果はどうだ！",
+   "en": "Just one person left out...\nHow did it go!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2111"
+  },
+  {
+   "ja": "全員一致！\nでは 結果を見てみましょう！",
+   "en": "Unanimous!\nNow let's see the results!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2120"
+  },
+  {
+   "ja": "みんな同じせんたくです！\n本当に合っているのでしょうか……",
+   "en": "Everyone made the same choice!\nIs it really right...?",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2121"
+  },
+  {
+   "ja": "全員一致です！\nみなさん仲が良いですね！",
+   "en": "Unanimous!\nYou all get along so well!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2122"
+  },
+  {
+   "ja": "二つにわかれました\nでは 結果を見てみましょう！",
+   "en": "Split into two groups.\nNow let's see the results!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2130"
+  },
+  {
+   "ja": "ぴったりとわかれました\nどっちが正解でしょうか！？",
+   "en": "An even split.\nWhich is correct!?",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2131"
+  },
+  {
+   "ja": "ふたつにわかれました\n正解はどっちでしょう！",
+   "en": "Split down the middle.\nWhich is correct!",
+   "at": "502_DOTCH_ROBO_AORI_TEXT:2132"
+  }
+ ]
+}

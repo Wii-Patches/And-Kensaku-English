@@ -1,0 +1,122 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "今回の結果",
+   "en": "This Game's Results",
+   "at": "ID000_share_result_text_text:1"
+  },
+  {
+   "ja": "即答ボーナス",
+   "en": "Instant Answer Bonus",
+   "at": "ID000_share_result_text_text:2"
+  },
+  {
+   "ja": "ノーミスクリア",
+   "en": "No-Miss Clear",
+   "at": "ID000_share_result_text_text:3"
+  },
+  {
+   "ja": "ヒント2未使用",
+   "en": "Hint 2 Unused",
+   "at": "ID000_share_result_text_text:4"
+  },
+  {
+   "ja": "ライフ半分ボーナス",
+   "en": "Half Life Bonus",
+   "at": "ID000_share_result_text_text:5"
+  },
+  {
+   "ja": "ライフＭＡＸボーナス",
+   "en": "Full Life Bonus",
+   "at": "ID000_share_result_text_text:6"
+  },
+  {
+   "ja": "ＭＡＸヒットボーナス",
+   "en": "Max Hits Bonus",
+   "at": "ID000_share_result_text_text:7"
+  },
+  {
+   "ja": "3コンボボーナス",
+   "en": "3 Combo Bonus",
+   "at": "ID000_share_result_text_text:8"
+  },
+  {
+   "ja": "5コンボボーナス",
+   "en": "5 Combo Bonus",
+   "at": "ID000_share_result_text_text:9"
+  },
+  {
+   "ja": "30コンボボーナス",
+   "en": "30 Combo Bonus",
+   "at": "ID000_share_result_text_text:10"
+  },
+  {
+   "ja": "50コンボボーナス",
+   "en": "50 Combo Bonus",
+   "at": "ID000_share_result_text_text:11"
+  },
+  {
+   "ja": "大ヒット3回ボーナス",
+   "en": "3 Big Hits Bonus",
+   "at": "ID000_share_result_text_text:12"
+  },
+  {
+   "ja": "大ヒット5回ボーナス",
+   "en": "5 Big Hits Bonus",
+   "at": "ID000_share_result_text_text:13"
+  },
+  {
+   "ja": "ビンゴ3回ボーナス",
+   "en": "3 Bingos Bonus",
+   "at": "ID000_share_result_text_text:14"
+  },
+  {
+   "ja": "ビンゴ5回ボーナス",
+   "en": "5 Bingos Bonus",
+   "at": "ID000_share_result_text_text:15"
+  },
+  {
+   "ja": "ナイス5回ボーナス",
+   "en": "5 Nices Bonus",
+   "at": "ID000_share_result_text_text:16"
+  },
+  {
+   "ja": "ナイス3回ボーナス",
+   "en": "3 Nices Bonus",
+   "at": "ID000_share_result_text_text:17"
+  },
+  {
+   "ja": "10コンボボーナス",
+   "en": "10 Combo Bonus",
+   "at": "ID000_share_result_text_text:18"
+  },
+  {
+   "ja": "20コンボボーナス",
+   "en": "20 Combo Bonus",
+   "at": "ID000_share_result_text_text:19"
+  },
+  {
+   "ja": "ビンゴ1回ボーナス",
+   "en": "1 Bingo Bonus",
+   "at": "ID000_share_result_text_text:20"
+  },
+  {
+   "ja": "ビンゴ2回ボーナス",
+   "en": "2 Bingos Bonus",
+   "at": "ID000_share_result_text_text:21"
+  },
+  {
+   "ja": "ブービー1回ボーナス",
+   "en": "1 Booby Prize Bonus",
+   "at": "ID000_share_result_text_text:22"
+  },
+  {
+   "ja": "ブービー3回ボーナス",
+   "en": "3 Booby Prizes Bonus",
+   "at": "ID000_share_result_text_text:23"
+  }
+ ]
+}

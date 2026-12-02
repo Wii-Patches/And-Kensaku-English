@@ -1,0 +1,22 @@
+{
+ "files": [
+  "src/109_shiritori/109_shiritori.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "使いません",
+   "en": "Unused",
+   "at": "ticker_shiritori:100"
+  },
+  {
+   "ja": "㌫パネルﾀに置く㌫コトバﾀを えらんでください。㌫(－)ボタンﾀでヒントが聞けます。",
+   "en": "Choose a ㌫wordﾀ to place on a ㌫panelﾀ. Press the ㌫- Buttonﾀ to hear a hint.",
+   "at": "ticker_shiritori:101"
+  },
+  {
+   "ja": "コトバを置くと となり合う㌫パネルﾀと㌫フレーズケンサクﾀします。㌫(－)ボタンﾀでヒントが聞けます。",
+   "en": "A placed word gets ㌫Phrase Searchedﾀ with its neighboring ㌫panelsﾀ. Press the ㌫- Buttonﾀ to hear a hint.",
+   "at": "ticker_shiritori:102"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "files": [
+  "src/911_main/911_main.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ご注意ください",
+   "en": "Attention",
+   "at": "921_player_alert_title_text:100"
+  },
+  {
+   "ja": "Miiのデータが消去されました",
+   "en": "The Mii data was deleted.",
+   "at": "921_player_alert_title_text:200"
+  },
+  {
+   "ja": "使用できるMiiがいません",
+   "en": "There are no Miis available.",
+   "at": "921_player_alert_title_text:300"
+  },
+  {
+   "ja": "Miiのセーブデータが​ありません",
+   "en": "There is no Mii​ save data.",
+   "at": "921_player_alert_title_text:301"
+  },
+  {
+   "ja": "WiiリモコンのMiiが​読み込めません",
+   "en": "Unable to read the Mii​ on the Wii Remote.",
+   "at": "921_player_alert_title_text:400"
+  },
+  {
+   "ja": "以前のMiiが使われています",
+   "en": "A previous Mii is in use.",
+   "at": "921_player_alert_title_text:401"
+  },
+  {
+   "ja": "似顔絵チャンネルのMiiが​読み込めません",
+   "en": "Unable to read Miis​ from the Mii Channel.",
+   "at": "921_player_alert_title_text:500"
+  },
+  {
+   "ja": "セーブデータは保存されません",
+   "en": "Save data will not be saved.",
+   "at": "921_player_alert_title_text:700"
+  },
+  {
+   "ja": "これいじょうMiiのセーブデータを保存できません",
+   "en": "No more Mii save data can be saved.",
+   "at": "921_player_alert_title_text:800"
+  },
+  {
+   "ja": "このセーブデータを​消しますか？",
+   "en": "Delete this​ save data?",
+   "at": "921_player_alert_title_text:900"
+  },
+  {
+   "ja": "本当によろしいですか？",
+   "en": "Are you sure?",
+   "at": "921_player_alert_title_text:901"
+  },
+  {
+   "ja": "消したいきろくを選んでください",
+   "en": "Choose the record to delete.",
+   "at": "921_player_alert_title_text:910"
+  },
+  {
+   "ja": "読み込み中です",
+   "en": "Loading...",
+   "at": "921_player_alert_title_text:1000"
+  },
+  {
+   "ja": "今、選択したMiiが似顔絵広場からいなくなると、このゲームで使用中のMiiも消えてしまいますので、ご注意ください。消えたMiiは自動的に黒いシルエット姿のMiiにおきかえられます。",
+   "en": "If the Mii you selected leaves the Mii Plaza, the Mii in use in this game will also disappear. A deleted Mii is automatically replaced with a black silhouette Mii.",
+   "at": "921_player_alert_text:100"
+  },
+  {
+   "ja": "セーブせずにプレイする設定のため、いまえらんだMiiのセーブデータは保存されません。",
+   "en": "You're set to play without saving, so save data for the Mii you chose will not be saved.",
+   "at": "921_player_alert_text:101"
+  },
+  {
+   "ja": "使用中のMiiが、似顔絵広場からいなくなりました。新しいMiiを選びますか？",
+   "en": "The Mii in use has left the Mii Plaza. Choose a new Mii?",
+   "at": "921_player_alert_text:200"
+  },
+  {
+   "ja": "使用できるMiiがいません。新しいMiiは似顔絵チャンネルでつくることができます。",
+   "en": "There are no Miis available. You can make new Miis in the Mii Channel.",
+   "at": "921_player_alert_text:300"
+  },
+  {
+   "ja": "ゲームのセーブデータがきろくされたMiiがいません。",
+   "en": "There are no Miis with game save data.",
+   "at": "921_player_alert_text:301"
+  },
+  {
+   "ja": "Wii本体に保存されているMiiは、全て使用中です。\n似顔絵チャンネルで新しいMiiを作成してください。",
+   "en": "All Miis saved on the Wii console are in use.\nPlease create a new Mii in the Mii Channel.",
+   "at": "921_player_alert_text:302"
+  },
+  {
+   "ja": "WiiリモコンのMiiのセーブデータが読み込めませんでした。",
+   "en": "Unable to read the Mii save data on the Wii Remote.",
+   "at": "921_player_alert_text:400"
+  },
+  {
+   "ja": "以前にWiiリモコンから読み込んだMiiが、プレイヤーのMiiとして使われているので、読み込むことができません。\n以前に読み込んだMiiを使わないようにしてから、再度読み込んでください。",
+   "en": "The Mii previously loaded from the Wii Remote is being used as a player's Mii, so it can't be loaded.\nStop using the previously loaded Mii, then load it again.",
+   "at": "921_player_alert_text:401"
+  },
+  {
+   "ja": "似顔絵チャンネルのセーブデータが読み込めませんでした。似顔絵チャンネルで確認してください。",
+   "en": "Unable to read the Mii Channel save data. Please check it in the Mii Channel.",
+   "at": "921_player_alert_text:500"
+  },
+  {
+   "ja": "このMiiをえらぶとセーブデータが保存されません。セーブデータを保存したい場合はWii本体のMiiをえらんでください。\n(※新しいMiiは似顔絵チャンネルで作ることができます)",
+   "en": "If you choose this Mii, save data won't be saved. To save, choose a Mii from the Wii console.\n(*You can make new Miis in the Mii Channel.)",
+   "at": "921_player_alert_text:700"
+  },
+  {
+   "ja": "ゲストMiiではなく、Wii本体のMiiをえらばないと、セーブデータが保存されませんがよろしいですか？",
+   "en": "Save data won't be saved unless you choose a Mii from the Wii console instead of a guest Mii. Is that OK?",
+   "at": "921_player_alert_text:701"
+  },
+  {
+   "ja": "セーブデータが保存できるMiiはｱ人までです。\nこのMiiのセーブデータは保存されませんがよろしいですか？",
+   "en": "Save data can be saved for up to ｱ Miis.\nThis Mii's save data won't be saved. Is that OK?",
+   "at": "921_player_alert_text:702"
+  },
+  {
+   "ja": "セーブデータが保存できるMiiはｱ人までです。\nあたらしくふやしたいときは、すでにあるMiiのセーブデータをどれか消してください。",
+   "en": "Save data can be saved for up to ｱ Miis.\nTo add a new one, delete one of the existing Miis' save data.",
+   "at": "921_player_alert_text:800"
+  },
+  {
+   "ja": "このMiiを使って遊んだセーブデータを消しますか？\n(※このMiiはWii本体から消えません)",
+   "en": "Delete the save data for playing with this Mii?\n(*The Mii itself won't be deleted from the Wii console.)",
+   "at": "921_player_alert_text:900"
+  },
+  {
+   "ja": "本当に、このセーブデータを消してもよろしいですか？",
+   "en": "Are you sure you want to delete this save data?",
+   "at": "921_player_alert_text:901"
+  },
+  {
+   "ja": "読み込み中です。​拡張コントローラの抜き差しをしないでください。",
+   "en": "Loading. Do not connect or​ disconnect any Extension Controllers.",
+   "at": "921_player_alert_text:1000"
+  }
+ ]
+}

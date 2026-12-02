@@ -1,0 +1,102 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "クリアエリアアップ",
+   "en": "Clear Area Up",
+   "at": "307_WAIWAI_EVENT_NAME:1001"
+  },
+  {
+   "ja": "クリアエリアダウン",
+   "en": "Clear Area Down",
+   "at": "307_WAIWAI_EVENT_NAME:1003"
+  },
+  {
+   "ja": "ヒット数アップ",
+   "en": "Hits Up",
+   "at": "307_WAIWAI_EVENT_NAME:1005"
+  },
+  {
+   "ja": "ヒット数ダウン",
+   "en": "Hits Down",
+   "at": "307_WAIWAI_EVENT_NAME:1006"
+  },
+  {
+   "ja": "マックスサーチ",
+   "en": "Max Search",
+   "at": "307_WAIWAI_EVENT_NAME:1007"
+  },
+  {
+   "ja": "ミニマムサーチ",
+   "en": "Min Search",
+   "at": "307_WAIWAI_EVENT_NAME:1008"
+  },
+  {
+   "ja": "コトバカット",
+   "en": "Word Cut",
+   "at": "307_WAIWAI_EVENT_NAME:1009"
+  },
+  {
+   "ja": "難易度アップ",
+   "en": "Difficulty Up",
+   "at": "307_WAIWAI_EVENT_NAME:1011"
+  },
+  {
+   "ja": "目標地点を 確認！\nクリアエリアが 広がります！",
+   "en": "Target spotted!\nThe clear area gets wider!",
+   "at": "307_WAIWAI_EVENT_EXP1:1001"
+  },
+  {
+   "ja": "目標地点を とらえました！\nクリアエリアが 大きく広がります！",
+   "en": "Target locked on!\nThe clear area gets much wider!",
+   "at": "307_WAIWAI_EVENT_EXP1:1002"
+  },
+  {
+   "ja": "目標地点を 見失ってしまいました！\nクリアエリアが せまくなります……",
+   "en": "We lost sight of the target!\nThe clear area gets narrower...",
+   "at": "307_WAIWAI_EVENT_EXP1:1003"
+  },
+  {
+   "ja": "アクシデント！\nクリアエリアが せまくなります……",
+   "en": "Accident!\nThe clear area gets narrower...",
+   "at": "307_WAIWAI_EVENT_EXP1:1004"
+  },
+  {
+   "ja": "燃料補給！\nヒット数が 増加します！",
+   "en": "Refueled!\nHits go up!",
+   "at": "307_WAIWAI_EVENT_EXP1:1005"
+  },
+  {
+   "ja": "アクシデント！\nヒット数が 減ります……",
+   "en": "Accident!\nHits go down...",
+   "at": "307_WAIWAI_EVENT_EXP1:1006"
+  },
+  {
+   "ja": "サーチ開始！\n次の回のケンサクは ヒット数が\n一番多いコトバが わかります！",
+   "en": "Search started!\nNext search, you'll see the word\nwith the most hits!",
+   "at": "307_WAIWAI_EVENT_EXP1:1007"
+  },
+  {
+   "ja": "サーチ開始！\n次の回のケンサクは ヒット数が\n一番少ないコトバが わかります！",
+   "en": "Search started!\nNext search, you'll see the word\nwith the fewest hits!",
+   "at": "307_WAIWAI_EVENT_EXP1:1008"
+  },
+  {
+   "ja": "燃料低下！\n次の回のケンサクは コトバの数が 少なくなります……",
+   "en": "Low fuel!\nNext search, there will be fewer words...",
+   "at": "307_WAIWAI_EVENT_EXP1:1009"
+  },
+  {
+   "ja": "燃料低下！\n次の回のケンサクは コトバの数が\n少なくなります……",
+   "en": "Low fuel!\nNext search, there will be\nfewer words...",
+   "at": "307_WAIWAI_EVENT_EXP1:1010"
+  },
+  {
+   "ja": "次の回のケンサクは\nコトバが難しくなります……",
+   "en": "Next search,\nthe words get harder...",
+   "at": "307_WAIWAI_EVENT_EXP1:1011"
+  }
+ ]
+}

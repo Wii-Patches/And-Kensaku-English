@@ -1,0 +1,47 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "点",
+   "en": "pts.",
+   "at": "ID000_share_rank_text:1"
+  },
+  {
+   "ja": "回",
+   "en": "times",
+   "at": "ID000_share_rank_text:2"
+  },
+  {
+   "ja": "羽",
+   "en": "birds",
+   "at": "ID000_share_rank_text:3"
+  },
+  {
+   "ja": "マス",
+   "en": "spaces",
+   "at": "ID000_share_rank_text:4"
+  },
+  {
+   "ja": "バクハツした回数",
+   "en": "Explosions",
+   "at": "ID000_share_rank_sub_text:302"
+  },
+  {
+   "ja": "鳥の数",
+   "en": "Birds",
+   "at": "ID000_share_rank_sub_text:303"
+  },
+  {
+   "ja": "総合点数",
+   "en": "Total Score",
+   "at": "ID000_share_rank_sub_text:306"
+  },
+  {
+   "ja": "正解回数",
+   "en": "Correct Answers",
+   "at": "ID000_share_rank_sub_text:502"
+  }
+ ]
+}

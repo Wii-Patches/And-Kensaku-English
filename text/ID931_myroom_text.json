@@ -1,0 +1,68 @@
+{
+ "files": [
+  "src/931_myroom/931_myroom.res.rz",
+  "src/user_sakadume/user_sakadume.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "931_MYROOM_TEXT:100"
+  },
+  {
+   "ja": "ｱ-ｲ-ｳ (ｴ)",
+   "en": "ｲ/ｳ/ｱ (ｴ)",
+   "at": "931_MYROOM_TEXT:200"
+  },
+  {
+   "ja": "日",
+   "en": "Sun",
+   "at": "931_MYROOM_TEXT:250"
+  },
+  {
+   "ja": "月",
+   "en": "Mon",
+   "at": "931_MYROOM_TEXT:251"
+  },
+  {
+   "ja": "火",
+   "en": "Tue",
+   "at": "931_MYROOM_TEXT:252"
+  },
+  {
+   "ja": "水",
+   "en": "Wed",
+   "at": "931_MYROOM_TEXT:253"
+  },
+  {
+   "ja": "木",
+   "en": "Thu",
+   "at": "931_MYROOM_TEXT:254"
+  },
+  {
+   "ja": "金",
+   "en": "Fri",
+   "at": "931_MYROOM_TEXT:255"
+  },
+  {
+   "ja": "土",
+   "en": "Sat",
+   "at": "931_MYROOM_TEXT:256"
+  },
+  {
+   "ja": "ｱ%",
+   "en": "ｱ%",
+   "at": "931_MYROOM_TEXT:300"
+  },
+  {
+   "ja": "再生される時間が長すぎます",
+   "en": "The playback time is too long.",
+   "at": "931_MYROOM_TEXT:1000"
+  },
+  {
+   "ja": "フキダシボイスの再生される時間が長すぎます。10秒以内におさまるようにしてください。",
+   "en": "The Speech Bubble Voice's playback time is too long. Keep it within 10 seconds.",
+   "at": "931_MYROOM_TEXT:1100"
+  }
+ ]
+}

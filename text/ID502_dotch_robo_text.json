@@ -1,0 +1,127 @@
+{
+ "files": [
+  "src/502_dotch/502_dotch.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌔へ\nようこそ！",
+   "en": "Welcome to\n㌔!",
+   "at": "scene_dotch_start:100"
+  },
+  {
+   "ja": "ケンサクのヒット数が\n多そうだと思う方を\nえらんでください",
+   "en": "Choose the one you think\ngets more\nsearch hits.",
+   "at": "scene_dotch_start:101"
+  },
+  {
+   "ja": "スタート！",
+   "en": "Start!",
+   "at": "scene_dotch_round_start:100"
+  },
+  {
+   "ja": "ｺさんのばんです",
+   "en": "It's ｺ's turn.",
+   "at": "scene_dotch_player_call:100"
+  },
+  {
+   "ja": "それでは結果を見てみましょう……",
+   "en": "Now let's see the results...",
+   "at": "scene_dotch_round_end:100"
+  },
+  {
+   "ja": "どんどん\nいきますよ～！",
+   "en": "Here we\ngo!",
+   "at": "scene_dotch_next_round:100"
+  },
+  {
+   "ja": "つぎの テーマは\nこちら！",
+   "en": "The next theme\nis this!",
+   "at": "scene_dotch_next_round:101"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_dotch_answer_details:100"
+  },
+  {
+   "ja": "補足説明はコチラ！",
+   "en": "Here's the extra explanation!",
+   "at": "scene_dotch_answer_end:100"
+  },
+  {
+   "ja": "今回のゲームは\nｱセット、\n合計ｲ問です。",
+   "en": "This game has\nｱ sets,\nｲ questions in all.",
+   "at": "scene_dotch_start_round:100"
+  },
+  {
+   "ja": "さいしょの テーマは\nこちら！",
+   "en": "The first theme\nis this!",
+   "at": "scene_dotch_start_round:101"
+  },
+  {
+   "ja": "ｳ問以上正解で\nレベルクリアです！",
+   "en": "Get ｳ or more right\nto clear the level!",
+   "at": "scene_dotch_start_round_solo:101"
+  },
+  {
+   "ja": "さて つづいてのお題はこちら！",
+   "en": "Now, the next Topic is this!",
+   "at": "scene_dotch_next_set:100"
+  },
+  {
+   "ja": "正解数をカウントします！",
+   "en": "Counting correct answers!",
+   "at": "scene_dotch_score_count:100"
+  },
+  {
+   "ja": "いかがでしたか？",
+   "en": "How was that?",
+   "at": "scene_dotch_tutorial_end:100"
+  },
+  {
+   "ja": "『｢』は\nこのような「ケンサク」を\nテーマにしたゲームです",
+   "en": "\"｢\" is a game\nthemed around\n\"searching\" like this.",
+   "at": "scene_dotch_tutorial_end:101"
+  },
+  {
+   "ja": "ところで\nゲーム中に出てくるふきだしは\n「フキダシボイス」と言います",
+   "en": "By the way, the speech bubbles\nthat appear in the game\nare called \"Speech Bubble Voices.\"",
+   "at": "scene_dotch_tutorial_end2:100"
+  },
+  {
+   "ja": "ゲームに集中したい方は\n「フキダシボイス」を出ないようにすることができます",
+   "en": "If you'd rather focus on the game,\nyou can turn \"Speech Bubble Voices\" off.",
+   "at": "scene_dotch_tutorial_end2:101"
+  },
+  {
+   "ja": "「フキダシボイス」を出しますか？",
+   "en": "Show \"Speech Bubble Voices\"?",
+   "at": "scene_dotch_tutorial_end2:102"
+  },
+  {
+   "ja": "「フキダシボイス」の切り替えは\nメインメニューの「オプション」から設定することができます",
+   "en": "You can switch \"Speech Bubble Voices\"\nin \"Options\" on the main menu.",
+   "at": "scene_dotch_tutorial_end3:100"
+  },
+  {
+   "ja": "さらに一部のゲームでは\nWiiリモコンを使った「おたすけ電話」機能があります",
+   "en": "Also, some games have a\n\"helper call\" feature using the Wii Remote.",
+   "at": "scene_dotch_tutorial_end4:100"
+  },
+  {
+   "ja": "Wiiリモコンのスピーカーを通して、こっそりゲームのヒントを教えてくれる機能です",
+   "en": "It secretly gives you game hints through the Wii Remote speaker.",
+   "at": "scene_dotch_tutorial_end4:101"
+  },
+  {
+   "ja": "リモコンから音が鳴りますのでHOMEボタンメニューの「Wiiリモコンの設定」から音量を調整してください",
+   "en": "The sound plays from the Wii Remote, so adjust the volume from \"Wii Remote Settings\" in the HOME Menu.",
+   "at": "scene_dotch_tutorial_end4:102"
+  },
+  {
+   "ja": "それでは\n次はゲームの中でお会いしましょう！",
+   "en": "Well then,\nsee you in the game!",
+   "at": "scene_dotch_tutorial_end5:100"
+  }
+ ]
+}

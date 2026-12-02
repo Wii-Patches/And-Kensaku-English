@@ -1,0 +1,57 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ホームページは増えたり減ったりしているので、ヒット数は固定ではありません。\n\nケンサクのタイミングによって変わることがあります。",
+   "en": "Web pages are always being added and removed, so hit counts aren't fixed.\n\nThey can change depending on when you search.",
+   "at": "403_main_searchtips_text:100"
+  },
+  {
+   "ja": "あるドメインの中にあるページの中からだけ、しぼりこんで\nケンサクできる方法です。たとえばWiiのホームページの中\nから、Wiiリモコンについてだけ調べたい時に、\n「Wiiリモコン site:wii.com」とするとしぼりこめます。\n※ドメインとはURLアドレスの「wii.com」の部分のこと",
+   "en": "This lets you narrow a search to pages\non a single domain. For example, to look up only the\nWii Remote on the Wii website, search\n\"Wii Remote site:wii.com\" to narrow it down.\n*The domain is the \"wii.com\" part of a URL.",
+   "at": "403_main_searchtips_text:200"
+  },
+  {
+   "ja": "探したくないコトバをとりのぞいてケンサクできる方法です。\n\n探したくないコトバの前に「-（マイナス）」をつけて\nケンサクするだけです",
+   "en": "This lets you search while excluding words you don't want.\n\nJust put a \"-\" (minus) in front of the word\nyou want to exclude.",
+   "at": "403_main_searchtips_text:300"
+  },
+  {
+   "ja": "ブログケンサクとは、ブログで書かれた内容の中からだけ\nケンサクする仕組みです。\n\nブログとは、日記風に定期的に更新されていく、ホームページの一種のことです。いろんな人が日記を書いたり、見たもの聞いたものを紹介したりしています。\n\nブログの記事には日付があるので、いつどんなときに何が書かれていたかがわかります。",
+   "en": "Blog Search searches only the contents\nwritten on blogs.\n\nA blog is a kind of web page updated regularly, like a diary. All kinds of people write diaries or share what they've seen and heard.\n\nBlog posts have dates, so you can tell what was written and when.",
+   "at": "403_main_searchtips_text:400"
+  },
+  {
+   "ja": "あるコトバと一緒によくケンサクされるコトバのリストを\n表示する機能です。\n一緒にケンサクされるので、関係あるコトバの場合が\n多いです。",
+   "en": "This feature shows a list of words that are often\nsearched together with a given word.\nSince they're searched together, they're\noften related words.",
+   "at": "403_main_searchtips_text:500"
+  },
+  {
+   "ja": "ヒット数の変動について ",
+   "en": "About changing hit counts",
+   "at": "403_main_searchtips_title_text:100"
+  },
+  {
+   "ja": "ドメイン指定ケンサクとは",
+   "en": "What is domain search?",
+   "at": "403_main_searchtips_title_text:200"
+  },
+  {
+   "ja": "マイナスケンサクとは",
+   "en": "What is minus search?",
+   "at": "403_main_searchtips_title_text:300"
+  },
+  {
+   "ja": "ブログケンサクとは",
+   "en": "What is Blog Search?",
+   "at": "403_main_searchtips_title_text:400"
+  },
+  {
+   "ja": "Googleサジェストとは",
+   "en": "What is Google Suggest?",
+   "at": "403_main_searchtips_title_text:500"
+  }
+ ]
+}

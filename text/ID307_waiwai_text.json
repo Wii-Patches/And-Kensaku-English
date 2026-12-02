@@ -1,0 +1,77 @@
+{
+ "files": [
+  "src/307_waiwai/307_waiwai.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "それでは\n次の星へ向かいましょう！",
+   "en": "Now then,\non to the next planet!",
+   "at": "307_WAIWAI_TEXT:1"
+  },
+  {
+   "ja": "悪いイベントの効果が 大きいので\n止まらないように進みましょう！",
+   "en": "Bad events have big effects here,\nso keep moving and don't stop on them!",
+   "at": "307_WAIWAI_TEXT:2"
+  },
+  {
+   "ja": "クリアエリアが狭いので注意です！",
+   "en": "The clear area is narrow, so be careful!",
+   "at": "307_WAIWAI_TEXT:3"
+  },
+  {
+   "ja": "悪いイベントが多いので\nよけて進みましょう！",
+   "en": "There are lots of bad events,\nso dodge them as you go!",
+   "at": "307_WAIWAI_TEXT:4"
+  },
+  {
+   "ja": "クリアエリアが遠いので\n多いヒット数で切り抜けましょう！",
+   "en": "The clear area is far away,\nso get through with lots of hits!",
+   "at": "307_WAIWAI_TEXT:5"
+  },
+  {
+   "ja": "クリアエリアが近いので\n進み過ぎないように注意です！",
+   "en": "The clear area is close,\nso be careful not to overshoot!",
+   "at": "307_WAIWAI_TEXT:6"
+  },
+  {
+   "ja": "変わった星に着きました…！\n慎重に調べてみましょう…",
+   "en": "We've reached a strange planet...!\nLet's investigate carefully...",
+   "at": "307_WAIWAI_TEXT:7"
+  },
+  {
+   "ja": "チャレンジステージ",
+   "en": "Challenge Stage",
+   "at": "307_WAIWAI_TEXT:20"
+  },
+  {
+   "ja": "しゃくねつの空間",
+   "en": "Scorching Space",
+   "at": "307_WAIWAI_TEXT:21"
+  },
+  {
+   "ja": "吹雪の空間",
+   "en": "Blizzard Space",
+   "at": "307_WAIWAI_TEXT:22"
+  },
+  {
+   "ja": "流星の空間",
+   "en": "Meteor Space",
+   "at": "307_WAIWAI_TEXT:23"
+  },
+  {
+   "ja": "謎の円盤襲来",
+   "en": "Mystery UFO Attack",
+   "at": "307_WAIWAI_TEXT:24"
+  },
+  {
+   "ja": "ブラックホール",
+   "en": "Black Hole",
+   "at": "307_WAIWAI_TEXT:25"
+  },
+  {
+   "ja": "クリアエリアが せまくなります",
+   "en": "The clear area gets narrower",
+   "at": "307_WAIWAI_TEXT:30"
+  }
+ ]
+}

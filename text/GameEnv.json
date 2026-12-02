@@ -1,0 +1,597 @@
+{
+ "files": [
+  "src/system/system.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "のぼる!​ケンサク階段",
+   "en": "Climb!​ Search Stairs",
+   "at": "GAMEENV_GAMETITLE:102"
+  },
+  {
+   "ja": "つなぐ!​ケンサクパズル",
+   "en": "Connect!​ Search Puzzle",
+   "at": "GAMEENV_GAMETITLE:103"
+  },
+  {
+   "ja": "ならべて!​ケンサク番付",
+   "en": "Line Up!​ Search Rankings",
+   "at": "GAMEENV_GAMETITLE:107"
+  },
+  {
+   "ja": "コトバをつなげて​文章パズル",
+   "en": "Word-Link​ Phrase Puzzle",
+   "at": "GAMEENV_GAMETITLE:109"
+  },
+  {
+   "ja": "ケンサク​カードバトル",
+   "en": "Search​ Card Battle",
+   "at": "GAMEENV_GAMETITLE:201"
+  },
+  {
+   "ja": "ばくだん​サバイバル",
+   "en": "Bomb​ Survival",
+   "at": "GAMEENV_GAMETITLE:302"
+  },
+  {
+   "ja": "ゆらゆら​ケンサク対決",
+   "en": "Wobbly​ Search Showdown",
+   "at": "GAMEENV_GAMETITLE:303"
+  },
+  {
+   "ja": "アンドケンサク!​パネル9",
+   "en": "AND Search!​ Panel 9",
+   "at": "GAMEENV_GAMETITLE:304"
+  },
+  {
+   "ja": "選べ!​ケンサクヨンタク",
+   "en": "Pick One!​ Search Quiz",
+   "at": "GAMEENV_GAMETITLE:306"
+  },
+  {
+   "ja": "協力!みんなで​宇宙探険",
+   "en": "Team Up!​ Space Expedition",
+   "at": "GAMEENV_GAMETITLE:307"
+  },
+  {
+   "ja": "早うち!​ケンサク銃士",
+   "en": "Quick Draw!​ Search Shooter",
+   "at": "GAMEENV_GAMETITLE:309"
+  },
+  {
+   "ja": "ケンサク!​パネル9",
+   "en": "Search!​ Panel 9",
+   "at": "GAMEENV_GAMETITLE:310"
+  },
+  {
+   "ja": "きょうの検索",
+   "en": "Today's Search",
+   "at": "GAMEENV_GAMETITLE:401"
+  },
+  {
+   "ja": "ケンサク​バブル",
+   "en": "Search​ Bubble",
+   "at": "GAMEENV_GAMETITLE:402"
+  },
+  {
+   "ja": "教えて!​ケンサク​先生",
+   "en": "Teach Me,​ Professor​ Kensaku!",
+   "at": "GAMEENV_GAMETITLE:403"
+  },
+  {
+   "ja": "どちらが多い?",
+   "en": "Which Has More?",
+   "at": "GAMEENV_GAMETITLE:502"
+  },
+  {
+   "ja": "グラフで見える​トレンドクイズ",
+   "en": "Trend Graph​ Quiz",
+   "at": "GAMEENV_GAMETITLE:503"
+  },
+  {
+   "ja": "連想!検索​クロスワード",
+   "en": "Associate!​ Search Crossword",
+   "at": "GAMEENV_GAMETITLE:504"
+  },
+  {
+   "ja": "きろく&​ボイス作成",
+   "en": "Records &​ Voices",
+   "at": "GAMEENV_GAMETITLE:931"
+  },
+  {
+   "ja": "安藤ケンサク",
+   "en": "And-Kensaku",
+   "at": "GAMEENV_GAMETITLE:1001"
+  },
+  {
+   "ja": "はじめてケンサク​モード",
+   "en": "First Search​ Mode",
+   "at": "GAMEENV_GAMETITLE:2001"
+  },
+  {
+   "ja": "きほんケンサク​モード",
+   "en": "Basic Search​ Mode",
+   "at": "GAMEENV_GAMETITLE:2002"
+  },
+  {
+   "ja": "アンドケンサク​モード",
+   "en": "AND Search​ Mode",
+   "at": "GAMEENV_GAMETITLE:2003"
+  },
+  {
+   "ja": "アイテム​出現ルール",
+   "en": "Item​ Rules",
+   "at": "GAMEENV_RULE_A_TITLE:102"
+  },
+  {
+   "ja": "ステージ数",
+   "en": "Stages",
+   "at": "GAMEENV_RULE_A_TITLE:107"
+  },
+  {
+   "ja": "ルール設定",
+   "en": "Rule Settings",
+   "at": "GAMEENV_RULE_A_TITLE:201"
+  },
+  {
+   "ja": "ラウンド数",
+   "en": "Rounds",
+   "at": "GAMEENV_RULE_A_TITLE:302"
+  },
+  {
+   "ja": "モード設定",
+   "en": "Mode Settings",
+   "at": "GAMEENV_RULE_A_TITLE:502"
+  },
+  {
+   "ja": "アイテムなし",
+   "en": "No Items",
+   "at": "GAMEENV_RULE_A1_CAPTION:102"
+  },
+  {
+   "ja": "みじかい",
+   "en": "Short",
+   "at": "GAMEENV_RULE_A1_CAPTION:107"
+  },
+  {
+   "ja": "初級ルール",
+   "en": "Beginner Rules",
+   "at": "GAMEENV_RULE_A1_CAPTION:201"
+  },
+  {
+   "ja": "シンプル",
+   "en": "Simple",
+   "at": "GAMEENV_RULE_A1_CAPTION:304"
+  },
+  {
+   "ja": "自動選択",
+   "en": "Auto Select",
+   "at": "GAMEENV_RULE_A1_CAPTION:502"
+  },
+  {
+   "ja": "アイテム出現なし",
+   "en": "No Items Appear",
+   "at": "GAMEENV_RULE_A1:102"
+  },
+  {
+   "ja": "3ステージ",
+   "en": "3 Stages",
+   "at": "GAMEENV_RULE_A1:107"
+  },
+  {
+   "ja": "アイテムなし\nタイプ選択なし\nカード属性なし",
+   "en": "No items\nNo type select\nNo card types",
+   "at": "GAMEENV_RULE_A1:201"
+  },
+  {
+   "ja": "3ラウンド",
+   "en": "3 Rounds",
+   "at": "GAMEENV_RULE_A1:302"
+  },
+  {
+   "ja": "ビンゴなし\n初期コトバ2枚\n制限時間ながい",
+   "en": "No Bingo\n2 starting words\nLong time limit",
+   "at": "GAMEENV_RULE_A1:304"
+  },
+  {
+   "ja": "4ラウンド",
+   "en": "4 Rounds",
+   "at": "GAMEENV_RULE_A1:306"
+  },
+  {
+   "ja": "自動で出題",
+   "en": "Auto Questions",
+   "at": "GAMEENV_RULE_A1:502"
+  },
+  {
+   "ja": "アイテムあり",
+   "en": "Items",
+   "at": "GAMEENV_RULE_A2_CAPTION:102"
+  },
+  {
+   "ja": "ふつう",
+   "en": "Normal",
+   "at": "GAMEENV_RULE_A2_CAPTION:107"
+  },
+  {
+   "ja": "中級ルール",
+   "en": "Intermediate Rules",
+   "at": "GAMEENV_RULE_A2_CAPTION:201"
+  },
+  {
+   "ja": "ノーマル",
+   "en": "Normal",
+   "at": "GAMEENV_RULE_A2_CAPTION:304"
+  },
+  {
+   "ja": "問題選択",
+   "en": "Question Select",
+   "at": "GAMEENV_RULE_A2_CAPTION:502"
+  },
+  {
+   "ja": "アイテム出現あり",
+   "en": "Items Appear",
+   "at": "GAMEENV_RULE_A2:102"
+  },
+  {
+   "ja": "4ステージ",
+   "en": "4 Stages",
+   "at": "GAMEENV_RULE_A2:107"
+  },
+  {
+   "ja": "アイテムあり\nタイプ選択あり\nカード属性なし",
+   "en": "Items\nType select\nNo card types",
+   "at": "GAMEENV_RULE_A2:201"
+  },
+  {
+   "ja": "5ラウンド",
+   "en": "5 Rounds",
+   "at": "GAMEENV_RULE_A2:302"
+  },
+  {
+   "ja": "ビンゴあり\n初期コトバ4枚\n制限時間みじかい",
+   "en": "Bingo\n4 starting words\nShort time limit",
+   "at": "GAMEENV_RULE_A2:304"
+  },
+  {
+   "ja": "6ラウンド",
+   "en": "6 Rounds",
+   "at": "GAMEENV_RULE_A2:306"
+  },
+  {
+   "ja": "5ステージ",
+   "en": "5 Stages",
+   "at": "GAMEENV_RULE_A2:307"
+  },
+  {
+   "ja": "8ラウンド",
+   "en": "8 Rounds",
+   "at": "GAMEENV_RULE_A2:309"
+  },
+  {
+   "ja": "解答済み問題",
+   "en": "Answered Questions",
+   "at": "GAMEENV_RULE_A2:502"
+  },
+  {
+   "ja": "ながい",
+   "en": "Long",
+   "at": "GAMEENV_RULE_A3_CAPTION:107"
+  },
+  {
+   "ja": "上級ルール",
+   "en": "Expert Rules",
+   "at": "GAMEENV_RULE_A3_CAPTION:201"
+  },
+  {
+   "ja": "アイテムあり\nタイプ選択あり\nカード属性あり",
+   "en": "Items\nType select\nCard types",
+   "at": "GAMEENV_RULE_A3:201"
+  },
+  {
+   "ja": "7ラウンド",
+   "en": "7 Rounds",
+   "at": "GAMEENV_RULE_A3:302"
+  },
+  {
+   "ja": "20ラウンド",
+   "en": "20 Rounds",
+   "at": "GAMEENV_RULE_A3:303"
+  },
+  {
+   "ja": "7ステージ",
+   "en": "7 Stages",
+   "at": "GAMEENV_RULE_A3:307"
+  },
+  {
+   "ja": "10ラウンド",
+   "en": "10 Rounds",
+   "at": "GAMEENV_RULE_A3:309"
+  },
+  {
+   "ja": "コトバの数",
+   "en": "Number of Words",
+   "at": "GAMEENV_RULE_B_TITLE:107"
+  },
+  {
+   "ja": "順番ルール",
+   "en": "Turn Order",
+   "at": "GAMEENV_RULE_B_TITLE:303"
+  },
+  {
+   "ja": "アイテム",
+   "en": "Items",
+   "at": "GAMEENV_RULE_B_TITLE:307"
+  },
+  {
+   "ja": "固定",
+   "en": "Fixed",
+   "at": "GAMEENV_RULE_B1_CAPTION:303"
+  },
+  {
+   "ja": "あり",
+   "en": "On",
+   "at": "GAMEENV_RULE_B1_CAPTION:307"
+  },
+  {
+   "ja": "コトバ3つから\nスタート",
+   "en": "Start with\n3 Words",
+   "at": "GAMEENV_RULE_B1:107"
+  },
+  {
+   "ja": "順番固定",
+   "en": "Fixed Order",
+   "at": "GAMEENV_RULE_B1:303"
+  },
+  {
+   "ja": "おおい",
+   "en": "Many",
+   "at": "GAMEENV_RULE_B2_CAPTION:107"
+  },
+  {
+   "ja": "変動",
+   "en": "Shifting",
+   "at": "GAMEENV_RULE_B2_CAPTION:303"
+  },
+  {
+   "ja": "なし",
+   "en": "Off",
+   "at": "GAMEENV_RULE_B2_CAPTION:307"
+  },
+  {
+   "ja": "コトバ4つから\nスタート",
+   "en": "Start with\n4 Words",
+   "at": "GAMEENV_RULE_B2:107"
+  },
+  {
+   "ja": "途中で変化",
+   "en": "Changes Midway",
+   "at": "GAMEENV_RULE_B2:303"
+  },
+  {
+   "ja": "150段到達",
+   "en": "Reach 150 steps",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:102"
+  },
+  {
+   "ja": "300段到達",
+   "en": "Reach 300 steps",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:102"
+  },
+  {
+   "ja": "500段到達",
+   "en": "Reach 500 steps",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:102"
+  },
+  {
+   "ja": "600段到達",
+   "en": "Reach 600 steps",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:102"
+  },
+  {
+   "ja": "1000段到達",
+   "en": "Reach 1000 steps",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:102"
+  },
+  {
+   "ja": "24ステージクリア達成",
+   "en": "Clear 24 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:103"
+  },
+  {
+   "ja": "48ステージクリア達成",
+   "en": "Clear 48 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:103"
+  },
+  {
+   "ja": "72ステージクリア達成",
+   "en": "Clear 72 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:103"
+  },
+  {
+   "ja": "96ステージクリア達成",
+   "en": "Clear 96 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:103"
+  },
+  {
+   "ja": "120ステージクリア達成",
+   "en": "Clear 120 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:103"
+  },
+  {
+   "ja": "全ステージクリア達成",
+   "en": "Clear all stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:107"
+  },
+  {
+   "ja": "20ステージクリア達成",
+   "en": "Clear 20 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:109"
+  },
+  {
+   "ja": "40ステージクリア達成",
+   "en": "Clear 40 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:109"
+  },
+  {
+   "ja": "60ステージクリア達成",
+   "en": "Clear 60 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:109"
+  },
+  {
+   "ja": "80ステージクリア達成",
+   "en": "Clear 80 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:109"
+  },
+  {
+   "ja": "100ステージクリア達成",
+   "en": "Clear 100 stages",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:109"
+  },
+  {
+   "ja": "相手に勝利",
+   "en": "Beat your opponent",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:201"
+  },
+  {
+   "ja": "バクハツ数が一番少ない",
+   "en": "Fewest explosions",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:302"
+  },
+  {
+   "ja": "2位以上でクリア",
+   "en": "Clear in 2nd or better",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:303"
+  },
+  {
+   "ja": "1位でクリア",
+   "en": "Clear in 1st",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:303"
+  },
+  {
+   "ja": "4割以上正解",
+   "en": "40% or more correct",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:502"
+  },
+  {
+   "ja": "5割以上正解",
+   "en": "50% or more correct",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:502"
+  },
+  {
+   "ja": "6割以上正解",
+   "en": "60% or more correct",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:502"
+  },
+  {
+   "ja": "7割以上正解",
+   "en": "70% or more correct",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:502"
+  },
+  {
+   "ja": "8割以上正解",
+   "en": "80% or more correct",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:502"
+  },
+  {
+   "ja": "2点以上でクリア",
+   "en": "Clear with 2+ pts.",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:503"
+  },
+  {
+   "ja": "3点以上でクリア",
+   "en": "Clear with 3+ pts.",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:503"
+  },
+  {
+   "ja": "5点以上でクリア",
+   "en": "Clear with 5+ pts.",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:503"
+  },
+  {
+   "ja": "6点以上でクリア",
+   "en": "Clear with 6+ pts.",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:503"
+  },
+  {
+   "ja": "8点以上でクリア",
+   "en": "Clear with 8+ pts.",
+   "at": "GAMEENV_SINGLELEVEL_COND_STR:503"
+  },
+  {
+   "ja": "階段がくずれるワン!ヒット数の多いコトバをえらぶワン!",
+   "en": "The stairs are crumbling, woof! Pick words with lots of hits, woof!",
+   "at": "GAMEENV_GAME_INTRO:102"
+  },
+  {
+   "ja": "コトバをつなぐパズルッス。目標こえないとダメッスよ。",
+   "en": "It's a puzzle where you link words, y'know. Gotta beat the goal!",
+   "at": "GAMEENV_GAME_INTRO:103"
+  },
+  {
+   "ja": "コトバをヒット数の順にならべかえておくれやす。",
+   "en": "Kindly line up the words in order of hits, if you please.",
+   "at": "GAMEENV_GAME_INTRO:107"
+  },
+  {
+   "ja": "ピピッ、文章ができるようにパネルをはめるパズルデス。",
+   "en": "Beep! A puzzle where you fit panels to build a sentence. Beep.",
+   "at": "GAMEENV_GAME_INTRO:109"
+  },
+  {
+   "ja": "えらんだカードでバトル！o(\">_<)っ★(#'3')だよ～☆☆!",
+   "en": "Battle with the cards you pick! o(\">_<)っ★(#'3') ☆☆!",
+   "at": "GAMEENV_GAME_INTRO:201"
+  },
+  {
+   "ja": "ヒット数が一番少ないコトバをえらぶと大爆発! あゎゎ…!!",
+   "en": "Pick the word with the fewest hits and KABOOM! Eek...!!",
+   "at": "GAMEENV_GAME_INTRO:302"
+  },
+  {
+   "ja": "巣箱のフタのコトバ分の鳥が飛びたつピヨ。バランス注意?",
+   "en": "Birds fly off for each word on the lids, tweet. Mind the balance?",
+   "at": "GAMEENV_GAME_INTRO:303"
+  },
+  {
+   "ja": "ヒット数とパネルの数でたたかうグー。おなかがすくグー。",
+   "en": "Battle with hits and panels, grumble. My tummy's rumbling, grumble.",
+   "at": "GAMEENV_GAME_INTRO:304"
+  },
+  {
+   "ja": "【オミット】",
+   "en": "[Omitted]",
+   "at": "GAMEENV_GAME_INTRO:306"
+  },
+  {
+   "ja": "%@$◆# 訳:全員で協力してゴールの星をめざすモードです",
+   "en": "%@$◆# Translation: Everyone works together to reach the goal star.",
+   "at": "GAMEENV_GAME_INTRO:307"
+  },
+  {
+   "ja": "誰よりも早くマトを撃ち抜け! 最終順位でキミとバトル!",
+   "en": "Shoot the targets before anyone else! Battle me in the final ranking!",
+   "at": "GAMEENV_GAME_INTRO:309"
+  },
+  {
+   "ja": "ヒット数とパネルの数でたたかうモードです。",
+   "en": "A mode where you battle with hits and panels.",
+   "at": "GAMEENV_GAME_INTRO:310"
+  },
+  {
+   "ja": "ヒット数が多いと思う方をえらんで下さい。予想はどちら?",
+   "en": "Pick the one you think has more hits. Which will it be?",
+   "at": "GAMEENV_GAME_INTRO:502"
+  },
+  {
+   "ja": "みんながケンサクしたくなるのはいつなのか、予想頼むぜ",
+   "en": "When does everybody want to search for it? Give me your best guess!",
+   "at": "GAMEENV_GAME_INTRO:503"
+  },
+  {
+   "ja": "ケンサクを使うクロスワードです。ご健闘期待します。",
+   "en": "A crossword that uses searches. I wish you the best of luck.",
+   "at": "GAMEENV_GAME_INTRO:504"
+  }
+ ]
+}

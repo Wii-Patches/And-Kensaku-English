@@ -1,0 +1,32 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "Lv.1クリア条件",
+   "en": "Lv. 1 Goal",
+   "at": "StageLevel_LevelNorma_text:1"
+  },
+  {
+   "ja": "Lv.2クリア条件",
+   "en": "Lv. 2 Goal",
+   "at": "StageLevel_LevelNorma_text:2"
+  },
+  {
+   "ja": "Lv.3クリア条件",
+   "en": "Lv. 3 Goal",
+   "at": "StageLevel_LevelNorma_text:3"
+  },
+  {
+   "ja": "Lv.4クリア条件",
+   "en": "Lv. 4 Goal",
+   "at": "StageLevel_LevelNorma_text:4"
+  },
+  {
+   "ja": "Lv.5クリア条件",
+   "en": "Lv. 5 Goal",
+   "at": "StageLevel_LevelNorma_text:5"
+  }
+ ]
+}

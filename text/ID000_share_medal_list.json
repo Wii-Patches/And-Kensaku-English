@@ -1,0 +1,32 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "銅メダル",
+   "en": "Bronze Medal",
+   "at": "ID000_share_medal_list_text:1"
+  },
+  {
+   "ja": "銀メダル",
+   "en": "Silver Medal",
+   "at": "ID000_share_medal_list_text:2"
+  },
+  {
+   "ja": "金メダル",
+   "en": "Gold Medal",
+   "at": "ID000_share_medal_list_text:3"
+  },
+  {
+   "ja": "勲章",
+   "en": "Order of Merit",
+   "at": "ID000_share_medal_list_text:4"
+  },
+  {
+   "ja": "エリザベスカラー",
+   "en": "Cone of Shame",
+   "at": "ID000_share_medal_list_text:5"
+  }
+ ]
+}

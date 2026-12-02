@@ -1,0 +1,122 @@
+{
+ "files": [
+  "src/109_shiritori/109_shiritori.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｺさん、こんにちは！",
+   "en": "Hello, ｺ!",
+   "at": "scene_shiritori_stage_select:100"
+  },
+  {
+   "ja": "ステージを\nえらんで ください！",
+   "en": "Please choose\na stage!",
+   "at": "scene_shiritori_stage_select:101"
+  },
+  {
+   "ja": "おや…？",
+   "en": "Oh...?",
+   "at": "scene_shiritori_new_stage_01:100"
+  },
+  {
+   "ja": "使用してません",
+   "en": "Unused",
+   "at": "scene_shiritori_new_stage_02:100"
+  },
+  {
+   "ja": "わーい！",
+   "en": "Yay!",
+   "at": "scene_shiritori_new_stage_02:101"
+  },
+  {
+   "ja": "新しいステージが\nあそべるように なりました！",
+   "en": "A new stage\nis now playable!",
+   "at": "scene_shiritori_new_stage_02:102"
+  },
+  {
+   "ja": "全てのクリアを目指して\n引き続きがんばってください！",
+   "en": "Keep at it and aim\nto clear them all!",
+   "at": "scene_shiritori_new_stage_02:103"
+  },
+  {
+   "ja": "こんかいの目標は\nこちら！",
+   "en": "This time's goal\nis this!",
+   "at": "scene_shiritori_stage_start:100"
+  },
+  {
+   "ja": "結果発表～",
+   "en": "And the results are...",
+   "at": "scene_gameend:100"
+  },
+  {
+   "ja": "すごいです！",
+   "en": "Amazing!",
+   "at": "scene_good_cheer:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_great_cheer:100"
+  },
+  {
+   "ja": "エクセレント！",
+   "en": "Excellent!",
+   "at": "scene_excellent_cheer:100"
+  },
+  {
+   "ja": "おめでとうございます！\n「ベストヒット」です！",
+   "en": "Congratulations!\nA \"Best Hit\"!",
+   "at": "scene_shiritori_best_stage:100"
+  },
+  {
+   "ja": "ヒット数が\n一番多い組み合わせになると\nこのマークが もらえます！",
+   "en": "Make the combination with\nthe most hits to\nearn this mark!",
+   "at": "scene_shiritori_best_stage:101"
+  },
+  {
+   "ja": "ミラーパネルです！",
+   "en": "It's a Mirror Panel!",
+   "at": "scene_shiritori_new_copy:100"
+  },
+  {
+   "ja": "ミラーパネルにコトバを置くと\nもうひとつのパネルにも置かれる不思議なパネルです！",
+   "en": "Put a word on a Mirror Panel and it's\nplaced on its twin panel too. A mysterious panel!",
+   "at": "scene_shiritori_new_copy:101"
+  },
+  {
+   "ja": "おや？苦労しているようですね",
+   "en": "Oh? Looks like you're struggling.",
+   "at": "scene_shiritori_help:100"
+  },
+  {
+   "ja": "ルーレットで止まったパネルの\n答えがわかります！",
+   "en": "You'll learn the answer to the\npanel the roulette stops on!",
+   "at": "scene_shiritori_help_on:100"
+  },
+  {
+   "ja": "おめでとうございます！\n全てクリアです！",
+   "en": "Congratulations!\nYou cleared them all!",
+   "at": "scene_shiritori_all_stage:100"
+  },
+  {
+   "ja": "次は全てＳランククリアを\n目指してみましょう！",
+   "en": "Next, aim for an\nS rank on every stage!",
+   "at": "scene_shiritori_all_stage:101"
+  },
+  {
+   "ja": "おめでとうございます！\n全てＳランククリアです！",
+   "en": "Congratulations!\nS rank on every stage!",
+   "at": "scene_shiritori_all_best_stage:100"
+  },
+  {
+   "ja": "これであなたも\nコトバをつなげて文章パズルマスターですね！",
+   "en": "Now you're a true\nWord-Link Phrase Puzzle Master!",
+   "at": "scene_shiritori_all_best_stage:101"
+  },
+  {
+   "ja": "ｱ",
+   "en": "ｱ",
+   "at": "scene_shiritori_answer_details:100"
+  }
+ ]
+}

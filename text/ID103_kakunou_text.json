@@ -1,0 +1,152 @@
+{
+ "files": [
+  "src/103_kakunou/103_kakunou.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "サンプルケンサクス",
+   "en": "Sample Searchers",
+   "at": "103_KAKUNOU_TEXT:1"
+  },
+  {
+   "ja": "マリオ",
+   "en": "Mario",
+   "at": "103_KAKUNOU_TEXT:51"
+  },
+  {
+   "ja": "ルイージ",
+   "en": "Luigi",
+   "at": "103_KAKUNOU_TEXT:52"
+  },
+  {
+   "ja": "ピーチ",
+   "en": "Peach",
+   "at": "103_KAKUNOU_TEXT:53"
+  },
+  {
+   "ja": "ドンキー",
+   "en": "Donkey Kong",
+   "at": "103_KAKUNOU_TEXT:54"
+  },
+  {
+   "ja": "みなさん選んでください",
+   "en": "Everyone, please choose.",
+   "at": "103_KAKUNOU_TEXT:110"
+  },
+  {
+   "ja": "ｱPの方選んでください",
+   "en": "Player ｱ, please choose.",
+   "at": "103_KAKUNOU_TEXT:111"
+  },
+  {
+   "ja": "以上で、全ラウンド終了です",
+   "en": "That's the end of all rounds.",
+   "at": "103_KAKUNOU_TEXT:120"
+  },
+  {
+   "ja": "さぁ、結果は…？",
+   "en": "Now, the results...?",
+   "at": "103_KAKUNOU_TEXT:121"
+  },
+  {
+   "ja": "ｱようこそっ！",
+   "en": "Welcome to ｱ!",
+   "at": "103_KAKUNOU_TEXT:140"
+  },
+  {
+   "ja": "今日も張り切っていきましょう！",
+   "en": "Let's give it our all today!",
+   "at": "103_KAKUNOU_TEXT:141"
+  },
+  {
+   "ja": "さぁさぁ、どんどん行きますよ～",
+   "en": "Come on, let's keep going!",
+   "at": "103_KAKUNOU_TEXT:150"
+  },
+  {
+   "ja": "最初のお題はこちら！",
+   "en": "The first Topic is this!",
+   "at": "103_KAKUNOU_TEXT:151"
+  },
+  {
+   "ja": "続いてのお題はこちら！",
+   "en": "The next Topic is this!",
+   "at": "103_KAKUNOU_TEXT:152"
+  },
+  {
+   "ja": "それでは、スタート！",
+   "en": "Ready, start!",
+   "at": "103_KAKUNOU_TEXT:153"
+  },
+  {
+   "ja": "いよいよ、最後のラウンドです",
+   "en": "At last, the final round.",
+   "at": "103_KAKUNOU_TEXT:160"
+  },
+  {
+   "ja": "突然ですがボーナスラウンドっ！",
+   "en": "Surprise! A bonus round!",
+   "at": "103_KAKUNOU_TEXT:161"
+  },
+  {
+   "ja": "今回だけ得点が２倍になります",
+   "en": "Just this once, points are doubled.",
+   "at": "103_KAKUNOU_TEXT:162"
+  },
+  {
+   "ja": "減るのもｱ倍なので注意してください",
+   "en": "Losses are ×ｱ too, so be careful.",
+   "at": "103_KAKUNOU_TEXT:163"
+  },
+  {
+   "ja": "ここで最後のボーナスラウンドっ！",
+   "en": "Here's the final bonus round!",
+   "at": "103_KAKUNOU_TEXT:170"
+  },
+  {
+   "ja": "最後なので得点が３倍になります",
+   "en": "It's the last one, so points are tripled.",
+   "at": "103_KAKUNOU_TEXT:171"
+  },
+  {
+   "ja": "今回は難しいので注意してください",
+   "en": "This one's tough, so be careful.",
+   "at": "103_KAKUNOU_TEXT:180"
+  },
+  {
+   "ja": "単語を一斉に見せます",
+   "en": "Showing all the words at once.",
+   "at": "103_KAKUNOU_TEXT:190"
+  },
+  {
+   "ja": "続いて結果発表ですっ！",
+   "en": "Next up, the results!",
+   "at": "103_KAKUNOU_TEXT:200"
+  },
+  {
+   "ja": "得点を加算しますーっ",
+   "en": "Adding up the points!",
+   "at": "103_KAKUNOU_TEXT:210"
+  },
+  {
+   "ja": "こんな結果になりました",
+   "en": "Here's how it turned out.",
+   "at": "103_KAKUNOU_TEXT:220"
+  },
+  {
+   "ja": "ラウンドｱ",
+   "en": "Round ｱ",
+   "at": "103_KAKUNOU_TEXT:300"
+  },
+  {
+   "ja": "さぁ、判定は！？",
+   "en": "Now, the verdict!?",
+   "at": "103_KAKUNOU_TEXT:400"
+  },
+  {
+   "ja": "…ということは！？",
+   "en": "...which means!?",
+   "at": "103_KAKUNOU_TEXT:410"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "files": [
+  "src/102_step/102_step.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "アイテムゲットチャンス",
+   "en": "Item Chance",
+   "at": "102_step_misc_strings:1"
+  },
+  {
+   "ja": "ｱ ゲット!",
+   "en": "ｱ Get!",
+   "at": "102_step_misc_strings:2"
+  },
+  {
+   "ja": "×ｱ",
+   "en": "×ｱ",
+   "at": "102_step_item_icon_token:1"
+  },
+  {
+   "ja": "ｱ秒",
+   "en": "ｱ sec.",
+   "at": "102_step_item_icon_token:4"
+  },
+  {
+   "ja": "？",
+   "en": "?",
+   "at": "102_step_item_icon_token:6"
+  },
+  {
+   "ja": "ふえる階段×ｱ",
+   "en": "Extra Stairs ×ｱ",
+   "at": "102_step_item_description:1"
+  },
+  {
+   "ja": "コトバリスト交換",
+   "en": "Word List Swap",
+   "at": "102_step_item_description:2"
+  },
+  {
+   "ja": "お題リフレッシュ",
+   "en": "Refresh Topic",
+   "at": "102_step_item_description:3"
+  },
+  {
+   "ja": "時間ストップｱ秒",
+   "en": "Time Stop ｱ sec.",
+   "at": "102_step_item_description:4"
+  },
+  {
+   "ja": "パワーアップｱ秒",
+   "en": "Power Up ｱ sec.",
+   "at": "102_step_item_description:5"
+  },
+  {
+   "ja": "ランダムアイテム",
+   "en": "Random Item",
+   "at": "102_step_item_description:6"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "files": [
+  "src/309_shooting/309_shooting.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "結果発表",
+   "en": "Results",
+   "at": "309_SHOOTING_TEXT:1"
+  },
+  {
+   "ja": "ステージ説明画像追加予定",
+   "en": "Stage explanation image to be added",
+   "at": "309_SHOOTING_TEXT:2"
+  },
+  {
+   "ja": "ヒット数20%UP",
+   "en": "Hits +20%",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:1"
+  },
+  {
+   "ja": "ヒット数×2",
+   "en": "Hits ×2",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:2"
+  },
+  {
+   "ja": "ヒット数×0.5",
+   "en": "Hits ×0.5",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:3"
+  },
+  {
+   "ja": "的スピード×0.5",
+   "en": "Target Speed ×0.5",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:4"
+  },
+  {
+   "ja": "火炎瓶",
+   "en": "Firebomb",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:5"
+  },
+  {
+   "ja": "スコープ",
+   "en": "Scope",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:6"
+  },
+  {
+   "ja": "スカ",
+   "en": "Dud",
+   "at": "309_SHOOTING_ITEMNAME_TEXT:10"
+  },
+  {
+   "ja": "一発でうて！",
+   "en": "One shot only!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:1"
+  },
+  {
+   "ja": "明かりをてらせ！",
+   "en": "Light It Up!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:2"
+  },
+  {
+   "ja": "見失うな！",
+   "en": "Don't Lose Sight!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:3"
+  },
+  {
+   "ja": "まどわされるな！",
+   "en": "Don't Be Fooled!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:4"
+  },
+  {
+   "ja": "早くうて！",
+   "en": "Shoot fast!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:5"
+  },
+  {
+   "ja": "見極めろ！",
+   "en": "Look closely!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:6"
+  },
+  {
+   "ja": "見えたらうて！",
+   "en": "Shoot when you see it!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:7"
+  },
+  {
+   "ja": "小さくなる前にうて",
+   "en": "Shoot before it shrinks",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:8"
+  },
+  {
+   "ja": "マトが３つ！",
+   "en": "3 targets!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:9"
+  },
+  {
+   "ja": "うてるまで待て！",
+   "en": "Wait till you can shoot!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:10"
+  },
+  {
+   "ja": "得点ボーナス2倍！",
+   "en": "2x Score Bonus!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:11"
+  },
+  {
+   "ja": "得点ボーナス3倍！",
+   "en": "3x Score Bonus!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:12"
+  },
+  {
+   "ja": "マトを探し出せ！",
+   "en": "Find the targets!",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:13"
+  },
+  {
+   "ja": "１倍",
+   "en": "×1",
+   "at": "309_SHOOTING_EVENTNAME_TEXT:14"
+  },
+  {
+   "ja": "このラウンドは\n「一発」しか\nうてません！",
+   "en": "This round,\nyou only get\n\"one shot\"!",
+   "at": "309_SHOOTING_ROBO_TEXT:1"
+  },
+  {
+   "ja": "このラウンドは\n「全体が見えなく」\nなります！",
+   "en": "This round,\n\"you can't see\nanything\"!",
+   "at": "309_SHOOTING_ROBO_TEXT:2"
+  },
+  {
+   "ja": "このラウンドは\n「ねらい先が見えなく」なります！",
+   "en": "This round,\n\"you can't see where you're aiming\"!",
+   "at": "309_SHOOTING_ROBO_TEXT:3"
+  },
+  {
+   "ja": "このラウンドは\n「似たコトバ」が\n登場します！",
+   "en": "This round,\n\"similar words\"\nappear!",
+   "at": "309_SHOOTING_ROBO_TEXT:4"
+  },
+  {
+   "ja": "このラウンドは\n制限時間が\n「短い」です！",
+   "en": "This round,\nthe time limit\nis \"short\"!",
+   "at": "309_SHOOTING_ROBO_TEXT:5"
+  },
+  {
+   "ja": "このラウンドは\nマトが「たくさん」登場します！",
+   "en": "This round,\n\"lots\" of targets appear!",
+   "at": "309_SHOOTING_ROBO_TEXT:6"
+  },
+  {
+   "ja": "このラウンドは\nマトが だんだん\n「大きく」なります",
+   "en": "This round,\nthe targets gradually\nget \"bigger\"",
+   "at": "309_SHOOTING_ROBO_TEXT:7"
+  },
+  {
+   "ja": "このラウンドは\nマトが だんだん\n「小さく」なります",
+   "en": "This round,\nthe targets gradually\nget \"smaller\"",
+   "at": "309_SHOOTING_ROBO_TEXT:8"
+  },
+  {
+   "ja": "このラウンドは\nマトが「３つ」しか登場しません！",
+   "en": "This round,\nonly \"3\" targets appear!",
+   "at": "309_SHOOTING_ROBO_TEXT:9"
+  },
+  {
+   "ja": "得点2倍の\n逆転チャンス！",
+   "en": "Double points:\na comeback chance!",
+   "at": "309_SHOOTING_ROBO_TEXT:11"
+  },
+  {
+   "ja": "得点3倍の\n大逆転チャンス！",
+   "en": "Triple points:\na big comeback chance!",
+   "at": "309_SHOOTING_ROBO_TEXT:12"
+  },
+  {
+   "ja": "このラウンドは\nマトはどこから出てくるでしょうか？",
+   "en": "This round,\nwhere will the targets come from?",
+   "at": "309_SHOOTING_ROBO_TEXT:13"
+  },
+  {
+   "ja": "逆転チャンス！",
+   "en": "Comeback chance!",
+   "at": "309_SHOOTING_ROBO_TEXT:14"
+  },
+  {
+   "ja": "ヒット数アップ",
+   "en": "Hits Up",
+   "at": "309_SHOOTING_PAPER_TEXT:1"
+  },
+  {
+   "ja": "ケンサク後、アイテムをうった人のヒット数を1.5倍にする！",
+   "en": "After the search, the hits of whoever shot this item ×1.5!",
+   "at": "309_SHOOTING_PAPER_TEXT:2"
+  },
+  {
+   "ja": "ばくだん",
+   "en": "Bomb",
+   "at": "309_SHOOTING_PAPER_TEXT:3"
+  },
+  {
+   "ja": "危険！うつとマトがうてなくなってしまう！",
+   "en": "Danger! Shoot it and you can't shoot targets!",
+   "at": "309_SHOOTING_PAPER_TEXT:4"
+  },
+  {
+   "ja": "時計",
+   "en": "Clock",
+   "at": "309_SHOOTING_PAPER_TEXT:5"
+  },
+  {
+   "ja": "マトの動きを遅くする",
+   "en": "Slows the targets down",
+   "at": "309_SHOOTING_PAPER_TEXT:6"
+  },
+  {
+   "ja": "うてなかった！",
+   "en": "Couldn't shoot!",
+   "at": "309_SHOOTING_SEARCH_TEXT:1"
+  }
+ ]
+}

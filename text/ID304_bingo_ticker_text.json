@@ -1,0 +1,17 @@
+{
+ "files": [
+  "src/304_bingo/304_bingo.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "「パネル」と、「アンドケンサク」する「コトバ」をえらんで下さい。",
+   "en": "Choose a \"panel\" and a \"word\" to \"AND Search\" together.",
+   "at": "ticker_bingo:100"
+  },
+  {
+   "ja": "えらんだ「コトバ」と、「アンドケンサク」する「パネル」をえらんで下さい。",
+   "en": "Choose a \"panel\" to \"AND Search\" with the \"word\" you chose.",
+   "at": "ticker_bingo:101"
+  }
+ ]
+}

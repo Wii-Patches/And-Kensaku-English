@@ -1,0 +1,417 @@
+{
+ "files": [
+  "src/201_quest/201_quest.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "パワーアップ",
+   "en": "Power Up",
+   "at": "201_QUESTITEM_NAME:4001"
+  },
+  {
+   "ja": "超パワーアップ",
+   "en": "Super Power Up",
+   "at": "201_QUESTITEM_NAME:4002"
+  },
+  {
+   "ja": "きまぐれアップ",
+   "en": "Fickle Up",
+   "at": "201_QUESTITEM_NAME:4003"
+  },
+  {
+   "ja": "たえる",
+   "en": "Endure",
+   "at": "201_QUESTITEM_NAME:4004"
+  },
+  {
+   "ja": "ガード",
+   "en": "Guard",
+   "at": "201_QUESTITEM_NAME:4005"
+  },
+  {
+   "ja": "かいふくの薬",
+   "en": "Potion",
+   "at": "201_QUESTITEM_NAME:4006"
+  },
+  {
+   "ja": "超かいふくの薬",
+   "en": "Super Potion",
+   "at": "201_QUESTITEM_NAME:4007"
+  },
+  {
+   "ja": "キュアドレイン",
+   "en": "Cure Drain",
+   "at": "201_QUESTITEM_NAME:4008"
+  },
+  {
+   "ja": "アイテムクリア",
+   "en": "Item Clear",
+   "at": "201_QUESTITEM_NAME:4009"
+  },
+  {
+   "ja": "しきりなおし",
+   "en": "Start Over",
+   "at": "201_QUESTITEM_NAME:4010"
+  },
+  {
+   "ja": "最強カードキラー",
+   "en": "Top Card Killer",
+   "at": "201_QUESTITEM_NAME:4011"
+  },
+  {
+   "ja": "弱点封じ",
+   "en": "Weakness Seal",
+   "at": "201_QUESTITEM_NAME:4013"
+  },
+  {
+   "ja": "イカサマの眼",
+   "en": "Cheater's Eye",
+   "at": "201_QUESTITEM_NAME:4014"
+  },
+  {
+   "ja": "アイテムキラー",
+   "en": "Item Killer",
+   "at": "201_QUESTITEM_NAME:4015"
+  },
+  {
+   "ja": "アイテムチェンジ",
+   "en": "Item Change",
+   "at": "201_QUESTITEM_NAME:4016"
+  },
+  {
+   "ja": "アイテム封じ",
+   "en": "Item Seal",
+   "at": "201_QUESTITEM_NAME:4017"
+  },
+  {
+   "ja": "属性封じ",
+   "en": "Element Seal",
+   "at": "201_QUESTITEM_NAME:4018"
+  },
+  {
+   "ja": "レッドチェンジ",
+   "en": "Red Change",
+   "at": "201_QUESTITEM_NAME:4019"
+  },
+  {
+   "ja": "ブルーチェンジ",
+   "en": "Blue Change",
+   "at": "201_QUESTITEM_NAME:4020"
+  },
+  {
+   "ja": "グリーンチェンジ",
+   "en": "Green Change",
+   "at": "201_QUESTITEM_NAME:4021"
+  },
+  {
+   "ja": "属性チェンジ",
+   "en": "Element Change",
+   "at": "201_QUESTITEM_NAME:4022"
+  },
+  {
+   "ja": "カウンターバリア",
+   "en": "Counter Barrier",
+   "at": "201_QUESTITEM_NAME:4023"
+  },
+  {
+   "ja": "コトバチェンジ",
+   "en": "Word Change",
+   "at": "201_QUESTITEM_NAME:4024"
+  },
+  {
+   "ja": "バーサクアップ",
+   "en": "Berserk Up",
+   "at": "201_QUESTITEM_NAME:4025"
+  },
+  {
+   "ja": "バーサクヒート",
+   "en": "Berserk Heat",
+   "at": "201_QUESTITEM_NAME:4026"
+  },
+  {
+   "ja": "超ガード",
+   "en": "Super Guard",
+   "at": "201_QUESTITEM_NAME:4027"
+  },
+  {
+   "ja": "ハーフアタック",
+   "en": "Half Attack",
+   "at": "201_QUESTITEM_NAME:4028"
+  },
+  {
+   "ja": "ふっかつの薬",
+   "en": "Revive Potion",
+   "at": "201_QUESTITEM_NAME:4029"
+  },
+  {
+   "ja": "？？？",
+   "en": "???",
+   "at": "201_QUESTITEM_NAME:4031"
+  },
+  {
+   "ja": "与えるダメージを\n50％アップ",
+   "en": "Raises damage dealt\nby 50%",
+   "at": "201_QUESTITEM_EXP:4001"
+  },
+  {
+   "ja": "与えるダメージを\n2倍にする",
+   "en": "Doubles damage\ndealt",
+   "at": "201_QUESTITEM_EXP:4002"
+  },
+  {
+   "ja": "与えるダメージを\nランダムで変化",
+   "en": "Randomly changes\ndamage dealt",
+   "at": "201_QUESTITEM_EXP:4003"
+  },
+  {
+   "ja": "HPが0になっても \nHP1でたえる",
+   "en": "Endure with 1 HP\neven at 0 HP",
+   "at": "201_QUESTITEM_EXP:4004"
+  },
+  {
+   "ja": "受けるダメージを\n30%へらす",
+   "en": "Reduces damage taken\nby 30%",
+   "at": "201_QUESTITEM_EXP:4005"
+  },
+  {
+   "ja": "自分のＨＰを少し回復",
+   "en": "Restores a little of your HP",
+   "at": "201_QUESTITEM_EXP:4006"
+  },
+  {
+   "ja": "自分のＨＰを大きく回復",
+   "en": "Restores a lot of your HP",
+   "at": "201_QUESTITEM_EXP:4007"
+  },
+  {
+   "ja": "与えたダメージ分ＨＰ回復",
+   "en": "Restores HP equal to damage dealt",
+   "at": "201_QUESTITEM_EXP:4008"
+  },
+  {
+   "ja": "相手のアイテムを全て捨てる",
+   "en": "Discards all the foe's items",
+   "at": "201_QUESTITEM_EXP:4009"
+  },
+  {
+   "ja": "互いのHPを平均の値にする",
+   "en": "Sets both HP to the average",
+   "at": "201_QUESTITEM_EXP:4010"
+  },
+  {
+   "ja": "相手のヒット数が一番多いカードを捨てる",
+   "en": "Discards the foe's card with the most hits",
+   "at": "201_QUESTITEM_EXP:4011"
+  },
+  {
+   "ja": "弱点の属性となる相手のカードを消す",
+   "en": "Erases foe cards with your weak element",
+   "at": "201_QUESTITEM_EXP:4013"
+  },
+  {
+   "ja": "ヒット数が一番多い\nカードがわかる",
+   "en": "Shows the card with\nthe most hits",
+   "at": "201_QUESTITEM_EXP:4014"
+  },
+  {
+   "ja": "相手のアイテムをランダムでひとつ捨てる",
+   "en": "Discards 1 random foe item",
+   "at": "201_QUESTITEM_EXP:4015"
+  },
+  {
+   "ja": "全所持アイテムを他のアイテムに変化",
+   "en": "Changes all your items into others",
+   "at": "201_QUESTITEM_EXP:4016"
+  },
+  {
+   "ja": "相手が使おうとしているアイテムを捨てる",
+   "en": "Discards the item the foe is about to use",
+   "at": "201_QUESTITEM_EXP:4017"
+  },
+  {
+   "ja": "このターンの属性判定を無効にする",
+   "en": "Cancels element checks this turn",
+   "at": "201_QUESTITEM_EXP:4018"
+  },
+  {
+   "ja": "自分の出すカードの属性を炎に変える",
+   "en": "Changes your card's element to Fire",
+   "at": "201_QUESTITEM_EXP:4019"
+  },
+  {
+   "ja": "自分の出すカードの属性を水に変える",
+   "en": "Changes your card's element to Water",
+   "at": "201_QUESTITEM_EXP:4020"
+  },
+  {
+   "ja": "自分の出すカードの属性を樹に変える",
+   "en": "Changes your card's element to Wood",
+   "at": "201_QUESTITEM_EXP:4021"
+  },
+  {
+   "ja": "自分の属性をランダムでセットしなおす",
+   "en": "Randomly resets your element",
+   "at": "201_QUESTITEM_EXP:4022"
+  },
+  {
+   "ja": "相手の攻撃を跳ね返す",
+   "en": "Reflects the foe's attack",
+   "at": "201_QUESTITEM_EXP:4023"
+  },
+  {
+   "ja": "自分のコトバをランダムでセットしなおす",
+   "en": "Randomly resets your words",
+   "at": "201_QUESTITEM_EXP:4024"
+  },
+  {
+   "ja": "互いのダメージを\n2倍にする",
+   "en": "Doubles damage\nfor both sides",
+   "at": "201_QUESTITEM_EXP:4025"
+  },
+  {
+   "ja": "互いのダメージを\n3倍にする",
+   "en": "Triples damage\nfor both sides",
+   "at": "201_QUESTITEM_EXP:4026"
+  },
+  {
+   "ja": "受けるダメージを\n半分にする",
+   "en": "Halves damage\ntaken",
+   "at": "201_QUESTITEM_EXP:4027"
+  },
+  {
+   "ja": "相手のHPを半分にする",
+   "en": "Halves the foe's HP",
+   "at": "201_QUESTITEM_EXP:4028"
+  },
+  {
+   "ja": "倒れた場合 1/4のHPで復活する！",
+   "en": "If you fall, revive with 1/4 HP!",
+   "at": "201_QUESTITEM_EXP:4029"
+  },
+  {
+   "ja": "？？？？？？？？？？",
+   "en": "??????????",
+   "at": "201_QUESTITEM_EXP:4031"
+  },
+  {
+   "ja": "与えるダメージが 50％アップした！",
+   "en": "Damage dealt went up 50%!",
+   "at": "201_QUESTITEM_USEMSG:4001"
+  },
+  {
+   "ja": "与えるダメージが 2倍になった！",
+   "en": "Damage dealt doubled!",
+   "at": "201_QUESTITEM_USEMSG:4002"
+  },
+  {
+   "ja": "与えるダメージが ｱ％になった！",
+   "en": "Damage dealt became ｱ%!",
+   "at": "201_QUESTITEM_USEMSG:4003"
+  },
+  {
+   "ja": "自分の HPが ｱ回復した！",
+   "en": "Recovered ｱ HP!",
+   "at": "201_QUESTITEM_USEMSG:4004"
+  },
+  {
+   "ja": "受けるダメージが 30％ダウンした！",
+   "en": "Damage taken went down 30%!",
+   "at": "201_QUESTITEM_USEMSG:4005"
+  },
+  {
+   "ja": "相手の HPを 吸収した！",
+   "en": "Absorbed the foe's HP!",
+   "at": "201_QUESTITEM_USEMSG:4008"
+  },
+  {
+   "ja": "相手の アイテムを すべて捨てた！",
+   "en": "Discarded all the foe's items!",
+   "at": "201_QUESTITEM_USEMSG:4009"
+  },
+  {
+   "ja": "お互いの HPを 平均にした！",
+   "en": "Both HP were averaged!",
+   "at": "201_QUESTITEM_USEMSG:4010"
+  },
+  {
+   "ja": "相手の 強力なカードを 捨てた！",
+   "en": "Discarded the foe's strong card!",
+   "at": "201_QUESTITEM_USEMSG:4011"
+  },
+  {
+   "ja": "弱点となる「ｱ属性」のカードを 捨てた！",
+   "en": "Discarded the weak \"ｱ element\" cards!",
+   "at": "201_QUESTITEM_USEMSG:4013"
+  },
+  {
+   "ja": "「ｱ」が一番ヒット数が多そうだ…",
+   "en": "\"ｱ\" seems to have the most hits...",
+   "at": "201_QUESTITEM_USEMSG:4014"
+  },
+  {
+   "ja": "相手の 「ｱ」を 捨てた！",
+   "en": "Discarded the foe's \"ｱ\"!",
+   "at": "201_QUESTITEM_USEMSG:4015"
+  },
+  {
+   "ja": "自分の アイテムが 変化した！",
+   "en": "Your items changed!",
+   "at": "201_QUESTITEM_USEMSG:4016"
+  },
+  {
+   "ja": "このターンの 属性判定を 無効にした！",
+   "en": "Element checks canceled this turn!",
+   "at": "201_QUESTITEM_USEMSG:4018"
+  },
+  {
+   "ja": "自分の カードが 炎属性になった！",
+   "en": "Your card became Fire!",
+   "at": "201_QUESTITEM_USEMSG:4019"
+  },
+  {
+   "ja": "自分の カードが 水属性になった！",
+   "en": "Your card became Water!",
+   "at": "201_QUESTITEM_USEMSG:4020"
+  },
+  {
+   "ja": "自分の カードが 樹属性になった！",
+   "en": "Your card became Wood!",
+   "at": "201_QUESTITEM_USEMSG:4021"
+  },
+  {
+   "ja": "自分の カードの属性が 変化した！",
+   "en": "Your card's element changed!",
+   "at": "201_QUESTITEM_USEMSG:4022"
+  },
+  {
+   "ja": "攻撃を跳ね返すバリアを張った！",
+   "en": "Put up a barrier that reflects attacks!",
+   "at": "201_QUESTITEM_USEMSG:4023"
+  },
+  {
+   "ja": "自分の カードのコトバが 変化した！",
+   "en": "Your card's word changed!",
+   "at": "201_QUESTITEM_USEMSG:4024"
+  },
+  {
+   "ja": "与えるダメージが 3倍になった！",
+   "en": "Damage dealt tripled!",
+   "at": "201_QUESTITEM_USEMSG:4026"
+  },
+  {
+   "ja": "相手の ダメージを 半減した！",
+   "en": "Halved the foe's damage!",
+   "at": "201_QUESTITEM_USEMSG:4027"
+  },
+  {
+   "ja": "相手の HPを 半分にした！",
+   "en": "Halved the foe's HP!",
+   "at": "201_QUESTITEM_USEMSG:4028"
+  },
+  {
+   "ja": "自分の HPが回復した！",
+   "en": "Your HP recovered!",
+   "at": "201_QUESTITEM_USEMSG:4029"
+  }
+ ]
+}

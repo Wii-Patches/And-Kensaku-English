@@ -1,0 +1,112 @@
+{
+ "files": [
+  "src/504_crossword/504_crossword.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｺさん、こんにちは！",
+   "en": "Hello, ｺ!",
+   "at": "scene_crossword_stage_select:100"
+  },
+  {
+   "ja": "ステージを\nえらんで ください！",
+   "en": "Please choose\na stage!",
+   "at": "scene_crossword_stage_select:101"
+  },
+  {
+   "ja": "おや…？",
+   "en": "Oh...?",
+   "at": "scene_crossword_new_stage_01:100"
+  },
+  {
+   "ja": "クリア！",
+   "en": "Clear!",
+   "at": "scene_crossword_new_stage_02:100"
+  },
+  {
+   "ja": "わーい！",
+   "en": "Yay!",
+   "at": "scene_crossword_new_stage_02:101"
+  },
+  {
+   "ja": "新しいステージが\nあそべるように なりました！",
+   "en": "A new stage\nis now playable!",
+   "at": "scene_crossword_new_stage_02:102"
+  },
+  {
+   "ja": "全てのクリアを目指して\n引き続きがんばってください！",
+   "en": "Keep at it and aim\nto clear them all!",
+   "at": "scene_crossword_new_stage_02:103"
+  },
+  {
+   "ja": "結果発表～",
+   "en": "And the results are...",
+   "at": "scene_gameend:100"
+  },
+  {
+   "ja": "すごいです！",
+   "en": "Amazing!",
+   "at": "scene_good_cheer:100"
+  },
+  {
+   "ja": "すばらしい！",
+   "en": "Wonderful!",
+   "at": "scene_great_cheer:100"
+  },
+  {
+   "ja": "エクセレント！",
+   "en": "Excellent!",
+   "at": "scene_excellent_cheer:100"
+  },
+  {
+   "ja": "おめでとうございます！\n「Ａ」ランクです！",
+   "en": "Congratulations!\nAn \"A\" rank!",
+   "at": "scene_crossword_best_stage:100"
+  },
+  {
+   "ja": "ヒントを見た回数が少ないほど\n高評価となります。",
+   "en": "The fewer hints you view,\nthe higher your rating.",
+   "at": "scene_crossword_best_stage:101"
+  },
+  {
+   "ja": "おめでとうございます！\n全てクリアです！",
+   "en": "Congratulations!\nYou cleared them all!",
+   "at": "scene_crossword_all_stage:100"
+  },
+  {
+   "ja": "次は全てＳランククリアを\n目指してみましょう！",
+   "en": "Next, aim for an\nS rank on every stage!",
+   "at": "scene_crossword_all_stage:101"
+  },
+  {
+   "ja": "おめでとうございます！\n全てＳランククリアです！",
+   "en": "Congratulations!\nS rank on every stage!",
+   "at": "scene_crossword_all_best_stage:100"
+  },
+  {
+   "ja": "これであなたも\nケンサククロスワードマスターですね！",
+   "en": "Now you're a true\nSearch Crossword Master!",
+   "at": "scene_crossword_all_best_stage:101"
+  },
+  {
+   "ja": "おや？苦労しているようですね",
+   "en": "Oh? Looks like you're struggling.",
+   "at": "scene_crossword_help:100"
+  },
+  {
+   "ja": "ランダムで止まったパネルの\n答えがわかります！",
+   "en": "You'll learn the answer to\na randomly chosen panel!",
+   "at": "scene_crossword_help_on:100"
+  },
+  {
+   "ja": "あたらしい ステージが\nえらべるように なりました！",
+   "en": "A new stage\ncan now be chosen!",
+   "at": "scene_crossword_new_stage:102"
+  },
+  {
+   "ja": "いっそう むずかしく なっているので、\nきをつけて ください！",
+   "en": "It's even harder,\nso be careful!",
+   "at": "scene_crossword_new_stage:103"
+  }
+ ]
+}

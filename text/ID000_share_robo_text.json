@@ -1,0 +1,67 @@
+{
+ "files": [
+  "src/menu/menu.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんかいゲットしたヒキダシはこちら！",
+   "en": "Here are the drawers\nyou got this time!",
+   "at": "scene_result_chest:100"
+  },
+  {
+   "ja": "こんかいのコースの結果はこちら！",
+   "en": "Here are the results\nfor this course!",
+   "at": "scene_result_course:100"
+  },
+  {
+   "ja": "時間がありません、\nいそいでください！",
+   "en": "We're running out of time,\nplease hurry!",
+   "at": "scene_hurryup:100"
+  },
+  {
+   "ja": "結果発表～",
+   "en": "And the results are...",
+   "at": "scene_gameend:100"
+  },
+  {
+   "ja": "じゅんばんを きめます",
+   "en": "Let's decide the order.",
+   "at": "scene_shuffle_normal:100"
+  },
+  {
+   "ja": "得点の低い人から始めます",
+   "en": "We'll start with the lowest score.",
+   "at": "scene_shuffle_order_change:100"
+  },
+  {
+   "ja": "今回のランクは\nどうなりましたでしょうか？",
+   "en": "Let's see how your\nrank turned out this time!",
+   "at": "scene_result_exp:100"
+  },
+  {
+   "ja": "ゲットしたケンサク経験値を加算します",
+   "en": "Adding the Search EXP you earned.",
+   "at": "scene_result_exp2:100"
+  },
+  {
+   "ja": "おめでとうございます！",
+   "en": "Congratulations!",
+   "at": "scene_result_all_clear:101"
+  },
+  {
+   "ja": "全てのモードをクリアしました！",
+   "en": "You've cleared every mode!",
+   "at": "scene_result_all_clear:102"
+  },
+  {
+   "ja": "｢はまだまだ続きます",
+   "en": "There's still plenty more ｢!",
+   "at": "scene_result_all_clear:103"
+  },
+  {
+   "ja": "引き続き｢を\nお楽しみください",
+   "en": "Please keep enjoying\n｢!",
+   "at": "scene_result_all_clear:104"
+  }
+ ]
+}

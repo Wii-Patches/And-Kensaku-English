@@ -1,0 +1,42 @@
+{
+ "files": [
+  "src/403_teacher/403_teacher.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "こんにちは！",
+   "en": "Hello!",
+   "at": "401_TODAY_UTF16:1"
+  },
+  {
+   "ja": "きょうの検索は?",
+   "en": "What's today's search?",
+   "at": "401_TODAY_UTF16:2"
+  },
+  {
+   "ja": "ただいま検索中…",
+   "en": "Searching now...",
+   "at": "401_TODAY_UTF16:3"
+  },
+  {
+   "ja": "きょうは",
+   "en": "Today is",
+   "at": "401_TODAY_UTF16:11"
+  },
+  {
+   "ja": "さんの誕生日です",
+   "en": "'s birthday",
+   "at": "401_TODAY_UTF16:12"
+  },
+  {
+   "ja": "月",
+   "en": "/",
+   "at": "401_TODAY_UTF16:100"
+  },
+  {
+   "ja": "日",
+   "en": "<empty>",
+   "at": "401_TODAY_UTF16:101"
+  }
+ ]
+}

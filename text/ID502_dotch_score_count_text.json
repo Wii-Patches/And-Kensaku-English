@@ -1,0 +1,82 @@
+{
+ "files": [
+  "src/502_dotch/502_dotch.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "ｱさん\n一人だけ正解です！",
+   "en": "ｱ is\nthe only one correct!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:1"
+  },
+  {
+   "ja": "トップが並びました！",
+   "en": "A tie for the lead!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:2"
+  },
+  {
+   "ja": "全員正解！\n簡単すぎましたね……",
+   "en": "Everyone's correct!\nThat was too easy...",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:3"
+  },
+  {
+   "ja": "これは納得するためにも\n説明が気になりますね……",
+   "en": "I'm curious about the explanation\nto make sense of this one...",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:4"
+  },
+  {
+   "ja": "ｱさん\n２問連続正解！",
+   "en": "ｱ:\n2 in a row!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:101"
+  },
+  {
+   "ja": "ｱさん\n３問連続正解！",
+   "en": "ｱ:\n3 in a row!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:102"
+  },
+  {
+   "ja": "ｱさん\n４問連続正解！",
+   "en": "ｱ:\n4 in a row!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:103"
+  },
+  {
+   "ja": "ｱさん\nｲ問連続正解！すばらしいです！",
+   "en": "ｱ:\nｲ in a row! Wonderful!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:104"
+  },
+  {
+   "ja": "ｱさん\nパーフェクト中です！",
+   "en": "ｱ\nis still perfect!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:105"
+  },
+  {
+   "ja": "ｱさん\n全問パーフェクトに期待です！",
+   "en": "ｱ:\nHoping for a perfect game!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:106"
+  },
+  {
+   "ja": "ｱさん\n全問パーフェクトは目の前です！",
+   "en": "ｱ:\nA perfect game is in sight!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:107"
+  },
+  {
+   "ja": "ｱさん\n全問パーフェクトです！\nおめでとうございます！！！",
+   "en": "ｱ:\nA perfect game!\nCongratulations!!!",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:108"
+  },
+  {
+   "ja": "ｱさん\nまだ諦めないでください",
+   "en": "ｱ,\ndon't give up yet.",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:109"
+  },
+  {
+   "ja": "ｱさん\nそろそろ盛り返したいところです",
+   "en": "ｱ,\ntime for a comeback.",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:110"
+  },
+  {
+   "ja": "それでは\n補足説明を見てみましょう",
+   "en": "Now then,\nlet's see the extra explanation.",
+   "at": "502_DOTCH_ROBO_SCORE_COUNT_TEXT:1001"
+  }
+ ]
+}

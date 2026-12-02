@@ -1,0 +1,18 @@
+{
+ "files": [
+  "src/103_kakunou/103_kakunou.res.rz",
+  "src/user_y_matsumoto/user_y_matsumoto.res.rz"
+ ],
+ "strings": [
+  {
+   "ja": "㌫パネルﾀに置く㌫コトバﾀを えらんでください。",
+   "en": "Choose a ㌫wordﾀ to place on a ㌫panelﾀ.",
+   "at": "ticker_kakunou:101"
+  },
+  {
+   "ja": "コトバを置くと となり合う㌫パネルﾀと㌫アンドケンサクﾀします。",
+   "en": "A placed word gets ㌫AND Searchedﾀ with its neighboring ㌫panelsﾀ.",
+   "at": "ticker_kakunou:102"
+  }
+ ]
+}
