@@ -55,7 +55,7 @@ FRUIT = ("APPLE GRAPE LEMON MANGO PEACH PLUM PEAR MELON BERRY CHERRY KIWI LIME F
          "GUAVA LYCHEE DATE OLIVE FIGS").split()
 # genre names as text/upd_Puzzle.json already translates them
 THEME = {"Clothing": CLOTHES + SHOES, "Wearables": CLOTHES + SHOES, "Footwear": SHOES, "Food": FOOD, "Fruit": FRUIT}
-STAGES = (2, 3, 4)
+STAGES = (2, 3, 4, 5)
 SUGGEST = {  # generic search-suggestion words by theme
     "Clothing": ["size", "outfit", "pattern", "sale", "online"], "Wearables": ["size", "outfit", "pattern", "sale", "online"],
     "Footwear": ["size", "sale", "online", "cleaning", "brand"], "Food": ["recipe", "calories", "easy", "healthy", "near me"],
@@ -109,7 +109,9 @@ def solve(sl):
 
 # Stage 4 holds 2-, 4- and 5-kana words (chestnut, durian, cherry); English fruit needs other lengths, so its slots
 # are re-laid: (dir, x, y, length) for the three words, tried in order until words fit.
-RELAYOUT = {4: [[(0, vx, 1, vl), (1, hx, 4, hl), (0, wx, wy, 5 - wy + 1)]
+# Stage 5 has a 2-kana footwear slot (geta); English needs 4+ letters, so all five words are re-laid, without touching rows.
+RELAYOUT = {5: [[(0, 4, 1, 5), (0, 2, 2, 4), (1, 4, 1, 4), (1, 2, 2, 3), (1, 1, 4, 5)]],
+            4: [[(0, vx, 1, vl), (1, hx, 4, hl), (0, wx, wy, 5 - wy + 1)]
                 for vx in (4, 3, 5) for vl in (5, 4) for hx in (1, 2) for hl in (5, 4) for wx in (2, 1, 3) for wy in (2, 3)
                 if hx <= wx < hx + hl and hx <= vx < hx + hl and wx != vx]}
 
