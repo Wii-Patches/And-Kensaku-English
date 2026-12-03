@@ -139,6 +139,27 @@ def apply(phrase, q, base, used):
 
 
 DOTCH_TEXT = ("SELECT1", "SELECT2", "COMMENT1", "COMMENT2", "ROBOT1", "ROBOT2")
+# FOT-HummingStd-M advance widths of ASCII 32..126 per 100 px (the snippet font)
+_ADV = [int(x) for x in ("35,32,37,68,71,92,88,34,44,44,54,74,27,48,27,40,72,72,72,72,72,72,72,72,72,72,27,27,62,74,62,64,96,78,"
+                         "79,80,87,72,71,84,87,29,58,72,71,99,86,93,80,93,79,71,77,86,78,106,80,74,72,45,40,45,64,50,39,62,67,60,69,63,43,"
+                         "63,66,27,29,59,29,100,67,67,68,68,45,54,42,67,57,91,59,60,55,41,37,41,53").split(",")]
+SNIPPET_PX = 2150  # the snippet box clips a little past 2200 px (at 100 px type)
+SNIPPET_CELLS = 48  # the game starts a new line after this many characters, which English runs past the box
+
+
+def snippet(s):
+    """Wrap a Dotch snippet by pixel width: the game breaks by character count, so each short line is padded
+    with spaces up to the count (and a U+200B after them) and the next word moves down."""
+    px = lambda t: sum(_ADV[ord(c) - 32] if 32 <= ord(c) < 127 else 100 for c in t)
+    lines, cur = [], ""
+    for w in s.split(" "):
+        if cur and px(cur + " " + w) > SNIPPET_PX:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = cur + " " + w if cur else w
+    lines.append(cur)
+    return "".join(text.wrappable(ln) + " " * max(SNIPPET_CELLS - len(ln), 1) + "​" for ln in lines[:-1]) + text.wrappable(lines[-1])
 
 
 def apply_dotch(phrase, sets, hits):
@@ -157,7 +178,7 @@ def apply_dotch(phrase, sets, hits):
         for n, (i, q) in enumerate(zip(rows, st["q"])):
             assert len(q) == 8, f"{st['set']!r}: a question needs 8 fields"
             for field, t in zip(DOTCH_TEXT, q):
-                sec(field)[i] = text.wrappable(t)  # word wrap, as in apply()
+                sec(field)[i] = snippet(t) if field.startswith("COMMENT") else text.wrappable(t)
             sec("SELECT_YOMI1")[i], sec("SELECT_YOMI2")[i] = q[0].lower(), q[1].lower()
             sec("QUESTION")[i] = "Which gets more hits?"
             sec("SET_NAME")[i] = st["set"] if n == 0 else ""
