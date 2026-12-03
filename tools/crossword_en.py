@@ -12,8 +12,6 @@ import string
 
 STAGE1 = {  # grid rows (first 4 columns, the rest of each 24 are blank) and the words' hint data by suggest entry
     "rows": ["0B00", "0E0O", "LEEK", "0T0R", "000A"],
-    "name": "Practice: Vegetables",
-    "genre": "Vegetables",
     "suggest": {  # suggest entry -> (words, hits, comment indexes, comments)
         518: (["salad", "juice", "roasted", "pickled", "powder"], [6786, 5484, 6388, 5356, 5413], [2, 3, 10],
               ["Roasted beets taste sweet and earthy", "Pickled beets are a classic side dish", ""]),
@@ -38,15 +36,12 @@ def puzzle(t):
     row = lambda r: [c for c in r] + [""] * (24 - len(r))
     for e, r in zip(S["504_CROSSWORD_STAGE1_ARRAY"].entries, STAGE1["rows"]):
         e[1] = row(r)
-    S["504_CROSSWORD_STAGE1_NAME"].entries[0][1] = STAGE1["name"]
-    for e in S["504_CROSSWORD_STAGE1_WORD_GENRE"].entries:
-        e[1] = STAGE1["genre"]
     for sid, (words, hits, idx, comments) in STAGE1["suggest"].items():
         for name, val in (("SUGGEST_WORD_ARRAY", words), ("SUGGEST_WORD_YOMI_ARRAY", words), ("SUGGEST_HIT_ARRAY", hits),
                           ("STAGE_COMMENT_INDEX_ARRAY", idx), ("STAGE_COMMENT_STR_ARRAY", comments)):
             ent = next(e for e in S["504_CROSSWORD_" + name].entries if e[0] == sid)
             ent[1] = list(val)
-    for n in STAGE_NAME:
+    for n in STAGES:
         stage(S, n)
 
 
@@ -58,13 +53,13 @@ FOOD = ("BREAD CAKE SAUCE EGG CRAB PASTA SALAD SOUP PIZZA CURRY TOAST STEAK RICE
         "DONUT CANDY HONEY BUTTER COOKIE WAFFLE PIE TACO RAMEN TOMATO PEAS BEANS CORN HAM JAM TOFU").split()
 FRUIT = ("APPLE GRAPE LEMON MANGO PEACH PLUM PEAR MELON BERRY CHERRY KIWI LIME FIG BANANA ORANGE PAPAYA COCONUT APRICOT "
          "GUAVA LYCHEE DATE OLIVE FIGS").split()
-THEME = {"着るもの": CLOTHES + SHOES, "身につけるもの": CLOTHES + SHOES, "はきもの": SHOES, "食べ物": FOOD, "果実": FRUIT}
-GENRE_EN = {"着るもの": "Clothing", "身につけるもの": "Wearables", "はきもの": "Footwear", "食べ物": "Food", "果実": "Fruit"}
-STAGE_NAME = {2: "Basics 1: Clothing", 3: "Basics 2: Food", 4: "Basics 3: Fruit"}
+# genre names as text/upd_Puzzle.json already translates them
+THEME = {"Clothing": CLOTHES + SHOES, "Wearables": CLOTHES + SHOES, "Footwear": SHOES, "Food": FOOD, "Fruit": FRUIT}
+STAGES = (2, 3, 4)
 SUGGEST = {  # generic search-suggestion words by theme
-    "着るもの": ["size", "outfit", "pattern", "sale", "online"], "身につけるもの": ["size", "outfit", "pattern", "sale", "online"],
-    "はきもの": ["size", "sale", "online", "cleaning", "brand"], "食べ物": ["recipe", "calories", "easy", "healthy", "near me"],
-    "果実": ["juice", "tree", "benefits", "calories", "season"]}
+    "Clothing": ["size", "outfit", "pattern", "sale", "online"], "Wearables": ["size", "outfit", "pattern", "sale", "online"],
+    "Footwear": ["size", "sale", "online", "cleaning", "brand"], "Food": ["recipe", "calories", "easy", "healthy", "near me"],
+    "Fruit": ["juice", "tree", "benefits", "calories", "season"]}
 
 
 def slots(S, n):
@@ -145,11 +140,8 @@ def stage(S, n):
     for e in grid:
         y = e[0]
         e[1] = [letters.get((x + 1, y), "0" if c == "0" else "") if c else "" for x, c in enumerate(e[1])]
-    S[f"504_CROSSWORD_STAGE{n}_NAME"].entries[0][1] = STAGE_NAME[n]
     sid = {e[0]: e[1][0] for e in S["504_CROSSWORD_SUGGEST_WORD_ID"].entries}
     entry = {v: k for k, v in sid.items()}
-    for e in S[f"504_CROSSWORD_STAGE{n}_WORD_GENRE"].entries:
-        e[1] = GENRE_EN[sl[e[0] - 1][1]]
     for i, (cells, genre, wid) in enumerate(sl):
         word, sug = pick[i], SUGGEST[genre]
         k = entry[wid]
