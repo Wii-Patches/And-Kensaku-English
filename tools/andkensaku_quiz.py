@@ -143,13 +143,13 @@ DOTCH_TEXT = ("SELECT1", "SELECT2", "COMMENT1", "COMMENT2", "ROBOT1", "ROBOT2")
 _ADV = [int(x) for x in ("35,32,37,68,71,92,88,34,44,44,54,74,27,48,27,40,72,72,72,72,72,72,72,72,72,72,27,27,62,74,62,64,96,78,"
                          "79,80,87,72,71,84,87,29,58,72,71,99,86,93,80,93,79,71,77,86,78,106,80,74,72,45,40,45,64,50,39,62,67,60,69,63,43,"
                          "63,66,27,29,59,29,100,67,67,68,68,45,54,42,67,57,91,59,60,55,41,37,41,53").split(",")]
-SNIPPET_PX = 2150  # the snippet box clips a little past 2200 px (at 100 px type)
-SNIPPET_CELLS = 48  # the game starts a new line after this many characters, which English runs past the box
+SNIPPET_PX = 2200  # the snippet box clips between 2200 and 2290 px (at 100 px type)
+SNIPPET_WRAP_PX = 2576  # the game wraps a line once it is wider than this (between 2573 and 2660, seen in play)
 
 
 def snippet(s):
-    """Wrap a Dotch snippet by pixel width: the game breaks by character count, so each short line is padded
-    with spaces up to the count (and a U+200B after them) and the next word moves down."""
+    """Wrap a Dotch snippet by pixel width: the game only breaks at 2576+ px, past the box. Each short line is padded
+    with spaces up to that width (then a U+200B), so the next word overflows and moves down."""
     px = lambda t: sum(_ADV[ord(c) - 32] if 32 <= ord(c) < 127 else 100 for c in t)
     lines, cur = [], ""
     for w in s.split(" "):
@@ -159,7 +159,11 @@ def snippet(s):
         else:
             cur = cur + " " + w if cur else w
     lines.append(cur)
-    return "".join(text.wrappable(ln) + " " * max(SNIPPET_CELLS - len(ln), 1) + "​" for ln in lines[:-1]) + text.wrappable(lines[-1])
+    out = ""
+    for ln in lines[:-1]:
+        t = text.wrappable(ln)
+        out += t + " " * -(-(SNIPPET_WRAP_PX - px(t.replace("\u200b", ""))) // _ADV[0]) + "\u200b"
+    return out + text.wrappable(lines[-1])
 
 
 def apply_dotch(phrase, sets, hits):
