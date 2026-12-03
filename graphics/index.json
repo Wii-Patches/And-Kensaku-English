@@ -67,6 +67,13 @@
   "name": "kekka_text_big",
   "orig": "244301a5d122b672e34f08390210c41d"
  },
+ "menu_gameselect_button_order-972f68": {
+  "archives": [
+   "src/911_main/911_main.res.rz"
+  ],
+  "name": "menu_gameselect_button_order",
+  "orig": "972f684053e327b71a01a482c233a288"
+ },
  "no_step_start-ae9d2d": {
   "archives": [
    "src/102_step/102_step.res.rz"
@@ -80,6 +87,27 @@
   ],
   "name": "ok",
   "orig": "0ef7271e3a8e2923f5af0dd05c6e7571"
+ },
+ "pp_result_lose-6147b1": {
+  "archives": [
+   "src/201_quest/201_quest.res.rz"
+  ],
+  "name": "pp_result_lose",
+  "orig": "6147b1e7d9f33d7f282088e6f6912068"
+ },
+ "pp_result_tie-8824a3": {
+  "archives": [
+   "src/201_quest/201_quest.res.rz"
+  ],
+  "name": "pp_result_tie",
+  "orig": "8824a3b70c5521c793f87795c3bb6388"
+ },
+ "pp_result_win-4ac85b": {
+  "archives": [
+   "src/201_quest/201_quest.res.rz"
+  ],
+  "name": "pp_result_win",
+  "orig": "4ac85b2a0cc0f56349e65103807d1aa1"
  },
  "round_fin_text-87ee40": {
   "archives": [
@@ -96,6 +124,15 @@
   ],
   "name": "round_text_ch",
   "orig": "c1914c3a3ec4502a7239a0772aa69123"
+ },
+ "san_text-992238": {
+  "archives": [
+   "src/menu/menu.res.rz",
+   "src/user_yui/user_yui.res.rz",
+   "src/x901_slip/x901_slip.res.rz"
+  ],
+  "name": "san_text",
+  "orig": "99223802780e224c344846ccd9d1f06b"
  },
  "search_balloon_font_fail-462af7": {
   "archives": [
@@ -189,6 +226,20 @@
   "name": "shuffle_text",
   "orig": "1bf1a28e1cb330cd0a4ec17dc045c5ee"
  },
+ "sommelier_logo-30f648": {
+  "archives": [
+   "src/911_main/911_main.res.rz"
+  ],
+  "name": "sommelier_logo",
+  "orig": "30f648ecd16bf565f45ba76b8f6656de"
+ },
+ "sommelier_logo_s-46f851": {
+  "archives": [
+   "src/911_main/911_main.res.rz"
+  ],
+  "name": "sommelier_logo_s",
+  "orig": "46f85197e3ff504566961aaf7e73431f"
+ },
  "stage_text_ch-7ee92d": {
   "archives": [
    "src/menu/menu.res.rz"
@@ -210,6 +261,20 @@
   ],
   "name": "start_text",
   "orig": "99a1267763c541c3d2f28d53c620f5b4"
+ },
+ "strap_text01-3ed115": {
+  "archives": [
+   "src/901_title/901_title.res.rz"
+  ],
+  "name": "strap_text01",
+  "orig": "3ed1151ed65c5943c0d78c7110d2e9b0"
+ },
+ "strap_text02-7ea492": {
+  "archives": [
+   "src/901_title/901_title.res.rz"
+  ],
+  "name": "strap_text02",
+  "orig": "7ea4924aec47191ef262199e05e3ec8f"
  },
  "success2-0b66a5": {
   "archives": [

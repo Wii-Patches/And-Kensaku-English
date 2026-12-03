@@ -21,7 +21,8 @@ import wimg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "graphics")
-FONTS = {"humming": "/Volumes/SSD/larsen/Fonts-Uninstalled/FOT-HummingStd-E.otf",  # the game's own typeface, extra bold
+FONTS = {"humming_m": "/Volumes/SSD/larsen/Fonts-Uninstalled/FOT-HummingStd-M.otf",
+         "humming": "/Volumes/SSD/larsen/Fonts-Uninstalled/FOT-HummingStd-E.otf",  # the game's own typeface, extra bold
          "round": "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf",
          "black": "/System/Library/Fonts/Supplemental/Arial Black.ttf",
          "impact": "/System/Library/Fonts/Supplemental/Impact.ttf"}
@@ -34,6 +35,23 @@ SPEC = {
     "t_401": dict(text="TODAY'S SEARCH"),
     # mixed textures: parts are (kind, x0, x1, text); kind "thin" = thin black lettering, "badge" = the orange outlined stamp.
     # The rows come from the original's pixels in that column slab. shadow_of = the blurred-shadow twin of another texture.
+    "pp_result_win": dict(kind="pill", text="WIN!", box=(12, 7, 148, 49)),
+    "pp_result_lose": dict(kind="pill", text="LOSE", box=(12, 7, 148, 49)),
+    "pp_result_tie": dict(kind="pill", text="TIE", box=(12, 7, 148, 49)),
+    # the wrist-strap warning shown at start-up
+    "strap_text01": dict(kind="lines", bg=(248, 248, 248),
+                         lines=[[("Make sure there are no people", (103, 103, 103))], [("or objects around you.", (103, 103, 103))]]),
+    "strap_text02": dict(kind="lines", bg=(248, 248, 248), lines=[
+        [("Put on the strap and tighten the ", (1, 160, 182)), ("stopper", (177, 8, 0)), (".", (1, 160, 182))],
+        [("Grip firmly; do not let go or throw it.", (1, 160, 182))],
+        [("We recommend using a Wii Remote Jacket.", (1, 160, 182))]]),
+    "menu_gameselect_button_order": dict(kind="plate", text="ALL\nCLEAR!", box=(13, 14, 51, 44), clear=(6, 12, 58, 46), ink=(110, 40, 0),
+                                         ring=(255, 238, 180), W=1),
+    "sommelier_logo": dict(kind="glow", text="Recommended Games", box=(80, 5, 560, 50), clear=(60, 0, 580, 56), colors=((250, 250, 235), (222, 222, 160)),
+                           font="/Volumes/SSD/larsen/Fonts-Uninstalled/SF-Pro-Rounded-Light.otf"),
+    "sommelier_logo_s": dict(kind="glow", text="Sommelier's Picks", box=(52, 4, 250, 27), colors=((250, 250, 235), (222, 222, 160)),
+                             font="/Volumes/SSD/larsen/Fonts-Uninstalled/SF-Pro-Rounded-Light.otf"),
+    "san_text": dict(kind="blank"),  # the honorific さん after player names
     "t_shun": dict(kind="compose", parts=[("badge", 1, 121, "HOT"), ("thin", 141, 413, "SEARCH")]),
     "t_shun_2": dict(kind="compose", shadow_of="t_shun"),
     "t_shun_mini": dict(kind="compose", parts=[("badge", 38, 73, "HOT"), ("thin", 77, 148, "SEARCH")]),
@@ -228,15 +246,19 @@ def plate(img, spec):
     x0, y0, x1, y1 = spec["box"]
     out = img.copy()
     px = out.load()
-    for x in range(x0, x1):
-        a, b = px[x, y0 - 1], px[x, y1]
-        for y in range(y0, y1):
-            t = (y - y0 + 1) / (y1 - y0 + 1)
+    cx0, cy0, cx1, cy1 = spec.get("clear", spec["box"])  # the lettering may be set in a smaller box than it is erased from
+    for x in range(cx0, cx1):
+        a, b = px[x, cy0 - 1], px[x, cy1]
+        for y in range(cy0, cy1):
+            t = (y - cy0 + 1) / (cy1 - cy0 + 1)
             px[x, y] = tuple(int(a[i] * (1 - t) + b[i] * t) for i in range(4))
-    ink = (12, 12, 12)
-    st = dict(box=(x0, y0, x1, y1), ibox=(x0, y0, x1, y1), W=2, size=img.size, shadow=None,
-              rings=[(255, 255, 255, 255)] * 2, rows={y0: ink, y1: ink})
-    out.alpha_composite(render(st, spec["text"], spec.get("font", "humming"), spec.get("squeeze", 0.85), 0))
+    ink, ring, W = spec.get("ink", (12, 12, 12)), spec.get("ring", (255, 255, 255)), spec.get("W", 2)
+    rows = spec["text"].split("\n")  # one line per equal slice of the box
+    for i, line in enumerate(rows):
+        ya, yb = y0 + (y1 - y0) * i // len(rows), y0 + (y1 - y0) * (i + 1) // len(rows)
+        st = dict(box=(x0, ya, x1, yb), ibox=(x0, ya, x1, yb), W=W, size=img.size, shadow=None,
+                  rings=[tuple(ring) + (255,)] * W, rows={ya: ink, yb: ink})
+        out.alpha_composite(render(st, line, spec.get("font", "humming"), spec.get("squeeze", 0.85), 0))
     return out
 
 
@@ -244,12 +266,12 @@ THIN_FONT = "/Volumes/SSD/larsen/Fonts-Uninstalled/ARIALLGT.TTF"
 INK = (5, 5, 5)
 
 
-def thin_cov(size, box, txt, track=0.14):
+def thin_cov(size, box, txt, track=0.14, font=None):
     """Thin, widely tracked lettering (the games' thin black captions) fitted and centred in box; an L coverage image."""
     x0, y0, x1, y1 = box
     bw, bh = x1 - x0, y1 - y0
     for fs in range(int(bh * 1.4), 5, -1):
-        f = ImageFont.truetype(THIN_FONT, fs)
+        f = ImageFont.truetype(font or THIN_FONT, fs)
         xs = [f.getlength(txt[:i]) + i * track * fs for i in range(len(txt))]  # prefix lengths keep the kerning
         tw = f.getlength(txt) + (len(txt) - 1) * track * fs
         if tw <= bw and f.getbbox(txt)[3] - f.getbbox(txt)[1] <= bh * 0.8:
@@ -292,6 +314,66 @@ def shadow(img):
     return out
 
 
+def lines(img, spec):
+    """Re-set a paragraph texture (flat paper, plain ink): spec["lines"] is a list of lines of (text, colour) runs.
+    The largest size at which every line fits is used; lines are left aligned, as the originals were."""
+    w, h = img.size
+    pad = spec.get("pad", 4)
+    path = spec.get("font", FONTS["humming_m"])
+    for size in range(h, 5, -1):
+        f = ImageFont.truetype(path, size)
+        widths = [sum(f.getlength(t) for t, _ in ln) for ln in spec["lines"]]
+        if max(widths) <= w - 2 * pad and len(widths) * size * 1.25 <= h - 2 * pad:
+            break
+    out = Image.new("RGBA", img.size, spec["bg"] + (255,))
+    d = ImageDraw.Draw(out)
+    lh = (h - 2 * pad) / len(spec["lines"])
+    for i, ln in enumerate(spec["lines"]):
+        x, y = pad, pad + i * lh + (lh - size) / 2 - size * 0.12
+        for t, col in ln:
+            d.text((x, y), t, font=f, fill=tuple(col) + (255,))
+            x += f.getlength(t)
+    return out
+
+
+def pill(img, spec):
+    """Banner lettering on a coloured pill (the win/lose/tie pills). The pill is rebuilt from its own silhouette: the colour
+    at each depth from the edge is read off the left cap, which the lettering does not reach. What then differs from the
+    rebuilt pill is the lettering (with its outline and shadow); its style is measured and the English text set."""
+    w, h = img.size
+    px = img.load()
+    solid = img.getchannel("A").point(lambda v: 255 if v >= 250 else 0)
+    x0, y0, x1, y1 = solid.getbbox()
+    ymid = (y0 + y1) // 2
+    prof = [px[x0 + k, ymid] for k in range(6)]  # the cap is clear of lettering this far in
+    depth = Image.new("L", (w, h), 0)
+    cur = solid
+    for k in range(12):  # depth d = how many erosions a solid pixel survives
+        depth = ImageChops.add(depth, cur.point(lambda v: 1 if v else 0))
+        cur = erode(cur)
+    out = img.copy()
+    op = out.load()
+    dp = depth.load()
+    sp = solid.load()
+    for y in range(h):
+        for x in range(w):
+            if sp[x, y]:
+                op[x, y] = prof[min(dp[x, y] - 1, 5)]
+    fake = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    fp = fake.load()
+    bx0, by0, bx1, by1 = spec["box"]
+    for y in range(by0, by1):
+        for x in range(bx0, bx1):
+            if sp[x, y]:
+                d = max(abs(px[x, y][i] - op[x, y][i]) for i in range(3))
+                a = 255 if d >= 48 else (d * 255 // 48 if d > 6 else 0)
+                if a:
+                    fp[x, y] = px[x, y][:3] + (a,)
+    st = style(fake)
+    out.alpha_composite(render(st, spec["text"], spec.get("font", "humming"), spec.get("squeeze", 0.85), spec.get("bold")))
+    return out
+
+
 def build(files, names=None):
     os.makedirs(OUT, exist_ok=True)
     index = {}
@@ -310,6 +392,54 @@ def build(files, names=None):
             seen[(n, key)] = [rel]
             img, idx, pal = wimg.decode(blob)
             spec = SPEC[n]
+            if spec.get("kind") == "glow":  # pale caption with a soft dark shadow (the sommelier logos)
+                out = img.copy()
+                out.paste((0, 0, 0, 0), spec.get("clear", spec["box"]))
+                cov = thin_cov(img.size, spec["box"], spec["text"], spec.get("track", 0.05), spec.get("font"))
+                sh = ImageChops.offset(cov.filter(ImageFilter.GaussianBlur(1.5)), 2, 2).point(lambda v: int(v * 0.6))
+                shl = Image.new("RGBA", img.size, (10, 10, 0, 255))
+                shl.putalpha(sh)
+                out.alpha_composite(shl)
+                top, bot = spec["colors"]
+                fill = Image.new("RGBA", img.size)
+                fy0, fy1 = spec["box"][1], spec["box"][3]
+                for y in range(img.height):
+                    t = min(max((y - fy0) / max(1, fy1 - fy0), 0), 1)
+                    c = tuple(int(top[i] * (1 - t) + bot[i] * t) for i in range(3))
+                    fill.paste(c + (255,), (0, y, img.width, y + 1))
+                fill.putalpha(cov)
+                out.alpha_composite(fill)
+                nidx, npal = wimg.quantize(out, len(pal))
+                fn = f"{n}-{key[:6]}.wimg"
+                open(os.path.join(OUT, fn), "wb").write(wimg.encode(blob, nidx, npal))
+                if os.path.isdir(os.path.join(OUT, "preview")):
+                    out.save(os.path.join(OUT, "preview", fn.replace(".wimg", ".png")))
+                print(fn, spec["text"])
+                continue
+            if spec.get("kind") == "lines":
+                out = lines(img, spec)
+                nidx, npal = wimg.quantize(out, len(pal))
+                fn = f"{n}-{key[:6]}.wimg"
+                open(os.path.join(OUT, fn), "wb").write(wimg.encode(blob, nidx, npal))
+                if os.path.isdir(os.path.join(OUT, "preview")):
+                    out.save(os.path.join(OUT, "preview", fn.replace(".wimg", ".png")))
+                print(fn, "lines")
+                continue
+            if spec.get("kind") == "pill":
+                out = pill(img, spec)
+                nidx, npal = wimg.quantize(out, len(pal))
+                fn = f"{n}-{key[:6]}.wimg"
+                open(os.path.join(OUT, fn), "wb").write(wimg.encode(blob, nidx, npal))
+                if os.path.isdir(os.path.join(OUT, "preview")):
+                    out.save(os.path.join(OUT, "preview", fn.replace(".wimg", ".png")))
+                print(fn, spec["text"])
+                continue
+            if spec.get("kind") == "blank":  # a word with no English counterpart: fully transparent
+                nidx, npal = wimg.quantize(Image.new("RGBA", img.size, (0, 0, 0, 0)), len(pal))
+                fn = f"{n}-{key[:6]}.wimg"
+                open(os.path.join(OUT, fn), "wb").write(wimg.encode(blob, nidx, npal))
+                print(fn, "blank")
+                continue
             if spec.get("kind") == "compose":
                 if "shadow_of" in spec:
                     src = SPEC[spec["shadow_of"]]
