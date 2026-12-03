@@ -60,6 +60,24 @@ SPEC = {
              outline=(60, 35, 0), stroke=1),
         dict(erase=(20, 160, 70, 171), src=84, box=(22, 161, 66, 169), text="3 more to go", fill=(230, 230, 230),
              outline=(30, 30, 30), stroke=1)]),
+    "manual_502_4p_01": dict(kind="shot", items=[
+        dict(erase=(50, 12, 114, 21), src=46, box=(52, 13, 111, 20), text="Which gets more hits?", fill=(235, 235, 235),
+             outline=(40, 40, 40), stroke=1),
+        dict(erase=(13, 99, 50, 107), src=52, box=(14, 100, 49, 106), text="Lv.1 Clear Goal", fill=(235, 150, 25),
+             outline=(60, 35, 0), stroke=1),
+        dict(erase=(13, 107, 50, 115), src=52, box=(14, 108, 41, 114), text="3 more to go", fill=(230, 230, 230),
+             outline=(30, 30, 30), stroke=1),
+        dict(erase=(46, 31, 116, 44), src=38, box=(50, 32, 112, 43), text='"I\'m hopeless"', fill=(30, 30, 30), font="humming"),
+        dict(erase=(46, 63, 114, 74), src=44, box=(48, 64, 112, 73), text='"He\'s hopeless"', fill=(30, 30, 30), font="humming")]),
+    "manual_502_4p_02": dict(kind="shot", items=[
+        dict(erase=(50, 12, 114, 21), src=46, box=(52, 13, 111, 20), text="Which gets more hits?", fill=(235, 235, 235),
+             outline=(40, 40, 40), stroke=1),
+        dict(erase=(13, 99, 50, 107), src=52, box=(14, 100, 49, 106), text="Lv.1 Clear Goal", fill=(235, 150, 25),
+             outline=(60, 35, 0), stroke=1),
+        dict(erase=(13, 107, 50, 115), src=52, box=(14, 108, 41, 114), text="2 more to go", fill=(230, 230, 230),
+             outline=(30, 30, 30), stroke=1),
+        dict(erase=(46, 31, 115, 43), src=44, box=(48, 32, 112, 42), text='"I\'m done for"', fill=(30, 30, 30), font="humming"),
+        dict(erase=(34, 63, 125, 74), src="row", box=(38, 64, 121, 73), text='"He\'s done for"', fill=(30, 30, 30), font="humming")]),
     "san_text": dict(kind="blank"),  # the honorific さん after player names
     "t_shun": dict(kind="compose", parts=[("badge", 1, 121, "HOT"), ("thin", 141, 413, "SEARCH")]),
     "t_shun_2": dict(kind="compose", shadow_of="t_shun"),
@@ -391,7 +409,13 @@ def shot(img, spec):
     for it in spec["items"]:
         x0, y0, x1, y1 = it["erase"]
         for y in range(y0, y1):
-            c = px[it["src"], y]
+            if it["src"] == "row":  # no clean column: the brightest pixels of the row are its background
+                row = [px[x, y] for x in range(x0, x1)]
+                top = max(sum(c[:3]) for c in row)
+                lit = [c for c in row if sum(c[:3]) >= top - 60]
+                c = tuple(sum(v[i] for v in lit) // len(lit) for i in range(4))
+            else:
+                c = px[it["src"], y]
             for x in range(x0, x1):
                 px[x, y] = c
         k = 8

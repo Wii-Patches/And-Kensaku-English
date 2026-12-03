@@ -74,6 +74,20 @@
   "name": "manual_502_2p3p",
   "orig": "de5b5c7c280f24610a0204f5701cd5f7"
  },
+ "manual_502_4p_01-0f2350": {
+  "archives": [
+   "ref/manual_502.res.rz"
+  ],
+  "name": "manual_502_4p_01",
+  "orig": "0f23508fa74f330af03af58e4bf5c1f3"
+ },
+ "manual_502_4p_02-cc8c4d": {
+  "archives": [
+   "ref/manual_502.res.rz"
+  ],
+  "name": "manual_502_4p_02",
+  "orig": "cc8c4d614a86d3ca4f57016323e99609"
+ },
  "menu_gameselect_button_order-972f68": {
   "archives": [
    "src/911_main/911_main.res.rz"
