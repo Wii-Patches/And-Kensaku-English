@@ -32,7 +32,14 @@ SPEC = {
     "t_103": dict(text="STORAGE SEARCH"),
     "t_302": dict(text="BOMB SEARCH"),
     "t_401": dict(text="TODAY'S SEARCH"),
-    "t_shun": dict(text="TRENDING"),
+    # mixed textures: parts are (kind, x0, x1, text); kind "thin" = thin black lettering, "badge" = the orange outlined stamp.
+    # The rows come from the original's pixels in that column slab. shadow_of = the blurred-shadow twin of another texture.
+    "t_shun": dict(kind="compose", parts=[("badge", 1, 121, "HOT"), ("thin", 141, 413, "SEARCH")]),
+    "t_shun_2": dict(kind="compose", shadow_of="t_shun"),
+    "t_shun_mini": dict(kind="compose", parts=[("badge", 38, 73, "HOT"), ("thin", 77, 148, "SEARCH")]),
+    "t_401_new": dict(kind="compose", parts=[("thin", 0, 512, "TODAY'S SEARCH")]),
+    "t_401_new_2": dict(kind="compose", shadow_of="t_401_new"),
+    "t_401_mini": dict(kind="compose", parts=[("thin", 40, 182, "TODAY'S SEARCH")]),
     "no_step_start": dict(text="START!"),
     "shooting_countstart_start": dict(text="START!"),
     "time_up_text": dict(text="TIME UP!"),
@@ -233,6 +240,58 @@ def plate(img, spec):
     return out
 
 
+THIN_FONT = "/Volumes/SSD/larsen/Fonts-Uninstalled/ARIALLGT.TTF"
+INK = (5, 5, 5)
+
+
+def thin_cov(size, box, txt, track=0.14):
+    """Thin, widely tracked lettering (the games' thin black captions) fitted and centred in box; an L coverage image."""
+    x0, y0, x1, y1 = box
+    bw, bh = x1 - x0, y1 - y0
+    for fs in range(int(bh * 1.4), 5, -1):
+        f = ImageFont.truetype(THIN_FONT, fs)
+        xs = [f.getlength(txt[:i]) + i * track * fs for i in range(len(txt))]  # prefix lengths keep the kerning
+        tw = f.getlength(txt) + (len(txt) - 1) * track * fs
+        if tw <= bw and f.getbbox(txt)[3] - f.getbbox(txt)[1] <= bh * 0.8:
+            break
+    cov = Image.new("L", size, 0)
+    d = ImageDraw.Draw(cov)
+    top = min(f.getbbox(c)[1] for c in txt if c.strip())
+    bot = max(f.getbbox(c)[3] for c in txt if c.strip())
+    x, y = x0 + (bw - tw) / 2, y0 + (bh - (bot - top)) / 2 - top
+    for c, dx in zip(txt, xs):
+        d.text((x + dx, y), c, font=f, fill=255)
+    return cov
+
+
+def compose(img, spec):
+    """Re-letter a mixed texture part by part; the effects (outlined gradient badge, thin ink) follow the original."""
+    out = img.copy()
+    A = img.getchannel("A")
+    for kind, x0, x1, txt in spec["parts"]:
+        y0, y1 = (A.crop((x0, 0, x1, img.height)).point(lambda v: 255 if v > 24 else 0).getbbox() or (0, 0, 0, 0))[1::2]
+        box = (x0, y0, x1, y1)
+        out.paste((0, 0, 0, 0), box)
+        if kind == "badge":
+            crop = img.crop(box)
+            part = render(style(crop), txt)
+            out.alpha_composite(part, (x0, y0))
+        else:
+            cov = thin_cov(img.size, box, txt)
+            ink = Image.new("RGBA", img.size, INK + (255,))
+            ink.putalpha(cov)
+            out.alpha_composite(ink)
+    return out
+
+
+def shadow(img):
+    """The blurred shadow twin: the same shapes as a soft dark blob (measured on the originals: blur 2, alpha x0.45)."""
+    a = img.getchannel("A").filter(ImageFilter.GaussianBlur(2)).point(lambda v: int(v * 0.45))
+    out = Image.new("RGBA", img.size, INK + (0,))
+    out.putalpha(a)
+    return out
+
+
 def build(files, names=None):
     os.makedirs(OUT, exist_ok=True)
     index = {}
@@ -251,6 +310,20 @@ def build(files, names=None):
             seen[(n, key)] = [rel]
             img, idx, pal = wimg.decode(blob)
             spec = SPEC[n]
+            if spec.get("kind") == "compose":
+                if "shadow_of" in spec:
+                    src = SPEC[spec["shadow_of"]]
+                    base = wimg.decode(p.get(spec["shadow_of"], "wimg"))[0]
+                    out = shadow(compose(base, src))
+                else:
+                    out = compose(img, spec)
+                nidx, npal = wimg.quantize(out, len(pal))
+                fn = f"{n}-{key[:6]}.wimg"
+                open(os.path.join(OUT, fn), "wb").write(wimg.encode(blob, nidx, npal))
+                if os.path.isdir(os.path.join(OUT, "preview")):
+                    out.save(os.path.join(OUT, "preview", fn.replace(".wimg", ".png")))
+                print(fn, "compose")
+                continue
             if spec.get("kind") == "plate":
                 out = plate(img, spec)
                 nidx, npal = wimg.quantize(out, len(pal))

@@ -254,12 +254,47 @@
   "name": "t_401",
   "orig": "9deb8ac3cc23ae161f2ac35023604dce"
  },
+ "t_401_mini-fd917a": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_401_mini",
+  "orig": "fd917a805e5e0f9c435bfee593ef60dc"
+ },
+ "t_401_new-5907df": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_401_new",
+  "orig": "5907df2adf071ad80bd262602caebf7a"
+ },
+ "t_401_new_2-55e426": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_401_new_2",
+  "orig": "55e426a81a81d9cd5f28a763758df846"
+ },
  "t_shun-1b91c6": {
   "archives": [
    "src/403_teacher/403_teacher.res.rz"
   ],
   "name": "t_shun",
   "orig": "1b91c6f1e93b8877ee95d0a512974dc8"
+ },
+ "t_shun_2-48ab6b": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_shun_2",
+  "orig": "48ab6b8ade3d4c0fab972e3b43362743"
+ },
+ "t_shun_mini-865023": {
+  "archives": [
+   "src/403_teacher/403_teacher.res.rz"
+  ],
+  "name": "t_shun_mini",
+  "orig": "865023c77642c53eefa7c4eaa8055068"
  },
  "tassei-707d29": {
   "archives": [
