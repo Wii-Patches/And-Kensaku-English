@@ -12,6 +12,7 @@ import subprocess
 import sys
 
 import andkensaku_quiz
+import crossword_en
 import lz
 import graphics
 import text
@@ -39,6 +40,8 @@ def update_files(files, out, offline=False):
     for n in text.UPD_TEXT:
         t = Tr2(upd[n])
         text.translate(t, tr.get("upd_" + n, {}), text.UPD_SKIPS.get(n, text.UPD_SKIP))
+        if n == "Puzzle":
+            crossword_en.puzzle(t)
         for s in t.sections:
             for e in s.entries:
                 if (s.name, e[0]) == ("PHRASE_SERIAL", 1):
@@ -75,6 +78,11 @@ def build(disc, out, full=True, offline=False, log=print):
     for rel in text.res_files(files):
         p = text.load(os.path.join(files, rel))
         drawn = graphics.apply(rel, p)
+        if rel.endswith("504_crossword.res.rz"):
+            t = Tr2(p.get("ID504_crossword_char", "tr2"))
+            crossword_en.chars(t)
+            p.set("ID504_crossword_char", "tr2", t.build(len(p.get("ID504_crossword_char", "tr2"))))
+            drawn = True
         if not text.apply(p, tr) and not drawn:
             continue
         data = p.build()
