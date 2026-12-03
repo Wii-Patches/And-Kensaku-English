@@ -78,6 +78,20 @@ SPEC = {
              outline=(30, 30, 30), stroke=1),
         dict(erase=(46, 31, 115, 43), src=44, box=(48, 32, 112, 42), text='"I\'m done for"', fill=(30, 30, 30), font="humming"),
         dict(erase=(34, 63, 125, 74), src="row", box=(38, 64, 121, 73), text='"He\'s done for"', fill=(30, 30, 30), font="humming")]),
+    "manual_502_5p": dict(kind="shot", items=[
+        dict(erase=(64, 20, 192, 32), src=62, box=(67, 21, 188, 31), text="Analyzing hits...", fill=(225, 230, 220)),
+        dict(erase=(18, 36, 190, 49), src="row", box=(20, 37, 160, 47), text='"Back to elementary school"', fill=(30, 25, 20), font="humming"),
+        dict(erase=(195, 41, 239, 50), src="row", box=(197, 42, 237, 49), text="140,000hit", fill=(130, 20, 10)),
+        dict(erase=(18, 100, 190, 113), src="row", box=(20, 101, 160, 111), text='"Back to middle school"', fill=(30, 25, 20), font="humming"),
+        dict(erase=(195, 104, 239, 113), src="row", box=(197, 105, 237, 112), text="460,000hit", fill=(130, 20, 10)),
+        dict(erase=(18, 48, 234, 61), src="dark", box=(19, 49, 232, 59), text="Most who want to go back to elementary", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 61, 234, 74), src="dark", box=(19, 62, 232, 72), text="school say the memories remain so fondly.", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 73, 219, 86), src="dark", box=(19, 74, 232, 84), text="Field trips, sports days and carefree play", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 84, 219, 97), src="dark", box=(19, 85, 232, 95), text="with friends stay vivid, perhaps only then.", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 112, 238, 125), src="dark", box=(19, 113, 232, 123), text="Compared with elementary school, the keywords", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 125, 238, 138), src="dark", box=(19, 126, 232, 136), text="unique to middle school are club activities and", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 137, 238, 150), src="dark", box=(19, 138, 232, 148), text="first love. Many said they want to do it all", fill=(85, 75, 70), align="left"),
+        dict(erase=(18, 147, 238, 160), src="dark", box=(19, 148, 232, 158), text="again properly, or do what they couldn't then.", fill=(85, 75, 70), align="left")]),
     "san_text": dict(kind="blank"),  # the honorific さん after player names
     "t_shun": dict(kind="compose", parts=[("badge", 1, 121, "HOT"), ("thin", 141, 413, "SEARCH")]),
     "t_shun_2": dict(kind="compose", shadow_of="t_shun"),
@@ -406,9 +420,19 @@ def shot(img, spec):
     column `src`) and draw the English one over it, light or dark with an outline, centred in its box."""
     out = img.copy()
     px = out.load()
+    dark0 = img.load()
     for it in spec["items"]:
         x0, y0, x1, y1 = it["erase"]
         for y in range(y0, y1):
+            if it["src"] == "dark":  # text on a picture: only the dark pixels (and a 1 px halo) become the row's background
+                lum = lambda c: (c[0] * 3 + c[1] * 6 + c[2]) // 10
+                row = [px[x, y] for x in range(x0, x1)]
+                lit = [c for c in row if lum(c) >= 200] or row
+                c = tuple(sum(v[i] for v in lit) // len(lit) for i in range(4))
+                for x in range(x0, x1):
+                    if lum(dark0[x, y]) < 180 or any(lum(dark0[xx, yy]) < 160 for xx in (x - 1, x + 1) for yy in (y - 1, y, y + 1)):
+                        px[x, y] = c
+                continue
             if it["src"] == "row":  # no clean column: the brightest pixels of the row are its background
                 row = [px[x, y] for x in range(x0, x1)]
                 top = max(sum(c[:3]) for c in row)
@@ -432,7 +456,7 @@ def shot(img, spec):
         lay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
         stroke = it.get("stroke", 0) * k
-        d.text(((w - (r - l)) // 2 - l, (h - (b - t)) // 2 - t), it["text"], font=font, fill=it["fill"] + (255,),
+        d.text((-l if it.get("align") == "left" else (w - (r - l)) // 2 - l, (h - (b - t)) // 2 - t), it["text"], font=font, fill=it["fill"] + (255,),
                stroke_width=stroke, stroke_fill=it.get("outline", (0, 0, 0)) + (255,))
         out.alpha_composite(lay.resize((bx1 - bx0, by1 - by0), Image.LANCZOS), (bx0, by0))
     return out

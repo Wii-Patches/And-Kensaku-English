@@ -88,6 +88,13 @@
   "name": "manual_502_4p_02",
   "orig": "cc8c4d614a86d3ca4f57016323e99609"
  },
+ "manual_502_5p-0460f9": {
+  "archives": [
+   "ref/manual_502.res.rz"
+  ],
+  "name": "manual_502_5p",
+  "orig": "0460f9a32275b499429947badb1af338"
+ },
  "menu_gameselect_button_order-972f68": {
   "archives": [
    "src/911_main/911_main.res.rz"
