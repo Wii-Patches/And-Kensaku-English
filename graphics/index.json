@@ -67,6 +67,13 @@
   "name": "kekka_text_big",
   "orig": "244301a5d122b672e34f08390210c41d"
  },
+ "manual_502_2p3p-de5b5c": {
+  "archives": [
+   "ref/manual_502.res.rz"
+  ],
+  "name": "manual_502_2p3p",
+  "orig": "de5b5c7c280f24610a0204f5701cd5f7"
+ },
  "menu_gameselect_button_order-972f68": {
   "archives": [
    "src/911_main/911_main.res.rz"

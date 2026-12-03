@@ -51,6 +51,15 @@ SPEC = {
                            font="/Volumes/SSD/larsen/Fonts-Uninstalled/SF-Pro-Rounded-Light.otf"),
     "sommelier_logo_s": dict(kind="glow", text="Sommelier's Picks", box=(52, 4, 250, 27), colors=((250, 250, 235), (222, 222, 160)),
                              font="/Volumes/SSD/larsen/Fonts-Uninstalled/SF-Pro-Rounded-Light.otf"),
+    "manual_502_2p3p": dict(kind="shot", items=[  # the Dotch "How to Play" picture
+        dict(erase=(80, 19, 182, 32), src=77, box=(84, 20, 176, 31), text="Which gets more hits?", fill=(235, 235, 235),
+             outline=(40, 40, 40), stroke=1),
+        dict(erase=(92, 47, 163, 63), src=78, box=(96, 48, 160, 62), text='"Tokyo Eats"', fill=(30, 30, 30), font="humming"),
+        dict(erase=(92, 95, 163, 112), src=78, box=(96, 98, 160, 111), text='"Osaka Eats"', fill=(30, 30, 30), font="humming"),
+        dict(erase=(20, 149, 80, 159), src=84, box=(22, 150, 76, 158), text="Lv.1 Clear Goal", fill=(235, 150, 25),
+             outline=(60, 35, 0), stroke=1),
+        dict(erase=(20, 160, 70, 171), src=84, box=(22, 161, 66, 169), text="3 more to go", fill=(230, 230, 230),
+             outline=(30, 30, 30), stroke=1)]),
     "san_text": dict(kind="blank"),  # the honorific さん after player names
     "t_shun": dict(kind="compose", parts=[("badge", 1, 121, "HOT"), ("thin", 141, 413, "SEARCH")]),
     "t_shun_2": dict(kind="compose", shadow_of="t_shun"),
@@ -374,6 +383,37 @@ def pill(img, spec):
     return out
 
 
+def shot(img, spec):
+    """A screenshot in the manual: wipe each Japanese caption with its own row's background (taken from the pixel
+    column `src`) and draw the English one over it, light or dark with an outline, centred in its box."""
+    out = img.copy()
+    px = out.load()
+    for it in spec["items"]:
+        x0, y0, x1, y1 = it["erase"]
+        for y in range(y0, y1):
+            c = px[it["src"], y]
+            for x in range(x0, x1):
+                px[x, y] = c
+        k = 8
+        bx0, by0, bx1, by1 = it["box"]
+        w, h = (bx1 - bx0) * k, (by1 - by0) * k
+        font = ImageFont.truetype(FONTS[it.get("font", "humming_m")], 1)
+        size = h
+        while size > 4:
+            font = ImageFont.truetype(FONTS[it.get("font", "humming_m")], size)
+            l, t, r, b = font.getbbox(it["text"], stroke_width=it.get("stroke", 0) * k)
+            if r - l <= w and b - t <= h:
+                break
+            size -= 2
+        lay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        stroke = it.get("stroke", 0) * k
+        d.text(((w - (r - l)) // 2 - l, (h - (b - t)) // 2 - t), it["text"], font=font, fill=it["fill"] + (255,),
+               stroke_width=stroke, stroke_fill=it.get("outline", (0, 0, 0)) + (255,))
+        out.alpha_composite(lay.resize((bx1 - bx0, by1 - by0), Image.LANCZOS), (bx0, by0))
+    return out
+
+
 def build(files, names=None):
     os.makedirs(OUT, exist_ok=True)
     index = {}
@@ -433,6 +473,15 @@ def build(files, names=None):
                 if os.path.isdir(os.path.join(OUT, "preview")):
                     out.save(os.path.join(OUT, "preview", fn.replace(".wimg", ".png")))
                 print(fn, spec["text"])
+                continue
+            if spec.get("kind") == "shot":
+                out = shot(img, spec)
+                nidx, npal = wimg.quantize(out, len(pal))
+                fn = f"{n}-{key[:6]}.wimg"
+                open(os.path.join(OUT, fn), "wb").write(wimg.encode(blob, nidx, npal))
+                if os.path.isdir(os.path.join(OUT, "preview")):
+                    out.save(os.path.join(OUT, "preview", fn.replace(".wimg", ".png")))
+                print(fn, "shot")
                 continue
             if spec.get("kind") == "blank":  # a word with no English counterpart: fully transparent
                 nidx, npal = wimg.quantize(Image.new("RGBA", img.size, (0, 0, 0, 0)), len(pal))
