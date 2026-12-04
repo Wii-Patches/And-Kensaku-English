@@ -23,7 +23,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pillow
+      # The PyPI wheel lacks libimagequant, which tools/wimg.py needs.
+      - name: Install Pillow with libimagequant
+        run: |
+          sudo apt-get update && sudo apt-get install -y libimagequant-dev
+          pip install --no-binary pillow pillow
       - name: Consistency checks and tests
         run: python3 tools/check.py
 

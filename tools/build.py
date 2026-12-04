@@ -69,6 +69,18 @@ def update_files(files, out, offline=False):
     return written
 
 
+def patch_dol(data):
+    """https:// -> http:// in the game's strings (the Wii's servers for it no longer speak the old TLS).
+    Each string keeps its address: it shrinks by one byte and gets an extra NUL."""
+    data = bytearray(data)
+    i = data.find(b"https://")
+    while i >= 0:
+        end = data.index(0, i)
+        data[i:end] = b"http://" + data[i + 8:end] + b"\0"
+        i = data.find(b"https://", i + 1)
+    return bytes(data)
+
+
 def build(disc, out, full=True, offline=False, log=print):
     """Write every changed file to <out>/files/; full also links the rest of the disc into <out>/disc (needs rsync).
     Returns the changed paths, relative to the disc's files/. offline: never touch the network (the patcher's mode)."""
@@ -93,6 +105,11 @@ def build(disc, out, full=True, offline=False, log=print):
         changed.append(rel)
         log(rel)
     changed += update_files(files, out, offline)
+    with open(os.path.join(disc, "sys", "main.dol"), "rb") as f:
+        dol = patch_dol(f.read())
+    os.makedirs(os.path.join(out, "sys"), exist_ok=True)
+    with open(os.path.join(out, "sys", "main.dol"), "wb") as f:
+        f.write(dol)
     if full:
         # A bootable copy: changed files plus hard links to the rest of the disc.
         tree = os.path.join(out, "disc")
@@ -102,6 +119,8 @@ def build(disc, out, full=True, offline=False, log=print):
             dst = os.path.join(tree, "files", rel)
             os.remove(dst)
             os.link(os.path.join(out, "files", rel), dst)
+        os.remove(os.path.join(tree, "sys", "main.dol"))
+        os.link(os.path.join(out, "sys", "main.dol"), os.path.join(tree, "sys", "main.dol"))
     log(f"{len(changed)} files changed")
     return changed
 

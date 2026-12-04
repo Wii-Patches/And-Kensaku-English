@@ -84,6 +84,7 @@ def patch_image(src, dst, wit=None, log=print):
             raise RuntimeError('this disc is not the stock And-Kensaku (already patched, or another version): %s' % e)
         for rel in changed:
             shutil.copyfile(os.path.join(out, 'files', rel), os.path.join(fst, 'files', rel))
+        shutil.copyfile(os.path.join(out, 'sys', 'main.dol'), os.path.join(fst, 'sys', 'main.dol'))
         log('%d files translated' % len(changed))
 
         staged = os.path.join(tmp, 'patched' + ('.iso' if fmt == '--iso' else '.wbfs'))
