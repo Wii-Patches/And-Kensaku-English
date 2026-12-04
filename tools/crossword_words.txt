@@ -1,0 +1,49 @@
+# English words for the crossword stages, by the genre label each word's hint shows.
+# "## Genre | five search words" starts a genre (the search words are what people search along with the word).
+# tools/crossword_gen.py fills the stage grids with these.
+## Animals | habitat food photos facts size
+cat dog cow pig hen fox owl ant bee bat rat elk ape emu eel cod yak gnu ram ewe doe cub pup kit
+bear wolf deer duck goat lamb seal lion mole mouse horse sheep zebra koala panda tiger camel moose otter whale shark squid snail snake eagle robin crow swan dove crab toad frog gecko bison hippo llama lemur
+rabbit monkey donkey turkey parrot salmon beaver badger pigeon falcon walrus ferret lizard spider turtle dolphin penguin giraffe leopard buffalo gorilla chicken octopus
+## Food | recipe calories healthy easy dinner
+egg ham jam pie tea rice soup stew cake bread toast pasta pizza salad steak bacon honey candy curry sushi taco tofu bean corn oats nuts fries chips waffle muffin cookie donut cheese butter yogurt burger noodle pretzel pudding pancake sausage sandwich omelet cereal
+## Fruit | juice tree benefits calories season
+fig plum pear lime date kiwi lemon mango peach apple grape melon berry olive guava papaya banana cherry orange coconut apricot avocado lychee currant tomato pumpkin
+## Vegetables | recipe garden raw cooked soup
+pea yam leek kale beet okra corn bean chard onion radish carrot potato celery turnip lettuce spinach pepper garlic cabbage cucumber broccoli squash ginger
+## Drinks | cold hot recipe healthy brand
+tea milk soda cola juice water wine beer cider cocoa latte mocha shake punch coffee espresso lemonade smoothie
+## Body | pain health parts care exercise
+arm leg eye ear lip hip toe rib jaw chin knee nose neck hand foot head back skin hair nail tooth teeth brain heart liver lung palm thumb wrist elbow ankle shoulder stomach finger muscle bone blood
+## Clothes | size style outfit sale online
+hat cap tie bra bow vest coat belt boot shoe sock scarf glove dress skirt shirt jeans pants shorts jacket sweater sandal sneaker hoodie suit robe cape apron mitten
+## Home | ideas decor cleaning cost design
+bed sofa desk lamp rug door wall roof sink oven fan sofa table chair shelf couch stove fridge window floor attic porch garage garden kitchen mirror pillow blanket curtain closet carpet
+## Nature | beautiful facts pictures map wallpaper
+sun moon star sky sea lake pond river hill rock sand mud ice snow rain wind fog cloud storm flood tree leaf root seed bush grass flower forest desert island valley canyon volcano ocean jungle meadow glacier
+## Weather | forecast radar today week map
+rain snow hail fog wind mist storm cloud sunny windy foggy humid frost thunder breeze drought
+## Places | map hours tickets address tour
+zoo spa gym bar cafe shop mall park farm hotel bank bakery museum school church market temple castle harbor airport library theater stadium beach
+## Travel | tickets booking tips cheap guide
+bus car cab bike train plane ship boat taxi tram ferry metro subway truck jet van map trip tour road lane pass visa hotel luggage ticket airport
+## School | homework help notes online schedule
+art map pen ink exam quiz test math class desk book chalk paper pencil ruler eraser lesson recess grade essay history science biology english student teacher
+## Work | tips salary resume jobs remote
+job boss desk team pay fax email memo shift union intern salary office career meeting report budget
+## Sports | rules scores tickets team schedule
+golf judo polo rugby chess darts bowling soccer tennis hockey boxing skiing diving rowing karate surfing cricket archery fencing racing relay score goal team coach
+## Music | lyrics chords songs live tour
+pop rap jazz rock folk punk soul funk band song tune beat drum harp flute piano organ violin guitar cello bass choir opera solo duet album chorus melody rhythm
+## Tech | review price update setup help
+pc tv app web net usb cpu ram wifi data code chip disk file mouse email phone robot cloud laser pixel cable modem server screen laptop tablet router
+## Colors | meaning shade hex code mixing
+red blue pink gray gold tan teal navy lime rose ruby aqua green black white brown amber beige coral ivory mauve olive peach plum purple orange yellow silver violet
+## Money | tips rates how to online
+tax fee bill cost loan rent debt cash coin bank gift fund save spend price wage budget credit profit salary invest dollar change wallet
+## Time | calendar zone converter today now
+day week year hour noon dawn dusk night month today past soon late early spring summer autumn winter season minute second
+## Shorts | meaning stands for abbreviation slang what
+tv pc dj ok id cd dvd ai uk us ny la hi no go up so we me my be do an at it or if is on to by of as in
+## Everyday | meaning examples definition ideas tips
+key bag box pen cup mug jar bin map net rope wire tape glue soap towel brush comb clock watch phone radio letter stamp ticket candle button needle thread ladder basket bucket bottle

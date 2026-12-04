@@ -15,6 +15,7 @@ import andkensaku_quiz
 import crossword_en
 import lz
 import graphics
+import shiritori_en
 import text
 from tr2 import Tr2
 
@@ -32,7 +33,7 @@ def update_files(files, out, offline=False):
     upd = {n: open(os.path.join(files, "upd", n + ".tr2"), "rb").read() for n in text.UPD}
     size = {n: len(d) for n, d in upd.items()}
     quiz = os.path.join(ROOT, "quiz")
-    qfiles = [os.path.join(quiz, f) for f in sorted(os.listdir(quiz)) if f.endswith(".json") and f != "hits.json"]
+    qfiles = [os.path.join(quiz, f) for f in sorted(os.listdir(quiz)) if f.endswith(".json") and f not in ("hits.json", "shiritori.json", "crossword.json")]
     tmp = os.path.join(out, "quiz")
     andkensaku_quiz.run(os.path.join(files, "upd"), tmp, qfiles, offline)
     upd["Phrase"] = open(os.path.join(tmp, "Phrase.tr2"), "rb").read()
@@ -42,6 +43,9 @@ def update_files(files, out, offline=False):
         text.translate(t, tr.get("upd_" + n, {}), text.UPD_SKIPS.get(n, text.UPD_SKIP))
         if n == "Puzzle":
             crossword_en.puzzle(t)
+            crossword_en.puzzle_more(t, ROOT)
+            crossword_en.areas(t)
+            shiritori_en.puzzle(t, ROOT)
         for s in t.sections:
             for e in s.entries:
                 if (s.name, e[0]) == ("PHRASE_SERIAL", 1):

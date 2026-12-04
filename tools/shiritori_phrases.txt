@@ -1,0 +1,481 @@
+# Two-word English phrases for the Word Chain stages, in themes.
+# "## Title" starts a theme (the title is the stage hint); "head: tail tail" means the phrases "head tail".
+# tools/shiritori_solve.py fills each stage's cell layout with words of one theme whose neighbours are all phrases.
+## Sweet Treats
+ice: cream cube pop cap pack tea
+cream: cheese puff soda pie
+cheese: cake burger ball
+cake: pop mix walk batter pan
+pan: cake
+pop: corn tart star
+corn: bread dog syrup flakes
+bread: stick crumbs basket
+sugar: cube cookie cane rush
+brown: sugar bread butter rice
+cookie: dough jar monster
+dough: nut boy ball
+nut: butter shell
+peanut: butter brittle
+butter: cup cream milk bean scotch
+apple: pie sauce juice cider
+pie: crust chart
+chocolate: chip cake milk bar
+milk: shake chocolate tea
+shake: down
+candy: cane bar apple corn
+caramel: apple corn
+whipped: cream
+birthday: cake party card
+lemon: cake drop juice
+carrot: cake juice stick
+pound: cake
+fruit: cake salad juice
+orange: juice peel
+banana: bread split pudding
+rice: pudding cake
+## Hot Drinks
+coffee: cup shop table bean break cake
+tea: cup bag pot spoon time party leaf
+cup: cake board holder
+bag: pipe
+pot: roast luck hole
+hot: chocolate dog sauce pot spring tub
+iced: tea coffee
+green: tea bean house
+black: tea coffee pepper board
+herbal: tea
+cold: brew cream cut
+brew: pub
+milk: tea shake
+bean: bag
+sugar: cube spoon
+cream: soda
+chocolate: milk
+spring: water break roll
+water: bottle color fall melon
+bottle: cap neck
+cap: gun
+break: fast
+fast: food
+food: court truck
+truck: stop
+stop: watch sign light
+## Rock Stars
+rock: star band music roll
+star: fish light dust gazer
+band: aid wagon
+heavy: metal rock
+metal: band detector
+pop: star music song
+music: video box hall
+video: game tape clip
+song: bird book
+bird: house cage
+love: song story letter
+story: book board
+boy: band friend
+girl: friend band
+friend: ship
+hit: song single
+single: file
+dance: floor party music
+floor: plan
+party: favor line animal
+hall: way
+live: music show band
+show: case time
+time: line table
+## Movie Night
+movie: star theater night
+star: wars trek
+theater: seat
+action: movie hero figure
+hero: worship
+horror: movie story
+zombie: movie
+love: story
+story: line
+line: up
+cop: drama show
+drama: queen
+queen: bee
+comedy: show duo
+show: time down
+silent: movie
+night: club fall
+club: sandwich
+popcorn: bucket
+big: screen top
+screen: shot play
+play: list ground
+## Fashion Show
+silk: scarf dress
+scarf: pin
+dress: code shirt
+shirt: dress
+polo: shirt
+jacket: potato
+leather: jacket bag belt
+belt: buckle
+bag: pipe
+hand: bag shake book
+fur: coat
+coat: hanger
+rain: coat bow drop
+wedding: dress cake ring
+swim: suit
+suit: case
+case: study
+high: heel
+heel: x
+fox: trot
+sun: glasses flower
+glasses: case
+gold: ring medal fish
+ring: tone
+silver: spoon ring
+spoon: feed
+## Outdoor Fun
+camp: fire site ground
+fire: place works fly truck
+place: mat
+site: map
+ground: hog
+hog: wash
+sleeping: bag
+tent: pole
+hiking: boot trail
+trail: mix
+boot: camp
+mountain: bike top
+bike: lane
+lane: x
+river: bank boat
+bank: account
+boat: house
+house: boat
+fishing: rod boat
+rod: x
+fish: bowl tank cake
+tank: top
+top: hat
+lake: side house
+side: walk kick show
+walk: way
+way: side
+## Sports Day
+foot: ball print step
+ball: park room game
+park: bench
+base: ball line
+basket: ball
+volley: ball
+snow: ball board man flake
+board: game walk
+game: plan show
+plan: book
+book: mark
+tennis: court ball
+court: yard
+swimming: pool
+pool: table
+table: tennis cloth
+golf: club ball course
+club: house
+gold: medal
+medal: x
+home: run plate
+run: way
+sports: car bar
+car: pool port
+## Home Sweet Home
+home: work town page
+work: shop out
+shop: keeper
+house: keeper wife hold work
+wife: x
+door: bell knob mat step
+bell: boy
+mat: x
+step: stone
+stone: wall
+wall: paper flower
+paper: bag clip work weight
+clip: board
+bed: room time
+room: mate service
+kitchen: sink table
+sink: hole
+table: spoon top cloth
+couch: potato
+potato: chip salad
+chip: board
+## Tech Talk
+web: site page cam
+site: map
+page: turner
+map: quest
+cell: phone
+smart: phone watch
+phone: book call
+call: back
+back: pack up
+pack: horse
+mouse: pad trap
+pad: lock
+lock: smith
+key: board chain
+board: room
+video: game
+game: over boy
+computer: game mouse virus
+virus: scan
+net: work flix
+work: out
+data: base
+base: ball
+## Animal Kingdom
+dog: house food tag
+house: cat
+cat: nap walk
+walk: way
+horse: shoe back
+shoe: lace
+back: bone
+sea: horse shell lion
+horse: power
+lion: king
+king: fish
+fish: bowl
+bird: cage
+cage: fight
+fight: club
+bull: dog fight
+fox: trot hole
+hole: x
+bear: hug
+hug: x
+polar: bear
+teddy: bear
+panda: bear
+## Space Race
+space: ship craft station
+ship: yard
+star: ship light
+moon: light walk
+light: year house
+year: book
+sun: light rise set
+set: back
+rocket: ship science
+science: fiction
+fiction: x
+## On the Road
+bus: stop driver station
+stop: sign over
+sign: post
+post: card man
+card: board
+train: station ride
+station: wagon
+wagon: wheel
+wheel: chair
+chair: lift
+lift: off
+air: port plane mail
+port: hole
+plane: ticket
+ticket: office
+road: trip side
+trip: wire
+side: walk
+car: wash pool
+wash: room
+## Beach Day
+sea: shell food side weed
+shell: fish
+sand: box castle paper storm
+castle: x
+sun: burn flower
+burn: out
+surf: board
+board: walk
+beach: ball towel
+ball: park
+water: park
+park: way
+## Salad Bar
+salad: bar dressing bowl
+bar: code
+dressing: room
+bowl: game
+fruit: salad
+egg: salad roll white
+roll: call
+white: wine house
+potato: salad
+chicken: salad wing soup
+wing: man
+soup: bowl kitchen
+## Pizza Night
+pizza: dough crust party box
+crust: x
+french: fries toast
+fries: sauce
+cheese: burger
+burger: joint
+hot: dog
+dog: food
+## Word Chain
+ball: point park room game boy
+board: walk room game
+man: hole kind power
+cream: soda
+snow: man ball flake board mobile
+sun: flower light set rise burn glasses shine
+moon: light walk shine
+light: house year bulb
+house: boat wife work keeper hold fly cat
+boat: house man
+fire: man fly place works truck arm
+arm: chair band pit
+chair: man lift
+lift: off
+off: shore line side
+shore: line
+line: man up
+fish: man hook net bone
+net: work ball
+hook: worm
+worm: hole
+hole: punch
+punch: line bowl
+bowl: game cut
+cut: back off
+back: pack bone yard
+pack: man
+yard: stick
+stick: man
+cat: fish man nap walk
+dog: fish man house
+bird: man house
+bee: hive line
+hive: x
+line: dance
+dance: floor
+floor: board
+tooth: brush paste pick
+brush: fire
+pick: up
+up: side
+side: line
+head: line light phone ache band
+band: man stand
+stand: up
+phone: book
+book: end worm mark shelf
+end: line game
+game: man
+sea: man side shell
+sand: man box paper
+paper: boy back weight
+boy: man
+foot: man ball print note
+note: book
+ball: park
+park: way
+way: side
+key: board hole
+hole: card
+card: board
+home: made work town
+made: up
+work: man out
+out: line side
+door: man bell step
+step: son
+son: x
+rain: man fall bow coat
+coat: tail
+tail: gate
+gate: way
+bow: man tie
+tie: rack
+rack: ball
+wood: man work
+work: shop
+shop: man
+bed: side time room
+side: show
+show: man down
+down: town
+town: hall
+hall: mark
+mark: up
+fruit: fly
+fly: wheel
+wheel: house
+cake: stand
+stand: by
+by: pass
+pass: word
+word: smith
+smith: x
+silver: ware
+ware: house
+gold: smith fish mine
+mine: field
+field: work
+work: book
+black: board bird smith
+bird: bath
+bath: room
+room: mate
+mate: x
+white: board wash
+wash: board
+red: wood neck
+neck: line
+blue: bird print
+print: out
+green: house
+sweet: heart
+heart: break
+break: down
+down: load
+load: line
+air: line port man craft
+craft: man
+water: fall mark
+fall: out
+mark: down
+time: table line
+table: top
+top: soil
+soil: x
+ice: man
+tea: house
+pot: hole
+hot: house
+chicken: wing
+wing: man
+egg: head
+head: man
+bread: man
+butter: fly
+fly: paper
+paper: work
+corn: field
+field: mouse
+mouse: hole
+rock: fish
+fish: bowl
+bowl: ball
+fire: ball
+ball: room
+cup: cake
+cake: hole
+pie: man
+pizza: man
+sweet: tooth
+tooth: pick

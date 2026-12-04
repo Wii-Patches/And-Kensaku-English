@@ -152,3 +152,39 @@ def stage(S, n):
         ent("SUGGEST_WORD_YOMI_ARRAY")[1] = list(sug)
         idx = ent("STAGE_COMMENT_INDEX_ARRAY")[1]
         ent("STAGE_COMMENT_STR_ARRAY")[1] = [f'Many people search "{word.lower()} {sug[j]}"' if j < 5 else "" for j in idx]
+def fill(S, n, picks, search):
+    """Stage n from quiz/crossword.json (tools/crossword_gen.py): picks is [word, genre] per slot, in slots() order."""
+    sl = slots(S, n)
+    letters = {c: ch for (cells, _, _), (w, _) in zip(sl, picks) for c, ch in zip(cells, w)}
+    for e in S[f"504_CROSSWORD_STAGE{n}_ARRAY"].entries:
+        y = e[0]
+        e[1] = [letters.get((x + 1, y), "0" if c == "0" else "") if c else "" for x, c in enumerate(e[1])]
+    sid = {e[0]: e[1][0] for e in S["504_CROSSWORD_SUGGEST_WORD_ID"].entries}
+    entry = {v: k for k, v in sid.items()}
+    for e, (cells, _, wid), (_, genre) in zip(S[f"504_CROSSWORD_STAGE{n}_WORD_GENRE"].entries, sl, picks):
+        e[1] = genre if wid in entry else "No Hint"  # some words have no search suggestions
+    for (cells, _, wid), (word, genre) in zip(sl, picks):
+        if wid not in entry:
+            continue
+        sug = search[genre]
+        k = entry[wid]
+        ent = lambda name: next(e for e in S["504_CROSSWORD_" + name].entries if e[0] == k)
+        ent("SUGGEST_WORD_ARRAY")[1] = list(sug)
+        ent("SUGGEST_WORD_YOMI_ARRAY")[1] = list(sug)
+        idx = ent("STAGE_COMMENT_INDEX_ARRAY")[1]
+        ent("STAGE_COMMENT_STR_ARRAY")[1] = [f'Many people search "{word.lower()} {sug[j]}"' if j < 5 else "" for j in idx]
+def puzzle_more(t, root):
+    """The stages after the first five."""
+    import json
+    import os
+    data = json.load(open(os.path.join(root, "quiz", "crossword.json"), encoding="utf-8"))
+    S = {s.name: s for s in t.sections}
+    for n, picks in data["stages"].items():
+        fill(S, int(n), picks, data["search"])
+AREAS = dict(zip("三重 京都 佐賀 兵庫 北海道 千葉 和歌山 埼玉 大阪 奈良 宮城 宮崎 富山 山口 山形 山梨 岐阜 岩手 広島 愛媛 愛知 新潟 東京 栃木 沖縄 滋賀 熊本 石川 神奈川 福井 福岡 福島 秋田 群馬 茨城 長崎 長野 青森 静岡 香川 高知 鳥取 鹿児島".split(),
+                 "Mie Kyoto Saga Hyogo Hokkaido Chiba Wakayama Saitama Osaka Nara Miyagi Miyazaki Toyama Yamaguchi Yamagata Yamanashi Gifu Iwate Hiroshima Ehime Aichi Niigata Tokyo Tochigi Okinawa Shiga Kumamoto Ishikawa Kanagawa Fukui Fukuoka Fukushima Akita Gunma Ibaraki Nagasaki Nagano Aomori Shizuoka Kagawa Kochi Tottori Kagoshima".split()))
+def areas(t):
+    """The prefecture names that go with some crossword words (the readings become the same names)."""
+    S = {s.name: s for s in t.sections}
+    for w, y in zip(S["504_CROSSWORD_AREA_WORD_ARRAY"].entries, S["504_CROSSWORD_AREA_WORD_YOMI_ARRAY"].entries):
+        w[1] = y[1] = [AREAS.get(x, x) for x in w[1]]
