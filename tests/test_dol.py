@@ -1,6 +1,7 @@
 """patch_dol turns https:// into http:// without moving anything."""
 import unittest
-import build
+import patcher
+build = patcher.build
 
 
 class Dol(unittest.TestCase):
