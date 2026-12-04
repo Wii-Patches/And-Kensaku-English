@@ -8,8 +8,9 @@ writes them in place. make_crossword_title.py makes the crossword title (graphic
 import hashlib
 import json
 import os
+import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = getattr(sys, "_MEIPASS", None) or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GFX = os.path.join(ROOT, "graphics")
 
 TITLE = ("src/504_crossword/504_crossword.res.rz", "title", "504_crossword_title.wimg")
