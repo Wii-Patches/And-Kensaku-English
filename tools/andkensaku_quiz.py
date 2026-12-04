@@ -35,6 +35,7 @@ import sys
 import unicodedata
 
 from andkensaku_hits import Hits, g16
+from kana import kana
 from tr2 import Tr2
 import text
 
@@ -126,10 +127,13 @@ def apply(phrase, q, base, used):
         else:
             new = q[key]
         # word wrap as the rest of the text: a U+200B after each space, so the game never breaks inside a word
-        new = [text.wrappable(s) for s in new] if isinstance(new, list) else text.wrappable(new)
+        if key == "reading":  # said aloud by the Japanese speech engine: katakana, nothing invisible
+            new = kana(new)
+        else:
+            new = [text.wrappable(s) for s in new] if isinstance(new, list) else text.wrappable(new)
         # shortcut: the real limits are the game's text boxes; the disc's widest text is a safe stand-in until tested
         for s in new if isinstance(new, list) else [new]:
-            if width(s) > widest(phrase, field):
+            if key != "reading" and width(s) > widest(phrase, field):
                 print(f"  warning: {kind} {slot} {key} wider than anything on the disc: {s!r}")
         sec(field).values[slot] = new
     for key in ("gaya", "gaya_com"):  # the disc's unused chatter lines all have voice 0
@@ -183,7 +187,7 @@ def apply_dotch(phrase, sets, hits):
             assert len(q) == 8, f"{st['set']!r}: a question needs 8 fields"
             for field, t in zip(DOTCH_TEXT, q):
                 sec(field)[i] = snippet(t) if field.startswith("COMMENT") else text.wrappable(t)
-            sec("SELECT_YOMI1")[i], sec("SELECT_YOMI2")[i] = q[0].lower(), q[1].lower()
+            sec("SELECT_YOMI1")[i], sec("SELECT_YOMI2")[i] = kana(q[0]), kana(q[1])
             sec("QUESTION")[i] = "Which gets more hits?"
             sec("SET_NAME")[i] = st["set"] if n == 0 else ""
             for field, lines in (("SET_GAYA_QUIZ", q[6]), ("SET_GAYA_COMMENT", q[7])):

@@ -33,7 +33,7 @@ def update_files(files, out, offline=False):
     upd = {n: open(os.path.join(files, "upd", n + ".tr2"), "rb").read() for n in text.UPD}
     size = {n: len(d) for n, d in upd.items()}
     quiz = os.path.join(ROOT, "quiz")
-    qfiles = [os.path.join(quiz, f) for f in sorted(os.listdir(quiz)) if f.endswith(".json") and f not in ("hits.json", "shiritori.json", "crossword.json")]
+    qfiles = [os.path.join(quiz, f) for f in sorted(os.listdir(quiz)) if f.endswith(".json") and f not in ("hits.json", "shiritori.json", "crossword.json", "kana.json")]
     tmp = os.path.join(out, "quiz")
     andkensaku_quiz.run(os.path.join(files, "upd"), tmp, qfiles, offline)
     upd["Phrase"] = open(os.path.join(tmp, "Phrase.tr2"), "rb").read()

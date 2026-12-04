@@ -10,6 +10,8 @@ holds kana and cannot be played with this keyboard.
 import itertools
 import string
 
+from kana import kana
+
 STAGE1 = {  # grid rows (first 4 columns, the rest of each 24 are blank) and the words' hint data by suggest entry
     "rows": ["0B00", "0E0O", "LEEK", "0T0R", "000A"],
     "suggest": {  # suggest entry -> (words, hits, comment indexes, comments)
@@ -37,7 +39,7 @@ def puzzle(t):
     for e, r in zip(S["504_CROSSWORD_STAGE1_ARRAY"].entries, STAGE1["rows"]):
         e[1] = row(r)
     for sid, (words, hits, idx, comments) in STAGE1["suggest"].items():
-        for name, val in (("SUGGEST_WORD_ARRAY", words), ("SUGGEST_WORD_YOMI_ARRAY", words), ("SUGGEST_HIT_ARRAY", hits),
+        for name, val in (("SUGGEST_WORD_ARRAY", words), ("SUGGEST_WORD_YOMI_ARRAY", [kana(w) for w in words]), ("SUGGEST_HIT_ARRAY", hits),
                           ("STAGE_COMMENT_INDEX_ARRAY", idx), ("STAGE_COMMENT_STR_ARRAY", comments)):
             ent = next(e for e in S["504_CROSSWORD_" + name].entries if e[0] == sid)
             ent[1] = list(val)
@@ -149,7 +151,7 @@ def stage(S, n):
         k = entry[wid]
         ent = lambda name: next(e for e in S["504_CROSSWORD_" + name].entries if e[0] == k)
         ent("SUGGEST_WORD_ARRAY")[1] = list(sug)
-        ent("SUGGEST_WORD_YOMI_ARRAY")[1] = list(sug)
+        ent("SUGGEST_WORD_YOMI_ARRAY")[1] = [kana(w) for w in sug]
         idx = ent("STAGE_COMMENT_INDEX_ARRAY")[1]
         ent("STAGE_COMMENT_STR_ARRAY")[1] = [f'Many people search "{word.lower()} {sug[j]}"' if j < 5 else "" for j in idx]
 def fill(S, n, picks, search):
@@ -170,7 +172,7 @@ def fill(S, n, picks, search):
         k = entry[wid]
         ent = lambda name: next(e for e in S["504_CROSSWORD_" + name].entries if e[0] == k)
         ent("SUGGEST_WORD_ARRAY")[1] = list(sug)
-        ent("SUGGEST_WORD_YOMI_ARRAY")[1] = list(sug)
+        ent("SUGGEST_WORD_YOMI_ARRAY")[1] = [kana(w) for w in sug]
         idx = ent("STAGE_COMMENT_INDEX_ARRAY")[1]
         ent("STAGE_COMMENT_STR_ARRAY")[1] = [f'Many people search "{word.lower()} {sug[j]}"' if j < 5 else "" for j in idx]
 def puzzle_more(t, root):
@@ -184,7 +186,7 @@ def puzzle_more(t, root):
 AREAS = dict(zip("三重 京都 佐賀 兵庫 北海道 千葉 和歌山 埼玉 大阪 奈良 宮城 宮崎 富山 山口 山形 山梨 岐阜 岩手 広島 愛媛 愛知 新潟 東京 栃木 沖縄 滋賀 熊本 石川 神奈川 福井 福岡 福島 秋田 群馬 茨城 長崎 長野 青森 静岡 香川 高知 鳥取 鹿児島".split(),
                  "Mie Kyoto Saga Hyogo Hokkaido Chiba Wakayama Saitama Osaka Nara Miyagi Miyazaki Toyama Yamaguchi Yamagata Yamanashi Gifu Iwate Hiroshima Ehime Aichi Niigata Tokyo Tochigi Okinawa Shiga Kumamoto Ishikawa Kanagawa Fukui Fukuoka Fukushima Akita Gunma Ibaraki Nagasaki Nagano Aomori Shizuoka Kagawa Kochi Tottori Kagoshima".split()))
 def areas(t):
-    """The prefecture names that go with some crossword words (the readings become the same names)."""
+    """The prefecture names that go with some crossword words ."""
     S = {s.name: s for s in t.sections}
-    for w, y in zip(S["504_CROSSWORD_AREA_WORD_ARRAY"].entries, S["504_CROSSWORD_AREA_WORD_YOMI_ARRAY"].entries):
-        w[1] = y[1] = [AREAS.get(x, x) for x in w[1]]
+    for w in S["504_CROSSWORD_AREA_WORD_ARRAY"].entries:  # the kana readings stay: they are the Japanese names
+        w[1] = [AREAS.get(x, x) for x in w[1]]
