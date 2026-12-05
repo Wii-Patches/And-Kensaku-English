@@ -122,9 +122,9 @@ SPEC = {
     "round_fin_text": dict(text="ALL ROUNDS DONE!"),
     # lettering on a button: kind="plate" erases the box and sets the text black with a white outline
     "ok": dict(kind="plate", text="SEARCH", box=(49, 17, 102, 44)),
-    "serach_startbutton": dict(kind="plate", text="SEARCH", box=(8, 20, 58, 45)),
-    "serach_startbutton_quarter": dict(kind="plate", text="SEARCH", box=(51, 18, 95, 41)),
-    "serach_startbutton_109": dict(kind="plate", text="FIND", box=(16, 24, 46, 40)),
+    "serach_startbutton": dict(kind="plate", inpaint=True, text="SEARCH", box=(8, 20, 58, 45)),
+    "serach_startbutton_quarter": dict(kind="plate", inpaint=True, text="SEARCH", box=(51, 18, 95, 41)),
+    "serach_startbutton_109": dict(kind="plate", inpaint=True, text="FIND", box=(16, 24, 46, 40)),
     "search_box": dict(kind="plate", text="FIND", box=(59, 11, 89, 27)),
     "search_balloon_font_fail": dict(text="FAIL"),
     "search_balloon_font_success": dict(text="SUCCESS!"),
@@ -288,11 +288,27 @@ def plate(img, spec):
     out = img.copy()
     px = out.load()
     cx0, cy0, cx1, cy1 = spec.get("clear", spec["box"])  # the lettering may be set in a smaller box than it is erased from
-    for x in range(cx0, cx1):
-        a, b = px[x, cy0 - 1], px[x, cy1]
-        for y in range(cy0, cy1):
-            t = (y - cy0 + 1) / (cy1 - cy0 + 1)
-            px[x, y] = tuple(int(a[i] * (1 - t) + b[i] * t) for i in range(4))
+    if spec.get("inpaint"):
+        # the plate has a magnifier behind the lettering: erase only the dark lettering and its white outline, then
+        # fill those pixels from their neighbours so the lens and handle stay intact
+        mask = {(x, y) for x in range(cx0, cx1) for y in range(cy0, cy1) if sum(px[x, y][:3]) < 330}
+        mask = {(x + i, y + j) for x, y in mask for i in range(-2, 3) for j in range(-2, 3)
+                if cx0 <= x + i < cx1 and cy0 <= y + j < cy1}
+        while mask:
+            done = {}
+            for x, y in mask:
+                ns = [px[x + i, y + j] for i in (-1, 0, 1) for j in (-1, 0, 1) if (x + i, y + j) not in mask and 0 <= x + i < out.width and 0 <= y + j < out.height]
+                if ns:
+                    done[(x, y)] = tuple(sum(n[k] for n in ns) // len(ns) for k in range(4))
+            for p, c in done.items():
+                px[p] = c
+            mask -= set(done)
+    else:
+        for x in range(cx0, cx1):
+            a, b = px[x, cy0 - 1], px[x, cy1]
+            for y in range(cy0, cy1):
+                t = (y - cy0 + 1) / (cy1 - cy0 + 1)
+                px[x, y] = tuple(int(a[i] * (1 - t) + b[i] * t) for i in range(4))
     ink, ring, W = spec.get("ink", (12, 12, 12)), spec.get("ring", (255, 255, 255)), spec.get("W", 2)
     rows = spec["text"].split("\n")  # one line per equal slice of the box
     for i, line in enumerate(rows):
