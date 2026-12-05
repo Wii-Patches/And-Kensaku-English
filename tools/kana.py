@@ -8,7 +8,9 @@ import re
 import subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CACHE = os.path.join(os.path.dirname(HERE), "quiz", "kana.json")
+import sys
+ROOT = getattr(sys, "_MEIPASS", None) or os.path.dirname(HERE)  # as in build.py: quiz/ sits next to the exe when frozen
+CACHE = os.path.join(ROOT, "quiz", "kana.json")
 _words = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
 
 # espeak-ng IPA (en-us) -> romaji-ish pieces; "-" is a long vowel mark
@@ -78,6 +80,7 @@ def _kana(rom):
 
 
 def espeak(word):
+    assert not getattr(sys, "frozen", False), f"{word!r} is missing from quiz/kana.json"
     ipa = subprocess.run(["espeak-ng", "-q", "--ipa", "-v", "en-us", word], capture_output=True, text=True, check=True).stdout
     return _kana(_romaji(ipa.strip().replace("\n", " ")))
 
