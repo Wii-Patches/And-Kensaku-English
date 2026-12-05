@@ -112,10 +112,25 @@ def solve(sl):
 # Stage 4 holds 2-, 4- and 5-kana words (chestnut, durian, cherry); English fruit needs other lengths, so its slots
 # are re-laid: (dir, x, y, length) for the three words, tried in order until words fit.
 # Stage 5 has a 2-kana footwear slot (geta); English needs 4+ letters, so all five words are re-laid, without touching rows.
-RELAYOUT = {5: [[(0, 4, 1, 5), (0, 2, 2, 4), (1, 4, 1, 4), (1, 2, 2, 3), (1, 1, 4, 5)]],
+# (a word must lie inside the stage's 5x5 cells: the first try put a 4-letter word on 2 cells and crashed the game)
+RELAYOUT = {5: [[(0, 1, 1, 5), (0, 5, 1, 5), (1, 1, 1, 5), (1, 2, 3, 4), (1, 2, 5, 4)]],
             4: [[(0, vx, 1, vl), (1, hx, 4, hl), (0, wx, wy, 5 - wy + 1)]
                 for vx in (4, 3, 5) for vl in (5, 4) for hx in (1, 2) for hl in (5, 4) for wx in (2, 1, 3) for wy in (2, 3)
                 if hx <= wx < hx + hl and hx <= vx < hx + hl and wx != vx]}
+
+
+OPEN = {5: [(5, 3), (2, 5)]}  # the cells shown from the start (OPEN_X/OPEN_Y) must be letter cells of the new layout
+
+
+def check(S, n, words):
+    """The game crashes on a word that does not lie on its slot's cells or an opened cell that is no letter."""
+    sl = slots(S, n)
+    assert len(sl) == len(words), f"stage {n}: {len(sl)} slots, {len(words)} words"
+    for (cells, _, _), w in zip(sl, words):
+        assert len(cells) == len(w), f"stage {n}: {w} does not fit {len(cells)} cells"
+    inside = {c for cells, _, _ in sl for c in cells}
+    for xe, ye in zip(S[f"504_CROSSWORD_STAGE{n}_OPEN_X"].entries, S[f"504_CROSSWORD_STAGE{n}_OPEN_Y"].entries):
+        assert (xe[1][0], ye[1][0]) in inside, f"stage {n}: opened cell {xe[1][0], ye[1][0]} is no letter"
 
 
 def cells_of(d, x, y, n):
@@ -144,6 +159,9 @@ def stage(S, n):
     for e in grid:
         y = e[0]
         e[1] = [letters.get((x + 1, y), "0" if c == "0" else "") if c else "" for x, c in enumerate(e[1])]
+    for (xe, ye), (ox, oy) in zip(zip(S[f"504_CROSSWORD_STAGE{n}_OPEN_X"].entries, S[f"504_CROSSWORD_STAGE{n}_OPEN_Y"].entries), OPEN.get(n, [])):
+        xe[1], ye[1] = [ox], [oy]
+    check(S, n, [pick[i] for i in range(len(sl))])
     sid = {e[0]: e[1][0] for e in S["504_CROSSWORD_SUGGEST_WORD_ID"].entries}
     entry = {v: k for k, v in sid.items()}
     for i, (cells, genre, wid) in enumerate(sl):
@@ -161,6 +179,7 @@ def fill(S, n, picks, search):
     for e in S[f"504_CROSSWORD_STAGE{n}_ARRAY"].entries:
         y = e[0]
         e[1] = [letters.get((x + 1, y), "0" if c == "0" else "") if c else "" for x, c in enumerate(e[1])]
+    check(S, n, [w for w, _ in picks])
     sid = {e[0]: e[1][0] for e in S["504_CROSSWORD_SUGGEST_WORD_ID"].entries}
     entry = {v: k for k, v in sid.items()}
     for e, (cells, _, wid), (_, genre) in zip(S[f"504_CROSSWORD_STAGE{n}_WORD_GENRE"].entries, sl, picks):
