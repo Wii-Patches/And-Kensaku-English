@@ -58,7 +58,8 @@ def combos(field, ids):
     out = [list(p) for p in itertools.permutations(ids, 2)]
     for run in lines(field):
         out += [s for s in sub_lines(run) if len(s) > 2 and s not in out]
-    return out
+    # a line can be laid in either order and the game looks the order up: the reversed ones are listed too (0 hits, as in the original)
+    return out + [s[::-1] for s in out if len(s) > 2 and s[::-1] not in out]
 
 
 def main(files, out, cache=None):
@@ -72,7 +73,7 @@ def main(files, out, cache=None):
         kumi, counts = [], []
         for c in combos(s["field"], ids):
             kumi.append(c)
-            counts.append(hits[" ".join(word[i] for i in c)])
+            counts.append(hits[" ".join(word[i] for i in c)] if c[::-1] not in kumi else 0)
         score = sum(from_g16(g16(n)) for c, n in zip(kumi, counts)
                     if any(c == sub for run in lines(s["field"]) for sub in sub_lines(run)))
         result.append({"n": s["n"], "title": title, "hub": s["hub"], "field": s["field"], "cards": [word[i] for i in ids], "kumi": kumi,

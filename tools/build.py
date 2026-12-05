@@ -25,7 +25,7 @@ ROOT = getattr(sys, "_MEIPASS", None) or os.path.dirname(os.path.dirname(os.path
 # while its word and phrase serials are both >= the disc's (updateWordSerialOnNAND, 0x8008bad8). The disc's
 # phrase serial is WordUpdate_PhraseSerial in conf/app_env.conf (2010040601), so raising it there makes
 # existing saves take the English tables. yawfc's downloads use dated serials above this.
-SERIAL = 2010040603
+SERIAL = 2010040604
 
 
 def update_files(files, out, offline=False):
