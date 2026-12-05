@@ -81,3 +81,12 @@ and `tools/build_gui.sh`.
 - And-Kensaku is © its publisher. The logo is from the Fictional Crossover Wiki.
 
 No support will be provided for this tool.
+
+Copyright (c) 2026 quatric
+
+
+---
+
+## Contact
+
+- Discord: https://discord.gg/GDsUqK498S
